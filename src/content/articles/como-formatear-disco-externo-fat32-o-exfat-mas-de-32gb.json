@@ -1,0 +1,192 @@
+{
+  "id": 74,
+  "slug": "como-formatear-disco-externo-fat32-o-exfat-mas-de-32gb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Formatear un Disco Externo de Más de 32 GB en exFAT o FAT32",
+  "metaDescription": "Soluciona la limitación histórica del formateador de Windows 11 para preparar unidades compatibles con consolas clásicas, coches y televisores.",
+  "primaryKeyword": "como formatear disco mas de 32gb a fat32 o exfat",
+  "secondaryKeywords": [
+    "como formatear disco mas de 32gb a fat32 o exfat paso a paso",
+    "como formatear disco mas de 32gb a fat32 o exfat espana latinoamerica",
+    "guia como formatear disco mas"
+  ],
+  "amazonBrandsModels": [
+    "Kingston XS1000",
+    "WD Elements Portable"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo / HDD Portátil / Pendrive USB (>32 GB)",
+    "interfaceBus": "USB 3.2 Gen 1 / Gen 2 / USB-C",
+    "compatibleSystems": "Windows 11/10, macOS, Televisores Smart TV, Consolas clásicas (PS3/Wii/3DS), Coches",
+    "keyAlert": "FAT32 no admite archivos individuales de más de 4 GB; usa exFAT siempre que el dispositivo lo soporte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1239,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El formateador gráfico clásico de Windows 11 y Windows 10 bloquea la opción FAT32 en discos y pendrives mayores de 32 GB, ofreciendo solo NTFS y exFAT. Para formatear una unidad de 64 GB, 500 GB o 2 TB en exFAT basta el propio Explorador de Windows o Utilidad de Discos en Mac; si necesitas obligatoriamente FAT32 (para consolas retro, coches o BIOS), debes usar una utilidad gratuita como Rufus o GUIFormat.",
+  "products": [
+    {
+      "name": "Kingston XS1000 1 TB / 2 TB",
+      "badge": "SSD Externo Ultracompacto",
+      "bestFor": "Transferencias rápidas entre Windows, Mac y Smart TV modernas en exFAT",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) USB-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "75 € – 130 € / USD",
+      "keySpecs": [
+        "Formato diminuto tipo pendrive grande (29 gramos)",
+        "Hasta 1.050 MB/s de lectura con cable USB-C a USB-A/C",
+        "Viene formateado de fábrica en exFAT compatible con Windows y macOS"
+      ],
+      "pros": [
+        "Muy rápido para mover películas 4K pesadas en exFAT",
+        "No requiere alimentación externa ni ocupa espacio en el bolso",
+        "Excelente relación precio por terabyte en SSD portátiles"
+      ],
+      "cons": [
+        "Sin protección IP contra agua o golpes fuertes",
+        "Si lo usas en equipos antiguos, recuerda reformatear si exigen FAT32"
+      ],
+      "analysis": "El Kingston XS1000 es perfecto cuando necesitas llevar cientos de gigabytes entre PC y Mac sin perder velocidad. Al llegar de serie en exFAT, admite archivos de vídeo de más de 4 GB desde el primer segundo.",
+      "queryES": "Kingston XS1000 1TB SSD externo",
+      "queryUS": "Kingston XS1000 1TB portable SSD"
+    },
+    {
+      "name": "WD Elements Portable 2 TB / 4 TB",
+      "badge": "HDD Clásico de Gran Capacidad",
+      "bestFor": "Almacenamiento masivo de archivos, copias de seguridad y reproducción en TV",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) Micro-B a USB-A",
+      "speedReadWrite": "120 – 135 MB/s",
+      "priceRange": "75 € – 115 € / USD",
+      "keySpecs": [
+        "Disco duro mecánico de 2.5 pulgadas sin fuente de corriente externa",
+        "Gran compatibilidad con televisores, consolas PS4/PS5 (para juegos PS4) y coches",
+        "Formateado en NTFS de serie (requiere exFAT para usar en Mac sin software extra)"
+      ],
+      "pros": [
+        "Precio por terabyte imbatible para guardar bibliotecas grandes",
+        "Bajo consumo que permite alimentarse desde el puerto USB de casi cualquier televisor"
+      ],
+      "cons": [
+        "Velocidad mecánica (~130 MB/s) frente a los ~1.000 MB/s de un SSD",
+        "Sensible a golpes o caídas mientras el disco está girando"
+      ],
+      "analysis": "Si vas a formatear un disco de varios terabytes para conectarlo al televisor o guardar archivos entre Windows y Mac, el WD Elements Portable ofrece mucha capacidad por poco dinero. Solo recuerda pasarlo a exFAT si alternas entre sistemas operativos.",
+      "queryES": "WD Elements Portable 2TB disco duro externo",
+      "queryUS": "WD Elements Portable 2TB external HDD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-windows-bloquea-fat32-mas-32gb",
+      "heading": "Por qué Windows limita FAT32 a 32 GB (y cuándo elegir exFAT)",
+      "level": 2,
+      "paragraphs": [
+        "La limitación de 32 GB al intentar formatear en FAT32 desde la ventana clásica de Windows no es una restricción real del sistema de archivos (FAT32 soporta particiones de hasta 2 TB con sectores de 512 bytes), sino una decisión histórica de diseño tomada en la época de Windows XP para empujar a los usuarios hacia NTFS. Aunque Windows 11 amplió recientemente el límite en el comando interno `format` de consola hasta 2 TB en versiones Canary, la interfaz gráfica estándar sigue ocultando FAT32 en unidades de 64 GB o más.",
+        "Antes de forzar FAT32, pregúntate si realmente lo necesitas. Hoy en día, exFAT es el estándar universal para memorias y discos externos: funciona de forma nativa tanto en Windows como en macOS (lectura y escritura), en Smart TV modernas, en PS4/PS5 para copias multimedia y en dispositivos Android recientes, sin la molesta barrera de los 4 GB por archivo."
+      ]
+    },
+    {
+      "id": "comparativa-fat32-exfat-ntfs-apfs",
+      "heading": "FAT32 vs. exFAT vs. NTFS: qué formato usar según tu dispositivo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el sistema de archivos correcto evita tener que volver a borrar el disco semanas después al descubrir que no puedes copiar una película de 8 GB o que tu Mac no te deja escribir carpetas en él."
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de archivos para discos y pendrives externos",
+        "headers": [
+          "Sistema de Archivos",
+          "Tamaño Máximo de Archivo",
+          "Compatibilidad Windows / Mac",
+          "Dispositivos Recomendados"
+        ],
+        "rows": [
+          [
+            "FAT32",
+            "4 GB (límite estricto)",
+            "Lectura y escritura en ambos",
+            "PS3, Wii, Nintendo 3DS, radios de coche, BIOS, TV antiguas"
+          ],
+          [
+            "exFAT",
+            "16 EB (prácticamente sin límite)",
+            "Lectura y escritura en ambos",
+            "Uso mixto Windows/Mac, Smart TV modernas, cámaras 4K"
+          ],
+          [
+            "NTFS",
+            "16 TB o más",
+            "Nativo en Windows; solo lectura en Mac",
+            "Uso exclusivo en PC Windows, copias del sistema y juegos PC"
+          ],
+          [
+            "APFS",
+            "Sin límite práctico",
+            "Solo macOS (Windows requiere software de pago)",
+            "Fototeca de Apple, Time Machine y apps en Mac"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-formatear-exfat-windows-mac",
+      "heading": "Cómo formatear un disco de más de 32 GB en exFAT (Windows y Mac)",
+      "level": 2,
+      "paragraphs": [
+        "Formatear en exFAT es directo en ambos sistemas operativos y no requiere instalar ningún programa externo. Recuerda hacer copia de seguridad antes, ya que el proceso borra todos los datos de la unidad."
+      ],
+      "bullets": [
+        "En Windows 11 / 10: Abre el Explorador de archivos, haz clic derecho sobre el disco externo, elige 'Formatear...', selecciona 'exFAT' en Sistema de archivos, marca 'Formato rápido' y pulsa Iniciar.",
+        "En macOS: Abre Utilidad de Discos (desde Spotlight), pulsa en Visualización > Mostrar todos los dispositivos, selecciona el disco físico externo, haz clic en 'Borrar', elige Formato: exFAT y Esquema: Mapa de particiones GUID."
+      ],
+      "callout": {
+        "label": "Nota sobre Esquema de Partición",
+        "text": "Si el disco se usará en televisores antiguos o radios de coche tras formatear, es preferible usar esquema MBR (Registro de arranque maestro) en lugar de GPT/GUID para maximizar la compatibilidad."
+      }
+    },
+    {
+      "id": "como-formatear-fat32-mas-32gb",
+      "heading": "Cómo formatear a FAT32 discos de 64 GB, 500 GB o 2 TB en Windows",
+      "level": 2,
+      "paragraphs": [
+        "Si tu dispositivo exige obligatoriamente FAT32 (por ejemplo, para actualizar la BIOS, cargar ISOs en consolas clásicas o reproducir música en el puerto USB del coche), tienes dos métodos rápidos y seguros en Windows:",
+        "El método más sencillo es usar la herramienta gratuita GUIFormat (FAT32 Format) o Rufus. Con GUIFormat basta descargar el ejecutable ligero (no requiere instalación), seleccionar la letra de tu disco externo, dejar el tamaño de unidad de asignación en 32768 (32 KB), marcar 'Quick Format' y pulsar Start. En menos de 10 segundos tendrás tu unidad de 128 GB, 1 TB o 2 TB lista en FAT32.",
+        "Si usas macOS, no existe bloqueo artificial: Utilidad de Discos permite elegir 'MS-DOS (FAT)' directamente sobre cualquier unidad de más de 32 GB (seleccionando Esquema: Registro de arranque maestro para equipos antiguos)."
+      ],
+      "bullets": [
+        "Evita el comando 'format /FS:FAT32' en el símbolo del sistema de Windows tradicional para discos grandes: tarda horas en realizar un formateo completo y suele fallar al final indicando 'El volumen es demasiado grande para FAT32'.",
+        "Si tu disco supera los 2 TB (por ejemplo 4 TB) y necesitas FAT32, deberás crear particiones de máximo 2 TB cada una o cambiar a exFAT."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo copiar un archivo de 5 GB en un disco formateado en FAT32?",
+      "answer": "Es una limitación técnica arquitectónica de FAT32: el campo que almacena el tamaño de cada archivo tiene 32 bits, lo que impide guardar cualquier fichero individual superior a 4 GB (4.294.967.295 bytes). Si necesitas copiar archivos más grandes, debes usar exFAT o NTFS."
+    },
+    {
+      "question": "¿Es seguro usar exFAT en un disco duro externo para copias de seguridad?",
+      "answer": "exFAT es excelente para transportar archivos entre Windows y Mac, pero carece de sistema de registro (journaling) como NTFS o APFS. Esto significa que si desconectas el disco sin expulsarlo de forma segura durante una escritura, es más propenso a sufrir corrupción de datos. Expulsa siempre la unidad antes de desenchufarla."
+    },
+    {
+      "question": "¿Qué tamaño de unidad de asignación debo elegir al formatear en exFAT o FAT32?",
+      "answer": "Para uso general (documentos, fotos, vídeos y juegos) deja siempre el tamaño 'Predeterminado' (normalmente 32 KB en FAT32 o 128 KB / 256 KB en exFAT según capacidad). Solo conviene cambiarlo a tamaños mayores si almacenas exclusivamente archivos de vídeo gigantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

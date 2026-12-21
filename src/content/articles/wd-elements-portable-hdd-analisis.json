@@ -1,0 +1,252 @@
+{
+  "id": 113,
+  "slug": "wd-elements-portable-hdd-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-y-discos-externos",
+  "title": "WD Elements Portable (1TB a 5TB): Análisis del Clásico Backup",
+  "metaDescription": "Evaluamos el WD Elements Portable USB 3.0: velocidades reales, fiabilidad en copias de seguridad, compatibilidad Smart TV/consolas y diferencias vs My Passport.",
+  "primaryKeyword": "wd elements portable analisis",
+  "secondaryKeywords": [
+    "wd elements portable analisis espana",
+    "wd elements portable analisis latinoamerica",
+    "comparativa wd elements portable analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "WD My Passport",
+    "Seagate Expansion Portable",
+    "Toshiba Canvio Basics"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD Externo 2.5\" (sin fuente)",
+    "interfaceBus": "USB 3.2 Gen 1 / USB 3.0 (Micro-B a USB-A)",
+    "compatibleSystems": "Windows, macOS, PS4/PS5, Xbox, Smart TV",
+    "keyAlert": "No incluye cifrado por hardware ni software de backup propio; su disco interno lleva el puente USB soldado a la placa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 1955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD Elements Portable es el disco duro externo de 2,5 pulgadas más directo y sin adornos para hacer copias de seguridad económicas entre 1 TB y 5 TB. Ofrece velocidades reales de 115 a 130 MB/s por USB 3.0, funciona al instante en Windows, Smart TV y consolas sin instalar nada, y cuesta menos que el WD My Passport al prescindir de cifrado por hardware y software propietario.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos duros externos portátiles 2.5\": WD Elements frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Capacidades",
+      "Conector",
+      "Cifrado / Software",
+      "Garantía",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "WD Elements Portable",
+        "1 TB – 5 TB (6 TB nuevo)",
+        "USB 3.0 Micro-B",
+        "No (plug & play puro)",
+        "2 años",
+        "Backups sencillos, Smart TV, PS4/PS5 y Xbox"
+      ],
+      [
+        "WD My Passport",
+        "1 TB – 6 TB",
+        "USB 3.0 Micro-B (o USB-C Ultra)",
+        "Cifrado AES 256-bit + WD Backup",
+        "3 años",
+        "Viajes con datos sensibles y copias automáticas"
+      ],
+      [
+        "Seagate Expansion Portable",
+        "1 TB – 5 TB",
+        "USB 3.0 Micro-B",
+        "No (incluye Rescue Data 3 años)",
+        "2 años",
+        "Quien valora servicio de recuperación incluido"
+      ],
+      [
+        "Toshiba Canvio Basics",
+        "1 TB – 4 TB",
+        "USB 3.2 Gen 1 Micro-B",
+        "No (acabado mate antirayaduras)",
+        "2 años",
+        "Uso diario en mochila con buen precio por TB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Elements Portable (1TB a 5TB)",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Copias de seguridad domésticas, biblioteca multimedia para Smart TV y juegos en consola",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) con conector Micro-B",
+      "speedReadWrite": "120 – 132 MB/s (secuencial)",
+      "priceRange": "58 € – 135 € / USD",
+      "keySpecs": [
+        "Formato compacto de 2,5\" alimentado por un solo cable USB",
+        "Formateado de fábrica en NTFS para Windows (reformatable a exFAT/APFS)",
+        "2 años de garantía limitada de Western Digital"
+      ],
+      "pros": [
+        "Plug & play real sin particiones virtuales molestas ni bloatware",
+        "Funcionamiento silencioso y consumo moderado apto para puertos USB de TV",
+        "Excelente relación coste por terabyte en versiones de 2 TB, 4 TB y 5 TB"
+      ],
+      "cons": [
+        "Sigue usando conector propietario USB 3.0 Micro-B en lugar de USB-C",
+        "Carcasa de plástico negro propensa a marcas y sin resistencia a caídas",
+        "Placa PCB con el conector USB soldado directamente (no es SATA estándar por dentro)"
+      ],
+      "analysis": "El WD Elements Portable mantiene la fórmula clásica que lo ha convertido en uno de los discos más vendidos de Amazon durante años: conectar y copiar sin software intermedio. En pruebas de transferencia con archivos grandes, las versiones de 2 TB a 5 TB alcanzan entre 120 y 132 MB/s de lectura y escritura inicial, suficientes para mover una copia de seguridad de 100 GB en unos 15 minutos. Al igual que casi todos los discos portátiles de 2,5 pulgadas actuales de gran capacidad, utiliza grabación SMR en su interior: para guardar fotos, películas o respaldos periódicos responde muy bien, pero si intentas escribir 500 GB del tirón o editar vídeo directamente desde él notarás caídas de velocidad hasta 40-55 MB/s. Su gran ventaja frente a modelos más caros es la simplicidad total: las Smart TV lo reconocen sin conflictos con particiones ocultas de seguridad y las consolas PS5/Xbox Series lo aceptan al instante para almacenar juegos de PS4/Xbox One o archivar títulos de nueva generación.",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable external hard drive"
+    },
+    {
+      "name": "WD My Passport (1TB a 6TB)",
+      "badge": "Hermano Mayor con Cifrado",
+      "bestFor": "Usuarios que transportan información confidencial fuera de casa",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B / USB-C en versión Ultra)",
+      "speedReadWrite": "120 – 130 MB/s",
+      "priceRange": "68 € – 155 € / USD",
+      "keySpecs": [
+        "Cifrado por hardware AES de 256 bits con contraseña",
+        "Software WD Discovery / Acronis True Image para WD incluido",
+        "3 años de garantía oficial (1 año más que Elements)"
+      ],
+      "pros": [
+        "Protección por contraseña a nivel de hardware si pierdes el disco",
+        "Tres años de garantía limitada y acabados en varios colores",
+        "Mismo rendimiento mecánico sólido que el Elements"
+      ],
+      "cons": [
+        "Más caro por exactamente la misma velocidad de transferencia",
+        "La partición virtual de desbloqueo puede estorbar en Smart TV o reproductores"
+      ],
+      "analysis": "Internamente, el WD My Passport comparte prácticamente la misma plataforma mecánica que el WD Elements Portable, pero añade un chip de cifrado AES de 256 bits, software de copias programadas y un año adicional de garantía. Si vas a llevar el disco en la mochila con documentos laborales o fiscales, ese sobreprecio de 10-15 € merece totalmente la pena; si solo va a vivir en un cajón haciendo copias en casa o conectado al televisor, el Elements es más práctico.",
+      "queryES": "WD My Passport disco duro externo",
+      "queryUS": "WD My Passport portable external hard drive"
+    },
+    {
+      "name": "Seagate Expansion Portable (1TB a 5TB)",
+      "badge": "Rival Directo con Rescate",
+      "bestFor": "Compradores que priorizan tener servicio de recuperación de datos incluido",
+      "interfaceSpec": "USB 3.2 Gen 1 Micro-B",
+      "speedReadWrite": "118 – 130 MB/s",
+      "priceRange": "56 € – 130 € / USD",
+      "keySpecs": [
+        "Incluye Rescue Data Recovery Services durante el periodo de cobertura",
+        "Acabado texturizado diagonal muy ligero",
+        "2 años de garantía estándar"
+      ],
+      "pros": [
+        "El servicio de recuperación de datos en laboratorio aporta un extra de tranquilidad",
+        "Suele igualar o rebajar ligeramente el precio del WD Elements en ofertas",
+        "Carcasa compacta y fácil de sujetar sin resbalar"
+      ],
+      "cons": [
+        "También recurre a grabación SMR y conector Micro-B antiguo",
+        "Plástico algo fino frente a golpes laterales"
+      ],
+      "analysis": "El Seagate Expansion Portable es el espejo directo del WD Elements en el catálogo de Seagate. Ofrece velocidades casi idénticas y tampoco trae software invasivo, pero destaca por incluir cobertura de Rescue Data Recovery Services de serie, un salvavidas valioso si ocurre un fallo mecánico o accidental dentro del plazo cubierto.",
+      "queryES": "Seagate Expansion Portable disco duro externo",
+      "queryUS": "Seagate Expansion Portable external hard drive"
+    },
+    {
+      "name": "Toshiba Canvio Basics (1TB a 4TB)",
+      "badge": "Mejor Acabado Económico",
+      "bestFor": "Estudiantes y uso diario con presupuesto ajustado",
+      "interfaceSpec": "USB 3.2 Gen 1 Micro-B",
+      "speedReadWrite": "115 – 128 MB/s",
+      "priceRange": "54 € – 115 € / USD",
+      "keySpecs": [
+        "Carcasa negra mate resistente a huellas y arañazos",
+        "Sensor de impactos interno y tecnología ramp-load",
+        "2 años de garantía"
+      ],
+      "pros": [
+        "Su acabado mate envejece mucho mejor que el plástico brillante",
+        "Muy silencioso y con baja vibración sobre el escritorio",
+        "Habitualmente entre los más económicos en 1 TB y 2 TB"
+      ],
+      "cons": [
+        "En 4 TB es algo más grueso (19,5 mm) que sus rivales",
+        "Sin versión nativa de 5 TB o 6 TB en la línea Basics"
+      ],
+      "analysis": "El Toshiba Canvio Basics compite cara a cara en precio con el WD Elements, ganando en estética práctica gracias a su cubierta mate antirayaduras. Aunque su tope de gama se queda en 4 TB, en capacidades de 1 TB y 2 TB ofrece una fiabilidad muy contrastada para llevar apuntes, bibliotecas de música o copias rápidas.",
+      "queryES": "Toshiba Canvio Basics disco duro externo",
+      "queryUS": "Toshiba Canvio Basics portable external hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-wd-elements-vs-my-passport",
+      "heading": "WD Elements Portable vs WD My Passport: qué cambia realmente por dentro",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más frecuentes en Amazon es si el WD My Passport es más rápido o más resistente que el WD Elements Portable. La respuesta técnica es no: ambos emplean discos mecánicos de 2,5 pulgadas a 5.400 RPM con interfaz USB 3.0 Micro-B soldada directamente en la placa controladora del disco, lo que arroja exactamente las mismas velocidades secuenciales de unos 120 a 130 MB/s.",
+        "La diferencia está exclusivamente en tres añadidos del My Passport: cifrado por hardware AES de 256 bits gestionado por contraseña, acceso a software de copia programada y un año extra de garantía (3 años frente a 2 años del Elements). Si no necesitas bloquear el disco con clave y prefieres que cualquier Smart TV, router o consola lo lea sin pedir utilidades previas, el WD Elements es la compra más limpia."
+      ],
+      "bullets": [
+        "1 TB y 2 TB en WD Elements miden unos 15 mm de grosor (muy finos para el bolsillo).",
+        "4 TB y 5 TB aumentan hasta los 21 mm de grosor porque apilan más platos magnéticos internos.",
+        "Si el puerto USB de tu portátil es solo USB-C (MacBook o ultrabook moderno), necesitarás un pequeño adaptador USB-A a USB-C o un cable directo Micro-B a USB-C."
+      ]
+    },
+    {
+      "id": "compatibilidad-mac-smart-tv-ps5-xbox",
+      "heading": "Compatibilidad con Windows, Mac, Smart TV y consolas PS5 / Xbox",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, el WD Elements Portable viene formateado en sistema de archivos NTFS, pensado para enchufar y usar directamente en Windows 10 y Windows 11. Si lo conectas a un Mac, macOS podrá leer tus archivos, pero no te dejará copiar nada nuevo ni borrar carpetas hasta que lo reformatees desde Utilidad de Discos en formato exFAT (si lo alternas entre Mac y Windows) o APFS / Mac OS Plus (si solo lo usarás en Mac con Time Machine).",
+        "En televisores Smart TV (LG, Samsung, Sony, Hisense) y reproductores multimedia, conviene revisar la capacidad: la mayoría de televisores antiguos tienen problemas para alimentar discos de 4 TB o 5 TB desde un puerto USB estándar de 500 mA o no reconocen tablas de partición GPT de más de 2 TB. Para grabar programas o reproducir películas 4K en TV, los modelos de 1 TB o 2 TB son los más compatibles. En PlayStation 5 y Xbox Series X|S funciona sin problemas como almacenamiento extendido para guardar juegos y ejecutar títulos de PS4/Xbox One directamente desde el USB."
+      ],
+      "callout": {
+        "label": "Advertencia sobre el Conector Soldado",
+        "text": "A diferencia de una caja externa vacía donde metes un disco SATA, el WD Elements lleva el chip USB soldado a la placa del disco. Si rompes el conector Micro-B por un tirón del cable, no podrás sacarlo y pincharlo por SATA en un PC; trátalo siempre con cuidado al guardarlo."
+      }
+    },
+    {
+      "id": "hdd-portatil-vs-ssd-externo-cuando-conviene",
+      "heading": "Disco duro portátil (HDD) frente a SSD externo: cuándo elegir el Elements",
+      "level": 2,
+      "paragraphs": [
+        "Con la bajada de precios de los SSD externos USB-C como el SanDisk Extreme o el Kingston XS1000, muchos usuarios dudan de si todavía tiene sentido comprar un disco duro mecánico como el WD Elements Portable. La clave está en el uso que le vayas a dar y el presupuesto por terabyte.",
+        "Para almacenar 4 TB o 5 TB de fotografías familiares, copias de seguridad completas del ordenador, archivos históricos o películas que copias una vez y lees de vez en cuando, un SSD externo de esa capacidad cuesta entre el doble y el triple. En cambio, si vas a editar vídeo en DaVinci Resolve directamente desde la unidad, llevar el disco en la mochila cada día bajo vibraciones o mover decenas de gigabytes con prisa, un SSD externo sin partes móviles es infinitamente más rápido y resistente a golpes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu WD Elements Portable sin equivocarte",
+    "paragraphs": [
+      "Elige la capacidad pensando en la regla de la vida útil y el formato físico. La versión de 2 TB suele ser el punto dulce para la mayoría de usuarios: mantiene un perfil delgado de 15 mm, consume poca corriente en puertos USB de portátiles o televisores y su precio por gigabyte es mucho mejor que el de 1 TB. Salta a 4 TB o 5 TB únicamente si necesitas archivar colecciones masivas de vídeo o backups completos de varios ordenadores, asumiendo que la carcasa será más gruesa y pesada.",
+      "Por último, recuerda que un disco duro mecánico portátil es sensible a los golpes mientras los platos están girando. Espera siempre unos segundos tras realizar la expulsión segura en Windows o macOS hasta que el LED blanco deje de parpadear y el motor se detenga antes de moverlo o meterlo en una funda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD Elements Portable necesita enchufe de corriente adicional?",
+      "answer": "No. Toda la gama WD Elements Portable (de 1 TB a 5 TB) se alimenta directamente a través del único cable USB 3.0 incluido, sin necesidad de adaptador de pared. Solo la gama 'WD Elements Desktop' (de sobremesa 3,5\" con capacidades de 6 TB a 22 TB) requiere enchufe eléctrico."
+    },
+    {
+      "question": "¿Puedo instalar juegos de PS5 directamente en el WD Elements Portable?",
+      "answer": "Puedes almacenar juegos de PS5 en el WD Elements para liberar espacio de la consola y copiarlos de vuelta cuando quieras jugarlos (lo cual es más rápido que volver a descargarlos), pero los juegos nativos de PS5 solo se ejecutan desde el SSD interno NVMe. Los juegos de PS4 sí se ejecutan directamente desde el Elements."
+    },
+    {
+      "question": "¿Qué ocurre si lo conecto a un puerto USB 2.0 antiguo?",
+      "answer": "El disco es retrocompatible y funcionará, pero la velocidad quedará limitada a unos 30-35 MB/s en lugar de los 125 MB/s habituales. Además, algunos puertos USB 2.0 antiguos entregan poca energía (500 mA) y pueden hacer que el disco se desconecte intermitentemente, especialmente en modelos de 4 TB o 5 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

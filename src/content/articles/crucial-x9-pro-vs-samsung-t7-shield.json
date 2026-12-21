@@ -1,0 +1,246 @@
+{
+  "id": 169,
+  "slug": "crucial-x9-pro-vs-samsung-t7-shield",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-y-discos-externos",
+  "title": "Crucial X9 Pro vs Samsung T7 Shield: Tamaño vs Protección",
+  "metaDescription": "Comparamos 38 g de aluminio ultracompacto frente a blindaje engomado de 3 metros contra caídas en MacBook, iPhone ProRes y Windows.",
+  "primaryKeyword": "crucial x9 pro vs samsung t7 shield",
+  "secondaryKeywords": [
+    "crucial x9 pro vs samsung t7 shield espana",
+    "crucial x9 pro vs samsung t7 shield latinoamerica",
+    "comparativa crucial x9 pro vs amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial X9 Pro",
+    "Samsung T7 Shield",
+    "Crucial X10 Pro",
+    "Kingston XS1000"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD externo portátil ultracompacto vs rugerizado IP65",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps · hasta 1.050 MB/s en ambos)",
+    "compatibleSystems": "Windows, macOS (MacBook), iPhone 15/16 Pro (ProRes), iPad y PS5/Xbox",
+    "keyAlert": "Ambos mantienen ~900–980 MB/s sostenidos sin desplomarse al llenar la caché, a diferencia de modelos económicos QLC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "11 min de lectura",
+  "wordCount": 2136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial X9 Pro y el Samsung T7 Shield empatan en velocidad máxima (1.050 MB/s sobre USB 3.2 Gen 2) y destacan por mantener escrituras sostenidas sin caídas bruscas gracias a sus memorias TLC. Elige el Crucial X9 Pro si priorizas portabilidad extrema (38 gramos, tamaño tarjeta) y mejor precio habitual; elige el Samsung T7 Shield si trabajas en exteriores, lluvia o rodajes donde su armadura IP65 y resistencia a caídas de 3 metros marcan la diferencia.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Crucial X9 Pro vs Samsung T7 Shield y alternativas USB-C de 10–20 Gbps",
+    "headers": [
+      "Modelo",
+      "Interfaz / Velocidad",
+      "Peso y Protección",
+      "Escritura sostenida",
+      "Precio aprox. (1 TB – 2 TB)"
+    ],
+    "rows": [
+      [
+        "Crucial X9 Pro",
+        "USB 3.2 Gen 2 (10 Gbps) · 1.050 MB/s",
+        "38 g · Aluminio IP55 (caídas 2 m)",
+        "~920 – 980 MB/s reales",
+        "90 € – 175 € / $85 – $165 USD"
+      ],
+      [
+        "Samsung T7 Shield",
+        "USB 3.2 Gen 2 (10 Gbps) · 1.050 MB/s",
+        "98 g · Elastómero IP65 (caídas 3 m)",
+        "~940 – 990 MB/s reales",
+        "105 € – 195 € / $99 – $185 USD"
+      ],
+      [
+        "Crucial X10 Pro",
+        "USB 3.2 Gen 2x2 (20 Gbps) · 2.100 MB/s",
+        "42 g · Aluminio IP55 (caídas 2 m)",
+        "~1.750 MB/s (en Gen 2x2)",
+        "125 € – 225 € / $115 – $210 USD"
+      ],
+      [
+        "Kingston XS1000",
+        "USB 3.2 Gen 2 (10 Gbps) · 1.050 MB/s",
+        "28,7 g · Plástico sin IP",
+        "~450 – 850 MB/s (según lote)",
+        "72 € – 135 € / $68 – $128 USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Mejor Portabilidad y Calidad-Precio",
+      "bestFor": "Usuarios de MacBook, iPhone 15/16 Pro y portátiles Windows que buscan máximo rendimiento en tamaño bolsillo",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps, USB-C)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "90 € – 320 € / $85 – $300 USD",
+      "keySpecs": [
+        "Controladora nativa USB Phison PS2251-18 (U18) sin puente SATA/NVMe adicional",
+        "Memoria Micron 3D TLC NAND de 176 capas con cifrado AES-256",
+        "Certificación IP55 contra polvo y salpicaduras, caídas de 2 m y 5 años de garantía"
+      ],
+      "pros": [
+        "Pesa solo 38 gramos y mide 65 x 50 mm: cabe en el bolsillo pequeño del pantalón o en un rig de iPhone",
+        "Mantiene ~950 MB/s en escrituras continuas de cientos de gigabytes sin caer a 100 MB/s",
+        "5 años de garantía limitada (dos años más que Samsung en el T7 Shield)"
+      ],
+      "cons": [
+        "El chasis de aluminio anodizado se calienta más al tacto en transferencias muy largas",
+        "Solo trae un cable corto USB-C a USB-C en la caja (sin adaptador USB-A)"
+      ],
+      "analysis": "El Crucial X9 Pro supuso un salto técnico enorme frente al antiguo Crucial X6/X8 al adoptar la controladora Phison U18 nativa USB junto a memoria Micron TLC de 176 capas. Esto elimina la clásica caída de velocidad tras llenar la caché SLC: en pruebas de grabación continua de vídeo 4K ProRes desde un iPhone 15/16 Pro o al copiar librerías de Lightroom de 300 GB en un MacBook, el X9 Pro sostiene velocidades cercanas a 950 MB/s de principio a fin. Con 38 gramos y 10 mm de grosor, resulta comodísimo para llevarlo pegado a un portátil o montado en un soporte MagSafe, y cuenta con certificación IP55 frente a salpicaduras y polvo además de 5 años de garantía oficial.",
+      "queryES": "Crucial X9 Pro SSD externo",
+      "queryUS": "Crucial X9 Pro portable SSD"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Ganador en Protección y Rodajes",
+      "bestFor": "Fotógrafos de naturaleza, videógrafos en exteriores y usuarios que trabajan en entornos exigentes",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps, USB-C)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "105 € – 350 € / $99 – $330 USD",
+      "keySpecs": [
+        "Controladora Samsung Pablo con arquitectura nativa USB-NVMe",
+        "Memoria Samsung V-NAND TLC de 128 capas con tecnología TurboWrite",
+        "Certificación IP65 (agua a presión y polvo total) + goma resistente a caídas de 3 m y 3 años de garantía"
+      ],
+      "pros": [
+        "Resistencia física sobresaliente (IP65 + elastómero amortiguador de caídas hasta 3 metros)",
+        "Excelente gestión térmica: su cubierta engomada evita quemar la mano en cargas pesadas",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A en la caja"
+      ],
+      "cons": [
+        "Pesa más del doble que el Crucial X9 Pro (98 g) y abulta más en el bolsillo",
+        "Garantía de 3 años frente a los 5 años que ofrece Crucial"
+      ],
+      "analysis": "El Samsung T7 Shield es la evolución todo terreno del popular T7 estándar. A diferencia del T7 original (que sufría estrangulamiento térmico tras copiar unos 50–80 GB seguidos), el T7 Shield rediseñó la disipación interna y el firmware para sostener velocidades de escritura cercanas a 950 MB/s prácticamente hasta llenar la unidad. Su punto fuerte evidente es la armadura exterior de elastómero con certificación IP65: soporta lluvia directa, polvo en desiertos o playas y caídas de hasta 3 metros sobre hormigón sin inmutarse. Además, Samsung incluye tanto el cable USB-C a USB-C como un cable USB-C a USB-A en el paquete, y ofrece versiones de 1 TB, 2 TB y 4 TB con cifrado por hardware AES-256.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    },
+    {
+      "name": "Crucial X10 Pro",
+      "badge": "Alternativa 20 Gbps para PC",
+      "bestFor": "Usuarios de Windows o placas base con puerto USB 3.2 Gen 2x2 que necesitan el doble de velocidad",
+      "interfaceSpec": "USB 3.2 Gen 2x2 (20 Gbps, USB-C)",
+      "speedReadWrite": "2.100 / 2.000 MB/s",
+      "priceRange": "125 € – 380 € / $115 – $350 USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2320 de un solo chip USB 20 Gbps",
+        "Memoria Micron 3D TLC NAND de 176 capas",
+        "Mismo cuerpo compacto IP55 de 42 g que el X9 Pro y 5 años de garantía"
+      ],
+      "pros": [
+        "Duplica los 1.050 MB/s del X9 Pro y T7 Shield en puertos USB 3.2 Gen 2x2",
+        "Tamaño idéntico al X9 Pro con LED de estado integrado en el orificio del cordón",
+        "Mantiene ~1.750 MB/s sostenidos en equipos compatibles"
+      ],
+      "cons": [
+        "En MacBook, iPad e iPhone Pro baja a 10 Gbps (~1.000 MB/s) porque Apple no soporta USB 3.2 Gen 2x2",
+        "Precio superior al X9 Pro sin ventaja real si tu equipo es Apple"
+      ],
+      "analysis": "El Crucial X10 Pro es básicamente el hermano mayor del X9 Pro equipado con interfaz USB 3.2 Gen 2x2 de 20 Gbps. Si editas vídeo pesado en un PC de sobremesa o portátil Windows con puerto de 20 Gbps reales, sus 2.100 MB/s recortan a la mitad los tiempos de volcado de tarjetas CFexpress o archivos RAW. Sin embargo, si usas MacBook, iMac o iPhone/iPad, el estándar de Apple salta de 10 Gbps a Thunderbolt 40 Gbps sin soportar Gen 2x2, por lo que el X10 Pro funcionará exactamente a la misma velocidad de 1.000 MB/s que el X9 Pro.",
+      "queryES": "Crucial X10 Pro SSD externo",
+      "queryUS": "Crucial X10 Pro portable SSD"
+    },
+    {
+      "name": "Kingston XS1000",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan 1 TB o 2 TB a 1.050 MB/s al menor precio posible para copias cotidianas",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "72 € – 135 € / $68 – $128 USD",
+      "keySpecs": [
+        "Formato ultraminiatura de 28,7 g",
+        "Memoria 3D NAND con caché SLC dinámica",
+        "Garantía limitada de 5 años"
+      ],
+      "pros": [
+        "El SSD de 10 Gbps de marca reconocida más económico del mercado",
+        "Tamaño diminuto que apenas ocupa espacio en la funda del portátil",
+        "5 años de garantía Kingston"
+      ],
+      "cons": [
+        "Sin certificación IP contra agua ni protección antigolpes",
+        "La velocidad de escritura sostenida cae más tras agotar la caché en copias masivas"
+      ],
+      "analysis": "Si no grabas vídeo ProRes ni trabajas bajo la lluvia y solo buscas un SSD rápido para mover carpetas, documentos o juegos entre PC y portátil gastando lo mínimo, el Kingston XS1000 ofrece picos de 1.050 MB/s por unos 20–30 € menos que el T7 Shield. Su compromiso está en la ausencia de protección IP y en una escritura sostenida inferior cuando copias más de 100 GB de golpe.",
+      "queryES": "Kingston XS1000 SSD externo",
+      "queryUS": "Kingston XS1000 portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-sostenida-y-prores",
+      "heading": "Rendimiento real: caché SLC, escritura sostenida e iPhone ProRes",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, tanto el Crucial X9 Pro como el Samsung T7 Shield anuncian 1.050 MB/s de lectura secuencial sobre USB 3.2 Gen 2 (10 Gbps). Ese techo viene impuesto por el propio cable USB de 10 Gbps, que tras descontar la sobrecarga del protocolo deja un máximo físico de unos 1.050–1.080 MB/s.",
+        "Donde los SSD externos baratos fracasan —y donde estos dos brillan— es al copiar archivos de 100 GB, 200 GB o 500 GB sin pausa. Muchos modelos económicos (como el Crucial X9 estándar o el SanDisk Extreme básico en ciertos lotes) usan memoria QLC o cachés pequeñas y caen a 100–250 MB/s a mitad de la copia. Tanto el Crucial X9 Pro (con memoria Micron TLC de 176 capas) como el Samsung T7 Shield (con Samsung TLC V-NAND) sostienen entre 900 y 990 MB/s de escritura continua casi hasta llenar el disco. Eso los convierte en dos de las unidades más fiables del mercado para grabar vídeo 4K 60fps/120fps Apple ProRes Log directamente desde un iPhone 15 Pro o iPhone 16 Pro sin cortes ni fotogramas perdidos."
+      ],
+      "bullets": [
+        "Tiempo real en copiar 100 GB desde un MacBook M2/M3: ~1 minuto 45 segundos en ambos modelos.",
+        "Compatibilidad iPhone ProRes 4K: ambos cumplen holgadamente los requisitos de Apple (220–440 MB/s sostenidos).",
+        "Cifrado por hardware: ambos ofrecen cifrado AES-256 (Samsung Magician en T7 Shield; Crucial Storage Executive / BitLocker en X9 Pro)."
+      ],
+      "callout": {
+        "label": "Nota para Usuarios de Mac",
+        "text": "Ni el Crucial X9 Pro ni el Samsung T7 Shield necesitan instalar software propietario para funcionar en macOS. Vienen formateados en exFAT de fábrica y son Plug & Play inmediatos en MacBook, Windows e iPad."
+      }
+    },
+    {
+      "id": "tamano-peso-y-proteccion-fisica",
+      "heading": "Tamaño vs blindaje: 38 g de aluminio frente a 98 g de goma IP65",
+      "level": 2,
+      "paragraphs": [
+        "La verdadera decisión de compra entre el Crucial X9 Pro y el Samsung T7 Shield está en su construcción externa. El Crucial X9 Pro mide 65 x 50 x 10 mm y pesa apenas 38 gramos; es más pequeño que una tarjeta de crédito y desaparece en el bolsillo interior de cualquier mochila o en una jaula (cage) para móvil. Su carcasa de aluminio anodizado con base engomada resiste caídas de hasta 2 metros y cuenta con certificación IP55 (protección contra polvo limitado y chorros de agua suaves como lluvia ligera).",
+        "El Samsung T7 Shield mide 88 x 59 x 13 mm y pesa 98 gramos. Más del doble de peso y bastante más grueso, pero a cambio envuelve el chasis metálico interno en una gruesa funda de elastómero con nervaduras antideslizantes. Esa armadura eleva la protección a IP65 (sellado total contra polvo y chorros de agua más intensos) y certifica caídas de hasta 3 metros sobre superficies duras. Además, la goma actúa como aislante térmico para tus manos y evita que el SSD se deslice sobre mesas inclinadas o en el salpicadero de un coche."
+      ]
+    },
+    {
+      "id": "temperaturas-y-garantia",
+      "heading": "Comportamiento térmico, cables incluidos y garantía (5 vs 3 años)",
+      "level": 2,
+      "paragraphs": [
+        "Al ser tan compacto y usar aluminio para disipar el calor hacia el exterior, el Crucial X9 Pro alcanza unos 45 °C – 50 °C en la carcasa durante copias de 300 GB seguidos: se nota tibio/caliente al tacto, aunque la controladora no sufre estrangulamiento. El Samsung T7 Shield mantiene su superficie exterior más fresca al tacto gracias al aislamiento de goma, disipando el calor de forma más gradual.",
+        "En la caja, Samsung gana un punto práctico al incluir dos cables (USB-C a USB-C y USB-C a USB-A), mientras que Crucial solo incluye un cable corto USB-C a USB-C. Sin embargo, Crucial compensa con creces en posventa: el Crucial X9 Pro ofrece 5 años de garantía limitada, frente a los 3 años del Samsung T7 Shield."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuál elegir entre Crucial X9 Pro y Samsung T7 Shield",
+    "paragraphs": [
+      "Compra el Crucial X9 Pro si eres creador de contenido móvil, trabajas con un MacBook o iPhone 15/16 Pro, o llevas el SSD a diario en el bolsillo o en una funda fina de portátil. Su peso pluma de 38 gramos, su rendimiento sostenido idéntico al del Samsung, sus 5 años de garantía y un precio habitualmente entre 10 € y 20 € más bajo lo convierten en la opción más equilibrada para la mayoría de usuarios.",
+      "Compra el Samsung T7 Shield si trabajas en campo —fotografía de montaña, rodajes bajo lluvia, obra, viajes de aventura— o si sabes que el disco va a recibir golpes frecuentes en una mochila cargada de equipo fotográfico. También es preferible si necesitas conectividad inmediata tanto en puertos USB-C modernos como en ordenadores antiguos con USB-A sin comprar adaptadores aparte, o si buscas el modelo de 4 TB con protección física máxima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para grabar vídeo ProRes en iPhone 15 Pro o iPhone 16 Pro?",
+      "answer": "Ambos funcionan sin problemas a nivel de velocidad sostenida (~950 MB/s). Sin embargo, el Crucial X9 Pro suele ser más cómodo para montarlo directamente en un soporte MagSafe o jaula de móvil porque pesa solo 38 gramos frente a los 98 gramos del Samsung T7 Shield."
+    },
+    {
+      "question": "¿Merece la pena comprar el Crucial X10 Pro en lugar del X9 Pro para un MacBook?",
+      "answer": "No. Los MacBook (incluidos los M1, M2, M3 y M4) no soportan el estándar USB 3.2 Gen 2x2 de 20 Gbps, por lo que limitan el Crucial X10 Pro a 10 Gbps (~1.000 MB/s), exactamente la misma velocidad que ya ofrece el Crucial X9 Pro por menos dinero."
+    },
+    {
+      "question": "¿Son compatibles el Crucial X9 Pro y el Samsung T7 Shield con PS5 o Xbox Series X?",
+      "answer": "Sí, ambos son compatibles por USB para almacenar copias de juegos o ejecutar títulos retrocompatibles de PS4 y Xbox One directamente desde el SSD externo, reduciendo muchísimo los tiempos de carga frente a un disco duro mecánico tradicional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

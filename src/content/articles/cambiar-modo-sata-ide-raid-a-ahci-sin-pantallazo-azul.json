@@ -1,0 +1,185 @@
+{
+  "id": 188,
+  "slug": "cambiar-modo-sata-ide-raid-a-ahci-sin-pantallazo-azul",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cambiar Modo SATA de RAID/IDE a AHCI en Windows sin Pantallazo Azul",
+  "metaDescription": "El truco exacto con `bcdedit /set safeboot minimal` para activar AHCI en la BIOS sin provocar el clásico error `INACCESSIBLE_BOOT_DEVICE`.",
+  "primaryKeyword": "cambiar de raid a ahci windows sin formatear",
+  "secondaryKeywords": [
+    "cambiar de raid a ahci windows sin formatear paso a paso",
+    "cambiar de raid a ahci windows sin formatear espana latinoamerica",
+    "guia cambiar de raid a"
+  ],
+  "amazonBrandsModels": [
+    "Crucial MX500",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SATA 2.5\" / M.2 SATA / NVMe Intel RST",
+    "interfaceBus": "AHCI (SATA III) / Intel VMD / RAID",
+    "compatibleSystems": "Windows 10 y Windows 11 (PC y Laptops)",
+    "keyAlert": "Cambiar directamente a AHCI en la BIOS sin activar antes el modo seguro provoca el pantallazo azul INACCESSIBLE_BOOT_DEVICE."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar de modo RAID o IDE a AHCI en Windows 10/11 sin formatear ni sufrir el pantallazo azul INACCESSIBLE_BOOT_DEVICE, abre el Símbolo del sistema como administrador y ejecuta `bcdedit /set safeboot minimal`. Reinicia, entra en la BIOS/UEFI, cambia el controlador de almacenamiento a AHCI y guarda cambios. Windows arrancará en Modo Seguro cargando automáticamente el driver `storahci.sys`; luego ejecuta `bcdedit /deletevalue safeboot` y reinicia normal.",
+  "products": [
+    {
+      "name": "Crucial MX500",
+      "badge": "SSD Ideal Post-Cambio AHCI",
+      "bestFor": "Equipos antiguos que pasan de modo IDE/RAID con disco duro mecánico a SSD AHCI",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "55 € – 175 € / $58 – $180 USD",
+      "keySpecs": [
+        "Soporte completo de cola de comandos nativa NCQ y TRIM bajo AHCI",
+        "Caché DRAM dedicada y memoria 3D TLC de Micron",
+        "5 años de garantía y licencia Acronis para clonar"
+      ],
+      "pros": [
+        "Aprovecha de inmediato el comando TRIM y NCQ al activar AHCI",
+        "Estabilidad probada en placas base antiguas SATA II y SATA III"
+      ],
+      "cons": [
+        "Si tu placa es SATA II (3 Gbps), la velocidad real rondará los 280 MB/s"
+      ],
+      "analysis": "Si estás cambiando el modo SATA de tu PC o portátil antiguo porque acabas de clonar Windows a un SSD o notas que el sistema no rinde como debería, el Crucial MX500 es el candidato perfecto para esa actualización. En modo IDE heredado, un SSD no puede usar Native Command Queuing (NCQ) y pierde agilidad multitarea; al pasarlo a AHCI con el método de arranque seguro, el MX500 despliega sus 560 MB/s y mantiene la salud de sus celdas gracias al soporte TRIM automático de Windows.",
+      "queryES": "Crucial MX500 SSD SATA",
+      "queryUS": "Crucial MX500 SATA SSD"
+    },
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Máxima Compatibilidad Magician",
+      "bestFor": "Usuarios de laptops Dell, HP o Lenovo con modo RAID de fábrica que bloquea utilidades SSD",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "65 € – 195 € / $69 – $199 USD",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4",
+        "Compatible con Samsung Magician una vez desactivado el modo RAID/RST",
+        "Hasta 600 TBW (1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Samsung Magician detecta el estado SMART y firmware al instante tras pasar a AHCI",
+        "Rendimiento sostenido líder en el bus SATA III"
+      ],
+      "cons": [
+        "En modo RAID/Intel VMD, Samsung Magician no puede leer los sensores del disco"
+      ],
+      "analysis": "Muchos propietarios de portátiles Dell, HP o Lenovo descubren al instalar un Samsung 870 EVO que el software Samsung Magician no reconoce la unidad o muestra información limitada. Esto ocurre porque el fabricante configura la BIOS en modo RAID/Intel RST por defecto. Al migrar a AHCI sin formatear siguiendo esta guía, el controlador estándar de Microsoft toma el control directo y permite actualizar el firmware, activar TRIM y verificar la autenticidad del 870 EVO sin perder ni un solo archivo.",
+      "queryES": "Samsung 870 EVO SSD 2.5",
+      "queryUS": "Samsung 870 EVO SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocurre-pantallazo-azul",
+      "heading": "Por qué Windows lanza el pantallazo azul al cambiar a AHCI en la BIOS",
+      "level": 2,
+      "paragraphs": [
+        "Durante la instalación original de Windows, el sistema operativo optimiza el arranque desactivando los controladores de almacenamiento que no necesita. Si tu PC o laptop venía configurado de fábrica en modo RAID (muy común en portátiles Dell, Lenovo y HP con Intel Rapid Storage / VMD) o en modo IDE heredado en placas base antiguas, Windows solo carga durante el inicio el driver específico de ese modo.",
+        "Cuando entras en la BIOS y cambias directamente el controlador SATA de RAID o IDE a AHCI, al reiniciar Windows intenta leer el disco de arranque usando el driver antiguo, que ya no coincide con el hardware expuesto por la placa base. El resultado inmediato es un bucle de reinicios con el código de error `INACCESSIBLE_BOOT_DEVICE`.",
+        "La solución no requiere editar el Registro de Windows a mano ni arriesgarse con herramientas externas: basta con forzar un único arranque en Modo Seguro. En Modo Seguro, Windows carga todos sus controladores genéricos básicos —incluido `storahci.sys`— y actualiza automáticamente su configuración de arranque para futuras sesiones."
+      ],
+      "table": {
+        "caption": "Comparativa de modos de controlador SATA/Almacenamiento en la BIOS",
+        "headers": [
+          "Modo en BIOS",
+          "Uso habitual",
+          "¿Soporta TRIM y NCQ?",
+          "¿Conviene cambiar a AHCI?"
+        ],
+        "rows": [
+          [
+            "IDE / Legacy / Compatibility",
+            "Placas antiguas (Windows XP/7)",
+            "No (limita velocidad y vida del SSD)",
+            "Sí, imprescindible al instalar un SSD"
+          ],
+          [
+            "RAID / Intel RST / VMD",
+            "Arrays de varios discos o laptops Dell/HP",
+            "Parcial (oculta SMART a apps de SSD)",
+            "Sí, si solo usas 1 disco o quieres usar Linux/herramientas SSD"
+          ],
+          [
+            "AHCI (Advanced Host Controller Interface)",
+            "Estándar moderno para SSD y HDD individuales",
+            "Sí, soporte nativo completo en Windows",
+            "Modo recomendado por defecto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-bcdedit-ahci",
+      "heading": "Guía paso a paso: cambiar de RAID/IDE a AHCI sin formatear",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, si tienes activado el cifrado de disco BitLocker en Windows Pro o en tu laptop, ten a mano la clave de recuperación de 48 dígitos de tu cuenta Microsoft por precaución, ya que modificar opciones de almacenamiento en la BIOS puede disparar el aviso de seguridad de TPM.",
+        "Sigue exactamente este orden de cinco pasos y el cambio quedará listo en menos de tres minutos:"
+      ],
+      "bullets": [
+        "Paso 1: Haz clic derecho en el menú Inicio, busca 'cmd' o 'Símbolo del sistema', pulsa 'Ejecutar como administrador' y escribe exactamente: `bcdedit /set safeboot minimal` (si usas PowerShell, escribe `bcdedit /set '{current}' safeboot minimal`). Pulsa Enter y verifica que responda 'La operación se completó correctamente'.",
+        "Paso 2: Reinicia el ordenador y pulsa repetidamente la tecla de entrada a la BIOS/UEFI (habitualmente F2, Supr/Del, F10 o F12 según el fabricante).",
+        "Paso 3: Busca el apartado de almacenamiento (Sata Operation, Storage Configuration, VMD Controller o Onboard Devices), cambia el valor de 'RAID On' o 'IDE' a 'AHCI', guarda los cambios (F10) y sal.",
+        "Paso 4: Windows arrancará automáticamente en Modo Seguro (verás las esquinas negras con el texto 'Modo seguro'). Inicia sesión normalmente; en este instante Windows ya ha activado el driver AHCI.",
+        "Paso 5: Vuelve a abrir el Símbolo del sistema como administrador, ejecuta `bcdedit /deletevalue safeboot`, confirma el mensaje de éxito y reinicia el PC de forma normal."
+      ],
+      "callout": {
+        "label": "Atención en portátiles Dell y HP con Intel VMD",
+        "text": "En laptops recientes con procesadores Intel de 11.ª generación en adelante, la opción puede llamarse 'Enable VMD controller' en lugar de 'SATA Operation'. Si desactivas VMD o pasas de RAID a AHCI usando este mismo truco de `safeboot minimal`, Windows cargará el controlador NVMe/AHCI estándar sin pantallazo azul."
+      }
+    },
+    {
+      "id": "verificar-cambio-correcto-en-windows",
+      "heading": "Cómo comprobar que el modo AHCI y TRIM ya están activos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que Windows haya arrancado en modo normal tras borrar el parámetro `safeboot`, conviene confirmar en treinta segundos que el cambio surtió efecto y que el SSD aprovecha todas sus funciones.",
+        "Abre el Administrador de dispositivos (clic derecho en el botón Inicio) y despliega la sección 'Controladoras IDE ATA/ATAPI' o 'Controladoras de almacenamiento'. Deberías ver listado el elemento 'Controladora AHCI SATA estándar' (o el controlador AMD/Intel AHCI correspondiente) en lugar de una controladora RAID o PCI IDE estándar.",
+        "También puedes verificar que el comando TRIM está activo abriendo Símbolo del sistema como administrador y ejecutando `fsutil behavior query DisableDeleteNotify`. Si el resultado muestra `NTFS DisableDeleteNotify = 0`, significa que Windows envía correctamente las instrucciones de limpieza de bloques libres a tu SSD."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-tienes-pantallazo-azul",
+      "heading": "Qué hacer si ya cambiaste a AHCI y te salió el pantallazo azul",
+      "level": 2,
+      "paragraphs": [
+        "Si leíste esta guía después de cambiar la opción en la BIOS y tu PC ya está atrapado en el error `INACCESSIBLE_BOOT_DEVICE`, no has perdido tus datos ni necesitas reinstalar Windows. La solución más rápida es volver a entrar en la BIOS, regresar temporalmente al modo anterior (RAID o IDE), arrancar Windows con normalidad y ejecutar los cinco pasos con `bcdedit` desde el principio.",
+        "En caso de que no recuerdes qué modo estaba puesto antes, deja el ordenador en AHCI y fuerza el menú de recuperación de Windows dejando que falle el arranque tres veces seguidas (o arrancando desde un USB de instalación de Windows). Desde 'Solucionar problemas > Opciones avanzadas > Configuración de inicio > Reiniciar', pulsa la tecla 4 para entrar en Modo Seguro una sola vez: en cuanto llegues al escritorio, Windows habrá corregido el driver AHCI por sí mismo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo mis archivos, programas o licencia de Windows al pasar de RAID a AHCI?",
+      "answer": "No. Cambiar el controlador de almacenamiento de RAID o IDE a AHCI no borra absolutamente ningún archivo ni partición del disco, y tampoco afecta a tu licencia digital de Windows 10 o Windows 11, ya que la placa base sigue siendo la misma."
+    },
+    {
+      "question": "¿Qué ocurre si tenía un RAID 0 o RAID 1 real con dos discos duros?",
+      "answer": "Este tutorial está pensado para equipos con un único disco (o discos independientes) donde el fabricante activó el modo RAID por defecto en la BIOS. Si tienes dos discos unidos en un volumen RAID 0 o RAID 1 real, desactivar RAID romperá el arreglo; haz copia de seguridad antes."
+    },
+    {
+      "question": "¿Sirve este mismo método con bcdedit para Windows 11?",
+      "answer": "Sí, el comando `bcdedit /set safeboot minimal` y `bcdedit /deletevalue safeboot` funciona exactamente igual en Windows 10, Windows 11 y Windows 8.1 tanto en sistemas con arranque UEFI/GPT como en placas antiguas Legacy/MBR."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

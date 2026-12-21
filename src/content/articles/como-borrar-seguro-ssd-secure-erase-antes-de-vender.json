@@ -1,0 +1,194 @@
+{
+  "id": 288,
+  "slug": "como-borrar-seguro-ssd-secure-erase-antes-de-vender",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Cómo Borrar un SSD de Forma Irrecuperable (Secure Erase / Sanitize)",
+  "metaDescription": "Por qué sobrescribir ceros como en un HDD daña un SSD y cómo ejecutar un Secure Erase limpio antes de vender tu portátil o disco.",
+  "primaryKeyword": "como borrar seguro ssd secure erase",
+  "secondaryKeywords": [
+    "como borrar seguro ssd secure erase paso a paso",
+    "como borrar seguro ssd secure erase espana latinoamerica",
+    "guia como borrar seguro ssd"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\", M.2 SATA y M.2 NVMe",
+    "interfaceBus": "SATA III (ATA Secure Erase) / PCIe NVMe (Sanitize)",
+    "compatibleSystems": "PC Windows, Laptops, Linux, BIOS UEFI",
+    "keyAlert": "Nunca sobrescribas ceros múltiples veces en un SSD: desgastas la NAND y dejas bloques ocultos sin borrar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para borrar un SSD de forma irrecuperable sin desgastar sus celdas NAND, no debes sobrescribir ceros como en un disco duro mecánico. En su lugar, ejecuta un comando ATA Secure Erase (en unidades SATA) o NVMe Format/Sanitize (en unidades PCIe) desde la BIOS UEFI, la utilidad oficial del fabricante como Samsung Magician o un USB arrancable con Linux o Parted Magic.",
+  "products": [
+    {
+      "name": "Samsung 870 EVO (500 GB / 1 TB / 2 TB)",
+      "badge": "Mejor Soporte de Borrado",
+      "bestFor": "Usuarios que buscan una utilidad oficial sencilla para Secure Erase y PSID Revert",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5 pulgadas (7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 165 € / USD",
+      "keySpecs": [
+        "Memoria V-NAND TLC con caché DRAM LPDDR4",
+        "Compatible con Samsung Magician Bootable USB Secure Erase",
+        "Soporte de cifrado por hardware AES 256-bit y TCG Opal 2.0"
+      ],
+      "pros": [
+        "Crea un USB arrancable de Secure Erase en dos clics desde Windows",
+        "Excelente resistencia (hasta 600 TBW en 1 TB) y estabilidad térmica"
+      ],
+      "cons": [
+        "Precio superior frente a modelos SATA básicos sin DRAM"
+      ],
+      "analysis": "El Samsung 870 EVO destaca por integrar una de las herramientas más fiables del mercado para el mantenimiento y borrado seguro: Samsung Magician permite generar un pendrive autoarrancable específico que desbloquea la unidad y ejecuta el comando ATA Secure Erase en menos de un minuto.",
+      "queryES": "Samsung 870 EVO 1TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB 2.5 Inch SATA SSD"
+    },
+    {
+      "name": "Crucial MX500 (500 GB / 1 TB / 2 TB)",
+      "badge": "Alternativa Clásica Fiable",
+      "bestFor": "Equipos portátiles y sobremesas que necesitan un SSD SATA duradero con Sanitize",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5 pulgadas (7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "50 € – 150 € / USD",
+      "keySpecs": [
+        "Memoria Micron 3D TLC NAND con caché DRAM dedicada",
+        "Función Sanitize Drive integrada en Crucial Storage Executive",
+        "Protección integrada frente a cortes de energía"
+      ],
+      "pros": [
+        "Crucial Storage Executive incluye borrado criptográfico y Sanitize nativo",
+        "Incluye espaciador de 9,5 mm para portátiles antiguos"
+      ],
+      "cons": [
+        "El software requiere entorno Windows para lanzar la orden o crear USB"
+      ],
+      "analysis": "El Crucial MX500 sigue siendo un referente para actualizar laptops antiguas y ofrece soporte completo para comandos Sanitize y PSID Revert mediante Storage Executive, permitiendo dejar el disco como recién salido de fábrica antes de traspasarlo o vender el equipo.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB 3D NAND SATA 2.5 Inch SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sobrescribir-ceros-en-ssd",
+      "heading": "Por qué sobrescribir ceros daña un SSD y deja datos residuales",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, la regla de oro antes de vender un disco duro mecánico (HDD) era ejecutar una pasada de ceros o algoritmos como Gutmann o DoD 5220.22-M. En un HDD, el cabezal magnético escribe exactamente en el sector físico que indica el sistema operativo, por lo que sobrescribir toda la superficie destruye los rastros anteriores.",
+        "En un SSD el funcionamiento interno es completamente distinto. La controladora utiliza una capa de traducción llamada FTL (Flash Translation Layer) y algoritmos de nivelación de desgaste (wear leveling) que reparten las escrituras entre distintas celdas para que no se quemen siempre las mismas. Además, todos los SSD reservan entre un 7 % y un 28 % de capacidad oculta denominada over-provisioning para sustituir bloques defectuosos y mantener el rendimiento.",
+        "Cuando ejecutas un programa que sobrescribe ceros desde Windows, el sistema operativo solo alcanza los bloques lógicos visibles. Las páginas reasignadas y el área de over-provisioning quedan intactas, pudiendo conservar fragmentos de archivos antiguos, contraseñas o documentos. Peor aún: llenar un SSD de ceros varias veces consume ciclos de escritura P/E innecesarios y reduce su vida útil (TBW) sin garantizar el borrado completo."
+      ],
+      "bullets": [
+        "El formateo rápido de Windows solo borra la tabla de particiones; cualquier software de recuperación rescata tus archivos en minutos.",
+        "La sobrescritura de ceros no accede a bloques retirados ni a la zona de over-provisioning de la controladora.",
+        "Los comandos nativos ATA Secure Erase y NVMe Sanitize restablecen todas las celdas a su estado eléctrico vacío (o destruyen la clave interna de cifrado) en segundos."
+      ]
+    },
+    {
+      "id": "metodos-borrado-seguro-segun-interfaz",
+      "heading": "Diferencias entre Secure Erase, NVMe Sanitize y Crypto Erase",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de si tu unidad utiliza interfaz SATA o protocolo NVMe PCIe, existen tres órdenes de firmware estandarizadas que la propia controladora del SSD ejecuta de forma interna. Todas devuelven la unidad a su rendimiento de fábrica, ya que vacían las celdas para que el próximo dueño no sufra penalizaciones de escritura.",
+        "El método más rápido en unidades modernas con cifrado automático por hardware (SED, presente en casi todos los SSD actuales de Samsung, Crucial, WD o Kingston) es el Cryptographic Erase o PSID Revert. En lugar de aplicar pulsos de voltaje a cada celda NAND, la controladora destruye la clave AES interna almacenada en la memoria protegida y genera una nueva. Sin la clave original, los datos cifrados en la memoria flash son matemáticamente ilegibles al instante."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de borrado seguro en unidades SSD",
+        "headers": [
+          "Método",
+          "Tipo de SSD compatible",
+          "Duración aproximada",
+          "Nivel de seguridad y efecto"
+        ],
+        "rows": [
+          [
+            "ATA Secure Erase",
+            "SATA 2.5\" y M.2 SATA",
+            "30 segundos – 2 minutos",
+            "Borra todos los bloques físicos incluyendo over-provisioning"
+          ],
+          [
+            "NVMe Format (SES=1 / SES=2)",
+            "M.2 NVMe PCIe",
+            "10 – 45 segundos",
+            "Borrado de datos de usuario o borrado criptográfico instantáneo"
+          ],
+          [
+            "NVMe Sanitize (Block / Crypto)",
+            "M.2 NVMe PCIe 3.0 / 4.0 / 5.0",
+            "15 segundos – 3 minutos",
+            "Estándar más estricto; persiste incluso si se corta la corriente"
+          ],
+          [
+            "PSID Revert",
+            "SSD con TCG Opal / BitLocker",
+            "5 – 10 segundos",
+            "Destruye la clave de cifrado usando el código PSID de la etiqueta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ejecutar-secure-erase-paso-a-paso",
+      "heading": "Cómo ejecutar Secure Erase o Sanitize paso a paso antes de vender",
+      "level": 2,
+      "paragraphs": [
+        "No puedes borrar de forma segura el SSD desde el mismo sistema operativo que está arrancado sobre él, porque Windows bloquea la unidad con un estado de seguridad congelado (Security Frozen) para evitar borrados accidentales. Tienes tres vías limpias para hacerlo sin errores.",
+        "La primera y más cómoda es revisar tu placa base o portátil. Muchas placas base modernas (ASUS, MSI, Gigabyte, ASRock) y portátiles profesionales (Lenovo ThinkPad, Dell Latitude, HP EliteBook) integran una opción llamada Secure Erase o NVMe Sanitize directamente dentro de la BIOS UEFI. Solo tienes que entrar pulsando Supr o F2 al encender, buscar la herramienta en el menú Tools o Security, seleccionar la unidad y confirmar."
+      ],
+      "bullets": [
+        "Vía 1 — Software oficial del fabricante: Descarga Samsung Magician, Crucial Storage Executive, Western Digital Dashboard o Kingston SSD Manager. Si vas a borrar el disco principal de Windows, usa la opción de crear un USB autoarrancable, inicia el PC desde ese pendrive y lanza el Secure Erase.",
+        "Vía 2 — Parted Magic o Live USB de Linux: Si tu SSD es de una marca genérica sin herramienta propia, arranca desde un pendrive con Ubuntu Live. Para NVMe, instala el paquete nvme-cli y ejecuta 'sudo nvme sanitize /dev/nvme0n1 --sanact=2' (Block Erase) o '--sanact=4' (Crypto Erase).",
+        "Vía 3 — Descongelar un SSD SATA en Linux: Si el comando 'hdparm -I /dev/sdX' muestra 'frozen', suspende el equipo 5 segundos en memoria RAM y vuelve a despertarlo; al reactivar los puertos SATA el bloqueo desaparece y ya podrás lanzar '--security-erase'."
+      ],
+      "callout": {
+        "label": "Precaución Vital",
+        "text": "Desconecta físicamente cualquier otro disco duro o SSD del PC antes de arrancar un USB de borrado seguro. Un error al elegir entre /dev/nvme0n1 y /dev/nvme1n1 eliminará tus datos en cuestión de segundos sin posibilidad de deshacerlo."
+      }
+    },
+    {
+      "id": "psid-revert-y-cifrado-bitlocker",
+      "heading": "Qué hacer si el disco tiene BitLocker o aparece bloqueado",
+      "level": 2,
+      "paragraphs": [
+        "Muchos portátiles con Windows 11 activan el cifrado del dispositivo o BitLocker de forma automática al iniciar sesión con una cuenta de Microsoft. Cuando intentas ejecutar un borrado tradicional o reutilizar ese SSD en otro PC, algunas utilidades rechazan la operación si el cifrado por hardware TCG Opal está activo.",
+        "En esos casos, busca en la pegatina física del propio SSD un código alfanumérico de 32 caracteres llamado PSID (Physical Security ID). Al introducir ese código en la herramienta del fabricante (por ejemplo, en la pestaña PSID Revert de Samsung Magician o Crucial Storage Executive) o mediante la utilidad open-source sedutil-cli, el SSD se reinicia de fábrica de forma instantánea y destruye cualquier clave anterior.",
+        "Si vas a vender el portátil completo con Windows instalado, el flujo correcto es realizar primero el Secure Erase desde la BIOS o un USB arrancable y después instalar Windows limpio desde cero usando la herramienta oficial de creación de medios de Microsoft, deteniendo el asistente en la pantalla inicial de selección de idioma para que el comprador configure su propia cuenta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El comando TRIM de Windows equivale a un Secure Erase?",
+      "answer": "No por completo. Aunque TRIM le indica a la controladora qué bloques han quedado libres tras borrar archivos para que los limpie en segundo plano (Garbage Collection), no garantiza la eliminación inmediata de metadatos ni borra particiones ocultas o sectores de over-provisioning. Para vender un disco, usa siempre Secure Erase o Sanitize."
+    },
+    {
+      "question": "¿Puedo hacer Secure Erase conectando el SSD por un adaptador USB?",
+      "answer": "Generalmente no. La mayoría de chips puente SATA-a-USB y NVMe-a-USB (como JMicron o Realtek) bloquean los comandos ATA Security y NVMe Sanitize por seguridad. Para ejecutar un borrado seguro real, conecta el SSD directamente a un puerto SATA o ranura M.2 interna de la placa base."
+    },
+    {
+      "question": "¿Cuánta vida útil consume ejecutar un Secure Erase?",
+      "answer": "Prácticamente nada. Un Secure Erase completo equivale a un único ciclo de borrado (1 P/E) de los bloques activos, frente a los 300 a 3.000 ciclos que soporta la memoria TLC moderna. Incluso si usas Crypto Erase, el desgaste en las celdas NAND es cero porque solo se sustituye la clave de cifrado interna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

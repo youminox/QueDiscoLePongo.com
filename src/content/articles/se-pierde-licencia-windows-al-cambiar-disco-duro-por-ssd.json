@@ -1,0 +1,199 @@
+{
+  "id": 220,
+  "slug": "se-pierde-licencia-windows-al-cambiar-disco-duro-por-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "¿Se Pierde la Licencia de Windows al Cambiar el Disco por un SSD?",
+  "metaDescription": "Cómo funciona la licencia digital OEM grabada en la placa base (UEFI) y tu cuenta Microsoft para reactivar Windows 11 automáticamente.",
+  "primaryKeyword": "se pierde licencia windows al cambiar disco duro",
+  "secondaryKeywords": [
+    "se pierde licencia windows al cambiar disco duro paso a paso",
+    "se pierde licencia windows al cambiar disco duro espana latinoamerica",
+    "guia se pierde licencia windows"
+  ],
+  "amazonBrandsModels": [
+    "Crucial BX500",
+    "Kingston NV3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SATA 2.5\" / M.2 2280 NVMe",
+    "interfaceBus": "SATA III 6 Gbps / PCIe 4.0 x4",
+    "compatibleSystems": "PC de escritorio y laptops con Windows 10/11",
+    "keyAlert": "La licencia digital de Windows se vincula a la placa base (UEFI) y a tu cuenta Microsoft, nunca al disco duro o SSD."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, no pierdes tu licencia de Windows al cambiar un disco duro mecánico por un SSD ni al sustituir un SSD viejo por uno de mayor capacidad. Desde Windows 10 y Windows 11, la activación se asocia al identificador único de tu placa base (firmware UEFI/BIOS) y, opcionalmente, a tu cuenta de Microsoft. Al instalar el sistema limpio o clonar el disco, Windows se reactiva automáticamente al conectarse a internet.",
+  "products": [
+    {
+      "name": "Crucial BX500 1 TB SATA 2.5\"",
+      "badge": "Reemplazo SATA Económico",
+      "bestFor": "Sustituir discos duros mecánicos en portátiles y PCs antiguos sin ranura M.2",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "58 € – 75 € / USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259XT sin DRAM",
+        "Memoria NAND 3D TLC/QLC según lote",
+        "Resistencia de 360 TBW y 3 años de garantía"
+      ],
+      "pros": [
+        "Multiplicación inmediata de fluidez frente a cualquier HDD de 5400 o 7200 rpm",
+        "Compatibilidad universal con laptops y torres de escritorio de más de 10 años",
+        "Precio muy ajustado por gigabyte para revivir equipos domésticos"
+      ],
+      "cons": [
+        "Sin memoria DRAM dedicada; cae la velocidad en copias continuas de decenas de gigas",
+        "Chasis plástico ligero en lugar de aluminio"
+      ],
+      "analysis": "El Crucial BX500 es uno de los destinos más habituales cuando alguien decide retirar un disco duro lento sin gastar de más. Al mantener el formato estándar de 2.5 pulgadas y 7 milímetros de grosor, encaja en prácticamente cualquier portátil o bahía de sobremesa, permitiéndote reinstalar Windows 10 u 11 desde cero y recuperar la activación digital sin tocar la placa base.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SATA SSD"
+    },
+    {
+      "name": "Kingston NV3 1 TB M.2 NVMe",
+      "badge": "Salto a PCIe 4.0",
+      "bestFor": "Equipos modernos con ranura M.2 2280 que buscan máxima agilidad a bajo coste",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "6.000 / 4.000 MB/s",
+      "priceRange": "60 € – 78 € / USD",
+      "keySpecs": [
+        "Controladora eficiente de 4 canales con soporte HMB",
+        "Diseño de una sola cara compatible con portátiles delgados",
+        "Resistencia de 320 TBW y 3 años de garantía"
+      ],
+      "pros": [
+        "Velocidades hasta 10 veces superiores a un SSD SATA convencional",
+        "Consumo eléctrico contenido y bajas temperaturas en laptops",
+        "Excelente relación entre capacidad y rendimiento para el día a día"
+      ],
+      "cons": [
+        "No incluye disipador térmico de fábrica",
+        "La caché SLC dinámica se reduce cuando la unidad supera el 80 % de ocupación"
+      ],
+      "analysis": "Si tu ordenador de escritorio o laptop ya cuenta con un puerto M.2 NVMe ocupado por una unidad pequeña de 128 GB o 256 GB, el Kingston NV3 de 1 TB ofrece una actualización directa y limpia. Al cambiar únicamente la unidad M.2 y mantener intactos procesador y placa base, el hardware ID permanece idéntico ante los servidores de activación de Microsoft.",
+      "queryES": "Kingston NV3 1TB NVMe M.2",
+      "queryUS": "Kingston NV3 1TB NVMe M.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-identifica-windows-tu-ordenador",
+      "heading": "Cómo identifica Microsoft tu equipo cuando cambias de disco",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito heredado de épocas anteriores a Windows 8 de que la clave del sistema operativo vive dentro del disco duro y desaparece si lo formateas o lo reemplazas. En la práctica actual, los servidores de activación de Microsoft generan un identificador criptográfico de hardware (HWID) calculado principalmente a partir de la placa base, el chip TPM y la dirección MAC de red.",
+        "El almacenamiento interno tiene un peso mínimo en esa huella digital. Por este motivo, puedes retirar un HDD mecánico, conectar un SSD SATA o NVMe completamente vacío, instalar Windows 10 o Windows 11 desde un pendrive USB y comprobar que, segundos después de conectarte a Wi-Fi o cable Ethernet, el sistema aparece como activado con una licencia digital."
+      ],
+      "bullets": [
+        "Placas base de portátiles de marca (HP, Lenovo, Dell, Asus, Acer): traen la clave OEM inyectada de fábrica en la tabla ACPI MSDM de la memoria UEFI.",
+        "PCs armados por piezas con licencia Retail: la clave de 25 caracteres se vincula a tu cuenta Microsoft o se puede volver a introducir manualmente tras el cambio.",
+        "Clonación directa: si clonas el disco antiguo al SSD nuevo con herramientas como Macrium Reflect o Clonezilla, el sistema arranca exactamente igual y conserva el estado de activación sin siquiera pedir conexión."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Si cambias únicamente el disco de almacenamiento, no necesitas desactivar nada antes ni comprar una clave nueva. Solo si sustituyes la placa base junto con el SSD tendrás que usar el solucionador de problemas de activación."
+      }
+    },
+    {
+      "id": "tipos-licencia-comportamiento-cambio-ssd",
+      "heading": "Qué ocurre según tu tipo de licencia (OEM, Retail o Digital)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las licencias funcionan bajo las mismas reglas cuando modificas componentes, aunque todas toleran el cambio de disco duro o SSD sin penalización. Conocer qué clase de activación tienes instalada te evitará dudas durante la pantalla de bienvenida de la instalación limpia."
+      ],
+      "table": {
+        "caption": "Comportamiento de cada tipo de licencia de Windows al cambiar el disco por un SSD",
+        "headers": [
+          "Tipo de licencia",
+          "Dónde se almacena",
+          "¿Sobrevive al cambio de SSD?",
+          "Qué debes hacer tras instalar el SSD"
+        ],
+        "rows": [
+          [
+            "OEM preinstalada en laptop/PC de marca",
+            "Chip UEFI de la placa base (tabla MSDM)",
+            "Sí, al 100 % de forma automática",
+            "Omitir el paso de clave en el instalador; se activa sola al tener internet"
+          ],
+          [
+            "Licencia Digital vinculada a cuenta Microsoft",
+            "Servidores de Microsoft + HWID de placa",
+            "Sí, al 100 %",
+            "Iniciar sesión con la misma cuenta de correo Microsoft que usabas antes"
+          ],
+          [
+            "Retail (clave comprada en caja o tienda)",
+            "Tarjeta/correo + servidores de Microsoft",
+            "Sí, es transferible",
+            "Introducir los 25 caracteres o vincularla a tu cuenta Microsoft"
+          ],
+          [
+            "Licencia OEM de clave barata (ESD)",
+            "Asociada al HWID de la placa base",
+            "Sí, mientras no cambies la placa",
+            "Seleccionar la misma edición (Home o Pro) y pulsar 'No tengo clave de producto'"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-previos-antes-de-cambiar-disco",
+      "heading": "Tres comprobaciones de 2 minutos antes de abrir el equipo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el proceso automático falla muy pocas veces, dedicar dos minutos a preparar tu equipo antes de desconectar el disco antiguo garantiza que tengas respaldo inmediato si ocurre cualquier imprevisto con el servidor de activación.",
+        "Primero, abre Configuración > Sistema > Activación en Windows 11 (o Actualización y seguridad > Activación en Windows 10). Comprueba que el estado indique exactamente: 'Windows está activado con una licencia digital vinculada a tu cuenta de Microsoft'. Si solo dice 'licencia digital' sin mencionar tu cuenta, inicia sesión con tu correo de Outlook o Hotmail en ese momento para asociarla en la nube."
+      ],
+      "bullets": [
+        "Anota tu edición exacta: verifica si usas Windows 11 Home, Windows 11 Pro o Home Single Language. Instalar Pro cuando tu placa tiene licencia Home provocará un error de activación hasta que reinstales la edición correcta.",
+        "Extrae la clave OEM por seguridad: abre Símbolo del sistema (CMD) como administrador y ejecuta `wmic path softwarelicensingservice get OA3xOriginalProductKey` (o en PowerShell `(Get-WmiObject -query 'select * from SoftwareLicensingService').OA3xOriginalProductKey`) para anotar los 25 dígitos si tu placa los expone.",
+        "Prepara el instalador oficial: descarga la Herramienta de creación de medios de Microsoft en un pendrive de al menos 8 GB si vas a hacer instalación limpia en lugar de clonar."
+      ]
+    },
+    {
+      "id": "que-hacer-si-windows-no-activa-tras-instalar-ssd",
+      "heading": "Cómo resolverlo si Windows aparece sin activar tras instalar el SSD",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones puntuales, tras instalar Windows en un SSD nuevo, el sistema muestra una marca de agua en la esquina inferior derecha pidiendo activación. Esto suele ocurrir por dos motivos simples: acabas de instalar sin conexión a internet o elegiste una edición distinta (por ejemplo, Pro en lugar de Home).",
+        "Si confirmaste que la edición coincide y ya tienes acceso a internet, espera entre 15 y 30 minutos o reinicia el equipo. Si el aviso persiste, entra en Configuración > Sistema > Activación y haz clic en el botón 'Solucionar problemas'. El asistente consultará los servidores de Microsoft con tu huella de hardware y te permitirá seleccionar el equipo antiguo asociado a tu cuenta para reactivarlo en un clic."
+      ],
+      "callout": {
+        "label": "Error frecuente",
+        "text": "En portátiles antiguos actualizados gratis desde Windows 7 u 8 en su día, asegúrate de instalar directamente Windows 10 o Windows 11 sin intentar usar la vieja clave de Windows 7, ya que Microsoft cerró la activación cruzada de claves antiguas en instalaciones nuevas."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo instalar Windows 11 directamente en el SSD nuevo si antes tenía Windows 10 activado?",
+      "answer": "Sí. La licencia digital de Windows 10 es válida para activar Windows 11 de la misma edición (Home a Home, Pro a Pro) en el mismo ordenador. Al arrancar desde el USB de Windows 11, elige 'No tengo clave de producto', selecciona tu edición original y se activará al conectarse a internet."
+    },
+    {
+      "question": "¿Si clono el disco duro al SSD en lugar de formatear pierdo la licencia?",
+      "answer": "No. Al clonar el sistema operativo bit a bit o partición a partición hacia el nuevo SSD, copias exactamente la misma instalación y tokens de activación. Al arrancar por primera vez desde el SSD, Windows seguirá activado sin pedir ningún paso adicional."
+    },
+    {
+      "question": "¿Cuántas veces puedo cambiar de disco duro o SSD en el mismo ordenador sin perder la licencia?",
+      "answer": "Todas las veces que necesites. No existe un límite de cambios de almacenamiento para una licencia digital o OEM, siempre que la placa base principal siga siendo la misma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

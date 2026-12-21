@@ -1,0 +1,258 @@
+{
+  "id": 21,
+  "slug": "samsung-870-qvo-ssd-sata-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Samsung 870 QVO (1TB a 8TB): Análisis del SATA de Gran Capacidad",
+  "metaDescription": "Evaluamos el Samsung 870 QVO SATA 2.5\": arquitectura QLC con caché inteligente TurboWrite, velocidad tras agotar caché y para qué usos sí compensa.",
+  "primaryKeyword": "samsung 870 qvo analisis",
+  "secondaryKeywords": [
+    "samsung 870 qvo analisis espana",
+    "samsung 870 qvo analisis latinoamerica",
+    "comparativa samsung 870 qvo analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 QVO",
+    "Samsung 870 EVO",
+    "Crucial MX500",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas (7 mm)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "PC de escritorio, Laptops, Carcasas USB, Consolas PS4",
+    "keyAlert": "Memoria QLC de 4 bits por celda: tras agotar la caché TurboWrite (42-78 GB), la escritura cae a 80-160 MB/s."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "11 min de lectura",
+  "wordCount": 2205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung 870 QVO destaca por ofrecer capacidades de hasta 4 TB y 8 TB en formato SATA 2.5\" con buena caché DRAM y una excelente fiabilidad de lectura, pero su memoria QLC reduce la escritura sostenida a 80-160 MB/s al agotar la caché TurboWrite. Compensa como biblioteca masiva de juegos o archivo multimedia; como disco principal de 1 TB o 2 TB, el Samsung 870 EVO o el Crucial MX500 son mejores compras.",
+  "comparisonTable": {
+    "caption": "Samsung 870 QVO frente a sus rivales SATA 2.5\" directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de NAND y Caché",
+      "Lectura / Escritura máx.",
+      "Escritura tras caché",
+      "Resistencia (1 TB)"
+    ],
+    "rows": [
+      [
+        "Samsung 870 QVO",
+        "QLC 4-bit + DRAM LPDDR4",
+        "560 / 530 MB/s",
+        "80 MB/s (1 TB) / 160 MB/s (2-8 TB)",
+        "360 TBW (3 años)"
+      ],
+      [
+        "Samsung 870 EVO",
+        "TLC 3-bit + DRAM LPDDR4",
+        "560 / 530 MB/s",
+        "300 – 500 MB/s constantes",
+        "600 TBW (5 años)"
+      ],
+      [
+        "Crucial MX500",
+        "TLC 3-bit + DRAM DDR3L",
+        "560 / 510 MB/s",
+        "350 – 450 MB/s constantes",
+        "360 TBW (5 años)"
+      ],
+      [
+        "Crucial BX500",
+        "TLC/QLC según capacidad, sin DRAM",
+        "540 / 500 MB/s",
+        "50 – 120 MB/s",
+        "360 TBW (3 años)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 QVO",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Almacenamiento masivo silencioso de 4 TB u 8 TB, copias de seguridad y bibliotecas de juegos",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\")",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "80 € – 650 € / USD (1 TB – 8 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4 (1 GB a 8 GB)",
+        "V-NAND 4-bit QLC con caché inteligente TurboWrite (42 GB a 78 GB)",
+        "360 TBW por terabyte (hasta 2.880 TBW en 8 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Único SSD SATA de consumo consolidado con versiones reales de 4 TB y 8 TB",
+        "Incluye caché DRAM física completa, evitando bloqueos en lecturas aleatorias",
+        "Velocidad de lectura sostenida al límite del bus SATA III (560 MB/s)"
+      ],
+      "cons": [
+        "Frenazo brusco a 80 MB/s (1 TB) o 160 MB/s (2-8 TB) al saturar TurboWrite",
+        "Garantía limitada a 3 años frente a los 5 años de los rivales TLC"
+      ],
+      "analysis": "El Samsung 870 QVO ocupa un nicho muy específico dentro de los SSD SATA de 2.5 pulgadas: sustituir discos duros mecánicos grandes sin ruido ni partes móviles, llevando la capacidad hasta los 4 TB y 8 TB. Técnicamente utiliza la misma controladora MKX y caché DRAM LPDDR4 que el 870 EVO, lo que le otorga una agilidad sorprendente al abrir archivos, cargar partidas o ejecutar Windows en tareas cotidianas. Sin embargo, sus celdas V-NAND QLC almacenan cuatro bits por celda en lugar de tres. Para enmascarar la lentitud nativa de escritura de la memoria QLC, Samsung emplea un búfer SLC dinámico llamado Intelligent TurboWrite de hasta 78 GB (42 GB en el modelo de 1 TB). Mientras no superes ese volumen en una sola transferencia continua, el disco escribe a 530 MB/s; en cuanto lo agotas, la velocidad cae a unos discretos 80 MB/s en 1 TB o 160 MB/s en las variantes de 2 TB a 8 TB.",
+      "queryES": "Samsung 870 QVO SSD SATA",
+      "queryUS": "Samsung 870 QVO SATA SSD"
+    },
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Alternativa Superior (1-2 TB)",
+      "bestFor": "Disco principal para sistema operativo Windows/Linux, edición y uso intensivo diario",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\")",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 170 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4",
+        "V-NAND 3-bit TLC de 128 capas",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Escritura sostenida constante tras agotar caché sin desplomes drásticos",
+        "El doble de resistencia garantizada por terabyte que el QVO en la práctica",
+        "5 años de garantía oficial Samsung"
+      ],
+      "cons": [
+        "Precio ligeramente superior en 1 TB y 2 TB frente al QVO",
+        "Su capacidad máxima se detiene en 4 TB"
+      ],
+      "analysis": "El Samsung 870 EVO es el hermano mayor y la opción técnicamente superior si buscas 1 TB o 2 TB para revivir un portátil o PC de escritorio. Al montar memoria TLC de tres bits por celda, mantiene transferencias de escritura cercanas a los 500 MB/s incluso cuando copias archivos de más de 100 GB seguidos, además de ofrecer 600 TBW por cada terabyte y 5 años de garantía. Salvo que el 870 QVO tenga un descuento muy agresivo en capacidades de 1 o 2 TB, el EVO resulta una inversión más duradera para alojar el sistema operativo.",
+      "queryES": "Samsung 870 EVO SSD SATA",
+      "queryUS": "Samsung 870 EVO SATA SSD"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Mejor Calidad-Precio TLC",
+      "bestFor": "Actualizar laptops y PCs antiguos buscando memoria TLC con DRAM a precio contenido",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\")",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "75 € – 150 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2258 / SM2259",
+        "Micron NAND 3D TLC + caché DRAM DDR3L dedicada",
+        "360 TBW (1 TB) / 700 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Memoria TLC auténtica con caché DRAM física a precio muy competitivo",
+        "Rendimiento muy estable sin caídas severas en copias grandes",
+        "5 años de garantía y protección ante cortes de energía parcial"
+      ],
+      "cons": [
+        "Sus capacidades llegan hasta 4 TB, sin versión de 8 TB",
+        "Software de gestión menos pulido que Samsung Magician"
+      ],
+      "analysis": "El Crucial MX500 lleva años siendo el estándar de oro en calidad-precio dentro de los SSD SATA de 2.5 pulgadas. A diferencia del Samsung 870 QVO, incorpora memoria Micron 3D TLC acompañada de caché DRAM dedicada, por lo que no sufre los desplomes a 80 MB/s tras copiar unas decenas de gigabytes. En capacidades de 1 TB y 2 TB suele costar lo mismo o menos que el 870 QVO, convirtiéndose en una alternativa mucho más equilibrada si vas a instalar Windows, programas de trabajo o realizar transferencias frecuentes.",
+      "queryES": "Crucial MX500 SSD SATA",
+      "queryUS": "Crucial MX500 SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Opción Básica Económica",
+      "bestFor": "Presupuestos muy ajustados para dar una segunda vida básica a equipos secundarios",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\")",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "55 € – 110 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Diseño DRAM-less (sin caché DRAM dedicada)",
+        "NAND 3D TLC o QLC según capacidad (QLC habitual en 1 TB+)",
+        "360 TBW (1 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Muy económico para sustituir un disco duro mecánico lento",
+        "Suficiente para navegación web, ofimática y arranque básico de Windows"
+      ],
+      "cons": [
+        "Sin caché DRAM: se ralentiza notablemente en multitarea pesada",
+        "Chasis plástico que disipa peor el calor y velocidades bajas tras caché"
+      ],
+      "analysis": "El Crucial BX500 es la puerta de entrada más barata de la marca, pensada para quienes solo buscan gastar lo mínimo posible en rescatar un portátil antiguo de ofimática. Frente al Samsung 870 QVO pierde la caché DRAM física, un detalle importante en SATA porque este bus no dispone de la función HMB que sí tienen los discos NVMe. Por ello, aunque ambos compartan memoria QLC en ciertas capacidades, el 870 QVO ofrece una respuesta mucho más ágil y estable al abrir múltiples aplicaciones o mover carpetas con miles de archivos pequeños.",
+      "queryES": "Crucial BX500 SSD SATA",
+      "queryUS": "Crucial BX500 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-qlc-y-turbowrite",
+      "heading": "Arquitectura QLC, caché DRAM y cómo funciona Intelligent TurboWrite",
+      "level": 2,
+      "paragraphs": [
+        "Para entender al Samsung 870 QVO hay que comprender qué significa QLC (Quad-Level Cell). Mientras una celda TLC almacena 3 bits de información (8 niveles de voltaje distintos), una celda QLC almacena 4 bits (16 niveles de voltaje). Al comprimir más datos en el mismo silicio, Samsung logra fabricar chips de altísima densidad que permiten ofrecer SSDs de 4 TB y hasta 8 TB en un chasis diminuto de 7 milímetros de grosor.",
+        "El peaje de esa densidad es físico: escribir y verificar 16 estados eléctricos requiere más tiempo y genera mayor desgaste por ciclo. Para que el usuario no note esa lentitud en el uso diario, la controladora MKX reserva dinámicamente una zona de la memoria para que trabaje como caché SLC ultrarrápida (1 bit por celda), complementada por una generosa memoria DRAM LPDDR4 dedicada (1 GB por cada TB hasta un máximo de 8 GB) que mantiene el mapa de archivos al instante."
+      ],
+      "bullets": [
+        "Modelo de 1 TB: caché TurboWrite de 42 GB totales; al agotarse, la escritura baja a 80 MB/s.",
+        "Modelos de 2 TB, 4 TB y 8 TB: caché TurboWrite ampliada a 78 GB; tras saturarse, escriben a 160 MB/s constantes.",
+        "En lectura de datos no existe penalización: mantiene los 550-560 MB/s sostenidos sin importar el tamaño del archivo."
+      ]
+    },
+    {
+      "id": "rendimiento-real-y-durabilidad-tbw",
+      "heading": "Rendimiento real tras agotar la caché y durabilidad TBW",
+      "level": 2,
+      "paragraphs": [
+        "En el uso cotidiano, rara vez notarás la diferencia entre el 870 QVO y un SSD TLC de gama alta. Al encender el PC, abrir un navegador con decenas de pestañas o cargar niveles de un videojuego instalado, el sistema está realizando principalmente lecturas aleatorias y secuenciales, terreno donde el 870 QVO rinde al máximo del puerto SATA III gracias a su caché DRAM.",
+        "El cuello de botella aparece únicamente cuando copias bloques enormes de golpe —por ejemplo, transferir 200 GB de grabaciones de vídeo o volcar una copia de seguridad entera desde otro SSD rápido—. En el modelo de 1 TB, superar los 42 GB continuos provoca un descenso a 80 MB/s, más lento que un disco duro mecánico moderno. En cuanto a durabilidad, sus 360 TBW en 1 TB equivalen a escribir casi 100 GB cada día durante 10 años, aunque en las versiones de 4 TB (1.440 TBW) y 8 TB (2.880 TBW) la resistencia total resulta inmensa."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si compras el Samsung 870 QVO para ampliar una biblioteca de juegos en Steam o sustituir un HDD en una PS4 Pro, la velocidad de lectura de 560 MB/s y la caché DRAM te darán exactamente los mismos tiempos de carga que un 870 EVO, con un funcionamiento totalmente silencioso."
+      }
+    },
+    {
+      "id": "cuando-si-y-cuando-no-comprarlo",
+      "heading": "Para qué usos sí compensa el Samsung 870 QVO (y cuándo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "La decisión de compra depende directamente de la capacidad elegida y del rol que cumplirá el disco dentro de tu equipo. En 1 TB y 2 TB, el 870 QVO suele situarse demasiado cerca en precio de unidades TLC como el Crucial MX500 o el propio Samsung 870 EVO, por lo que solo conviene si aparece con una rebaja contundente.",
+        "Donde el Samsung 870 QVO brilla sin competencia real en el mercado doméstico es a partir de los 4 TB y especialmente en 8 TB. Si necesitas guardar terabytes de fotografías, colecciones de música FLAC, máquinas virtuales que solo lees o decenas de juegos instalados sin soportar el zumbido ni las vibraciones de un disco mecánico de 3,5 pulgadas, es una solución sobresaliente."
+      ],
+      "bullets": [
+        "Sí compensa: almacén secundario silencioso en PC, biblioteca masiva de juegos, unidad externa USB para archivo de vídeo y sustituciones de 4 TB u 8 TB.",
+        "Mejor evitarlo: servidores NAS con escritura constante 24/7, discos de caché para edición 4K/8K o sistema principal de 1 TB si el 870 EVO o el MX500 cuestan casi lo mismo."
+      ]
+    },
+    {
+      "id": "versiones-1tb-2tb-4tb-8tb-y-clonacion",
+      "heading": "Comparativa interna entre versiones (1 TB, 2 TB, 4 TB y 8 TB)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las capacidades del Samsung 870 QVO ofrecen el mismo comportamiento sostenido. La versión de 1 TB tiene la mitad de velocidad de escritura post-caché (80 MB/s) que sus hermanos mayores de 2 TB, 4 TB y 8 TB (160 MB/s) debido al menor número de canales paralelos de memoria NAND activos.",
+        "Además, toda la familia es compatible con la suite gratuita Samsung Magician y su herramienta integrada de migración de datos (antes Data Migration), lo que simplifica clonar tu antiguo disco duro Windows hacia el nuevo SSD mediante un cable adaptador SATA a USB sin necesidad de formatear ni reinstalar programas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir entre QVO, EVO o Crucial según tu presupuesto",
+    "paragraphs": [
+      "Antes de decidirte por el Samsung 870 QVO, revisa primero si tu ordenador o laptop dispone de una ranura M.2 NVMe libre: un SSD M.2 PCIe actual cuesta prácticamente lo mismo por terabyte y multiplica por diez la velocidad frente a cualquier disco SATA de 2.5 pulgadas. Si tu equipo solo admite discos SATA 2.5\" (como portátiles antiguos, PCs sin ranura M.2 libre o consolas PS4), entonces la elección se reduce a tres escenarios claros.",
+      "Para 1 TB o 2 TB destinados a revivir un portátil lento con Windows, prioriza un SSD TLC con DRAM como el Samsung 870 EVO o el Crucial MX500; ganarás el doble de velocidad sostenida en copias pesadas y 5 años de garantía. Reserva el Samsung 870 QVO para cuando encuentres una oferta muy agresiva en 2 TB como segundo disco o, sobre todo, cuando necesites dar el salto a 4 TB u 8 TB de almacenamiento sólido silencioso con la tranquilidad de contar con caché DRAM física y el respaldo de controladora de Samsung."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 870 QVO sirve para instalar Windows como disco principal?",
+      "answer": "Sí, funciona con total fluidez para Windows, ofimática y navegación gracias a su caché DRAM y rápida lectura aleatoria. No obstante, en capacidades de 1 TB o 2 TB suele ser mejor elegir el Samsung 870 EVO o el Crucial MX500 si la diferencia de precio es pequeña, ya que ofrecen mayor resistencia TBW y 5 años de garantía."
+    },
+    {
+      "question": "¿Cuánto dura un SSD QLC como el Samsung 870 QVO?",
+      "answer": "Para un usuario doméstico dura muchos años sin problemas. La versión de 1 TB garantiza 360 TBW, la de 4 TB alcanza 1.440 TBW y la de 8 TB llega a 2.880 TBW. Incluso escribiendo 50 GB diarios de media en el modelo básico de 1 TB, necesitarías casi 20 años para agotar los terabytes escritos garantizados."
+    },
+    {
+      "question": "¿Es buena idea usar el Samsung 870 QVO en un NAS Synology o QNAP?",
+      "answer": "Solo si el NAS se usa principalmente como servidor multimedia de lectura (Plex, copias puntuales o archivo fotográfico). Para un NAS con múltiples usuarios escribiendo a diario, bases de datos o matrices RAID reconstruyéndose bajo carga, conviene usar SSD TLC de clase NAS o discos duros CMR dedicados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

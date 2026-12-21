@@ -1,0 +1,266 @@
+{
+  "id": 63,
+  "slug": "samsung-970-evo-plus-ssd-nvme-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-nvme-m2",
+  "title": "Samsung 970 EVO Plus: ¿Sigue Valiendo la Pena en PCIe 3.0?",
+  "metaDescription": "Análisis del clásico Samsung 970 EVO Plus con caché DRAM: velocidades reales en placas Gen3, temperaturas y cuándo conviene elegir un PCIe 4.0 moderno.",
+  "primaryKeyword": "samsung 970 evo plus analisis",
+  "secondaryKeywords": [
+    "samsung 970 evo plus analisis espana",
+    "samsung 970 evo plus analisis latinoamerica",
+    "comparativa samsung 970 evo plus amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 970 EVO Plus",
+    "WD Blue SN580",
+    "Samsung 980",
+    "Crucial P3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una sola cara)",
+    "interfaceBus": "PCIe 3.0 x4 NVMe 1.3",
+    "compatibleSystems": "PC de escritorio, Laptops Gen3/Gen4, Mac con adaptador",
+    "keyAlert": "Satura por completo el bus PCIe 3.0 con DRAM dedicada, pero hoy suele costar igual o más que un PCIe 4.0 moderno."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1943,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung 970 EVO Plus sigue siendo técnicamente excelente en placas PCIe 3.0 gracias a su caché DRAM LPDDR4 y memoria TLC de alta durabilidad, saturando los 3.500 MB/s del bus. Sin embargo, solo vale la pena comprarlo hoy si lo encuentras muy rebajado: al mismo precio o más barato puedes comprar un PCIe 4.0 moderno como el WD Blue SN580, que también funciona en PCIe 3.0 y te servirá a mayor velocidad en tu próximo PC.",
+  "comparisonTable": {
+    "caption": "Comparativa del Samsung 970 EVO Plus frente a alternativas actuales en Amazon",
+    "headers": [
+      "Modelo",
+      "Interfaz",
+      "Lectura / Escritura",
+      "DRAM / NAND",
+      "TBW (1 TB)",
+      "Veredicto actual"
+    ],
+    "rows": [
+      [
+        "Samsung 970 EVO Plus",
+        "PCIe 3.0 x4",
+        "3.500 / 3.300 MB/s",
+        "Sí DRAM / TLC",
+        "600 TBW",
+        "Solo si está en oferta agresiva"
+      ],
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4",
+        "4.150 / 4.150 MB/s",
+        "Sin DRAM (HMB) / TLC",
+        "600 TBW",
+        "Mejor compra calidad-precio hoy"
+      ],
+      [
+        "Samsung 980",
+        "PCIe 3.0 x4",
+        "3.500 / 3.000 MB/s",
+        "Sin DRAM (HMB) / TLC",
+        "600 TBW",
+        "Solo si es más barato que el 970"
+      ],
+      [
+        "Crucial P3",
+        "PCIe 3.0 x4",
+        "3.500 / 3.000 MB/s",
+        "Sin DRAM (HMB) / QLC",
+        "220 TBW",
+        "Básico para uso ligero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 970 EVO Plus (500GB / 1TB / 2TB)",
+      "badge": "Clásico Analizado con DRAM",
+      "bestFor": "Usuarios que necesitan DRAM dedicada en estaciones de trabajo PCIe 3.0 o Hackintosh/Linux específicos",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.3",
+      "speedReadWrite": "3.500 / 3.300 MB/s",
+      "priceRange": "75 € – 130 € / $79 – $135 USD (1TB)",
+      "keySpecs": [
+        "Controladora Samsung Phoenix (o Elpis en lotes recientes)",
+        "Caché DRAM LPDDR4 dedicada (1 GB en versión 1TB)",
+        "600 TBW (1TB) / 1.200 TBW (2TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento sostenido muy estable incluso en escrituras de decenas de gigabytes",
+        "La caché DRAM dedicada beneficia a sistemas sin soporte HMB (como cajas externas USB o Linux antiguos)",
+        "Fiabilidad legendaria y excelente soporte de Samsung Magician"
+      ],
+      "cons": [
+        "Precio inflado en muchas tiendas al estar en fase final de stock",
+        "Más caliente bajo carga que los SSD PCIe 4.0 modernos sin DRAM",
+        "No compatible con PS5 por ser PCIe 3.0"
+      ],
+      "analysis": "El Samsung 970 EVO Plus marcó el estándar de oro del almacenamiento PCIe 3.0 durante años. Su combinación de memoria V-NAND TLC y caché DRAM física le permite mantener velocidades de escritura cercanas a 1.700 MB/s incluso después de agotar la caché SLC, algo que muchos SSD modernos económicos no logran. El problema actual no es su calidad técnica, sino su precio: al haber menos stock nuevo, suele venderse más caro que modelos PCIe 4.0 más rápidos y frescos. Solo cómpralo si cuesta menos que un WD Blue SN580 o si lo vas a meter en una carcasa USB externa donde la DRAM sí marca diferencia.",
+      "queryES": "Samsung 970 EVO Plus 1TB NVMe",
+      "queryUS": "Samsung 970 EVO Plus 1TB NVMe"
+    },
+    {
+      "name": "WD Blue SN580 (1TB / 2TB)",
+      "badge": "Alternativa PCIe 4.0 Más Inteligente",
+      "bestFor": "Cualquier PC o laptop PCIe 3.0/4.0 que busque el mejor precio y menor calor",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 115 € / $64 – $114 USD",
+      "keySpecs": [
+        "NAND BiCS5 TLC sin DRAM (usa HMB en Windows)",
+        "Retrocompatible con placas PCIe 3.0 x4 a 3.500 MB/s",
+        "600 TBW (1TB) / 900 TBW (2TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Habitualmente más económico que el Samsung 970 EVO Plus",
+        "Consume menos energía y se calienta menos en portátiles",
+        "Te ofrece hasta 4.150 MB/s si en el futuro cambias a un PC PCIe 4.0"
+      ],
+      "cons": [
+        "Sin caché DRAM física para usos en carcasa USB externa",
+        "Velocidad tras agotar caché SLC algo inferior en transferencias masivas"
+      ],
+      "analysis": "Para el 90% de usuarios con una placa base o laptop PCIe 3.0 que buscan un SSD nuevo hoy, el WD Blue SN580 es una compra más lógica que el 970 EVO Plus. En una ranura Gen3 ambos rendirán al mismo techo de ~3.500 MB/s, pero el SN580 cuesta menos, genera menos calor en la controladora y aprovecha memoria TLC de última generación.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Samsung 980 (500GB / 1TB)",
+      "badge": "Hermano Económico sin DRAM",
+      "bestFor": "Equipos PCIe 3.0 de uso diario y laptops que buscan eficiencia Samsung",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.4",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "68 € – 95 € / $69 – $95 USD",
+      "keySpecs": [
+        "Controladora Samsung Pablo sin DRAM (HMB)",
+        "Memoria V-NAND TLC de 128 capas",
+        "600 TBW (1TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Más fresco y eficiente que el 970 EVO Plus en reposo",
+        "Compatible con Samsung Magician y misma garantía de 5 años",
+        "Suele encontrarse en stock con más facilidad que el 970"
+      ],
+      "cons": [
+        "Escritura sostenida tras caché SLC muy inferior (~450 MB/s)",
+        "Limitado a PCIe 3.0 frente a rivales Gen4 al mismo precio"
+      ],
+      "analysis": "El Samsung 980 (a secas, no confundir con el 980 PRO) nació como sucesor económico del 970 EVO Plus eliminando la DRAM. Para ofimática, navegación y juegos funciona de maravilla, pero si vas a mover archivos de vídeo pesados se desploma mucho antes que el 970 EVO Plus al agotar su búfer SLC.",
+      "queryES": "Samsung 980 1TB NVMe",
+      "queryUS": "Samsung 980 1TB NVMe"
+    },
+    {
+      "name": "Crucial P3 (1TB / 2TB)",
+      "badge": "Opción Básica QLC",
+      "bestFor": "Almacenamiento secundario de juegos o archivos con presupuesto mínimo",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.4",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "55 € – 80 € / $54 – $79 USD",
+      "keySpecs": [
+        "Controladora Phison E21T sin DRAM",
+        "Memoria Micron 176 capas QLC",
+        "220 TBW (1TB) de resistencia declarada"
+      ],
+      "pros": [
+        "Uno de los NVMe de marca reconocida más baratos",
+        "Fresco y de una sola cara",
+        "Suficiente para lectura rápida de juegos y arranque de Windows"
+      ],
+      "cons": [
+        "Durabilidad de 220 TBW, casi tres veces menor que los 600 TBW del 970 EVO Plus",
+        "La velocidad de escritura cae a ~100 MB/s si llenas la caché QLC"
+      ],
+      "analysis": "El Crucial P3 demuestra por qué no todos los SSD de 3.500 MB/s son iguales. Aunque en la caja promete la misma velocidad de lectura que el 970 EVO Plus, su memoria QLC reduce la resistencia a 220 TBW y penaliza muchísimo las escrituras largas. Solo merece la pena si su precio está muy por debajo del WD Blue SN580.",
+      "queryES": "Crucial P3 1TB NVMe",
+      "queryUS": "Crucial P3 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fue-el-rey-pcie-3",
+      "heading": "Arquitectura del Samsung 970 EVO Plus: DRAM dedicada y memoria TLC",
+      "level": 2,
+      "paragraphs": [
+        "Lanzado originalmente como la evolución del mítico 970 EVO, el Samsung 970 EVO Plus combina una controladora propia con memoria V-NAND TLC de 96 capas (y en revisiones posteriores, la controladora Elpis con NAND de 128 capas) acompañada de un chip físico de memoria DRAM LPDDR4 (512 MB en el modelo de 500 GB, 1 GB en el de 1 TB y 2 GB en el de 2 TB).",
+        "Esa caché DRAM dedicada actúa como un mapa ultrarrápido de todos los bloques de datos almacenados en el SSD. Gracias a ella, el 970 EVO Plus ofrece latencias mínimas en accesos aleatorios y no depende de la memoria RAM del ordenador (HMB) para funcionar a pleno rendimiento. En la práctica, esto significa que exprime hasta la última gota del bus PCIe 3.0 x4 con 3.500 MB/s de lectura y 3.300 MB/s de escritura."
+      ],
+      "bullets": [
+        "Velocidad tras agotar el búfer SLC: mantiene entre 1.500 y 1.700 MB/s reales en 1 TB/2 TB, muy superior a modelos sin DRAM.",
+        "Resistencia sólida: 600 TBW por cada terabyte de capacidad con 5 años de garantía oficial.",
+        "Nota sobre revisión de hardware: desde finales de 2021 algunos lotes montan la controladora Elpis (del 980 PRO) capada a Gen3, mejorando la caché SLC pero manteniendo el mismo rendimiento base."
+      ],
+      "callout": {
+        "label": "Ventaja Oculta de la DRAM",
+        "text": "Si planeas usar un SSD NVMe dentro de una carcasa externa USB-C para editar vídeo o ejecutar sistemas portables, el Samsung 970 EVO Plus rinde mucho mejor que los SSD sin DRAM porque el protocolo USB no permite usar la memoria HMB del PC."
+      }
+    },
+    {
+      "id": "temperaturas-y-comportamiento-real",
+      "heading": "Temperaturas y rendimiento real en laptops y PC antiguos",
+      "level": 2,
+      "paragraphs": [
+        "No todo es perfecto en un diseño veterano. La controladora Phoenix del Samsung 970 EVO Plus, fabricada en un proceso menos denso que los chips actuales de 5 nm o 7 nm, tiende a calentarse bastante cuando se le exige el máximo ancho de banda durante varios minutos seguidos.",
+        "En una torre ATX con el disipador metálico que incluyen muchas placas base, se mantiene sin problemas por debajo de los 65 °C. Sin embargo, si lo instalas en una laptop delgada de hace cinco años sin flujo de aire ni almohadilla térmica hacia el chasis, es habitual verlo superar los 75–80 °C bajo copias pesadas y reducir temporalmente su velocidad para proteger la controladora."
+      ],
+      "bullets": [
+        "En reposo ronda los 38–45 °C en equipos portátiles.",
+        "Bajo estrés prolongado puede superar los 78 °C sin disipación pasiva.",
+        "En cargas normales de sistema operativo y videojuegos raramente sufre throttling térmico."
+      ]
+    },
+    {
+      "id": "pcie-3-vs-pcie-4-precio-actual",
+      "heading": "El dilema actual: ¿comprar 970 EVO Plus o un PCIe 4.0 moderno?",
+      "level": 2,
+      "paragraphs": [
+        "Aquí está la clave de compra hoy: muchas personas buscan el Samsung 970 EVO Plus porque su placa base o portátil solo soporta PCIe 3.0 y temen que un SSD PCIe 4.0 no sea compatible. Es un mito que conviene aclarar de raíz: todos los SSD NVMe PCIe 4.0 son 100% retrocompatibles con ranuras M.2 NVMe PCIe 3.0.",
+        "Si instalas un SSD PCIe 4.0 como el WD Blue SN580 o el Samsung 990 EVO Plus en un portátil PCIe 3.0, funcionará sin errores a los mismos ~3.500 MB/s máximos que permite tu puerto. Como el 970 EVO Plus lleva años en el mercado y su stock nuevo es cada vez menor, su precio en Amazon suele ser igual o incluso superior al de unidades PCIe 4.0 más nuevas, más frescas y que te servirán a mayor velocidad cuando renueves de equipo."
+      ]
+    },
+    {
+      "id": "cuando-si-comprarlo-veredicto",
+      "heading": "Cuándo sigue valiendo la pena el Samsung 970 EVO Plus",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de la competencia Gen4, hay tres escenarios concretos donde el Samsung 970 EVO Plus sigue siendo una compra muy acertada. El primero es encontrarlo en una oferta relámpago de Amazon claramente por debajo del precio de un WD Blue SN580 o un Lexar NM790.",
+        "El segundo escenario es montarlo dentro de un cofre o carcasa externa USB 3.2 Gen 2x2 o Thunderbolt, donde la caché DRAM física evita caídas bruscas de escritura al no existir HMB por USB. El tercero afecta a usuarios de equipos Apple antiguos (Mac con adaptador Sintech) o sistemas Linux/BSD heredados que presentan mejor estabilidad histórica con la controladora Phoenix del 970 EVO Plus."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para decidir tu compra si tienes un PC PCIe 3.0",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra en Amazon, compara el precio exacto del Samsung 970 EVO Plus de 1 TB o 2 TB frente a tres referencias: el WD Blue SN580, el Samsung 990 EVO Plus y el Samsung 990 PRO. Si el 970 EVO Plus cuesta más caro que el WD Blue SN580, descártalo salvo que necesites obligatoriamente DRAM dedicada para una carcasa externa o estación de trabajo Linux.",
+      "Si quieres quedarte dentro del ecosistema Samsung por la fiabilidad de sus memorias V-NAND y el software de clonación Samsung Magician, comprueba primero cuánto cuesta el Samsung 990 EVO Plus: en la mayoría de campañas promocionales tiene un precio muy similar al del antiguo 970 EVO Plus, pero ofrece arquitectura moderna de 5 nm, consume bastante menos batería en laptops y te garantiza velocidades de 7.250 MB/s en cuanto actualices de placa base."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 en lugar del Samsung 970 EVO Plus en mi PC PCIe 3.0?",
+      "answer": "Sí, sin ningún problema. El estándar PCIe es totalmente retrocompatible: cualquier SSD NVMe PCIe 4.0 x4 funciona perfectamente en una ranura M.2 NVMe PCIe 3.0, adaptándose automáticamente a la velocidad máxima de tu placa (~3.500 MB/s) con menor consumo y calor."
+    },
+    {
+      "question": "¿El Samsung 970 EVO Plus es compatible con PS5?",
+      "answer": "No. Sony exige que el SSD de expansión interna para PlayStation 5 sea obligatoriamente PCIe 4.0 x4 con una velocidad mínima recomendada de 5.500 MB/s. Al ser PCIe 3.0, la consola rechazará el 970 EVO Plus para juegos de PS5."
+    },
+    {
+      "question": "¿Es mejor el Samsung 970 EVO Plus o el Samsung 980?",
+      "answer": "En rendimiento puro, el Samsung 970 EVO Plus es superior al Samsung 980 estándar porque incluye caché DRAM dedicada y mantiene velocidades de escritura mucho más altas tras llenar el búfer SLC. El 980 solo gana en ser ligeramente más fresco en laptops."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

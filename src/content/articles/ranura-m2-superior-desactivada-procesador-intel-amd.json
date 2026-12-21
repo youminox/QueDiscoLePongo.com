@@ -1,0 +1,196 @@
+{
+  "id": 260,
+  "slug": "ranura-m2-superior-desactivada-procesador-intel-amd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Por Qué la Ranura M.2 Superior No Funciona con Algunos Procesadores",
+  "metaDescription": "Casos reales en placas B560/Z590 con Intel 10ª Gen y placas AM4/AM5 con APUs Ryzen donde los carriles CPU desactivan el primer zócalo M.2.",
+  "primaryKeyword": "ranura m2 superior no funciona procesador intel amd",
+  "secondaryKeywords": [
+    "ranura m2 superior no funciona procesador intel amd paso a paso",
+    "ranura m2 superior no funciona procesador intel amd espana latinoamerica",
+    "guia ranura m2 superior no"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (Key M) PCIe NVMe",
+    "interfaceBus": "Carriles PCIe 3.0 / 4.0 / 5.0 directos de CPU",
+    "compatibleSystems": "PC de sobremesa Intel B560/Z590 y AMD AM4/AM5",
+    "keyAlert": "La ranura M.2_1 suele conectarse directamente a la CPU; si el procesador no aporta suficientes carriles PCIe, el zócalo queda físicamente muerto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ranura M.2 superior (M.2_1) suele estar cableada directamente a los carriles PCIe del procesador y no al chipset de la placa base. Si instalas una CPU sin carriles dedicados para ese puerto —como un Intel Core de 10ª generación en placas B560/Z590 o ciertas APUs AMD Ryzen— el zócalo queda desactivado por hardware aunque el SSD esté en perfecto estado.",
+  "products": [
+    {
+      "name": "WD Blue SN580 1 TB",
+      "badge": "Opción Segura PCIe 4.0",
+      "bestFor": "Placas con ranuras secundarias PCIe 3.0/4.0 conectadas al chipset",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk DRAM-less con HMB eficiente y bajo consumo",
+        "Memoria TLC 112 capas con 600 TBW de resistencia en 1 TB",
+        "Funciona sin pérdida de estabilidad en zócalos M.2 del chipset (PCIe 3.0/4.0)"
+      ],
+      "pros": [
+        "Retrocompatible con cualquier ranura M.2 NVMe PCIe 3.0 del chipset",
+        "Temperaturas muy contenidas incluso en zócalos sin disipador",
+        "Excelente relación coste por gigabyte para equipos Intel y AMD"
+      ],
+      "cons": [
+        "No incluye disipador metálico de serie",
+        "En ranuras PCIe 3.0 x4 queda limitado a ~3.500 MB/s"
+      ],
+      "analysis": "Si tu ranura M.2 superior está desactivada por culpa del procesador, mover el SSD al segundo zócalo (M.2_2) conectado al chipset es la solución inmediata. El WD Blue SN580 trabaja con total solvencia tanto en PCIe 4.0 como en PCIe 3.0 sin calentarse en exceso.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Samsung 990 PRO 1 TB",
+      "badge": "Máximo Rendimiento PCIe 4.0",
+      "bestFor": "Usuarios con CPU Intel 11ª–14ª Gen o Ryzen serie 5000/7000/9000",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 120 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal con caché DRAM LPDDR4 de 1 GB",
+        "Memoria V-NAND TLC de 8ª generación con 600 TBW en 1 TB",
+        "Etiqueta trasera de cobre para ayudar a disipar el calor"
+      ],
+      "pros": [
+        "Aprovecha al 100% los carriles PCIe 4.0 directos de la CPU en M.2_1",
+        "Latencias mínimas en edición de vídeo, compilación y carga de juegos",
+        "Gestión térmica muy superior a generaciones anteriores como el 980 PRO"
+      ],
+      "cons": [
+        "Desaprovechado si tu placa te obliga a usar un zócalo PCIe 3.0",
+        "Precio notablemente superior a modelos DRAM-less"
+      ],
+      "analysis": "Cuando sí dispones de un procesador compatible con carriles PCIe 4.0 en la ranura superior, el Samsung 990 PRO exprime esa conexión directa a la CPU con lecturas cercanas a 7.450 MB/s y una estabilidad térmica sobresaliente.",
+      "queryES": "Samsung 990 PRO 1TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "carriles-cpu-vs-chipset",
+      "heading": "Por qué la ranura M.2_1 depende del procesador y las demás del chipset",
+      "level": 2,
+      "paragraphs": [
+        "En una placa base moderna, no todos los zócalos M.2 están conectados al mismo sitio. Los fabricantes diseñan el primer puerto M.2 —el que suele quedar justo debajo del zócalo del procesador y encima de la tarjeta gráfica— con pistas eléctricas conectadas directamente a la CPU. El objetivo es reducir la latencia al mínimo y ofrecer el ancho de banda completo PCIe 4.0 o PCIe 5.0.",
+        "El resto de ranuras M.2 (M.2_2, M.2_3) suelen conectarse al chipset (PCH) de la placa base. Mientras el chipset siempre tiene sus propios carriles disponibles, la ranura superior solo recibe señal si el procesador instalado posee esos cuatro carriles PCIe adicionales libres. Si la CPU no los incluye en su silicio, el puerto M.2_1 queda literalmente desconectado, sin corriente de datos: ni la BIOS ni Windows lo detectarán jamás."
+      ],
+      "bullets": [
+        "M.2_1 (superior): conectada directamente a los carriles PCIe de la CPU (menor latencia).",
+        "M.2_2 / M.2_3 (inferiores): conectadas al chipset de la placa; funcionan casi siempre, aunque a veces comparten ancho de banda con puertos SATA.",
+        "Si el procesador no entrega carriles al pinout de M.2_1, no existe actualización de BIOS capaz de activarla."
+      ]
+    },
+    {
+      "id": "casos-reales-intel-y-amd",
+      "heading": "Casos reales más frecuentes en placas Intel y AMD",
+      "level": 2,
+      "paragraphs": [
+        "Este problema no es un fallo de fábrica de la placa base ni un SSD defectuoso; ocurre por combinaciones específicas de plataforma que están documentadas en la letra pequeña de los manuales de ASUS, MSI, Gigabyte y ASRock."
+      ],
+      "table": {
+        "caption": "Combinaciones reales de placa base y CPU donde la ranura M.2 superior queda inactiva",
+        "headers": [
+          "Plataforma / Placa",
+          "Procesador instalado",
+          "Estado de M.2_1",
+          "Motivo técnico y solución"
+        ],
+        "rows": [
+          [
+            "Intel B560 / H570 / Z590",
+            "Intel Core 10ª Gen (10400, 10700K, 10900K)",
+            "Desactivada",
+            "Intel 10ª Gen solo tiene 16 carriles PCIe (para la GPU). Los 4 carriles extra para M.2_1 llegaron con la 11ª Gen. Solución: usar M.2_2."
+          ],
+          [
+            "Intel B660 / B760 / Z790",
+            "Intel Core 12ª, 13ª y 14ª Gen",
+            "Activa",
+            "Todos los Core 12ª–14ª Gen integran 20 carriles (16 GPU + 4 M.2). Si falla aquí, revisa montaje o BIOS."
+          ],
+          [
+            "AMD AM4 (B450 / B550 / X570)",
+            "Athlon 3000G o Ryzen con gráficos (ej. 3200G / 3400G)",
+            "Limitada o desactivada en placas concretas",
+            "Las APUs Picasso/Raven Ridge recortan carriles PCIe disponibles; algunas placas desactivan M.2_1 o la bajan a x2."
+          ],
+          [
+            "AMD AM5 (B650 / X670 / B850)",
+            "Ryzen 8000G (8500G / 8600G / 8700G)",
+            "Recortada o desactivada si es PCIe 5.0",
+            "El Ryzen 8500G solo ofrece 10 carriles utilizables en total; en varias placas AM5 la ranura M.2_1 queda capada o inhabilitada."
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Caso clásico B560 + i5-10400F",
+        "text": "Es la consulta número uno en soporte técnico: un usuario monta un Intel Core i5-10400 o i7-10700 en una placa B560 o Z590 con disipador M.2 incluido arriba, instala Windows y el disco no aparece por ningún lado. La placa reserva esa ranura exclusivamente para procesadores de 11ª generación (11400, 11600K, 11700K)."
+      }
+    },
+    {
+      "id": "como-comprobar-y-solucionar",
+      "heading": "Cómo confirmar si es tu caso y qué hacer paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tramitar la garantía del SSD o desmontar el ordenador entero, puedes verificar en dos minutos si se trata de una limitación de carriles PCIe o de un problema de configuración en la BIOS.",
+        "Empieza buscando el modelo exacto de tu placa base en la web del fabricante y abre el apartado de especificaciones técnicas (Storage). Ahí verás frases como '1x M.2 slot (M2_1), supports only 11th Gen Intel Core processors' o 'M2_1 supports PCIe 4.0 x4 with Ryzen 7000/9000 Series'."
+      ],
+      "bullets": [
+        "Paso 1: Apaga el PC, desconecta la corriente y mueve el SSD NVMe a la segunda ranura (M.2_2 o M.2_3). Si aparece al instante en la BIOS, has confirmado que M.2_1 está deshabilitada por tu CPU.",
+        "Paso 2: Si tu SSD es un M.2 SATA antiguo (dos muescas B+M Key), recuerda que muchas ranuras M.2_1 modernas solo aceptan protocolo NVMe (PCIe) y no reconocen unidades SATA.",
+        "Paso 3: Revisa en la BIOS si la ranura está configurada como 'Auto' y no en modo 'RAID/Intel VMD' si estás instalando Windows sin controladores adicionales.",
+        "Paso 4: Si necesitas dos SSD NVMe y M.2_1 está muerta, puedes usar un adaptador PCIe x4 a M.2 económico en una ranura PCIe x16 secundaria de tu placa."
+      ]
+    },
+    {
+      "id": "pierdo-rendimiento-en-m2-2",
+      "heading": "¿Se pierde mucho rendimiento al mover el SSD a la ranura M.2 secundaria?",
+      "level": 2,
+      "paragraphs": [
+        "En el uso diario, jugar o editar vídeo doméstico, la diferencia entre conectar el SSD en M.2_1 (directo a CPU) o en M.2_2 (vía chipset) es prácticamente imperceptible en tiempos de carga. En placas B560 con procesador Intel de 10ª generación, el zócalo M.2_2 funciona a PCIe 3.0 x4 (~3.500 MB/s máximos reales), más que suficiente para que Windows 11 arranque en doce segundos.",
+        "La única precaución al usar ranuras conectadas al chipset es comprobar si comparten ancho de banda con algún puerto SATA tradicional. En muchas placas base, ocupar el puerto M.2_2 desactiva automáticamente los conectores SATA5 y SATA6. Si tienes discos duros mecánicos adicionales conectados ahí, bastará con cambiar su cable SATA a los puertos SATA1–SATA4."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo activar la ranura M.2 superior mediante una actualización de BIOS?",
+      "answer": "No. Cuando el procesador carece físicamente de los carriles PCIe necesarios (como ocurre con Intel 10ª Gen en placas B560/Z590), no hay líneas eléctricas activas entre la CPU y ese zócalo M.2. Ninguna actualización de BIOS puede crear carriles físicos que el silicio del procesador no tiene."
+    },
+    {
+      "question": "¿Un adaptador PCIe a M.2 en la ranura de abajo funciona si M.2_1 está desactivada?",
+      "answer": "Sí. Si tu placa base tiene una ranura PCIe x16 secundaria libre (conectada normalmente al chipset a x4), un adaptador pasivo PCIe x4 a M.2 NVMe permitirá usar tu SSD sin problemas y a velocidad completa PCIe 3.0 o 4.0 según la placa."
+    },
+    {
+      "question": "¿Es malo dejar el SSD en la ranura M.2_2 si no tiene disipador metálico?",
+      "answer": "Para un uso normal con un SSD eficiente como el WD Blue SN580 no hay problema, aunque si la ranura queda justo debajo de la tarjeta gráfica conviene vigilar las temperaturas con CrystalDiskInfo o añadir un disipador adhesivo sencillo de aluminio si supera los 70 °C bajo carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

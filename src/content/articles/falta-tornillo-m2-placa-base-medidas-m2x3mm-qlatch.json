@@ -1,0 +1,202 @@
+{
+  "id": 212,
+  "slug": "falta-tornillo-m2-placa-base-medidas-m2x3mm-qlatch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Falta el Tornillo del SSD M.2: Medidas Exactas (M2×3mm) y Soluciones",
+  "metaDescription": "Nunca dejes el SSD sujeto con cinta adhesiva ni atornillado directo a la placa sin separador (standoff). Medidas por marca y cierres Q-Latch.",
+  "primaryKeyword": "medida tornillo ssd m2 placa base laptop",
+  "secondaryKeywords": [
+    "medida tornillo ssd m2 placa base laptop paso a paso",
+    "medida tornillo ssd m2 placa base laptop espana latinoamerica",
+    "guia medida tornillo ssd m2"
+  ],
+  "amazonBrandsModels": [
+    "Kit Tornillos M.2 ASUS MSI Gigabyte",
+    "Glotrends Kit Montaje M.2"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Tornillo M2×3mm / M2×2.5mm + Standoff",
+    "interfaceBus": "Ranura M.2 (2230 / 2242 / 2280)",
+    "compatibleSystems": "Placas base PC, Laptops Windows, PS5",
+    "keyAlert": "Jamás atornilles el SSD directo al PCB de la placa sin separador (standoff): doblarás el módulo y puedes dañar las pistas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1544,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La medida estándar universal del tornillo que fija un SSD M.2 es métrica M2×3mm (2 mm de diámetro de rosca por 3 mm de largo) con cabeza plana ancha de unos 4 a 5 mm. Si te falta el tornillo o el separador hexagonal (standoff) en tu placa base o portátil, nunca uses cinta aislante ni atornilles el SSD doblado contra el PCB: necesitas un kit de montaje M.2 acorde al paso de rosca de tu marca (ASUS/ASRock frente a MSI/Gigabyte).",
+  "products": [
+    {
+      "name": "Kit Tornillos M.2 ASUS MSI Gigabyte",
+      "badge": "Kit Universal PC",
+      "bestFor": "Reponer tornillos M2×3mm y separadores perdidos en placas de escritorio",
+      "interfaceSpec": "Métrica M2×3mm + Standoffs altos y bajos",
+      "speedReadWrite": "N/A (Ferretería de montaje)",
+      "priceRange": "6 € – 11 € / USD",
+      "keySpecs": [
+        "Incluye separadores hexagonales compatibles con ASUS, ASRock, MSI y Gigabyte",
+        "Tornillos M2×3mm de cabeza ancha Phillips #0/#1",
+        "Incluye destornillador magnético y arandelas aislantes de fibra"
+      ],
+      "pros": [
+        "Evita comprar por error un paso de rosca incompatible con tu placa base",
+        "Trae separadores de distintas alturas para M.2 con o sin disipador trasero",
+        "Coste mínimo frente al riesgo de dañar un SSD de más de 100 euros"
+      ],
+      "cons": [
+        "Las placas más recientes usan cierres sin tornillo (Q-Latch) que no siempre admiten rosca tradicional",
+        "Los separadores de sobremesa suelen ser más altos que los de portátil"
+      ],
+      "analysis": "Cuando abres un PC premontado o una placa base de segunda mano y descubres que la bolsita de accesorios desapareció, un kit surtido específico para M.2 ahorra horas de búsqueda en ferreterías convencionales. La clave de estos sets no es solo el tornillo M2×3mm, sino incluir los dos tipos de separadores (standoffs) que cambian de rosca entre fabricantes como ASUS y Gigabyte, además de arandelas protectoras para no morder los bordes del SSD.",
+      "queryES": "kit tornillos ssd m2 asus msi gigabyte",
+      "queryUS": "M.2 SSD Mounting Screws Kit ASUS MSI Gigabyte"
+    },
+    {
+      "name": "Glotrends Kit Montaje M.2",
+      "badge": "Opción Portátil y PS5",
+      "bestFor": "Laptops, mini PCs y consolas con tuerca fija en el chasis",
+      "interfaceSpec": "M2×2.5mm, M2×3mm y M2.5×4mm + pads térmicos",
+      "speedReadWrite": "N/A (Ferretería de montaje)",
+      "priceRange": "7 € – 12 € / USD",
+      "keySpecs": [
+        "Variedad de largos (2,5 mm y 3 mm) para portátiles ultrafinos",
+        "Compatible con bahías M.2 2230, 2242 y 2280",
+        "Incluye arandelas de goma y espuma amortiguadora para laptops"
+      ],
+      "pros": [
+        "Incluye tornillos M2×2.5mm cortos que no tocan la carcasa inferior del portátil",
+        "Arandelas plásticas útiles si la cabeza del tornillo es estrecha",
+        "Sirve también para el separador interno de PlayStation 5"
+      ],
+      "cons": [
+        "No incluye cierres plásticos tipo Q-Latch propietarios",
+        "Algunas laptops HP o Dell muy antiguas usan M2.5 en lugar de M2"
+      ],
+      "analysis": "En portátiles y mini PCs, el separador suele venir soldado de fábrica al chasis o a la placa base, pero muchas veces falta el tornillo superior si la segunda ranura M.2 venía vacía. El kit de Glotrends destaca por incorporar tornillos cortos de 2,5 mm y 3 mm con cabeza extraplana, evitando que la tapa inferior de la laptop presione sobre el tornillo y marque el aluminio o el plástico al cerrarla.",
+      "queryES": "Glotrends kit tornillos M.2 laptop",
+      "queryUS": "Glotrends M.2 SSD Screw Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-tornillo-m2",
+      "heading": "Medidas exactas del tornillo M.2 y diferencias entre marcas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todo el mundo lo llama 'tornillo M.2', el nombre no viene de la rosca métrica sino del estándar de la ranura (Next Generation Form Factor). Por pura coincidencia, el tornillo que fija la muesca semicircular trasera de estos SSD utiliza métrica M2 (2 milímetros de diámetro nominal) con un paso de rosca fino de 0,4 mm y una longitud habitual de 3 milímetros (M2×3mm).",
+        "El problema real surge con el separador hexagonal inferior, llamado standoff. La parte superior del separador siempre acepta un tornillo M2×3mm, pero la rosca inferior que entra en la placa base cambia según el fabricante. Si fuerzas un separador de Gigabyte en una placa ASUS, pasarás la rosca del PCB."
+      ],
+      "table": {
+        "caption": "Especificaciones de tornillería y separadores M.2 por plataforma",
+        "headers": [
+          "Fabricante / Equipo",
+          "Tornillo Superior",
+          "Rosca del Separador (Standoff)",
+          "Sistema Sin Tornillo / Nota"
+        ],
+        "rows": [
+          [
+            "ASUS y ASRock (Placas PC)",
+            "M2 × 3 mm (cabeza ancha)",
+            "M2 (rosca fina)",
+            "Q-Latch plástico en placas modernas"
+          ],
+          [
+            "MSI (Placas PC)",
+            "M2 × 3 mm (cabeza ancha)",
+            "M2 o M2.5 según generación",
+            "EZ M.2 Clip / EZ M.2 Clip II"
+          ],
+          [
+            "Gigabyte / AORUS (Placas PC)",
+            "M2 × 3 mm (cabeza ancha)",
+            "M3 / M2.5 (más gruesa)",
+            "M.2 EZ-Latch / EZ-Latch Plus"
+          ],
+          [
+            "Laptops (Lenovo, HP, Dell, Acer)",
+            "M2 × 2.5 mm o M2 × 3 mm",
+            "Tuerca soldada al chasis",
+            "Algunas HP/Dell usan M2.5×3mm"
+          ],
+          [
+            "PlayStation 5 (Bahía M.2)",
+            "M2 × 3 mm (incluido)",
+            "Anillo separador metálico móvil",
+            "Mover el anillo de 110 a 80 (o 42/60)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de Oro de Montaje",
+        "text": "El SSD M.2 debe quedar completamente paralelo a la placa base. Si al atornillar notas que el módulo se curva hacia abajo como una rampa, te falta el separador inferior: detente de inmediato."
+      }
+    },
+    {
+      "id": "peligros-cinta-aislante-sin-separador",
+      "heading": "Por qué nunca debes usar cinta adhesiva ni atornillar sin separador",
+      "level": 2,
+      "paragraphs": [
+        "Sujetar un SSD M.2 con cinta aislante, cinta kapton o celo de oficina es una receta segura para fallos intermitentes y pantallazos azules. Los SSD NVMe actuales alcanzan entre 65 °C y 85 °C bajo carga sostenida; el calor ablanda el adhesivo en cuestión de días, el módulo salta hacia arriba haciendo ángulo de 30 grados dentro del conector y puede provocar un cortocircuito entre los pines de 3,3V.",
+        "Igualmente peligroso es atornillar el SSD directamente contra el orificio de la placa base sin colocar el separador hexagonal debajo. Al forzar el extremo trasero hacia abajo, doblas el PCB multicapa del SSD, rompes las soldaduras BGA de la controladora o de los chips NAND, y dejas los pines traseros del módulo tocando componentes superficiales de la placa base."
+      ],
+      "bullets": [
+        "El conector M.2 aplica una ligera fuerza elástica hacia arriba (unos 20–30 grados) diseñada para mantener el contacto firme cuando el extremo opuesto está sujeto al separador.",
+        "Un SSD doblado pierde contacto en las líneas PCIe, provocando que desaparezca de la BIOS al calentarse.",
+        "Si necesitas una solución de emergencia mientras llega el kit de tornillos por mensajería, espera a recibirlo antes de cerrar el equipo o usa únicamente un separador y tornillo prestado de una ranura M.2 secundaria que no vayas a utilizar."
+      ]
+    },
+    {
+      "id": "sistemas-qlatch-ezlatch",
+      "heading": "Cierres sin tornillos: ASUS Q-Latch, MSI EZ Clip y Gigabyte EZ-Latch",
+      "level": 2,
+      "paragraphs": [
+        "Desde las plataformas Intel serie 600 y AMD AM5, la mayoría de placas base de gama media y alta prescinden del diminuto tornillo M2×3mm en favor de pestillos giratorios o de presión. ASUS popularizó el Q-Latch, MSI introdujo el EZ M.2 Clip y Gigabyte implementó el EZ-Latch.",
+        "Si compraste una placa base reacondicionada o de segunda mano y falta el pestillo plástico, ten en cuenta que muchas de estas placas mantienen una rosca interna en el separador o permiten extraer el conjunto Q-Latch para enroscar un separador clásico. En otros casos, necesitarás pedir el repuesto exacto del pestillo o aprovechar el disipador metálico M.2 de la propia placa: si el disipador presiona el SSD con su almohadilla térmica y se atornilla en ambos extremos al chasis de la placa, mantiene el módulo en su sitio de forma temporal hasta que consigas el clip."
+      ],
+      "bullets": [
+        "ASUS Q-Latch: gira la pestaña negra 90 grados para bloquear o liberar el SSD en el poste 2280.",
+        "MSI EZ M.2 Clip II: funciona por presión directa; basta empujar el SSD hacia abajo hasta oír el clic.",
+        "Gigabyte EZ-Latch Plus: pestillo lateral con resorte que libera el módulo con un toque del dedo."
+      ]
+    },
+    {
+      "id": "donde-conseguir-tornillo-rapido",
+      "heading": "Soluciones rápidas si necesitas montar el SSD hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar nada, revisa la caja original de tu placa base: casi todos los fabricantes guardan los tornillos M.2 en una bolsita diminuta pegada al fondo de la caja o dentro del manual de instrucciones, muy fácil de pasar por alto. Si se trata de una laptop, comprueba si el tornillo no se quedó imantado en el altavoz interno o si puedes tomar prestado temporalmente un tornillo M2 de la carcasa de la batería o del soporte del módulo Wi-Fi (siempre verificando que no sea más largo de 3 mm).",
+        "En ferreterías industriales o tiendas de electrónica local puedes pedir un tornillo métrica M2×3mm de cabeza plana ancha (norma DIN 7985 o similar con arandela plástica). En último caso, un kit específico para M.2 de menos de diez euros te garantiza tener separadores altos, bajos y tornillos de repuesto para futuras ampliaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El tornillo M2×3mm de un portátil sirve para una placa base de PC de escritorio?",
+      "answer": "El tornillo superior suele compartir la misma rosca M2×3mm y sí encaja en el separador de la mayoría de placas de escritorio. Sin embargo, el largo en portátiles a veces es de 2,5 mm (más corto) y la cabeza puede ser algo más estrecha, por lo que conviene añadir una arandela plástica si no cubre bien la muesca del SSD."
+    },
+    {
+      "question": "¿Puedo usar un tornillo de disco duro de 2.5 pulgadas o de la placa base para el SSD M.2?",
+      "answer": "No. Los tornillos de SSD SATA de 2.5 pulgadas son métrica M3 (3 mm de grosor) y los de placa base suelen ser M3 o #6-32 americano. Son demasiado gruesos para la rosca M2 del separador y romperán el poste si intentas forzarlos."
+    },
+    {
+      "question": "¿Los SSD M.2 nuevos incluyen el tornillo en la caja?",
+      "answer": "Por regla general, no. Marcas como Samsung, WD, Crucial o Kingston venden el SSD solo, porque el tornillo y el separador forman parte de los accesorios de la placa base o del portátil. Solo algunos modelos con kits de actualización muy concretos o disipadores de terceros añaden un tornillo M2×3mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": 19,
+  "slug": "samsung-870-evo-ssd-sata-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Samsung 870 EVO SATA 2.5\": Análisis, TBW y Opiniones",
+  "metaDescription": "Por qué el Samsung 870 EVO sigue siendo el SSD SATA 2.5\" más fiable para laptops y PCs antiguos: memoria TLC con DRAM, 600 TBW y duelo contra el Crucial MX500.",
+  "primaryKeyword": "samsung 870 evo analisis opiniones",
+  "secondaryKeywords": [
+    "samsung 870 evo analisis opiniones espana",
+    "samsung 870 evo analisis opiniones latinoamerica",
+    "comparativa samsung 870 evo analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500",
+    "Kingston KC600",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas (7 mm de grosor)",
+    "interfaceBus": "SATA III 6 Gbps (retrocompatible SATA II)",
+    "compatibleSystems": "Laptops antiguas/modernas, PCs de sobremesa, PS4, NAS SATA",
+    "keyAlert": "Evita los SSD SATA baratos sin DRAM si vas a instalar Windows; el 870 EVO incluye DRAM LPDDR4 dedicada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2351,
+  "requiresImage": true,
+  "image": "/images/articles/samsung-870-evo-ssd-sata-analisis.webp",
+  "imageAlt": "Samsung 870 EVO SATA 2.5\": Análisis, TBW y Opiniones",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Samsung 870 EVO es el SSD SATA de 2.5 pulgadas más fiable y consistente para revivir una laptop antigua, ampliar una PC de escritorio sin ranura M.2 o sustituir el disco mecánico de una PS4. Satura el bus SATA III con 560 MB/s de lectura y 530 MB/s de escritura, combina memoria V-NAND TLC con caché DRAM dedicada y ofrece 600 TBW en la versión de 1 TB, superando al Crucial MX500 en escritura sostenida.",
+  "comparisonTable": {
+    "caption": "Comparativa de SSD SATA 2.5 pulgadas: Samsung 870 EVO frente a sus rivales directos (referencia 1 TB)",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Tipo de NAND y DRAM",
+      "Resistencia (1 TB)",
+      "Garantía",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO",
+        "560 / 530 MB/s",
+        "Samsung V-NAND TLC + 1 GB DRAM",
+        "600 TBW",
+        "5 años",
+        "75 € – 95 € / USD"
+      ],
+      [
+        "Crucial MX500",
+        "560 / 510 MB/s",
+        "Micron TLC + DRAM (reducida en lotes recientes)",
+        "360 TBW",
+        "5 años",
+        "65 € – 85 € / USD"
+      ],
+      [
+        "Kingston KC600",
+        "550 / 520 MB/s",
+        "Micron/Kioxia TLC + DRAM DDR3L",
+        "600 TBW",
+        "5 años",
+        "68 € – 88 € / USD"
+      ],
+      [
+        "Crucial BX500",
+        "540 / 500 MB/s",
+        "Micron TLC/QLC sin caché DRAM (DRAM-less)",
+        "360 TBW",
+        "3 años",
+        "52 € – 68 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Referencia Absoluta SATA 2.5\"",
+      "bestFor": "Sistema operativo principal en laptops y PCs sin M.2, edición ligera y uso intensivo",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "45 € – 340 € / USD (500 GB a 4 TB)",
+      "keySpecs": [
+        "Controladora propia Samsung MKX + memoria V-NAND TLC de 6.ª generación",
+        "Caché DRAM LPDDR4 dedicada (512 MB en 500 GB, 1 GB en 1 TB, 2 GB en 2 TB, 4 GB en 4 TB)",
+        "300 TBW (500 GB), 600 TBW (1 TB), 1.200 TBW (2 TB) y 2.400 TBW (4 TB) con 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades de escritura constantes de ~500 MB/s incluso al agotarse la caché TurboWrite",
+        "Resistencia TBW líder (600 TBW por cada TB), casi el doble que el Crucial MX500",
+        "Software Samsung Magician y herramienta gratuita Samsung Data Migration para clonar el disco viejo"
+      ],
+      "cons": [
+        "Precio entre 10 % y 20 % superior frente a modelos SATA económicos sin DRAM",
+        "No incluye cable SATA ni adaptador de 7 mm a 9,5 mm en la caja"
+      ],
+      "analysis": "El Samsung 870 EVO es la culminación de la tecnología SATA de 2.5 pulgadas. Mientras muchos competidores han recortado componentes internos para abaratar costes, Samsung mantiene una fórmula ganadora: controladora MKX de arquitectura refinada, memoria V-NAND TLC real y caché DRAM LPDDR4 proporcional a la capacidad. Su gran ventaja práctica aparece cuando copias decenas de gigabytes seguidos o cuando el SSD supera el 75 % de ocupación. En esas condiciones, la caché Intelligent TurboWrite (hasta 42 GB en el modelo de 1 TB) cede paso a una escritura directa sobre TLC que ronda los 480–500 MB/s constantes, sin los desplomes a 80 MB/s propios de las unidades QLC o DRAM-less. Si vas a instalar Windows 10, Windows 11 o Linux en una computadora antigua para usarla a diario, esa estabilidad marca la diferencia entre un sistema ágil y uno que se atasca durante las actualizaciones.",
+      "queryES": "Samsung 870 EVO SSD SATA 2.5",
+      "queryUS": "Samsung 870 EVO SATA III 2.5 SSD"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Alternativa Clásica con DRAM",
+      "bestFor": "Usuarios que buscan ahorrar un poco manteniendo memoria TLC y caché DRAM",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "42 € – 170 € / USD (500 GB a 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 + memoria Micron TLC",
+        "Incluye caché DRAM dedicada y protección ante cortes de energía en escritura",
+        "180 TBW (500 GB) y 360 TBW (1 TB) con 5 años de garantía"
+      ],
+      "pros": [
+        "Precio habitualmente algo menor que el Samsung 870 EVO",
+        "Incluye marco espaciador de 7 mm a 9,5 mm para bahías de portátiles antiguos",
+        "Buen rendimiento aleatorio para uso ofimático y sistema operativo"
+      ],
+      "cons": [
+        "Resistencia declarada inferior (360 TBW en 1 TB frente a los 600 TBW de Samsung)",
+        "Revisiones recientes de hardware redujeron el tamaño de la caché DRAM en algunas capacidades"
+      ],
+      "analysis": "Durante años el Crucial MX500 ha sido el único rival capaz de mirar a los ojos al 870 EVO. Incluye un práctico adaptador plástico de 9,5 mm en la caja —útil en portátiles de hace más de una década— y ofrece una respuesta fluida para Windows y programas cotidianos. Sin embargo, su menor cifra de TBW garantizados y los ajustes internos que Micron ha aplicado a sus lotes más recientes hacen que, a igualdad de precio o por apenas 10 € de diferencia, el Samsung 870 EVO siga siendo una apuesta más segura a largo plazo.",
+      "queryES": "Crucial MX500 SSD SATA 2.5",
+      "queryUS": "Crucial MX500 2.5 SATA SSD"
+    },
+    {
+      "name": "Kingston KC600",
+      "badge": "Rival en Durabilidad",
+      "bestFor": "Equipos corporativos, portátiles que requieren cifrado por hardware y uso diario",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "45 € – 175 € / USD (512 GB a 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 + NAND 3D TLC + caché DRAM DDR3L",
+        "Cifrado completo por hardware XTS-AES 256-bit, TCG Opal 2.0 y eDrive",
+        "300 TBW (512 GB) y 600 TBW (1 TB) con 5 años de garantía"
+      ],
+      "pros": [
+        "Iguala los 600 TBW por terabyte del Samsung 870 EVO",
+        "Rendimiento muy sólido en cargas mixtas y suite de seguridad empresarial completa",
+        "Suele encontrarse en oferta por debajo del precio del modelo de Samsung"
+      ],
+      "cons": [
+        "Software Kingston SSD Manager mucho más básico que Samsung Magician",
+        "Menor disponibilidad de la variante de 4 TB frente a Samsung"
+      ],
+      "analysis": "El Kingston KC600 es un tapado excelente dentro de los SSD SATA de gama alta. A diferencia del económico A400 (que carece de DRAM y sufre ralentizaciones severas), el KC600 sí monta memoria 3D TLC, caché DRAM dedicada y ofrece los mismos 600 TBW en 1 TB que el Samsung 870 EVO. Si lo encuentras en Amazon significativamente más barato que el modelo de Samsung, es una alternativa muy seria.",
+      "queryES": "Kingston KC600 SSD SATA 2.5",
+      "queryUS": "Kingston KC600 2.5 SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Opción Económica Secundaria",
+      "bestFor": "Almacenamiento secundario de archivos, fotos o bibliotecas de juegos antiguos",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "32 € – 125 € / USD (500 GB a 2 TB)",
+      "keySpecs": [
+        "Diseño DRAM-less (sin caché DRAM dedicada)",
+        "Memoria Micron TLC en capacidades bajas y QLC en variantes de 1 TB/2 TB/4 TB",
+        "120 TBW (480 GB) y 360 TBW (1 TB) con 3 años de garantía"
+      ],
+      "pros": [
+        "Precio de entrada muy bajo para presupuestos ajustados",
+        "Más que suficiente para guardar películas, copias de seguridad o juegos ligeros"
+      ],
+      "cons": [
+        "La velocidad de escritura cae por debajo de 100 MB/s al llenarse la caché SLC en copias largas",
+        "Solo 3 años de garantía y menor fluidez como disco de sistema operativo tras años de uso"
+      ],
+      "analysis": "El Crucial BX500 representa el escalón económico del mercado SATA. Al eliminar la caché DRAM y emplear memoria QLC en sus capacidades mayores, logra bajar el precio de forma notable. Cumple perfectamente como segundo disco en un PC de escritorio para guardar datos estáticos o juegos, pero frente al Samsung 870 EVO se queda muy atrás en consistencia, vida útil y respuesta cuando Windows instala actualizaciones grandes en segundo plano.",
+      "queryES": "Crucial BX500 SSD SATA 2.5",
+      "queryUS": "Crucial BX500 2.5 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-dram-y-tlc",
+      "heading": "Por qué la caché DRAM y la memoria TLC hacen único al Samsung 870 EVO",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas un SSD SATA de 2.5 pulgadas en Amazon, es fácil caer en la tentación de comprar un modelo de 40 € que promete los mismos 550 MB/s en la ficha técnica. Esa cifra solo refleja la velocidad de lectura secuencial dentro de una pequeña caché SLC temporal. En el mundo real, un disco de sistema operativo realiza miles de pequeñas escrituras aleatorias cada minuto mientras navegas, abres documentos o Windows actualiza archivos en segundo plano.",
+        "El Samsung 870 EVO resuelve ese cuello de botella con dos piezas clave: memoria Samsung V-NAND TLC (3 bits por celda, mucho más rápida y longeva que la QLC de 4 bits) y hasta 4 GB de caché DRAM LPDDR4 dedicada según la capacidad. Esa memoria RAM interna almacena el mapa completo de dónde se encuentra cada archivo, reduciendo la latencia de acceso y evitando el desgaste prematuro de las celdas flash. Incluso si llenas el 870 EVO al 85 %, su velocidad de respuesta sigue siendo prácticamente idéntica a la del primer día."
+      ],
+      "bullets": [
+        "Modelo de 250 GB / 500 GB: 512 MB de caché DRAM LPDDR4.",
+        "Modelo de 1 TB: 1 GB de caché DRAM LPDDR4 y 600 TBW de resistencia.",
+        "Modelo de 2 TB: 2 GB de caché DRAM LPDDR4 y 1.200 TBW de resistencia.",
+        "Modelo de 4 TB: 4 GB de caché DRAM LPDDR4 y 2.400 TBW de resistencia."
+      ]
+    },
+    {
+      "id": "rendimiento-real-y-durabilidad",
+      "heading": "Velocidad real en SATA III, SATA II y durabilidad de 600 TBW por terabyte",
+      "level": 2,
+      "paragraphs": [
+        "El estándar SATA III tiene un límite físico de 6 Gbps, lo que equivale a unos 560–570 MB/s reales tras descontar la sobrecarga del protocolo. El Samsung 870 EVO alcanza los 560 MB/s en lectura y 530 MB/s en escritura, rozando el máximo posible de esta interfaz. Si tu laptop o PC de escritorio tiene más de diez años y usa puertos SATA II (3 Gbps), el 870 EVO funcionará sin necesidad de configuraciones raras, limitado a unos 280 MB/s pero multiplicando por más de 50 veces la velocidad aleatoria frente a cualquier disco duro mecánico HDD de 5.400 o 7.200 RPM.",
+        "En durabilidad, Samsung respalda la unidad con 5 años de garantía limitada y una cifra de 600 TBW por cada terabyte (por ejemplo, 600 TBW en la versión de 1 TB). Para ponerlo en perspectiva: tendrías que escribir más de 320 GB nuevos cada día durante cinco años seguidos para agotar ese umbral garantizado. En uso doméstico o profesional normal, el resto del ordenador quedará obsoleto mucho antes de que el 870 EVO muestre signos de fatiga."
+      ],
+      "callout": {
+        "label": "Nota sobre lotes antiguos",
+        "text": "Algunas remesas de 2 TB y 4 TB fabricadas a principios de 2021 presentaron errores en sectores puntuales; todas las unidades producidas posteriormente y verificadas con el último firmware en Samsung Magician están libres de este fallo."
+      }
+    },
+    {
+      "id": "como-clonar-disco-viejo",
+      "heading": "Clonar tu disco duro antiguo al Samsung 870 EVO sin perder datos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores aciertos de comprar un 870 EVO para revivir una computadora vieja es no tener que reinstalar Windows, programas ni licencias desde cero. Samsung ofrece gratuitamente Samsung Magician (que ahora integra la clásica función Data Migration), un asistente paso a paso pensado para copiar todo el contenido de tu disco duro mecánico HDD al nuevo SSD.",
+        "Solo necesitas un cable adaptador económico de SATA a USB 3.0 (cuesta entre 8 € y 12 €). Conectas el 870 EVO por USB a tu laptop, ejecutas la migración dentro de Windows, apagas el equipo al terminar y cambias físicamente el disco duro viejo por el nuevo SSD. En menos de una hora tu portátil arrancará en 12 segundos exactamente con el mismo escritorio y archivos que tenías antes."
+      ]
+    },
+    {
+      "id": "compatibilidad-fisica-7mm-ps4",
+      "heading": "Compatibilidad física: grosor de 7 mm, PCs de sobremesa y PlayStation 4",
+      "level": 2,
+      "paragraphs": [
+        "El Samsung 870 EVO mide 100 x 69,85 x 6,8 mm, cumpliendo el estándar delgado de 7 mm. Esto significa que encaja en prácticamente cualquier laptop con bahía de 2.5 pulgadas, tanto si usa discos ultrafinos de 7 mm como si admite los antiguos discos mecánicos de 9,5 mm (los cuatro tornillos laterales de la bandeja sujetan el SSD en su sitio sin que baile, aunque puedes añadir una tira de goma espuma adhesiva si notas holgura).",
+        "También es una de las mejores mejoras posibles para una PlayStation 4 o PS4 Pro. Al sustituir el disco duro interno de 5.400 RPM por un 870 EVO de 1 TB o 2 TB, los tiempos de carga en juegos de mundo abierto y la fluidez del menú principal de la consola mejoran de forma drástica, además de generar menos calor y cero ruido mecánico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta antes de comprar el Samsung 870 EVO",
+    "paragraphs": [
+      "Antes de hacer el pedido, confirma que tu portátil o placa base utiliza una bahía SATA de 2.5 pulgadas y no exclusivamente ranuras M.2. Si tu equipo tiene una ranura M.2 NVMe libre, un SSD NVMe será mucho más rápido por un precio similar; el 870 EVO está pensado para equipos sin ranura M.2 o cuando ya has ocupado todas las ranuras M.2 disponibles y necesitas ampliar almacenamiento por cable SATA.",
+      "Para elegir capacidad, evita las versiones de 250 GB salvo en equipos de oficina muy básicos: el modelo de 500 GB suele costar apenas unos euros más y te da margen cómodo para Windows y aplicaciones, mientras que el de 1 TB ofrece la mejor relación entre precio, durabilidad (600 TBW) y espacio para fotos o juegos. Recuerda también comprar un cable SATA de datos si vas a añadirlo como segundo disco en un PC de sobremesa, ya que la caja del SSD solo incluye la unidad y la guía de instalación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 870 EVO sirve para una laptop de hace 10 años?",
+      "answer": "Sí. Mientras tu laptop tenga una bahía SATA de 2.5 pulgadas (prácticamente todas las fabricadas desde 2008 hasta 2020 la incluyen), el 870 EVO funcionará tanto en puertos SATA II como SATA III, reduciendo el tiempo de arranque de minutos a unos pocos segundos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Samsung 870 EVO y el 870 QVO?",
+      "answer": "El 870 EVO usa memoria TLC (3 bits por celda), ofrece mayor resistencia TBW (600 TBW por TB), mantiene ~500 MB/s de escritura sostenida tras llenarse la caché y es ideal para el sistema operativo. El 870 QVO usa memoria QLC (4 bits por celda), cae a unos 80–160 MB/s en transferencias largas y está pensado solo para almacenamiento masivo de archivos estáticos."
+    },
+    {
+      "question": "¿Necesito un adaptador de 2.5 a 3.5 pulgadas para montarlo en PC de escritorio?",
+      "answer": "Depende de tu torre o gabinete. La mayoría de cajas de PC modernas traen bandejas dedicadas de 2.5 pulgadas detrás de la placa base. Si tu torre es muy antigua y solo tiene bahías grandes de 3.5 pulgadas, necesitarás un soporte adaptador metálico de pocos euros (o fijarlo al menos con dos tornillos en un lateral, ya que el SSD pesa solo 45 gramos y no tiene piezas móviles)."
+    },
+    {
+      "question": "¿Vale la pena cambiar un Crucial MX500 o Kingston A400 por un Samsung 870 EVO?",
+      "answer": "Si ya tienes un Crucial MX500 funcionando bien, no notarás diferencia de velocidad al pasar al 870 EVO porque ambos saturan el bus SATA III. En cambio, si vienes de un Kingston A400 o un SSD sin DRAM que se queda congelado al actualizar Windows, el salto al Samsung 870 EVO sí se nota muchísimo en fluidez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla",
+    "diferencia-ssd-sata-7mm-y-hdd-9-5mm-espaciador"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 194,
+  "slug": "se-pierde-garantia-ps5-steam-deck-rog-ally-cambiar-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "¿Se Pierde la Garantía de PS5, Steam Deck o ROG Ally al Poner SSD?",
+  "metaDescription": "Políticas oficiales de Sony, Valve, ASUS y Lenovo sobre la ampliación de almacenamiento y qué debes conservar intacto si tramitas garantía.",
+  "primaryKeyword": "se pierde garantia ps5 steam deck al cambiar ssd",
+  "secondaryKeywords": [
+    "se pierde garantia ps5 steam deck al cambiar ssd paso a paso",
+    "se pierde garantia ps5 steam deck al cambiar ssd espana latinoamerica",
+    "guia se pierde garantia ps5"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X Heatsink",
+    "WD_BLACK SN770M"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (PS5/Ally X) / M.2 2230 (Steam Deck/Ally) / M.2 2242 (Legion Go)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (PCIe 3.0 en Steam Deck)",
+    "compatibleSystems": "PlayStation 5, Steam Deck, ASUS ROG Ally, Lenovo Legion Go",
+    "keyAlert": "Guarda siempre el SSD original de fábrica: si envías una portátil a RMA con un SSD propio, pueden formatearlo o extraviarlo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No se pierde la garantía oficial de PS5, Steam Deck, ASUS ROG Ally ni Lenovo Legion Go por instalar o cambiar el SSD M.2. Sony diseñó una bahía de usuario dedicada en PS5, mientras que Valve, ASUS y Lenovo permiten abrir la carcasa trasera para sustituir la unidad siempre que no provoques daños físicos durante el montaje y conserves el SSD original para reinstalarlo antes de tramitar un RMA.",
+  "products": [
+    {
+      "name": "WD_BLACK SN850X Heatsink",
+      "badge": "Estándar Recomendado para PS5 y ROG Ally X",
+      "bestFor": "Ampliar PlayStation 5 sin perder garantía y con disipador homologado por dimensiones",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 con disipador integrado)",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "105 € – 185 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Cumple íntegramente los requisitos oficiales de Sony para PS5",
+        "Disipador de aluminio de perfil exacto para cerrar la tapa metálica de PS5",
+        "Lectura secuencial muy por encima de los 5.500 MB/s recomendados"
+      ],
+      "pros": [
+        "Instalación directa en 5 minutos sin montar thermal pads aparte",
+        "Estabilidad térmica excelente en sesiones largas de juego",
+        "Compatible también con PC de escritorio y ASUS ROG Ally X (2280)"
+      ],
+      "cons": [
+        "No cabe en Steam Deck ni en la ROG Ally original (requieren formato corto 2230)"
+      ],
+      "analysis": "Para PlayStation 5, elegir un SSD con disipador integrado de perfil oficial como el WD_BLACK SN850X Heatsink evita cualquier problema mecánico o térmico. No necesitas retirar pegatinas ni adaptar almohadillas térmicas: encaja en el separador 2280, aprietas el tornillo y vuelves a cerrar la tapa de la bahía.",
+      "queryES": "WD BLACK SN850X con disipador 1TB 2TB PS5",
+      "queryUS": "WD BLACK SN850X heatsink 1TB 2TB PS5"
+    },
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "SSD M.2 2230 Oficial para Portátiles",
+      "bestFor": "Steam Deck LCD/OLED y ASUS ROG Ally (modelo original) sin adaptadores riesgosos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2230)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "95 € – 190 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Formato compacto M.2 2230 de una sola cara (single-sided)",
+        "Memoria NAND TLC de alta resistencia sin recorte de calidad",
+        "Bajo consumo eléctrico diseñado para consolas portátiles"
+      ],
+      "pros": [
+        "Cabe sin forzar el escudo térmico metálico de Steam Deck ni ROG Ally",
+        "No requiere cortar ni adaptar SSDs 2280 (práctica peligrosa que sí anula garantías)",
+        "Rendimiento sobrado tanto en bus PCIe 3.0 (Deck) como PCIe 4.0 (Ally)"
+      ],
+      "cons": [
+        "Precio por Terabyte algo superior al de los SSD M.2 2280 estándar"
+      ],
+      "analysis": "En consolas portátiles compactas, el mayor riesgo para la garantía es intentar forzar un SSD de tamaño incorrecto o de doble cara que aplaste componentes de la placa. El WD_BLACK SN770M en formato 2230 de una sola cara entra exactamente en el hueco de fábrica, manteniendo intacta la lámina de blindaje electromagnético.",
+      "queryES": "WD BLACK SN770M 1TB 2TB M.2 2230",
+      "queryUS": "WD BLACK SN770M 1TB 2TB M.2 2230"
+    }
+  ],
+  "sections": [
+    {
+      "id": "politica-oficial-sony-valve-asus-lenovo",
+      "heading": "Qué dicen exactamente Sony, Valve, ASUS y Lenovo sobre la garantía",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de lo que ocurría con consolas de generaciones pasadas llenas de sellos de seguridad en los tornillos, los fabricantes actuales asumen que el usuario necesita ampliar el almacenamiento para instalar juegos modernos de más de 100 GB. En la PlayStation 5, Sony incluye en su propia web de soporte un tutorial paso a paso para retirar la cubierta blanca, abrir la bahía M.2 e instalar un SSD PCIe 4.0 con disipador sin afectar en absoluto a la garantía legal ni comercial.",
+        "En consolas portátiles basadas en PC ocurre algo muy similar. Valve no coloca ningún precinto de anulación de garantía en los tornillos traseros de la Steam Deck (ni en el modelo LCD ni en el OLED). ASUS en la ROG Ally y ROG Ally X, y Lenovo en la Legion Go, permiten abrir la tapa trasera para cambiar el SSD M.2, pero dejan claro que la garantía cubre únicamente los componentes originales de fábrica, no el nuevo SSD que hayas comprado ni los daños accidentales provocados durante el montaje."
+      ],
+      "table": {
+        "caption": "Políticas de ampliación de SSD y formato compatible por consola",
+        "headers": [
+          "Consola",
+          "Formato SSD compatible",
+          "¿Anula la garantía cambiarlo?",
+          "Requisito clave para RMA"
+        ],
+        "rows": [
+          [
+            "PlayStation 5 (Fat / Slim / Pro)",
+            "M.2 2280 PCIe 4.0 (con disipador)",
+            "No (bahía oficial de usuario)",
+            "Retirar tu SSD M.2 antes de enviar la consola a Sony"
+          ],
+          [
+            "Valve Steam Deck (LCD / OLED)",
+            "M.2 2230 (una sola cara)",
+            "No (sin precinto en carcasa)",
+            "Reinstalar el SSD/eMMC original y no dañar el escudo EMI"
+          ],
+          [
+            "ASUS ROG Ally / Ally X",
+            "M.2 2230 (Ally) / M.2 2280 (Ally X)",
+            "No (ampliación permitida)",
+            "Volver a colocar el SSD original de fábrica si tramitas RMA"
+          ],
+          [
+            "Lenovo Legion Go",
+            "M.2 2242 (o 2230 con extensor)",
+            "No (ampliación permitida)",
+            "Conservar el SSD original intacto y evitar daños en la batería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-acciones-si-anulan-la-garantia-al-instalar-ssd",
+      "heading": "Qué errores SÍ te hacen perder la garantía durante el cambio",
+      "level": 2,
+      "paragraphs": [
+        "Aunque abrir la consola o acceder a la bahía M.2 sea legal y esté permitido, el servicio técnico rechazará la reparación gratuita si detecta negligencia o manipulación indebida. En España y la Unión Europea la garantía legal protege frente a defectos de origen, pero nunca cubre roturas mecánicas causadas por el usuario al usar herramientas inadecuadas.",
+        "En consolas portátiles como Steam Deck o ROG Ally, el fallo más común al cambiar el SSD es no desconectar la batería antes de tocar la placa base y dejar caer un tornillo metálico sobre un componente alimentado, provocando un cortocircuito instantáneo. También invalida la cobertura pasar de rosca o partir los postes plásticos de la carcasa, rasgar el cable plano (flex) de los botones traseros o doblar la placa intentando meter un SSD de doble cara donde solo cabe uno de una cara."
+      ],
+      "bullets": [
+        "Usar un destornillador imantado inadecuado que barra la cabeza de los tornillos de Steam Deck (usa siempre punta Phillips #1 o Torx T6 según revisión).",
+        "Olvidar retirar la tarjeta microSD antes de abrir la Steam Deck o la ROG Ally: partirás la tarjeta en dos al separar las mitades de la carcasa.",
+        "Colocar un SSD sin disipador en PS5 o con un disipador tan alto que impida cerrar la tapa metálica de la bahía.",
+        "Romper o tirar la funda metálica de blindaje térmico/EMI que envuelve el SSD original de Steam Deck o ASUS ROG Ally."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Portátiles",
+        "text": "Antes de abrir una Steam Deck, ROG Ally o Legion Go, saca primero la tarjeta microSD de su ranura y pon la consola en modo almacenamiento de batería desde la BIOS o desconecta el cable de la batería."
+      }
+    },
+    {
+      "id": "por-que-debes-guardar-siempre-el-ssd-original",
+      "heading": "Por qué debes guardar el SSD original en una caja segura",
+      "level": 2,
+      "paragraphs": [
+        "En PS5, el almacenamiento nuevo se suma al SSD soldado en la placa base de la consola, así que si alguna vez envías la PlayStation al servicio técnico de Sony solo tienes que desenroscar tu M.2 y guardarlo en casa para no perderlo ni perder tus juegos.",
+        "En cambio, en Steam Deck, ASUS ROG Ally y Lenovo Legion Go solo existe una ranura M.2, por lo que sustituyes el SSD de fábrica por el nuevo. Si dentro de seis meses falla un joystick (drift), un gatillo o la pantalla y envías la consola al RMA con tu SSD de 2 TB instalado, existen dos riesgos reales: que el centro de reparación sustituya toda la placa o la consola completa y te devuelva una unidad nueva con el tamaño básico de fábrica (perdiendo tu SSD de 2 TB), o que rechacen el diagnóstico de software alegando que usas almacenamiento no verificado. Guardar el SSD original en un blíster antiestático te permite devolver la consola a su estado de fábrica en diez minutos."
+      ]
+    },
+    {
+      "id": "consejos-finales-para-una-instalacion-limpia",
+      "heading": "Checklist rápido antes de cerrar la consola",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volver a poner todos los tornillos en una portátil o cerrar la tapa blanca de la PS5, verifica que el tornillo de sujeción del SSD quede firme pero sin apretar en exceso (los separadores de latón se pasan si aplicas demasiada fuerza), comprueba que ningún cable de antena Wi-Fi quede pellizcado entre las mitades del chasis y realiza un primer encendido de prueba para confirmar que el sistema reconoce la nueva capacidad completa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La PS5 pierde la garantía si pongo un SSD M.2 de otra marca que no sea Sony?",
+      "answer": "No. Sony no fabrica SSDs propietarios para PS5 ni exige una marca concreta, sino que el SSD cumpla las especificaciones técnicas de PCIe 4.0 x4, dimensiones M.2 y cuente con disipador térmico eficaz. Modelos como WD_BLACK SN850X, Samsung 990 PRO o Crucial P5 Plus funcionan manteniendo intacta la garantía."
+    },
+    {
+      "question": "¿Qué pasa si rompo el precinto o pegatina negra del SSD original de la Steam Deck?",
+      "answer": "La funda plateada de blindaje EMI que envuelve el SSD original de Steam Deck se desliza con suavidad para reutilizarla en el SSD nuevo; no es un precinto de anulación de garantía. Sin embargo, en la ROG Ally o Steam Deck conviene mantener todas las láminas térmicas intactas por si reinstalas la unidad original para un RMA."
+    },
+    {
+      "question": "¿Cubre la garantía de Valve o ASUS el nuevo SSD si falla?",
+      "answer": "No. La garantía de tu consola cubre la consola y sus piezas de fábrica. Si el nuevo SSD M.2 que compraste falla o deja de ser detectado, debes tramitar la garantía directamente con el fabricante del SSD (por ejemplo, Western Digital, Sabrent o Corsair) o con la tienda donde lo adquiriste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

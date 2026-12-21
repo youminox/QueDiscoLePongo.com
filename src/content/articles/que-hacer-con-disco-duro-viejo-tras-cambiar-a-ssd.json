@@ -1,0 +1,188 @@
+{
+  "id": 126,
+  "slug": "que-hacer-con-disco-duro-viejo-tras-cambiar-a-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "5 Ideas Útiles para Reciclar tu Disco Duro Viejo al Pasarte a SSD",
+  "metaDescription": "Convierte el HDD extraído en un disco externo de copias por menos de 12 € con una carcasa USB 3.0, úsalo en tu consola o bórralo de forma segura.",
+  "primaryKeyword": "que hacer con disco duro viejo tras poner ssd",
+  "secondaryKeywords": [
+    "que hacer con disco duro viejo tras poner ssd paso a paso",
+    "que hacer con disco duro viejo tras poner ssd espana latinoamerica",
+    "guia que hacer con disco"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa 2.5 USB 3.0",
+    "Sabrent EC-SSHD"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 2.5\" (laptop) o HDD 3.5\" (PC sobremesa)",
+    "interfaceBus": "SATA III 6 Gbps a USB 3.0 / UASP",
+    "compatibleSystems": "Windows, Mac, Linux, PS4, PS5, Xbox, Smart TV",
+    "keyAlert": "Un HDD de 2.5\" funciona solo con el cable USB; un HDD de 3.5\" de sobremesa exige siempre carcasa con adaptador de corriente de 12 V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor forma de aprovechar tu disco duro mecánico viejo tras instalar un SSD es meterlo en una carcasa externa USB 3.0 con soporte UASP (cuesta entre 9 € y 14 €) para convertirlo en un disco de copias de seguridad, almacenamiento de fotos o librería de juegos para consola. Si vas a venderlo o donarlo, ejecuta antes un borrado seguro completo.",
+  "products": [
+    {
+      "name": "UGREEN Carcasa 2.5 USB 3.0",
+      "badge": "La Más Recomendada",
+      "bestFor": "Reciclar discos duros de 2.5 pulgadas extraídos de laptops o PS4",
+      "interfaceSpec": "SATA III interno a USB 3.0 Micro-B (5 Gbps) con UASP",
+      "speedReadWrite": "Hasta 130–160 MB/s (limitado por el HDD)",
+      "priceRange": "10 € – 14 € / $10 – $15 USD",
+      "keySpecs": [
+        "Montaje sin herramientas en 10 segundos",
+        "Compatible con HDD/SSD de 2.5 pulgadas de 7 mm y 9,5 mm",
+        "Protocolo UASP para menor latencia y uso de CPU"
+      ],
+      "pros": [
+        "Incluye cable USB 3.0 de buena calidad y espuma antivibración",
+        "Modo reposo automático tras 3 minutos de inactividad"
+      ],
+      "cons": [
+        "No sirve para discos grandes de 3.5 pulgadas de PC de escritorio"
+      ],
+      "analysis": "Esta carcasa de UGREEN convierte cualquier disco duro de portátil retirado en una unidad externa fiable sin necesidad de destornilladores. Su soporte para el protocolo UASP agiliza la transferencia de carpetas con miles de fotos pequeñas y evita desconexiones aleatorias.",
+      "queryES": "UGREEN Carcasa Disco Duro 2.5 USB 3.0",
+      "queryUS": "UGREEN 2.5 Hard Drive Enclosure USB 3.0"
+    },
+    {
+      "name": "Sabrent EC-SSHD",
+      "badge": "Ideal para PC y Consolas",
+      "bestFor": "Usuarios que prefieren cable USB-A integrado o estética minimalista",
+      "interfaceSpec": "SATA III a USB 3.0 con UASP",
+      "speedReadWrite": "Hasta 150 MB/s con HDD mecánicos",
+      "priceRange": "9 € – 13 € / $9 – $13 USD",
+      "keySpecs": [
+        "Diseño ultracompacto tool-free sin tornillos",
+        "Compatible con Windows, macOS, Linux y consolas PS5/Xbox",
+        "Indicador LED de actividad azul"
+      ],
+      "pros": [
+        "Muy económica y ligera para transportar en la mochila",
+        "Reconocimiento inmediato Plug & Play tras formatear"
+      ],
+      "cons": [
+        "Acabado plástico sencillo que no disipa tanto calor en copias largas"
+      ],
+      "analysis": "La Sabrent EC-SSHD es una alternativa directa y muy popular en Amazon para dar segunda vida a un HDD de 2.5 pulgadas. Funciona de inmediato al conectarla a un ordenador, televisor o consola para ampliar espacio de juegos antiguos.",
+      "queryES": "Sabrent EC-SSHD carcasa 2.5 USB 3.0",
+      "queryUS": "Sabrent EC-SSHD 2.5 SATA Enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "revisa-salud-antes-de-reutilizar",
+      "heading": "Paso previo obligatorio: comprueba el estado S.M.A.R.T. del disco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confiar tus recuerdos familiares o copias de seguridad a un disco duro que lleva cinco o diez años girando, conviene verificar si tiene sectores dañados. Si el motivo del cambio a SSD fue que el ordenador se congelaba o hacía ruidos metálicos (clics repetitivos), ese HDD está al final de su vida útil y no debe guardar datos sin respaldo.",
+        "Puedes comprobarlo gratis en Windows descargando CrystalDiskInfo o en macOS con DriveDX. Si el estado marca «Bueno» en azul y el contador de sectores reasignados o pendientes está en cero, tu disco viejo todavía tiene años de servicio por delante como unidad secundaria."
+      ],
+      "callout": {
+        "label": "Atención al Tamaño",
+        "text": "Si sacaste el disco de una laptop, mide 2.5 pulgadas y se alimenta con un simple cable USB. Si proviene de una torre de escritorio, mide 3.5 pulgadas y necesitarás obligatoriamente una carcasa externa con enchufe de corriente de 12 V."
+      }
+    },
+    {
+      "id": "cinco-ideas-practicas-reciclar-hdd",
+      "heading": "5 formas prácticas de aprovechar tu disco duro viejo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez confirmado que la mecánica del disco está sana, existen cinco usos muy rentables que evitan que acabe acumulando polvo en un cajón:"
+      ],
+      "bullets": [
+        "1. Disco externo para copias de seguridad (Historial de archivos o Time Machine): Colócalo en una carcasa USB 3.0 y prográmalo para guardar copias semanales de tus documentos y fotografías. Los HDD mecánicos siguen siendo excelentes para almacenamiento frío porque retienen los datos sin electricidad durante años.",
+        "2. Almacén de juegos en PS5, PS4 o Xbox: Tanto PlayStation 5 como Xbox Series X|S permiten conectar un HDD externo por USB para guardar juegos de la generación anterior (PS4/Xbox One) o archivar títulos actuales sin tener que volver a descargarlos.",
+        "3. Centro multimedia conectado al router o Smart TV: Muchos routers modernos y televisores incluyen un puerto USB capaz de leer discos formateados en exFAT o NTFS para reproducir películas en 4K o grabar programas de televisión.",
+        "4. Segundo disco interno en PC de sobremesa o bahía Caddy en laptop: Si cambiaste a SSD en una torre, deja el HDD conectado a otro puerto SATA para guardar descargas y archivos pesados. En portátiles antiguos con lector de DVD, puedes sustituir la unidad óptica por un adaptador Caddy de 9,5 mm o 12,7 mm.",
+        "5. Unidad de arranque multiboot con Ventoy: Formatea el disco e instala Ventoy para llevar decenas de imágenes ISO (Windows 11, Ubuntu, herramientas de rescate) en un único disco externo de gran capacidad."
+      ],
+      "table": {
+        "caption": "Qué accesorio necesitas según el tamaño de tu disco duro viejo",
+        "headers": [
+          "Origen del HDD",
+          "Tamaño físico",
+          "Accesorio necesario",
+          "Coste aproximado"
+        ],
+        "rows": [
+          [
+            "Laptop / PS4",
+            "2.5 pulgadas SATA",
+            "Carcasa USB 3.0 con UASP (sin enchufe)",
+            "9 € – 14 € / $10 – $15"
+          ],
+          [
+            "PC de escritorio",
+            "3.5 pulgadas SATA",
+            "Carcasa USB 3.0 con adaptador 12 V",
+            "20 € – 28 € / $22 – $30"
+          ],
+          [
+            "Laptop con lector DVD",
+            "2.5 pulgadas SATA",
+            "Adaptador Caddy para bahía óptica",
+            "8 € – 12 € / $9 – $13"
+          ],
+          [
+            "PC de escritorio (interno)",
+            "3.5 o 2.5 pulgadas",
+            "Cable de datos SATA III + cable fuente",
+            "3 € – 5 € / $4 – $6"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-formatear-y-limpiar-windows-antiguo",
+      "heading": "Cómo borrar el Windows viejo y recuperar todo el espacio",
+      "level": 2,
+      "paragraphs": [
+        "Si clonaste tu sistema antiguo al SSD nuevo, tu disco duro viejo todavía contiene la partición de Windows, archivos de arranque EFI ocultos y tus carpetas personales. Un formato rápido normal suele dejar intactas las particiones de recuperación ocultas de 500 MB o 1 GB.",
+        "Para dejarlo completamente limpio en un solo volumen de almacenamiento en Windows, abre el símbolo del sistema como administrador, escribe `diskpart`, luego `list disk`, selecciona tu disco externo con `select disk X` (asegúrate dos veces del número correcto para no borrar tu SSD principal) y ejecuta `clean`. Después abre el Administrador de discos, inicialízalo en GPT y crea un volumen nuevo en NTFS o exFAT (elige exFAT si alternarás entre Windows y Mac)."
+      ]
+    },
+    {
+      "id": "borrado-seguro-antes-de-vender-o-desechar",
+      "heading": "Si vas a venderlo o tirarlo: borrado seguro sin rastro",
+      "level": 2,
+      "paragraphs": [
+        "Un formateo rápido no destruye tus archivos; simplemente elimina el índice de dónde estaban guardados, permitiendo que cualquier programa gratuito de recuperación recupere contraseñas, declaraciones fiscales o fotos privadas.",
+        "Si decides regalar, vender o llevar el HDD a un punto limpio de reciclaje electrónico, realiza un borrado de ceros completo (Zero-Fill). En Windows puedes usar el comando `format X: /fs:NTFS /p:1` (sobrescribe cada sector con ceros en una pasada, suficiente en discos modernos) o la Utilidad de Discos en macOS ajustando las opciones de seguridad al nivel intermedio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un disco duro de 3.5 pulgadas de PC de sobremesa solo con un cable SATA a USB?",
+      "answer": "No. Un puerto USB estándar entrega 5 voltios, mientras que los motores de los discos duros grandes de 3.5 pulgadas requieren una línea adicional de 12 voltios. Si usas un cable simple sin fuente externa, el disco ni siquiera girará; necesitas una carcasa o base dock con transformador de corriente."
+    },
+    {
+      "question": "¿Qué formato elijo al reutilizar el disco duro viejo: NTFS o exFAT?",
+      "answer": "Elige NTFS si solo vas a conectarlo a ordenadores con Windows o consolas Xbox, ya que ofrece mejor resistencia frente a desconexiones accidentales. Elige exFAT si necesitas leer y escribir archivos grandes (más de 4 GB) alternando entre Windows, Mac y Smart TV sin instalar software extra."
+    },
+    {
+      "question": "¿Cuánto dura un disco duro viejo guardado en un cajón como copia de seguridad?",
+      "answer": "Los discos duros magnéticos conservan la carga de sus platos durante muchos años sin estar conectados, superando a menudo a los SSD económicos en almacenamiento en frío. Aun así, conviene conectarlo cada 6 o 12 meses para verificar su estado S.M.A.R.T. y actualizar tus copias de seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

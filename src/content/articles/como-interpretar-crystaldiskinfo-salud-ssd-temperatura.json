@@ -1,0 +1,200 @@
+{
+  "id": 108,
+  "slug": "como-interpretar-crystaldiskinfo-salud-ssd-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Interpretar CrystalDiskInfo: Porcentaje de Salud y Atributos SSD",
+  "metaDescription": "Qué significa realmente que tu SSD marque 98%, 90% o 75% de salud, qué valores sí son críticos y cuándo planificar el reemplazo.",
+  "primaryKeyword": "como leer crystaldiskinfo salud ssd porcentaje",
+  "secondaryKeywords": [
+    "como leer crystaldiskinfo salud ssd porcentaje paso a paso",
+    "como leer crystaldiskinfo salud ssd porcentaje espana latinoamerica",
+    "guia como leer crystaldiskinfo salud"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD NVMe M.2 y SSD SATA 2.5\"",
+    "interfaceBus": "Lectura de telemetría S.M.A.R.T.",
+    "compatibleSystems": "Windows 10 y Windows 11",
+    "keyAlert": "Un porcentaje del 98 % o 90 % es desgaste normal por uso, NO un fallo del disco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1397,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje de salud en CrystalDiskInfo mide cuántos ciclos de escritura (TBW) ha consumido tu SSD respecto a la vida útil estimada por el fabricante, no si el disco está a punto de morir. Un 98 % o 90 % en azul ('Bueno') es desgaste completamente normal. Debes preocuparte y hacer copia de seguridad inmediata solo cuando el estado cambie a amarillo/rojo o suban los errores de integridad de medios y sectores reasignados.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Alta Durabilidad",
+      "bestFor": "Reemplazar un SSD desgastado por uno con controladora térmica estable y 600 TBW/TB",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 185 € / USD",
+      "keySpecs": [
+        "600 TBW (1 TB) / 1.200 TBW (2 TB)",
+        "Caché DRAM LPDDR4 dedicada",
+        "Compatible con Samsung Magician y telemetría S.M.A.R.T. completa"
+      ],
+      "pros": [
+        "Desgaste muy lento en uso doméstico gracias a su excelente gestión de nivelación de desgaste",
+        "Sensores térmicos precisos que avisan antes de alcanzar temperaturas peligrosas"
+      ],
+      "cons": [
+        "Precio superior a modelos sin DRAM",
+        "Requiere disipador si se somete a cargas continuas largas"
+      ],
+      "analysis": "Si CrystalDiskInfo te muestra que tu SSD actual está cerca de agotar su reserva de bloques o presenta errores críticos crecientes, dar el salto a un modelo con memoria TLC de calidad y DRAM dedicada como el Samsung 990 PRO garantiza años de estabilidad sin degradación prematura.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    },
+    {
+      "name": "Crucial T500",
+      "badge": "Alternativa Fiable",
+      "bestFor": "Sustituir unidades antiguas con buena relación precio-resistencia",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 160 € / USD",
+      "keySpecs": [
+        "Micron NAND TLC de 232 capas + DRAM",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB)",
+        "5 años de garantía"
+      ],
+      "pros": [
+        "Temperaturas muy controladas en reposo y carga normal",
+        "Alta resistencia TBW para cargas de trabajo mixtas"
+      ],
+      "cons": [
+        "No disponible en versión de 4 TB estándar"
+      ],
+      "analysis": "El Crucial T500 ofrece las mismas garantías de resistencia (600 TBW por TB) que los modelos tope de gama manteniendo un perfil térmico más fresco en laptops y equipos compactos.",
+      "queryES": "Crucial T500 SSD NVMe",
+      "queryUS": "Crucial T500 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-real-porcentaje",
+      "heading": "Qué significa realmente ver 98 %, 90 % o 75 % de salud en CrystalDiskInfo",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las dudas más frecuentes al abrir CrystalDiskInfo por primera vez: ver que tu SSD nuevo de hace unos meses marca 'Bueno 98 %' en lugar del 100 % inicial y pensar que está defectuoso o que le quedan pocos días de vida. En realidad, ese porcentaje no mide la probabilidad de fallo eléctrico, sino que es simplemente un contador inverso de desgaste basado en los terabytes escritos (TBW) o en los ciclos de borrado/programación (P/E) que soporta la memoria NAND.",
+        "En los SSD NVMe modernos, el programa lee el atributo S.M.A.R.T. '05 Percentage Used'. Cuando el fabricante calcula que tu disco tiene una vida estimada de 600 TBW y ya has escrito 12 TB, ese contador sube a 2 %, por lo que CrystalDiskInfo resta 100 - 2 y te muestra un 98 % de vida restante. Incluso cuando un SSD llega al 0 % tras años de uso intensivo en servidores o edición, suele seguir funcionando perfectamente durante bastante tiempo más hasta que agota sus celdas físicas de reserva.",
+        "Es importante recordar que muchos SSD económicos sin caché DRAM sufren una mayor 'amplificación de escritura', lo que hace que este porcentaje baje algo más rápido que en unidades con DRAM dedicada cuando trabajas con archivos pequeños."
+      ],
+      "bullets": [
+        "100 % a 90 % (Azul - Bueno): desgaste normal de los primeros meses o años. Cero motivos para preocuparse.",
+        "89 % a 50 % (Azul - Bueno): uso moderado-alto; el SSD está sano y funciona al 100 % de su capacidad.",
+        "Por debajo del 20 % (Amarillo - Riesgo): momento de planificar con calma la compra de un reemplazo y verificar copias de seguridad."
+      ]
+    },
+    {
+      "id": "atributos-smart-criticos",
+      "heading": "Los atributos S.M.A.R.T. que SÍ indican peligro real (NVMe y SATA)",
+      "level": 2,
+      "paragraphs": [
+        "Un SSD puede fallar de golpe teniendo un 99 % de salud si sufre un defecto eléctrico en la controladora o una degradación súbita de bloques, y por eso debes fijarte en la tabla inferior de atributos S.M.A.R.T. Lo primero que conviene hacer nada más abrir CrystalDiskInfo es ir al menú superior 'Función -> Opciones avanzadas -> Valores en bruto -> 10 [DEC]' para leer los números en formato decimal normal en lugar de códigos hexadecimales confusos.",
+        "Una vez configurado en decimal, revisa los contadores críticos que detallamos en la siguiente tabla según si tu disco es NVMe o SATA. Si cualquiera de los valores de integridad sube de cero de un día para otro, haz una copia de seguridad inmediata:"
+      ],
+      "table": {
+        "caption": "Atributos S.M.A.R.T. críticos en CrystalDiskInfo y qué hacer si suben",
+        "headers": [
+          "Atributo (NVMe / SATA)",
+          "Valor sano",
+          "Significado si cambia",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "01 Critical Warning (NVMe)",
+            "0",
+            "Fallo térmico, de reserva o de solo lectura",
+            "Copia de seguridad inmediata"
+          ],
+          [
+            "03 Available Spare (NVMe)",
+            "100 % (o > Umbral 04)",
+            "El SSD está agotando sus celdas de repuesto",
+            "Si baja cerca del umbral, reemplazar"
+          ],
+          [
+            "0E Media and Data Integrity Errors (NVMe)",
+            "0",
+            "Errores reales de lectura/escritura en la NAND",
+            "Respaldar datos y tramitar garantía"
+          ],
+          [
+            "05 Reallocated Sectors / C5 Pending (SATA)",
+            "0",
+            "Sectores dañados o inestables en el SSD",
+            "Clonar o respaldar cuanto antes"
+          ],
+          [
+            "C7 UltraDMA CRC Error Count (SATA)",
+            "0",
+            "Fallo de comunicación por cable SATA flojo",
+            "Cambiar el cable SATA, el disco suele estar bien"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Truco Profesional",
+        "text": "En CrystalDiskInfo, el icono C7 (Errores CRC) en SSD o HDD SATA casi nunca significa que el disco esté roto: indica ruido eléctrico en el cable SATA o mal contacto. Cambia el cable y el contador dejará de subir."
+      }
+    },
+    {
+      "id": "temperatura-ssd-ideal",
+      "heading": "Cómo interpretar la temperatura de tu SSD: cuándo hay thermal throttling",
+      "level": 2,
+      "paragraphs": [
+        "El cuadro superior izquierdo de CrystalDiskInfo muestra en grande la temperatura actual del controlador del SSD. Las unidades SATA 2.5\" rara vez superan los 45 °C gracias a su menor consumo, pero los SSD M.2 NVMe PCIe 4.0 y 5.0 trabajan a frecuencias muy altas y generan bastante calor concentrado en pocos milímetros cuadrados.",
+        "Una lectura entre 35 °C y 55 °C en uso cotidiano es completamente normal. Si al copiar archivos pesados o jugar ves que el disco alcanza los 70 °C - 75 °C, el SSD activará el estrangulamiento térmico (thermal throttling), reduciendo drásticamente su velocidad de lectura y escritura para proteger los chips. Si supera los 80 °C de forma habitual, corres riesgo de apagados repentinos o pérdida de retención de datos a largo plazo; en ese caso debes instalar un disipador de aluminio M.2."
+      ],
+      "bullets": [
+        "Menos de 50 °C en carga: temperatura excelente.",
+        "51 °C a 68 °C bajo estrés: rango seguro para NVMe modernos.",
+        "70 °C o más (en rojo): necesitas mejorar el flujo de aire o añadir un disipador M.2 2280."
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-ssd",
+      "heading": "Cuándo planificar el reemplazo de tu SSD sin entrar en pánico",
+      "level": 2,
+      "paragraphs": [
+        "No tires un SSD perfectamente funcional solo porque haya bajado al 85 % o 70 % de salud. A ese ritmo de uso doméstico, probablemente le queden varios años de servicio sin problemas. El momento real de planificar un cambio llega cuando se cumple alguna de estas tres condiciones: el porcentaje de bloques de repuesto disponibles ('Available Spare') cae por debajo del 30 %, aparecen errores de integridad de medios ('0E' mayor que cero) que siguen aumentando con el paso de los días, o el estado general cambia a 'Malo' en rojo.",
+        "Recuerda también que la garantía de 5 años de marcas como Samsung, Crucial o WD cubre defectos técnicos aunque el porcentaje no sea cero, siempre que no hayas superado el límite oficial de TBW escrito en el atributo 'Data Units Written'."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi SSD nuevo marca 99 % de salud tras solo una semana?",
+      "answer": "Es totalmente normal si has instalado Windows, juegos pesados o has clonado un disco anterior. Esos cientos de gigabytes escritos equivalen al primer 1 % de la vida útil TBW garantizada por el fabricante. No indica ningún defecto."
+    },
+    {
+      "question": "¿Por qué CrystalDiskInfo muestra 'Desconocido' o no lee mi SSD externo?",
+      "answer": "Algunas carcasas USB económicas utilizan chips puente que bloquean el paso de los comandos S.M.A.R.T. hacia Windows. Si usas una carcasa con chip Realtek RTL9210B o ASMedia moderno, CrystalDiskInfo suele leer los datos sin problemas."
+    },
+    {
+      "question": "¿Cómo sé cuántos terabytes totales ha escrito mi SSD en toda su vida?",
+      "answer": "En la parte superior derecha de CrystalDiskInfo aparece el campo 'Total de escrituras del host' (Host Writes) expresado directamente en GB o TB. Si marca por ejemplo 18.500 GB (18,5 TB) y tu disco garantiza 600 TBW, apenas has consumido el 3 % de su resistencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

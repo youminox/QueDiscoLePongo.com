@@ -1,0 +1,209 @@
+{
+  "id": 76,
+  "slug": "como-cambiar-orden-de-arranque-bios-tras-clonar-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Cambiar el Orden de Arranque (Boot Priority) en BIOS tras Clonar",
+  "metaDescription": "Guía rápida para placas ASUS, MSI, Gigabyte y portátiles HP/Lenovo/Acer y evitar que Windows siga arrancando desde el disco viejo.",
+  "primaryKeyword": "cambiar orden arranque bios tras clonar ssd",
+  "secondaryKeywords": [
+    "cambiar orden arranque bios tras clonar ssd paso a paso",
+    "cambiar orden arranque bios tras clonar ssd espana latinoamerica",
+    "guia cambiar orden arranque bios"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "BIOS / UEFI (PC de escritorio y Laptops)",
+    "interfaceBus": "NVMe PCIe / SATA AHCI (Modo UEFI GPT)",
+    "compatibleSystems": "Placas ASUS, MSI, Gigabyte, ASRock y portátiles HP, Lenovo, Acer, Dell",
+    "keyAlert": "Si dejas el disco antiguo conectado tras clonar, Windows Boot Manager puede generar conflicto de firmas UUID y seguir arrancando desde el disco viejo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que tu PC o portátil arranque desde el nuevo SSD clonado, apaga el equipo, desconecta físicamente el disco antiguo en el primer encendido de prueba o entra en la BIOS/UEFI (teclas Supr, F2, F10 o F12 según marca) y coloca el 'Windows Boot Manager' del nuevo SSD en la posición #1 dentro de la pestaña Boot. Guarda cambios con F10 y reinicia.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Fácil Clonación con Magician",
+      "bestFor": "Usuarios que desean clonar y migrar sin errores con software oficial",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 185 € / USD",
+      "keySpecs": [
+        "Incluye licencia gratuita de Samsung Magician con Data Migration integrado",
+        "Caché DRAM LPDDR4 y memoria V-NAND TLC de 236 capas",
+        "600 TBW por cada 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Software de clonación muy estable que copia correctamente la partición EFI de arranque",
+        "Rendimiento de referencia en cargas de sistema operativo y aplicaciones pesadas"
+      ],
+      "cons": [
+        "Precio superior al de modelos sin DRAM como el WD Blue SN580"
+      ],
+      "analysis": "Al actualizar el disco principal mediante clonación, elegir una unidad acompañada de un software fiable evita la mayoría de fallos de arranque en BIOS. El Samsung 990 PRO destaca no solo por sus 7.450 MB/s y su baja latencia, sino porque Samsung Magician integra una herramienta de migración muy pulida que replica automáticamente la partición oculta EFI y la partición de recuperación de Windows, dejando el SSD listo para arrancar en modo UEFI tras el cambio de prioridad en BIOS.",
+      "queryES": "Samsung 990 PRO 1TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB NVMe"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Compatibilidad y Acronis Gratis",
+      "bestFor": "Migrar un portátil o PC antiguo a NVMe PCIe 4.0 con presupuesto equilibrado",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 130 € / USD",
+      "keySpecs": [
+        "Acceso gratuito a Acronis True Image for Western Digital",
+        "Memoria 3D TLC fija con 600 TBW (1 TB)",
+        "PCB de una sola cara compatible con laptops finos"
+      ],
+      "pros": [
+        "Acronis True Image incluido permite clonar discos de distinta capacidad sin complicaciones",
+        "Excelente equilibrio térmico y 5 años de garantía oficial"
+      ],
+      "cons": [
+        "Velocidad secuencial máxima de 4.150 MB/s, suficiente para PC pero por debajo del mínimo de PS5"
+      ],
+      "analysis": "El WD Blue SN580 es una opción muy recomendable cuando clonas un disco duro mecánico o un SSD pequeño hacia una unidad NVMe moderna. Western Digital ofrece descarga gratuita de Acronis True Image for Western Digital al detectar la unidad en el sistema, facilitando una clonación exacta de las particiones de arranque UEFI/GPT. Una vez completado el proceso, basta con ajustar la prioridad en BIOS o retirar el disco original para disfrutar de un arranque en pocos segundos.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-windows-sigue-arrancando-disco-viejo",
+      "heading": "Por qué Windows sigue arrancando desde el disco antiguo tras clonar",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales tras clonar un disco duro o SSD es reiniciar el ordenador pensando que todo ha terminado, comprobar el Administrador de tareas o la velocidad de carga y descubrir que Windows sigue ejecutándose desde la unidad vieja. Esto ocurre porque la placa base recuerda la entrada anterior de 'Windows Boot Manager' en su memoria NVRAM y mantiene intacta la prioridad original.",
+        "Además, en sistemas modernos con UEFI y tabla de particiones GPT, Windows identifica los volúmenes mediante un identificador único (UUID / Disk Signature). Cuando clonas un disco de forma exacta y mantienes ambos conectados simultáneamente dentro del PC, el firmware UEFI puede confundirse o bloquear una de las unidades en 'Sin conexión (Offline)' dentro de la Administración de discos por colisión de firmas."
+      ],
+      "callout": {
+        "label": "Regla de Oro Antes de Entrar en BIOS",
+        "text": "La forma más limpia de confirmar que la clonación fue un éxito es apagar el PC, desconectar el cable SATA (o retirar el M.2 antiguo) y encender el equipo solo con el SSD nuevo. Si Windows arranca con normalidad, ya puedes apagar, reconectar el disco viejo y formatearlo."
+      }
+    },
+    {
+      "id": "teclas-acceso-bios-uefi-por-marca",
+      "heading": "Teclas de acceso a BIOS y Boot Menu según marca de placa o portátil",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas conservar ambos discos conectados desde el primer momento —por ejemplo, en un portátil donde el segundo disco está en una carcasa USB o en una torre con dos ranuras M.2—, debes acceder a la configuración UEFI nada más encender el equipo. Si el inicio rápido (Fast Boot) de Windows impide que te dé tiempo a pulsar la tecla, mantén pulsada la tecla Shift (Mayús) mientras haces clic en 'Reiniciar' dentro del menú Inicio de Windows, y selecciona Solucionar problemas > Opciones avanzadas > Configuración de firmware UEFI."
+      ],
+      "table": {
+        "caption": "Teclas habituales para entrar en BIOS/UEFI y menú rápido de arranque (Boot Menu)",
+        "headers": [
+          "Fabricante (Placa base o Portátil)",
+          "Tecla para entrar en BIOS / UEFI",
+          "Tecla para Boot Menu rápido",
+          "Nombre habitual de la pestaña"
+        ],
+        "rows": [
+          [
+            "ASUS (Placas base y portátiles)",
+            "Supr (Del) o F2",
+            "F8 (placas) / Esc (portátiles)",
+            "Boot > Boot Option Priorities"
+          ],
+          [
+            "MSI (Placas base y portátiles)",
+            "Supr (Del)",
+            "F11",
+            "Settings > Boot > Boot Option #1"
+          ],
+          [
+            "Gigabyte / AORUS",
+            "Supr (Del) o F2",
+            "F12",
+            "BIOS / Boot > Boot Option #1"
+          ],
+          [
+            "ASRock",
+            "F2 o Supr (Del)",
+            "F11",
+            "Boot > Boot Option #1"
+          ],
+          [
+            "HP (Pavilion, Victus, EliteBook)",
+            "F10 (o Esc para menú previo)",
+            "F9",
+            "System Configuration > Boot Options"
+          ],
+          [
+            "Lenovo (IdeaPad, ThinkPad, Legion)",
+            "F2, Fn+F2 o botón Novo",
+            "F12 o Fn+F12",
+            "Boot > EFI / Boot Priority Order"
+          ],
+          [
+            "Acer y Dell",
+            "F2 (ambos)",
+            "F12 (ambos)",
+            "Boot > Boot Priority Order"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-cambiar-boot-priority-asus-msi-gigabyte-laptops",
+      "heading": "Pasos exactos para cambiar el Boot Priority sin equivocarte de unidad",
+      "level": 2,
+      "paragraphs": [
+        "Una vez dentro de la BIOS, cambia al modo avanzado si estás en una interfaz simplificada (en ASUS, MSI y Gigabyte se pulsa F7 o F2). Dirígete a la pestaña 'Boot' (Arranque). Verás una lista llamada 'Boot Option #1', 'Boot Option #2', etc. Si tienes dos discos con Windows instalado, es muy probable que aparezcan dos entradas llamadas 'Windows Boot Manager' seguidas entre paréntesis del modelo exacto de cada unidad (por ejemplo, 'Windows Boot Manager (Samsung SSD 990 PRO 1TB)').",
+        "Selecciona 'Boot Option #1' y elige el 'Windows Boot Manager' correspondiente a tu nuevo SSD. Si solo aparece el modelo del disco sin el prefijo 'Windows Boot Manager', revisa un submenú llamado 'UEFI Hard Disk Drive BBS Priorities' (muy común en ASUS y Gigabyte): ahí es donde realmente se elige qué disco duro tiene prioridad antes de mostrarse en la lista principal."
+      ],
+      "bullets": [
+        "Paso 1: Entra en la pestaña Boot y localiza 'Boot Option #1' o 'UEFI Hard Disk Drive BBS Priorities'.",
+        "Paso 2: Coloca el nombre exacto de tu nuevo SSD (o su Windows Boot Manager) en la primera posición.",
+        "Paso 3: Pulsa F10 para guardar los cambios y salir (Save & Exit > Yes).",
+        "Paso 4: Verifica en Windows abriendo 'Ejecutar' (Win + R), escribiendo 'diskmgmt.msc' y comprobando que la letra C: corresponde ahora al nuevo SSD."
+      ]
+    },
+    {
+      "id": "solucion-errores-comunes-no-aparece-ssd-boot",
+      "heading": "Qué hacer si el nuevo SSD no aparece en el orden de arranque",
+      "level": 2,
+      "paragraphs": [
+        "Si el SSD nuevo aparece detectado en la pantalla principal de la BIOS (como unidad conectada en M.2 o SATA), pero no figura como opción arrancable en 'Boot Option Priorities', el problema casi siempre se debe a una discrepancia entre el modo de arranque UEFI/Legacy (CSM) o a una clonación incompleta a la que le falta la partición EFI.",
+        "Entra en la pestaña Boot y busca la opción 'CSM (Compatibility Support Module)' o 'Boot Mode'. Si clonaste un disco muy antiguo con Windows 10 en formato MBR, necesitarás activar CSM (Legacy) temporalmente o convertir el disco a GPT con la herramienta oficial 'mbr2gpt' de Microsoft. Por el contrario, si tu equipo es moderno con Windows 11, asegúrate de que CSM esté desactivado (UEFI Only) y verifica que al clonar seleccionaste todas las particiones del disco origen, incluida la partición FAT32 de 100 MB (Sistema EFI)."
+      ],
+      "callout": {
+        "label": "Cuidado al Borrar el Disco Antiguo",
+        "text": "Nunca formatees el disco viejo hasta haber arrancado Windows al menos dos veces con ese disco viejo desconectado. Si el arranque dependía por error de la partición EFI del disco antiguo, al formatearlo el PC dejará de iniciar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el disco viejo conectado después de cambiar el orden de arranque?",
+      "answer": "Sí, una vez que hayas comprobado que Windows arranca perfectamente desde el SSD nuevo (idealmente tras probar un arranque con el disco viejo desconectado), puedes volver a conectarlo. Después, abre la Administración de discos de Windows (diskmgmt.msc) o usa Diskpart para limpiar sus particiones antiguas y reutilizarlo como almacenamiento secundario para datos o juegos."
+    },
+    {
+      "question": "¿Por qué aparece 'Windows Boot Manager' en lugar del nombre de mi SSD?",
+      "answer": "En equipos modernos que usan modo UEFI y particiones GPT, la placa base no arranca directamente desde un disco físico como antes, sino desde el gestor de arranque UEFI almacenado en la partición EFI de 100 MB. Es completamente normal ver 'Windows Boot Manager (Nombre del SSD)'; asegúrate siempre de seleccionar el que lleva el nombre de tu unidad nueva."
+    },
+    {
+      "question": "¿Qué hago si tras clonar y cambiar el orden en BIOS me sale pantallazo azul INACCESSIBLE_BOOT_DEVICE?",
+      "answer": "Ese error suele deberse a que el controlador SATA/NVMe cambió entre AHCI y RAID/Intel VMD (RST) al modificar ajustes de BIOS, o a que la clonación omitió sectores de arranque. Entra en BIOS, verifica que el modo de almacenamiento coincida con el que tenías antes (normalmente AHCI), o repite la clonación desconectando otros discos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

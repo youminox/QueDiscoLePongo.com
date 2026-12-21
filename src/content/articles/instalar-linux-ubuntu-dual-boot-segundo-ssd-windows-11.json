@@ -1,0 +1,187 @@
+{
+  "id": 268,
+  "slug": "instalar-linux-ubuntu-dual-boot-segundo-ssd-windows-11",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Instalar Ubuntu / Linux en Dual Boot en un Segundo SSD sin Romper Windows",
+  "metaDescription": "La técnica limpia con partición EFI independiente por disco para que las actualizaciones de Windows 11 jamás borren el gestor GRUB.",
+  "primaryKeyword": "instalar ubuntu dual boot segundo ssd windows 11",
+  "secondaryKeywords": [
+    "instalar ubuntu dual boot segundo ssd windows 11 paso a paso",
+    "instalar ubuntu dual boot segundo ssd windows 11 espana latinoamerica",
+    "guia instalar ubuntu dual boot"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Kingston NV3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Segundo SSD M.2 NVMe o SATA 2.5\" independiente",
+    "interfaceBus": "UEFI / GPT con partición EFI (ESP) aislada por disco",
+    "compatibleSystems": "PC de sobremesa y Portátiles con 2 ranuras SSD",
+    "keyAlert": "El instalador de Ubuntu suele reutilizar la partición EFI del SSD de Windows por defecto; hay que aislarla para evitar conflictos con Windows Update."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar Ubuntu en dual boot en un segundo SSD sin que Windows 11 rompa el arranque GRUB, instala Linux creando una partición EFI propia (FAT32 de 512 MB) dentro del segundo SSD. La forma más segura de evitar que el instalador toque el disco de Windows es desconectar físicamente (o desactivar en BIOS) el SSD de Windows durante la instalación, o bien usar el particionado manual 'Algo más' apuntando el cargador de arranque al segundo SSD.",
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Segundo SSD para Linux",
+      "bestFor": "Instalación dedicada de Ubuntu, Fedora o Debian en ranura M.2 secundaria",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (DRAM-less HMB)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "58 € – 125 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Controladora SanDisk eficiente con soporte completo en el kernel Linux",
+        "Memorias 3D TLC de alta fiabilidad y bajas temperaturas",
+        "5 años de garantía"
+      ],
+      "pros": [
+        "Funciona de forma muy fresca incluso en ranuras M.2 secundarias sin disipador",
+        "Compatibilidad nativa sin errores de suspensión o APST en kernel Linux moderno"
+      ],
+      "cons": [
+        "No incluye caché DRAM física, aunque bajo Linux con HMB el sistema responde al instante"
+      ],
+      "analysis": "El WD Blue SN580 es uno de los discos más recomendables para dedicarlo exclusivamente a Linux en un segundo zócalo M.2. Al ser un SSD PCIe 4.0 de consumo muy contenido y memorias TLC, no sufre sobrecalentamientos en ranuras secundarias situadas bajo la tarjeta gráfica y ofrece más de 4.000 MB/s para compilar código, levantar contenedores Docker o trabajar con máquinas virtuales sin invadir el espacio de Windows 11.",
+      "queryES": "WD Blue SN580 SSD NVMe",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    },
+    {
+      "name": "Kingston NV3",
+      "badge": "Opción Económica Gen4",
+      "bestFor": "Segundo disco económico para probar distribuciones Linux o entornos de desarrollo",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "6.000 / 5.000 MB/s",
+      "priceRange": "52 € – 115 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Formato single-sided compacto de 2280",
+        "Velocidades secuenciales de hasta 6.000 MB/s en 1 TB y 2 TB",
+        "Bajo consumo energético"
+      ],
+      "pros": [
+        "Excelente precio por gigabyte para un segundo SSD de arranque",
+        "Muy fácil de instalar en portátiles con doble ranura M.2"
+      ],
+      "cons": [
+        "Puede variar el tipo de NAND según lote; ideal como disco de sistema Linux y proyectos, no como servidor crítico"
+      ],
+      "analysis": "Si quieres montar un segundo SSD solo para tener Ubuntu o Linux Mint separado de tu instalación principal de Windows 11 sin gastar mucho, el Kingston NV3 cumple sobradamente. Sus velocidades de lectura de hasta 6.000 MB/s hacen que el escritorio GNOME o KDE arranque en pocos segundos y su diseño de una sola cara encaja en prácticamente cualquier portátil moderno con dos bahías M.2.",
+      "queryES": "Kingston NV3 SSD NVMe",
+      "queryUS": "Kingston NV3 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-windows-rompe-grub",
+      "heading": "Por qué las actualizaciones de Windows 11 suelen romper GRUB en dual boot",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas Ubuntu de forma automática ('Instalar Ubuntu junto a Windows Boot Manager'), el instalador busca la primera partición EFI del sistema (normalmente en el SSD donde vive Windows 11) y mete ahí los archivos de arranque de GRUB. Aunque funciona el primer día, ambos sistemas quedan compartiendo la misma partición de arranque.",
+        "El problema aparece meses después, cuando Windows 11 aplica una actualización acumulativa importante o de seguridad del gestor de arranque. Windows reescribe la entrada predeterminada de la NVRAM en la placa base y, en ocasiones, limpia o ignora los archivos de GRUB de esa partición EFI compartida. Al reiniciar, el PC entra directo en Windows sin mostrarte el menú de Ubuntu. La solución definitiva es el aislamiento físico: cada SSD tiene su propia partición EFI independiente."
+      ]
+    },
+    {
+      "id": "preparativos-bios-y-bitlocker",
+      "heading": "Preparativos previos en Windows 11 y BIOS antes de instalar Ubuntu",
+      "level": 2,
+      "paragraphs": [
+        "Antes de arrancar el USB de instalación de Ubuntu, conviene revisar tres ajustes clave para evitar bloqueos o pantallas negras al cambiar entre sistemas. Primero, desactiva el 'Inicio rápido' (Fast Startup) dentro de las Opciones de energía de Windows 11; si está activo, Windows hiberna el núcleo y bloquea el acceso de lectura a unidades compartidas.",
+        "Segundo, entra en la BIOS/UEFI y verifica que el controlador SATA/NVMe esté en modo AHCI (si tu portátil venía en modo Intel RST/RAID, Linux no verá los discos hasta cambiarlo a AHCI). Tercero, si usas BitLocker o cifrado de dispositivo en Windows 11, anota tu clave de recuperación de 48 dígitos en tu cuenta de Microsoft antes de tocar nada en la BIOS o el orden de arranque."
+      ],
+      "bullets": [
+        "Secure Boot: Ubuntu 22.04 LTS, 24.04 LTS y versiones recientes soportan Secure Boot de fábrica, aunque si usas drivers propietarios de NVIDIA antiguos es más sencillo mantenerlo activado con contraseña MOK o desactivarlo temporalmente.",
+        "Formato de tabla de particiones: ambos SSDs deben usar GPT (UEFI), nunca MBR/Legacy.",
+        "USB booteable: crea el instalador con Rufus o Balena Etcher en modo GPT/UEFI."
+      ]
+    },
+    {
+      "id": "metodo-aislado-efi-segundo-ssd",
+      "heading": "La técnica limpia: partición EFI propia en el segundo SSD",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos formas de garantizar que Ubuntu instale su cargador de arranque exclusivamente en el segundo SSD. La más infalible en PCs de sobremesa es desconectar físicamente el cable SATA o retirar temporalmente el SSD de Windows 11 antes de encender el equipo con el USB de Ubuntu. Así, el instalador solo ve el segundo disco, crea una partición EFI nueva en él e instala Linux limpio. Al terminar, apagas, vuelves a conectar el SSD de Windows y listo.",
+        "Si estás en un portátil y no quieres abrirlo dos veces, puedes lograr exactamente lo mismo usando la opción de particionado manual ('Algo más' / Manual partitioning) dentro del instalador de Ubuntu. Selecciona el espacio libre de tu segundo SSD (por ejemplo `/dev/nvme1n1`, nunca el disco donde aparecen las particiones NTFS de Windows), crea las particiones según la tabla inferior y, en el desplegable inferior 'Dispositivo donde instalar el cargador de arranque', elige explícitamente tu segundo SSD."
+      ],
+      "table": {
+        "caption": "Esquema de particiones recomendado en el segundo SSD (ejemplo 1 TB) para Ubuntu aislado",
+        "headers": [
+          "Punto de montaje / Tipo",
+          "Sistema de archivos",
+          "Tamaño recomendado",
+          "Función"
+        ],
+        "rows": [
+          [
+            "Partición del Sistema EFI",
+            "FAT32 (ESP)",
+            "512 MB",
+            "Guarda GRUB aislado sin tocar el SSD de Windows 11"
+          ],
+          [
+            "/ (Raíz del sistema)",
+            "ext4 (o btrfs)",
+            "80 GB – 150 GB (o todo el disco)",
+            "Sistema operativo Ubuntu, programas y paquetes"
+          ],
+          [
+            "/home (Opcional)",
+            "ext4",
+            "Resto del espacio libre",
+            "Tus archivos personales; permite reinstalar Linux sin borrar datos"
+          ],
+          [
+            "Swap (Archivo o partición)",
+            "swapfile / linux-swap",
+            "8 GB – 16 GB (o archivo automático)",
+            "Memoria virtual (Ubuntu moderno crea un swapfile dentro de / por defecto)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nota importante sobre el instalador de Ubuntu 24.04",
+        "text": "En versiones recientes del instalador de Ubuntu (Subiquity desktop), incluso si seleccionas el segundo SSD en el particionado manual, asegúrate de marcar la nueva partición FAT32 de 512 MB como 'boot / EFI' y verifica tras reiniciar que existe una carpeta `/boot/efi/EFI/ubuntu` en el segundo disco."
+      }
+    },
+    {
+      "id": "como-arrancar-con-grub-o-tecla-f12",
+      "heading": "Cómo elegir entre Windows 11 y Ubuntu al encender el PC",
+      "level": 2,
+      "paragraphs": [
+        "Con ambos SSDs conectados y cada uno con su propia partición EFI, entra en la BIOS una última vez y coloca el disco de Ubuntu (o la entrada UEFI 'ubuntu') en primera posición de arranque. Al encender el ordenador, cargará GRUB desde el segundo SSD.",
+        "Si GRUB no muestra Windows 11 automáticamente en el primer arranque, inicia sesión en Ubuntu, abre la terminal y edita el archivo `/etc/default/grub` para asegurarte de que `GRUB_DISABLE_OS_PROBER=false` esté descomentado; después ejecuta `sudo update-grub`. A partir de ese momento tendrás un menú limpio para elegir Ubuntu o Windows 11, con la tranquilidad de que si Windows Update reescribe su propio disco o si algún día retiras el SSD de Linux, Windows seguirá arrancando sin errores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si desconecto el SSD de Windows para instalar Ubuntu, luego podré usar el menú de GRUB?",
+      "answer": "Sí. Una vez instalado Ubuntu y vuelto a conectar el SSD de Windows, solo tienes que poner el SSD de Ubuntu como primer dispositivo de arranque en la BIOS, entrar en Ubuntu y ejecutar `sudo update-grub` (asegurándote de tener `os-prober` habilitado). GRUB detectará Windows 11 en el otro disco y lo añadirá al menú."
+    },
+    {
+      "question": "¿Puedo acceder a mis archivos del SSD de Windows desde Ubuntu?",
+      "answer": "Sí, Ubuntu lee y escribe particiones NTFS de Windows de forma nativa. Sin embargo, es imprescindible haber desactivado el Inicio rápido (Fast Startup) en Windows 11; de lo contrario, Windows deja la partición bloqueada en modo hibernación y Linux la montará solo en modo lectura para evitar corrupción de datos."
+    },
+    {
+      "question": "¿Qué pasa si en el futuro quiero quitar Ubuntu y recuperar el segundo SSD?",
+      "answer": "Es la gran ventaja de este método: como la partición EFI de Windows 11 nunca fue modificada, basta con entrar en la BIOS, volver a poner 'Windows Boot Manager' como primera opción de arranque y formatear por completo el segundo SSD desde el Administrador de discos de Windows. No queda ningún rastro ni error de arranque."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "thermalright-hr-09-2280-disipador-m2-analisis"
+  ]
+}

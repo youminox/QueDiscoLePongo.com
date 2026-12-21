@@ -1,0 +1,192 @@
+{
+  "id": 55,
+  "slug": "como-colocar-thermal-pad-dentro-carcasa-m2-correctamente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Cómo Colocar el Thermal Pad Dentro de una Carcasa M.2 Correctamente",
+  "metaDescription": "El detalle de retirar AMBOS plásticos protectores y asegurar el contacto entre la controladora del NVMe y el cuerpo de aluminio.",
+  "primaryKeyword": "como poner thermal pad en carcasa m2",
+  "secondaryKeywords": [
+    "como poner thermal pad en carcasa m2 paso a paso",
+    "como poner thermal pad en carcasa m2 espana latinoamerica",
+    "guia como poner thermal pad"
+  ],
+  "amazonBrandsModels": [
+    "Arctic TP-3 Thermal Pad",
+    "UGREEN CM559 10Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD M.2 2280 / 2242 / 2230 (una o doble cara)",
+    "interfaceBus": "Carcasas de aluminio USB 3.2 / USB4",
+    "compatibleSystems": "PC, Laptops, Mac, PS5 (almacenamiento externo)",
+    "keyAlert": "Retira SIEMPRE los dos plásticos protectores del pad y verifica el grosor (0,5 mm a 1,5 mm) para no doblar el PCB"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1502,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar un thermal pad en una carcasa M.2 correctamente debes limpiar el SSD, retirar las DOS láminas protectoras transparentes o azules de la almohadilla térmica y pegarla directamente sobre la controladora y los chips NAND (no encima de etiquetas gruesas si la carcasa incluye placa disipadora aparte). Al cerrar la tapa de aluminio, debe existir contacto firme sin forzar ni arquear la placa del SSD.",
+  "products": [
+    {
+      "name": "ARCTIC TP-3 Thermal Pad (100 x 100 x 1,0 mm / 1,5 mm)",
+      "badge": "Almohadilla Térmica Recomendada",
+      "bestFor": "Reemplazar pads secos o demasiado delgados que no hacen contacto con la tapa de aluminio",
+      "interfaceSpec": "Almohadilla de silicona blanda altamente compresible (sin conductividad eléctrica)",
+      "speedReadWrite": "Reducción térmica de 8 °C a 15 °C frente a montaje sin contacto",
+      "priceRange": "10 € – 16 € / USD",
+      "keySpecs": [
+        "Alta compresibilidad para adaptarse a chips de distinta altura",
+        "Disponible en grosores de 0,5 mm, 1,0 mm y 1,5 mm",
+        "No conductivo eléctricamente y recortable con tijeras"
+      ],
+      "pros": [
+        "Se comprime con facilidad sin presionar en exceso las soldaduras del M.2",
+        "Permite cubrir tanto la controladora como las memorias NAND en un solo corte",
+        "Un solo pliego rinde para cuatro o cinco carcasas M.2"
+      ],
+      "cons": [
+        "Requiere manipulación delicada porque su textura blanda puede rasgarse al despegarla",
+        "No sustituye a una carcasa de aluminio; solo transfiere el calor hacia ella"
+      ],
+      "analysis": "Muchas carcasas económicas incluyen un thermal pad rígido de 0,5 mm que ni siquiera llega a tocar la tapa superior de aluminio. El ARCTIC TP-3 destaca por su enorme capacidad de compresión: puedes usar la versión de 1,0 mm o 1,5 mm con total tranquilidad porque cede ante la presión justa de la tapa, rellenando el desnivel entre la controladora metálica del NVMe y los chips de memoria.",
+      "queryES": "ARCTIC TP-3 thermal pad 1mm 1.5mm",
+      "queryUS": "ARCTIC TP-3 thermal pad 1.0mm 1.5mm"
+    },
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe/SATA 10Gbps",
+      "badge": "Chasis Aluminio con Pad Incluido",
+      "bestFor": "Usuarios que buscan una carcasa sin tornillos con buena transferencia térmica de serie",
+      "interfaceSpec": "USB 3.2 Gen 2 Type-C (10 Gbps) con disipación pasiva por chasis",
+      "speedReadWrite": "1.050 / 1.000 MB/s sostenidos sin thermal throttling prematuro",
+      "priceRange": "22 € – 30 € / USD",
+      "keySpecs": [
+        "Incluye thermal pad de silicona precortado para formato 2280",
+        "Cuerpo completo de aluminio que actúa como disipador pasivo",
+        "Mecanismo deslizante sin herramientas"
+      ],
+      "pros": [
+        "El chasis de aluminio disipa rápido el calor si el pad hace buen contacto",
+        "No necesitas destornillador para abrirla o verificar el contacto térmico",
+        "Estabilidad térmica excelente en sesiones largas de copia"
+      ],
+      "cons": [
+        "Si instalas un SSD de doble cara (chips abajo y arriba), el pad superior queda más ajustado",
+        "La carcasa se siente caliente al tacto precisamente porque está absorbiendo el calor del SSD"
+      ],
+      "analysis": "La UGREEN CM559 ilustra perfectamente cómo debe trabajar una carcasa externa: su cuerpo de aluminio actúa como radiador pasivo. Si al montarla notas que la carcasa sigue completamente fría mientras el SSD supera los 75 °C en CrystalDiskInfo, es señal inequívoca de que el thermal pad no está tocando la pared interna de aluminio.",
+      "queryES": "UGREEN CM559 carcasa M2 aluminio",
+      "queryUS": "UGREEN M2 NVMe enclosure CM559 aluminum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-thermal-pad-carcasa-m2",
+      "heading": "Por qué un SSD M.2 necesita thermal pad dentro de una carcasa",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un PC de escritorio o un portátil, el aire en movimiento o el disipador de la placa base ayudan a evacuar el calor del SSD. En una carcasa externa sellada, en cambio, el aire atrapado alrededor del disco actúa como un aislante térmico. Sin un puente sólido que conduzca el calor hacia el exterior, la controladora NVMe alcanza fácilmente los 80 °C o 85 °C en menos de dos minutos de escritura continua.",
+        "Cuando ocurre eso, el SSD activa el thermal throttling: reduce drásticamente su velocidad de transferencia (a veces por debajo de 150 MB/s) o incluso provoca que el chip puente USB se desconecte por protección. El thermal pad no enfría por arte de magia; su única misión es eliminar la bolsa de aire entre los chips calientes y el aluminio de la carcasa."
+      ],
+      "bullets": [
+        "Controladora NVMe: es el chip pequeño (generalmente cuadrado y a veces metálico) que más se calienta al transferir datos.",
+        "Memorias NAND: funcionan mejor ligeramente tibias (40–55 °C), pero sufren degradación prematura si superan los 70 °C de forma constante.",
+        "Aluminio caliente = buen contacto: si la carcasa externa se entibia al tacto durante una copia de 100 GB, significa que el thermal pad está cumpliendo su trabajo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-colocar-thermal-pad",
+      "heading": "Paso a paso para instalar el thermal pad sin errores",
+      "level": 2,
+      "paragraphs": [
+        "El montaje completo lleva menos de tres minutos, pero saltarse cualquiera de estos detalles anula la transferencia térmica:"
+      ],
+      "bullets": [
+        "1. Comprueba el estado de la etiqueta del SSD: muchos SSD traen una pegatina fina con lámina de cobre o grafeno (como los Samsung o WD); NO la arranques, porque ya es conductora térmica y protege la garantía. Si trae una pegatina de papel gruesa sin lámina metálica, puedes dejarla si la marca advierte que quitarla anula la garantía, o colocar el pad sobre ella procurando el máximo contacto.",
+        "2. Retira el PRIMER plástico protector del thermal pad: la mayoría de almohadillas vienen protegidas por ambos lados con un film transparente o azul muy fino.",
+        "3. Pega el pad sobre los chips del SSD: alinéalo cubriendo por completo la controladora (el chip más cercano al conector M.2) y los módulos NAND. Presiona suavemente con el dedo para evitar burbujas de aire.",
+        "4. Retira el SEGUNDO plástico protector: este es el fallo más habitual. Si dejas la lámina superior puesta, el plástico bloqueará la transferencia de calor hacia la tapa de aluminio.",
+        "5. Cierra la carcasa y verifica la huella térmica: tras cerrar y abrir de nuevo una vez, el pad debe mostrar una ligera marca de presión contra la tapa o la pletina metálica interna."
+      ],
+      "callout": {
+        "label": "Advertencia de Garantía",
+        "text": "Nunca arranques la etiqueta del fabricante si dice 'Warranty Void if Removed' salvo que sea imprescindible, y jamás apliques pasta térmica líquida dentro de una carcasa M.2: se escurre hacia los pines y no rellena holguras de 1 mm."
+      }
+    },
+    {
+      "id": "grosor-adecuado-y-ssd-doble-cara",
+      "heading": "Qué grosor elegir según tu carcasa y si el SSD es de una o doble cara",
+      "level": 2,
+      "paragraphs": [
+        "No todas las carcasas tienen la misma holgura interna entre el PCB del disco y la tapa de aluminio. Además, existen SSD de una sola cara (single-sided, con chips solo arriba) y de doble cara (double-sided, habituales en modelos de 2 TB, 4 TB o con DRAM en ambas caras).",
+        "Si colocas un thermal pad demasiado grueso en un SSD de doble cara, al cerrar la tapa forzarás la placa del disco en forma de arco, lo que puede fracturar las soldaduras BGA de la controladora con el tiempo."
+      ],
+      "table": {
+        "caption": "Guía de grosor de thermal pad recomendado según el montaje",
+        "headers": [
+          "Escenario de montaje",
+          "Grosor recomendado",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "SSD de una cara en carcasa estándar",
+            "1,0 mm a 1,5 mm",
+            "Garantiza contacto firme con la tapa sin forzar el conector"
+          ],
+          [
+            "SSD de doble cara en carcasa estándar",
+            "0,5 mm arriba (+ 0,5 mm abajo si cabe)",
+            "Evita doblar el PCB; comprueba que la tapa cierra suave"
+          ],
+          [
+            "Carcasa con placa metálica interior + chasis",
+            "0,5 mm entre SSD y placa + 0,5 mm al chasis",
+            "Si solo pones uno, el calor queda atrapado en la placa interna"
+          ],
+          [
+            "Carcasa USB4 40 Gbps (ASM2464PD)",
+            "1,0 mm de alta conductividad (>= 6 W/mK)",
+            "Tanto el SSD como el chip puente USB4 necesitan disipación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-disparan-temperatura",
+      "heading": "Errores frecuentes que disparan la temperatura del NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usuarios con experiencia cometen descuidos al montar una caja externa M.2. El primero es pegar el thermal pad en la cara equivocada (en la parte trasera vacía de un SSD single-sided) en lugar de hacerlo sobre la cara donde están la controladora y las memorias.",
+        "El segundo error ocurre en carcasas con bandeja deslizante: al introducir el conjunto dentro del tubo de aluminio, el borde del pad choca contra la entrada del chasis y se arruga o se desplaza hacia un lado. Para evitarlo, coloca la almohadilla ligeramente centrada o aplica una gota mínima de alcohol isopropílico en el interior de la tapa solo si el fabricante indica pegarlo en la tapa; en su defecto, desliza la bandeja despacio verificando que no roce."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El thermal pad se pega en el SSD o en la tapa de la carcasa?",
+      "answer": "Lo más práctico es pegarlo directamente sobre los chips del SSD (cubriendo la controladora y las memorias NAND), porque así aseguras que el calor de la zona crítica se transfiera sin desviarse. Solo conviene pegarlo en la tapa si la carcasa tiene un diseño deslizante donde el pad podría engancharse al meter la bandeja."
+    },
+    {
+      "question": "¿Pasa algo si dejo puesto uno de los plásticos protectores del thermal pad?",
+      "answer": "Sí, pierde casi toda su eficacia. Las láminas transparentes o azules están hechas de plástico aislante para evitar que el pad se ensucie antes de instalarlo. Si olvidas retirar cualquiera de los dos lados, el calor quedará retenido y tu SSD sufrirá thermal throttling igualmente."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el thermal pad de una carcasa M.2?",
+      "answer": "Un thermal pad de silicona de buena calidad dura entre 3 y 5 años sin perder propiedades en una carcasa externa. Solo debes sustituirlo si al abrir la caja notas que se ha reseco, se desmorona al tacto o suelta aceite excesivo, o si cambias el SSD por otro con distinta altura de chips."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol"
+  ]
+}

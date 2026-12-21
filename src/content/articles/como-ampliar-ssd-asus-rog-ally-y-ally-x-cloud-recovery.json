@@ -1,0 +1,187 @@
+{
+  "id": 98,
+  "slug": "como-ampliar-ssd-asus-rog-ally-y-ally-x-cloud-recovery",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Ampliar el SSD de ASUS ROG Ally y Ally X con Cloud Recovery",
+  "metaDescription": "Guía completa para instalar un 2230 en Ally o un 2280 en Ally X y restaurar Windows 11 + Armoury Crate directo desde la nube de BIOS.",
+  "primaryKeyword": "como cambiar ssd asus rog ally cloud recovery",
+  "secondaryKeywords": [
+    "como cambiar ssd asus rog ally cloud recovery paso a paso",
+    "como cambiar ssd asus rog ally cloud recovery espana latinoamerica",
+    "guia como cambiar ssd asus"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 (ROG Ally) / M.2 2280 (ROG Ally X)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "ASUS ROG Ally (Z1 / Z1 Extreme) y ASUS ROG Ally X",
+    "keyAlert": "Actualiza la BIOS antes de cambiar el SSD y conecta el cargador de 65 W o Cloud Recovery no iniciará"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ampliar el almacenamiento de tu consola ASUS sin clonar el disco viejo, instala un SSD M.2 2230 (ROG Ally original) o M.2 2280 (ROG Ally X), conecta el cargador oficial de 65 W, entra en la BIOS pulsando Volumen Abajo al encender, ve a Advanced > ASUS Cloud Recovery y conéctate por Wi-Fi. La consola descargará e instalará automáticamente Windows 11, los controladores AMD y Armoury Crate SE.",
+  "products": [
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "Recomendado para ROG Ally (2230)",
+      "bestFor": "ASUS ROG Ally Z1 / Z1 Extreme que requieren formato corto M.2 2230 nativo",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "95 € – 195 € / USD",
+      "keySpecs": [
+        "Formato compacto M.2 2230 de una sola cara",
+        "Memoria TLC de Western Digital con caché nCache 4.0",
+        "Capacidades de 1 TB y 2 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Encaja directamente en la ROG Ally original sin adaptadores",
+        "Temperaturas contenidas y memoria TLC fiable para juegos pesados"
+      ],
+      "cons": [
+        "Coste por terabyte superior al de un SSD 2280 estándar"
+      ],
+      "analysis": "El WD_BLACK SN770M es la actualización más segura para la primera generación de ASUS ROG Ally. Su formato M.2 2230 de una sola cara respeta el espacio milimétrico junto al ventilador y su memoria TLC evita caídas bruscas al descargar juegos de más de 100 GB desde Steam o Xbox Game Pass.",
+      "queryES": "WD_BLACK SN770M 2230",
+      "queryUS": "WD_BLACK SN770M 2230"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Recomendado para ROG Ally X (2280)",
+      "bestFor": "ASUS ROG Ally X con ranura estándar M.2 2280 buscando 2 TB o 4 TB eficientes",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "115 € – 245 € / USD",
+      "keySpecs": [
+        "Controladora Maxiotech MAP1602 de bajo consumo sin DRAM (HMB)",
+        "Diseño de una sola cara (single-sided) incluso en 4 TB",
+        "Compatible con lámina térmica ultrafina dentro de Ally X"
+      ],
+      "pros": [
+        "Consumo eléctrico bajísimo, ayudando a exprimir la batería de 80 Wh de Ally X",
+        "Disponible en 4 TB de una sola cara a un precio muy competitivo"
+      ],
+      "cons": [
+        "No entra en la ROG Ally original sin un adaptador en L de terceros"
+      ],
+      "analysis": "Gracias a que la ASUS ROG Ally X admite unidades M.2 2280 estándar, el Lexar NM790 es un candidato excelente. Combina velocidades de hasta 7.400 MB/s con una de las eficiencias térmicas y eléctricas más altas del mercado, además de ofrecer 4 TB en una sola cara para evitar cualquier roce con la placa o la batería.",
+      "queryES": "Lexar NM790 NVMe",
+      "queryUS": "Lexar NM790 NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-ally-vs-ally-x",
+      "heading": "Diferencias físicas clave entre ROG Ally (2230) y ROG Ally X (2280)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el SSD de reemplazo, identifica exactamente qué generación de consola tienes. La ASUS ROG Ally original (modelos RC71L con procesador Ryzen Z1 o Z1 Extreme) utiliza una ranura M.2 2230 corta de 30 milímetros de largo. Aunque existen adaptadores en forma de L vendidos por terceros para colocar un 2280 encima de la batería o el disipador, la solución oficial y térmicamente más limpia es instalar un SSD M.2 2230 nativo.",
+        "Por el contrario, la ASUS ROG Ally X (modelo RC72LA) rediseñó la placa base para incorporar una ranura M.2 2280 estándar de 80 milímetros. Esto permite instalar SSDs convencionales de portátil mucho más baratos por gigabyte y alcanzar capacidades de 4 TB sin pagar sobreprecios."
+      ],
+      "table": {
+        "caption": "Requisitos de hardware y almacenamiento: ASUS ROG Ally vs ROG Ally X",
+        "headers": [
+          "Característica",
+          "ASUS ROG Ally (2023)",
+          "ASUS ROG Ally X (2024)"
+        ],
+        "rows": [
+          [
+            "Formato M.2 nativo",
+            "M.2 2230 (30 mm)",
+            "M.2 2280 (80 mm)"
+          ],
+          [
+            "Interfaz de bus",
+            "PCIe 4.0 x4 NVMe",
+            "PCIe 4.0 x4 NVMe"
+          ],
+          [
+            "Capacidad recomendada",
+            "1 TB o 2 TB (single-sided)",
+            "2 TB o 4 TB (single-sided ideal)"
+          ],
+          [
+            "Disipador compatible",
+            "Lámina fina de cobre/grafeno (<1 mm)",
+            "Lámina fina (sin bloques gruesos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-previa-bios-y-bitlocker",
+      "heading": "Preparativos obligatorios antes de abrir la consola",
+      "level": 2,
+      "paragraphs": [
+        "Saltarse la preparación previa es la causa principal por la que ASUS Cloud Recovery arroja errores de certificado o servidor tras cambiar el SSD. Antes de tocar un solo tornillo, enciende tu consola con el SSD original, abre MyASUS y Windows Update y asegúrate de tener instalada la última versión de la BIOS disponible.",
+        "Además, comprueba la fecha y hora del sistema y desactiva el Cifrado de dispositivo (o BitLocker) en Configuración de Windows si planeas reutilizar el SSD antiguo en una carcasa USB externa para recuperar archivos más adelante. Carga la batería por encima del 50 % y ten a mano un destornillador de precisión Phillips PH0 o PH1 y una púa plástica de apertura."
+      ],
+      "bullets": [
+        "Actualiza la BIOS desde MyASUS antes de desmontar la tapa trasera.",
+        "Ten listo el cargador oficial USB-C de 65 W (o superior con Power Delivery).",
+        "Asegura una red Wi-Fi estable de 5 GHz con contraseña sencilla (sin portales cautivos de hotel)."
+      ]
+    },
+    {
+      "id": "cambio-fisico-ssd-paso-a-paso",
+      "heading": "Instalación física del nuevo SSD en ROG Ally y Ally X",
+      "level": 2,
+      "paragraphs": [
+        "Apaga completamente la consola desde Windows (no la dejes en suspensión) y retira cualquier tarjeta microSD que tengas insertada. Coloca la consola boca abajo sobre una superficie suave para no rayar los joysticks y retira los 6 tornillos traseros. En ambos modelos, el tornillo inferior central suele quedar cautivo en la tapa para ayudar a separar la carcasa.",
+        "Con la púa plástica, libera con suavidad las pestañas alrededor del chasis. En la ROG Ally X, la tapa trasera lleva conectados los cables planos de los botones traseros M1/M2: levántala como un libro hacia un lado o desconecta su cinta con cuidado antes de retirarla del todo. Desconecta el cable de la batería para trabajar sin corriente, retira el tornillo del SSD original, desliza la lámina protectora negra hacia el nuevo SSD, insértalo en ángulo de 30 grados, atorníllalo, vuelve a conectar la batería y cierra la tapa."
+      ],
+      "callout": {
+        "label": "Seguridad Eléctrica",
+        "text": "Tanto en ROG Ally como en ROG Ally X existe un sensor de luz ambiental en la placa que impide encender la consola sin la tapa trasera puesta. Tras cerrar la consola, debes conectar obligatoriamente el cargador de corriente la primera vez para que despierte de la desconexión de batería."
+      }
+    },
+    {
+      "id": "restauracion-asus-cloud-recovery",
+      "heading": "Cómo usar ASUS Cloud Recovery desde la BIOS paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Con la consola cerrada y el cargador de 65 W conectado, mantén pulsado el botón de Volumen Abajo (-) y pulsa el botón de encendido hasta que aparezca la pantalla gris de la BIOS (UEFI Utility). Suelta el botón de volumen y pulsa el botón Y del mando (o toca 'Advanced Mode' en la pantalla táctil).",
+        "Dirígete a la pestaña 'Advanced' y selecciona 'ASUS Cloud Recovery'. El asistente comprobará si el cargador está enchufado y te pedirá aceptar las condiciones para conectarte a tu red Wi-Fi. Una vez conectado, validará el número de serie de tu consola contra los servidores de ASUS, descargará el entorno de recuperación y comenzará a instalar Windows 11 Home limpio junto con todos los controladores específicos y Armoury Crate SE."
+      ],
+      "bullets": [
+        "Duración estimada: entre 45 y 90 minutos según la velocidad de tu fibra/Wi-Fi.",
+        "La consola se reiniciará entre 3 y 5 veces de forma automática: no la apagues ni desconectes el cargador.",
+        "Si aparece un error de servidor o tiempo de espera, verifica que la fecha y hora en la pestaña Main de la BIOS sean correctas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo la licencia de Windows 11 al cambiar el SSD con Cloud Recovery?",
+      "answer": "No. La clave de Windows 11 Home viene grabada en la placa base (chip UEFI) de tu ROG Ally o Ally X. Al completar ASUS Cloud Recovery, Windows se activará automáticamente en cuanto te conectes a internet."
+    },
+    {
+      "question": "¿Es mejor usar ASUS Cloud Recovery o clonar el SSD antiguo?",
+      "answer": "Si ya tienes cientos de gigabytes de juegos instalados y configuraciones personalizadas, clonar con una carcasa USB-C y Macrium Reflect o Rescuezilla es más rápido. Si quieres una instalación limpia desde cero sin gastar en una carcasa externa, Cloud Recovery es gratuito y oficial."
+    },
+    {
+      "question": "¿Puedo instalar un SSD con disipador grueso en la ASUS ROG Ally X?",
+      "answer": "No. Los disipadores de aluminio gruesos pensados para PlayStation 5 o PC de escritorio no caben dentro de la carcasa trasera de la Ally X. Utiliza un SSD sin disipador o añade únicamente una lámina de grafeno o cobre de menos de 1 mm de grosor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

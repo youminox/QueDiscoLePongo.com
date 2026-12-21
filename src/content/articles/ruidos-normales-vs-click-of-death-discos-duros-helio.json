@@ -1,0 +1,193 @@
+{
+  "id": 198,
+  "slug": "ruidos-normales-vs-click-of-death-discos-duros-helio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Ruidos Normales vs Fallo Inminente ('Click of Death') en HDD",
+  "metaDescription": "Aprende a diferenciar el chasquido acústico normal de los discos de helio de 12–20 TB del golpe rítmico mortal de cabezales dañados.",
+  "primaryKeyword": "ruido disco duro normal vs fallo click of death",
+  "secondaryKeywords": [
+    "ruido disco duro normal vs fallo click of death paso a paso",
+    "ruido disco duro normal vs fallo click of death espana latinoamerica",
+    "guia ruido disco duro normal"
+  ],
+  "amazonBrandsModels": [
+    "Seagate Exos X18",
+    "WD Red Plus"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" CMR / Sellados en Helio",
+    "interfaceBus": "SATA III 6 Gbps (7.200 / 5.400 rpm)",
+    "compatibleSystems": "PC de escritorio, NAS Synology/QNAP, Carcasas 3.5\"",
+    "keyAlert": "Los discos empresariales y NAS de gran capacidad hacen 'clics' periódicos de mantenimiento (PWL) que son 100 % normales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1366,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un disco duro de gran capacidad (especialmente los modelos sellados con helio de 12 TB a 20 TB) emite un ligero 'toc' o chasquido cada 5 segundos en reposo por diseño (Wear Leveling preventivo); esto es completamente normal. En cambio, el temido 'Click of Death' suena como un chasquido metálico rápido, repetitivo y rítmico acompañado de bloqueos del sistema, errores de lectura o desaparición de la unidad en Windows/NAS.",
+  "products": [
+    {
+      "name": "WD Red Plus",
+      "badge": "NAS Silencioso Recomendado",
+      "bestFor": "Quienes montan un NAS en el salón o despacho y buscan menor nivel acústico en reposo",
+      "interfaceSpec": "HDD 3.5\" SATA III / Tecnología CMR",
+      "speedReadWrite": "175 – 215 MB/s (según capacidad)",
+      "priceRange": "115 € – 260 € / $110 – $250 USD (4 TB – 12 TB)",
+      "keySpecs": [
+        "Grabación magnética convencional CMR apta para RAID",
+        "Firmware NASware 3.0 con control de vibración y recuperación de errores",
+        "Menor ruido de giro en modelos de aire hasta 8–10 TB"
+      ],
+      "pros": [
+        "Muy equilibrado en vibraciones y temperatura para NAS domésticos",
+        "Fiabilidad contrastada 24/7 con 3 años de garantía"
+      ],
+      "cons": [
+        "Las versiones de 10 TB a 14 TB son más audibles al buscar datos"
+      ],
+      "analysis": "Si vas a reemplazar un disco duro que empieza a fallar dentro de un NAS Synology o QNAP doméstico, el WD Red Plus es una de las opciones más equilibradas entre fiabilidad CMR y confort acústico. Sus modelos de 4 TB a 8 TB giran con suavidad y evitan el zumbido seco propio de los discos de centro de datos, aunque cualquier modelo moderno sigue realizando movimientos preventivos de cabezal.",
+      "queryES": "WD Red Plus 8TB 12TB HDD NAS CMR",
+      "queryUS": "WD Red Plus 8TB 12TB NAS internal hard drive"
+    },
+    {
+      "name": "Seagate Exos X18",
+      "badge": "Máxima Capacidad y Durabilidad",
+      "bestFor": "Torres bien aisladas, servidores y NAS donde prima el coste por terabyte sobre el silencio",
+      "interfaceSpec": "HDD 3.5\" SATA III / Helio + CMR (7.200 rpm)",
+      "speedReadWrite": "270 MB/s sostenidos",
+      "priceRange": "240 € – 320 € / $225 – $300 USD (14 TB – 18 TB)",
+      "keySpecs": [
+        "Diseño sellado con helio para alojar 9 platos de alta densidad",
+        "Clasificación empresarial de 550 TB/año y 5 años de garantía",
+        "Función PWL (Preventive Wear Leveling) activa cada pocos segundos"
+      ],
+      "pros": [
+        "Excelente precio por terabyte y gran velocidad secuencial",
+        "Construcción robusta pensada para funcionar años sin apagarse"
+      ],
+      "cons": [
+        "Acústica marcada: se escuchan claramente las búsquedas y el clic PWL"
+      ],
+      "analysis": "El Seagate Exos X18 es el protagonista habitual de las dudas sobre ruidos raros en foros. Al ser un disco empresarial de 7.200 rpm sellado con helio, sus actuadores mueven los cabezales con mucha fuerza y ejecutan la rutina PWL cada 5 segundos cuando está inactivo. Ese 'tump' grave es síntoma de buena salud mecánica, no de avería.",
+      "queryES": "Seagate Exos X18 16TB 18TB disco duro",
+      "queryUS": "Seagate Exos X18 16TB 18TB enterprise HDD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenan-los-discos-de-helio-pwl",
+      "heading": "Por qué los discos modernos de helio hacen un 'clic' cada 5 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Quien pasa de un viejo disco duro de 2 TB o 4 TB a un modelo moderno de 12 TB, 16 TB o 20 TB suele llevarse un susto la primera noche: incluso con el ordenador sin hacer nada, se escucha un suave golpe sordo cada pocos segundos, como un reloj lento dentro de la torre o el NAS.",
+        "Este comportamiento se debe a una función de firmware llamada PWL (Preventive Wear Leveling). Si los cabezales permanecieran flotando exactamente sobre la misma pista mientras el disco gira en reposo, el lubricante del plato y la superficie magnética sufrirían desgaste localizado. Para evitarlo, la controladora mueve brevemente el brazo actuador hacia otra zona cada cinco segundos. En discos con muchos platos y carcasas rígidas selladas con helio (como los Seagate Exos, IronWolf Pro o WD Ultrastar/Red Pro), ese movimiento resuena con un tono grave muy característico."
+      ],
+      "callout": {
+        "label": "Dato Clave de Diagnóstico",
+        "text": "Un disco duro sano con PWL nunca congela Windows ni da errores de lectura. Si el sonido ocurre solo cuando el disco está en reposo y desaparece al copiar archivos, es mantenimiento normal del fabricante."
+      }
+    },
+    {
+      "id": "guia-sonora-normal-vs-fallo-critico",
+      "heading": "Guía sonora: cómo distinguir ruidos normales del 'Click of Death'",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero 'Click of Death' (clic de la muerte) ocurre cuando el brazo lector pierde su referencia servo o un cabezal está dañado físicamente. Al no poder leer la pista de calibración, el brazo golpea repetidamente contra el tope mecánico interno intentando reiniciarse una y otra vez. A diferencia del PWL, este sonido es metálico, rápido y va acompañado de fallos graves en el sistema operativo."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el tipo de sonido y síntomas del disco duro",
+        "headers": [
+          "Sonido percibido",
+          "Frecuencia / Patrón",
+          "Síntomas en PC o NAS",
+          "Diagnóstico y acción"
+        ],
+        "rows": [
+          [
+            "Golpe sordo o 'toc' grave",
+            "1 vez cada ~5 seg en reposo",
+            "Ninguno; SMART en verde y velocidad normal",
+            "Normal (función PWL en discos de helio/NAS)"
+          ],
+          [
+            "Matraca rápida o burbujeo",
+            "Solo al abrir carpetas o juegos",
+            "LED de actividad parpadeando rápido",
+            "Normal (movimiento rápido de cabezales buscando datos)"
+          ],
+          [
+            "Clic metálico seco y repetido",
+            "Ritmo constante (tic-tic-tic cada 0,5 seg)",
+            "El disco tarda en aparecer, congela el PC o desaparece",
+            "CRÍTICO: Click of Death. Apaga o copia lo urgente ya"
+          ],
+          [
+            "Pitido suave + parada de giro",
+            "Al encender durante 10–15 seg",
+            "No aparece en BIOS ni Administrador de discos",
+            "CRÍTICO: Motor o cabezal atascado en los platos"
+          ],
+          [
+            "Zumbido agudo o chirrido continuo",
+            "Constante mientras gira",
+            "Errores CRC o sectores pendientes en SMART",
+            "PELIGRO: Desgaste de rodamientos o roce de cabezal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-verificar-salud-smart-antes-de-que-muera",
+      "heading": "Cómo comprobar la salud real con datos SMART sin estrés para el disco",
+      "level": 2,
+      "paragraphs": [
+        "El oído orienta, pero el veredicto definitivo lo dan los atributos SMART internos del disco duro. En Windows puedes usar herramientas gratuitas ligeras como CrystalDiskInfo, y en un NAS Synology o QNAP basta con abrir el Administrador de almacenamiento y revisar el informe SMART extendido.",
+        "No hace falta entender los treinta parámetros técnicos; concéntrate en tres contadores críticos cuyos valores en bruto (Raw Values) deben ser siempre cero en un disco sano:"
+      ],
+      "bullets": [
+        "05 (Reallocated Sectors Count / Sectores reasignados): indica bloques dañados que el disco ya ha tenido que sustituir por reservas.",
+        "C5 (Current Pending Sector Count / Sectores pendientes): sectores inestables que el disco no logra leer con fiabilidad en este momento.",
+        "C6 (Uncorrectable Sector Count / Sectores no corregibles): fallo grave en la superficie magnética que provoca pérdida de datos o congelamientos."
+      ]
+    },
+    {
+      "id": "protocolo-emergencia-si-escuchas-click-of-death",
+      "heading": "Qué hacer de inmediato si confirmas un fallo mecánico real",
+      "level": 2,
+      "paragraphs": [
+        "Si escuchas el golpeteo rítmico metálico y Windows se queda colgado intentando abrir una carpeta, cada minuto que el disco pasa encendido empeora la avería: un cabezal rozando el plato magnético puede rayar la capa de datos de forma irreversible. Lo peor que puedes hacer en ese momento es ejecutar herramientas de reparación como CHKDSK o desfragmentadores, ya que fuerzan miles de lecturas sobre zonas dañadas.",
+        "Si los datos no son críticos o ya tienes copia de seguridad, tramita la garantía (RMA) o sustituye el disco en el RAID del NAS. Si necesitas salvar fotos o documentos irreemplazables sin copia, copia primero las carpetas más importantes de una en una (nunca selecciones todo el disco a la vez) o apaga la unidad inmediatamente para llevarla a un laboratorio profesional de recuperación en sala limpia.",
+        "Por último, una vez que instales el disco de reemplazo, asegúrate de fijarlo con los cuatro tornillos y sus arandelas de goma antivibración en la bandeja del NAS o de la torre. La resonancia mecánica acumulada en chasis metálicos baratos amplifica cualquier sonido normal de giro y puede acelerar el desgaste prematuro de los actuadores en configuraciones multidisco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede desactivar el sonido PWL cada 5 segundos en discos Seagate Exos o WD?",
+      "answer": "No existe una opción de usuario para desactivar el Preventive Wear Leveling porque protege la vida útil del disco duro y evita el desgaste de los platos. Si el ruido te molesta en un despacho silencioso, la única solución práctica es mover el NAS a otra habitación o usar soportes de goma antivibración en la caja."
+    },
+    {
+      "question": "¿Por qué CrystalDiskInfo marca 'Bueno' si escucho ruidos raros?",
+      "answer": "Si los contadores SMART críticos (05, C5 y C6) están en cero y el disco responde rápido al copiar archivos, el ruido que escuchas es mecánicamente normal (como el PWL o búsquedas aleatorias intensas). Solo si el sonido coincide con lentitud extrema o errores de lectura debes desconfiar aunque el estado general aún no haya cambiado a Riesgo."
+    },
+    {
+      "question": "¿Sirve meter un disco duro con Click of Death en el congelador?",
+      "answer": "No, es un mito peligroso de hace veinte años. En discos modernos de alta densidad y especialmente en modelos sellados con helio, la condensación de humedad al sacar el disco del frío destruye la electrónica y daña los cabezales microscópicos de forma definitiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": 7,
+  "slug": "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Mejores SSD para Ampliar Laptops: Fríos y de Bajo Consumo",
+  "metaDescription": "Los SSD M.2 Single-Sided que menos calientan y cuidan la batería de tu portátil Windows: Samsung 990 EVO Plus, WD Blue SN580, Crucial T500 y Lexar NM790.",
+  "primaryKeyword": "mejores ssd para laptop bajo consumo",
+  "secondaryKeywords": [
+    "mejores ssd para laptop bajo consumo espana",
+    "mejores ssd para laptop bajo consumo latinoamerica",
+    "comparativa mejores ssd para laptop amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 EVO Plus",
+    "WD Blue SN580",
+    "Crucial T500",
+    "Lexar NM790",
+    "SK hynix Platinum P41"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 Single-Sided (una sola cara)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+    "compatibleSystems": "Laptops / Portátiles Windows, ultrabooks y mini PC",
+    "keyAlert": "Evita SSD con disipador grueso o doble cara (Double-Sided) en ultrabooks: pueden no cerrar la tapa inferior o doblar el conector M.2."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "13 min de lectura",
+  "wordCount": 2528,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-ssd-para-ampliar-laptops-bajo-consumo.webp",
+  "imageAlt": "Mejores SSD para Ampliar Laptops: Fríos y de Bajo Consumo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Para ampliar un portátil o laptop sin disparar las temperaturas ni recortar la autonomía, el Samsung 990 EVO Plus lidera por su eficiencia energética gracias a su controladora de 5 nm y diseño de una sola cara. Si buscas gastar menos con frescura térmica sobresaliente, el WD Blue SN580 es la compra más equilibrada, mientras que el Crucial T500 destaca para edición pesada con caché DRAM.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 NVMe fríos y de bajo consumo para laptops",
+    "headers": [
+      "Modelo",
+      "Interfaz y Formato",
+      "Lectura / Escritura",
+      "Caché y Memoria",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Samsung 990 EVO Plus",
+        "PCIe 4.0 x4 / 5.0 x2 · 2280 1 cara",
+        "7.250 / 6.300 MB/s",
+        "HMB · V-NAND TLC 8ª gen",
+        "Equilibrio total y autonomía"
+      ],
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4 · 2280 1 cara",
+        "4.150 / 4.150 MB/s",
+        "HMB · BiCS5 TLC",
+        "Mejor calidad-precio y frío"
+      ],
+      [
+        "Crucial T500",
+        "PCIe 4.0 x4 · 2280 1 cara",
+        "7.400 / 7.000 MB/s",
+        "DRAM LPDDR4 · TLC 232 capas",
+        "Creadores y trabajo pesado"
+      ],
+      [
+        "Lexar NM790",
+        "PCIe 4.0 x4 · 2280 1 cara",
+        "7.400 / 6.500 MB/s",
+        "HMB · YMTC TLC 232 capas",
+        "Gran capacidad (hasta 4 TB)"
+      ],
+      [
+        "SK hynix Platinum P41",
+        "PCIe 4.0 x4 · 2280 1 cara",
+        "7.000 / 6.500 MB/s",
+        "DRAM LPDDR4 · TLC 176 capas",
+        "Máxima respuesta IOPS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 990 EVO Plus",
+      "badge": "Ganador Global",
+      "bestFor": "Ultrabooks y laptops de uso diario o profesional que priorizan batería y cero thermal throttling",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe 2.0 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "85 € – 155 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung Piccolo de 5 nm recubierta en níquel",
+        "Memoria Samsung V-NAND TLC de 8ª generación con HMB (sin DRAM)",
+        "600 TBW por cada terabyte y 5 años de garantía"
+      ],
+      "pros": [
+        "Eficiencia energética líder en su clase (consumo muy bajo en reposo y bajo carga)",
+        "PCB de una sola cara incluso en la versión de 4 TB",
+        "Temperatura de trabajo contenida sin necesitar disipador voluminoso"
+      ],
+      "cons": [
+        "Al carecer de DRAM física, su rendimiento cae en escrituras aleatorias extremas sostenidas",
+        "Precio ligeramente superior al de rivales sin DRAM como el Lexar NM790"
+      ],
+      "analysis": "El Samsung 990 EVO Plus corrige por completo las limitaciones de su predecesor y se posiciona como la unidad de referencia para portátiles modernos. Gracias a su controladora fabricada en nodo de 5 nanómetros y al uso inteligente de la tecnología Host Memory Buffer (HMB), elimina el consumo continuo de un chip DRAM dedicado sin sacrificar fluidez al abrir programas pesados o compilar código. En pruebas reales dentro de chasis delgados con ventilación limitada, mantiene temperaturas entre 6 y 10 grados por debajo de unidades PCIe 4.0 veteranas con DRAM de alto consumo. Además, su etiqueta trasera actúa como lámina dispersora de cobre, facilitando el contacto con la almohadilla térmica del portátil. Incluso en el modelo de 4 TB conserva todos los chips en una sola cara del PCB, evitando presiones mecánicas en ranuras M.2 muy pegadas a la placa base.",
+      "queryES": "Samsung 990 EVO Plus SSD NVMe M2",
+      "queryUS": "Samsung 990 EVO Plus NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Portátiles de gama media, estudiantes y ampliaciones económicas que buscan silencio y frescura",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "60 € – 115 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Western Digital interna de bajo consumo sin DRAM",
+        "Memoria NAND Kioxia/WD BiCS5 TLC de 112 capas",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Uno de los SSD NVMe más fríos del mercado bajo cargas cotidianas",
+        "Caché nCache 4.0 muy amplia que absorbe transferencias grandes sin desplomarse",
+        "Precio imbatible en Amazon tanto en 1 TB como en 2 TB"
+      ],
+      "cons": [
+        "Velocidad secuencial limitada a ~4.150 MB/s (no exprime el tope PCIe 4.0)",
+        "No disponible en versión de 4 TB en formato estándar"
+      ],
+      "analysis": "Aunque sobre el papel los 4.150 MB/s del WD Blue SN580 parezcan modestos frente a los modelos de 7.400 MB/s, en un portátil real la diferencia al arrancar Windows, navegar o jugar es prácticamente imperceptible. Su gran virtud reside en el comportamiento térmico: al operar con frecuencias de reloj moderadas y sin módulo DRAM adicional, apenas genera calor residual en el interior de la laptop, lo que evita que los ventiladores del equipo se activen sin necesidad. Su algoritmo híbrido nCache 4.0 reserva una porción generosa de celdas en modo SLC para copiar decenas de gigabytes a máxima velocidad antes de estabilizarse. Es también una apuesta segura para portátiles algo más antiguos limitados a PCIe 3.0, donde funcionará al tope del bus (~3.500 MB/s) consumiendo menos energía que casi cualquier disco de generación anterior.",
+      "queryES": "WD Blue SN580 1TB 2TB NVMe SSD",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    },
+    {
+      "name": "Crucial T500",
+      "badge": "Mejor con DRAM",
+      "bestFor": "Portátiles workstation, edición de vídeo 4K y desarrollo de software con cargas de escritura intensiva",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 160 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E25 eficiente + caché DRAM LPDDR4 integrada",
+        "Memoria Micron TLC de 232 capas de alta densidad",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Combina velocidades tope de PCIe 4.0 con DRAM física y bajo consumo en reposo",
+        "Excelente rendimiento aleatorio 4K, clave para bases de datos y máquinas virtuales",
+        "Diseño de una sola cara en 1 TB y 2 TB (la versión sin disipador cabe en cualquier laptop)"
+      ],
+      "cons": [
+        "Cuando se llena por encima del 80 % y se agota su caché pSLC, la escritura sostenida baja",
+        "Asegúrate de comprar la variante sin disipador (Heatsink) para portátiles"
+      ],
+      "analysis": "Hasta la llegada del Crucial T500, montar un SSD PCIe 4.0 con memoria DRAM dedicada dentro de un portátil delgado implicaba lidiar con temperaturas elevadas. Crucial resolvió esta ecuación combinando la controladora Phison E25 —diseñada específicamente para reducir el consumo por gigabyte transferido— con su memoria TLC de 232 capas. El resultado es una unidad capaz de rozar los 7.400 MB/s en lectura y ofrecer tiempos de acceso instantáneos en proyectos pesados de Premiere, DaVinci Resolve o Docker, manteniendo un consumo en reposo inferior a 50 mW gracias a los estados de suspensión L1.2 bien optimizados. Al elegirlo en Amazon, verifica siempre seleccionar la edición estándar plana sin disipador de aluminio preinstalado para garantizar la compatibilidad física con la tapa inferior de tu laptop.",
+      "queryES": "Crucial T500 1TB 2TB sin disipador NVMe",
+      "queryUS": "Crucial T500 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Mejor en 4 TB Single-Sided",
+      "bestFor": "Usuarios que necesitan ampliar su portátil a 2 TB o 4 TB al mejor coste por gigabyte",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 245 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 de 12 nm sin DRAM (HMB)",
+        "Memoria NAND TLC de 232 capas de altísima densidad",
+        "1.000 TBW (1 TB), 1.500 TBW (2 TB), 3.000 TBW (4 TB)"
+      ],
+      "pros": [
+        "Versión de 4 TB completamente plana de una sola cara (raro en el mercado)",
+        "Resistencia TBW muy por encima de la media del sector",
+        "Consumo eléctrico mínimo en reposo y bajo carga mixta"
+      ],
+      "cons": [
+        "Sin cifrado por hardware AES-256 integrado (usa BitLocker por software si lo necesitas)",
+        "Software de gestión de Lexar más básico que Samsung Magician"
+      ],
+      "analysis": "El Lexar NM790 se ha ganado un hueco indiscutible entre quienes amplían laptops gaming y ultrabooks por una razón técnica muy concreta: su combinación de controladora Maxio MAP1602 y chips NAND de 232 capas permite empaquetar hasta 4 TB en un PCB de una sola cara. La mayoría de SSD de 4 TB del mercado colocan chips en ambos lados del circuito impreso, lo que impide instalarlos en ranuras M.2 con conectores bajos o componentes debajo en placas base de portátiles. Además de su perfil delgado, destaca por una eficiencia térmica sorprendente para tratarse de un disco de 7.400 MB/s y por ofrecer cifras de durabilidad TBW que duplican a rivales más caros, respaldadas por 5 años de garantía oficial.",
+      "queryES": "Lexar NM790 SSD 2TB 4TB NVMe",
+      "queryUS": "Lexar NM790 NVMe SSD"
+    },
+    {
+      "name": "SK hynix Platinum P41",
+      "badge": "Rey de Eficiencia con DRAM",
+      "bestFor": "Quienes buscan máxima respuesta en multitarea extrema y gaming portátil sin perder autonomía",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.000 / 6.500 MB/s",
+      "priceRange": "95 € – 170 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora propia SK hynix Aries + DRAM LPDDR4",
+        "Memoria 176-Layer 4D NAND TLC de fabricación propia",
+        "750 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Mejor relación rendimiento por vatio entre los SSD con caché DRAM",
+        "Rendimiento aleatorio sobresaliente incluso cuando la unidad supera el 75 % de ocupación",
+        "Componentes 100 % propios (controladora, DRAM y NAND) con control de calidad estricto"
+      ],
+      "cons": [
+        "Solo se comercializa hasta 2 TB de capacidad",
+        "Suele ser más caro y sufrir fluctuaciones de stock en Amazon España"
+      ],
+      "analysis": "SK hynix diseñó el Platinum P41 pensando específicamente en la eficiencia energética móvil. Al fabricar internamente la controladora Aries, la memoria DRAM LPDDR4 de bajo voltaje y las celdas NAND TLC de 176 capas, todo el conjunto opera con una sincronización eléctrica difícil de igualar por ensambladores de terceros. A diferencia de otros discos rápidos que se calientan en segundos cuando copian bibliotecas completas de juegos o archivos RAW, el P41 mantiene una curva térmica estable y un rendimiento de escritura sostenida muy sólido tras agotarse la caché SLC. Su única limitación es la ausencia de una variante de 4 TB y un precio que suele situarse en la parte alta de la tabla, aunque durante ofertas puntuales es una compra magistral.",
+      "queryES": "SK hynix Platinum P41 1TB 2TB NVMe",
+      "queryUS": "SK hynix Platinum P41 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-single-sided-en-laptops",
+      "heading": "Por qué el formato Single-Sided es obligatorio en portátiles modernos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres la tapa inferior de un ultrabook o de una laptop gaming reciente para ampliar el almacenamiento, el espacio vertical disponible sobre la placa base suele ser de apenas 2 a 3 milímetros. Los SSD M.2 2280 de doble cara (Double-Sided) integran chips NAND tanto arriba como abajo del circuito impreso, aumentando su grosor total y provocando que la parte trasera choque contra condensadores, cables planos o la propia chapa de la placa.",
+        "Todos los modelos seleccionados en este análisis —desde el WD Blue SN580 hasta el Lexar NM790 de 4 TB— utilizan un diseño Single-Sided puro. Esto significa que la cara inferior del SSD es completamente lisa, asegurando un encaje perfecto sin forzar el zócalo M.2 y permitiendo que la almohadilla térmica del portátil apoye de forma uniforme."
+      ],
+      "bullets": [
+        "Grosor máximo habitual de un SSD Single-Sided: ~2,23 mm frente a los ~3,88 mm de un Double-Sided.",
+        "Evita instalar disipadores de aluminio de terceros con aletas dentro de una laptop: la carcasa no cerrará.",
+        "Si tu portátil incluye una lámina metálica o almohadilla térmica de fábrica sobre la ranura, reutilízala siempre sobre el nuevo SSD."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si tu portátil tiene una ranura M.2 secundaria muy corta (formato 2230 o 2242), ninguno de estos SSD 2280 cabrá físicamente. Comprueba el tamaño exacto antes de comprar."
+      }
+    },
+    {
+      "id": "consumo-bateria-y-estados-de-suspension",
+      "heading": "Cómo afecta el SSD a la batería y al ruido de los ventiladores",
+      "level": 2,
+      "paragraphs": [
+        "Un SSD NVMe no consume energía únicamente cuando copias archivos grandes; su impacto real en la autonomía de un portátil se decide en los estados de reposo (APST / L1.2) entre clics del usuario y durante la navegación web ligera. Un disco antiguo o de sobremesa con controladora ineficiente puede consumir entre 1,5 W y 2,5 W en reposo activo, restando entre 30 y 50 minutos de batería por ciclo.",
+        "Además, en equipos donde la ranura M.2 comparte cámara de aire con el procesador o la tarjeta de red Wi-Fi, un SSD que supera fácilmente los 75 °C eleva la temperatura interna general del chasis. Esto obliga a la curva de ventiladores del fabricante a girar más rápido incluso haciendo tareas de oficina."
+      ],
+      "bullets": [
+        "Los SSD modernos con nodo de 5 nm o 12 nm (990 EVO Plus, SN580, NM790) bajan a menos de 50 mW en reposo profundo.",
+        "En equipos con Windows 11, mantener activado el modo de energía equilibrado permite que el controlador NVMe entre en estado L1.2 al instante."
+      ]
+    },
+    {
+      "id": "dram-vs-hmb-en-portatiles",
+      "heading": "Caché DRAM vs HMB: ¿cuál conviene más en una laptop?",
+      "level": 2,
+      "paragraphs": [
+        "Durante años se asumió que cualquier SSD sin memoria DRAM dedicada era lento. Esa regla cambió con la llegada de PCIe 4.0 y la maduración del protocolo Host Memory Buffer (HMB), que reserva una pequeña fracción de unos 32 MB a 64 MB de la memoria RAM del sistema para almacenar la tabla de mapeo de datos del SSD.",
+        "Para el 90 % de usuarios de portátiles (ofimática, estudios, gaming, fotografía ocasional), un SSD HMB como el Samsung 990 EVO Plus o el WD Blue SN580 ofrece la ventaja de consumir menos electricidad y generar menos calor al eliminar un chip físico adicional. Solo si compilas proyectos enormes, manejas máquinas virtuales pesadas o editas vídeo multicámara a diario notarás el extra de consistencia que aportan el Crucial T500 o el SK hynix Platinum P41 con DRAM LPDDR4."
+      ]
+    },
+    {
+      "id": "compatibilidad-pcie-3-y-clonacion",
+      "heading": "Compatibilidad con laptops PCIe 3.0 y consejos para clonar Windows",
+      "level": 2,
+      "paragraphs": [
+        "Si tu portátil es de 2019 o 2020 y su ranura M.2 funciona bajo PCIe 3.0 x4, puedes instalar cualquiera de estos SSD PCIe 4.0 sin problemas. El bus es totalmente retrocompatible: el disco negociará la conexión a 3.0 y entregará hasta ~3.500 MB/s reales, funcionando además todavía más fresco al no trabajar al máximo de frecuencia.",
+        "Si tu laptop solo dispone de una ranura M.2 y quieres sustituir el disco principal sin reinstalar Windows ni perder tus programas, necesitarás una carcasa externa USB-C NVMe de unos 15–20 €/$ para clonar el sistema antes de abrir el equipo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Desactiva temporalmente el cifrado BitLocker en Windows antes de clonar tu SSD original, o asegúrate de tener guardada tu clave de recuperación de 48 dígitos en tu cuenta de Microsoft."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD adecuado según tu portátil",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra en Amazon, confirma tres puntos técnicos de tu equipo: el formato físico admitido (casi siempre M.2 2280, aunque modelos ultracompactos como algunos Dell XPS, Surface o Asus ROG usan 2230), si dispones de una segunda ranura libre o tendrás que reemplazar la principal, y cuál es tu presupuesto por terabyte.",
+      "Para la inmensa mayoría de portátiles Windows, el Samsung 990 EVO Plus de 1 TB o 2 TB representa el punto dulce entre velocidad, temperaturas bajas y fiabilidad a largo plazo. Si tu objetivo es maximizar cada euro o dólar para dar nueva vida a un portátil con 4 o 5 años, el WD Blue SN580 ofrece un rendimiento sobrado manteniendo el equipo silencioso. Por último, si necesitas 4 TB en un portátil delgado para llevar bibliotecas completas de fotografía o videojuegos, el Lexar NM790 es prácticamente la única opción de alta velocidad con diseño de una sola cara que encaja sin riesgos mecánicos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 en un portátil que solo soporta PCIe 3.0?",
+      "answer": "Sí, la interfaz PCIe es totalmente retrocompatible en ambos sentidos. Un SSD PCIe 4.0 funcionará sin errores en una ranura PCIe 3.0, limitando su velocidad máxima teórica a unos 3.500 MB/s, pero conservando todas sus ventajas de eficiencia energética y durabilidad para futuras actualizaciones."
+    },
+    {
+      "question": "¿Necesito comprar un disipador para el SSD dentro de mi laptop?",
+      "answer": "No compres disipadores rígidos de aluminio con aletas porque impedirán cerrar la tapa inferior del portátil. Si tu laptop no trae una almohadilla térmica de serie, puedes usar una lámina fina de grafeno o cobre de 0,5 mm de grosor como máximo para repartir el calor sin añadir altura."
+    },
+    {
+      "question": "¿Qué capacidad conviene más elegir hoy: 1 TB o 2 TB?",
+      "answer": "Actualmente 1 TB es el mínimo recomendable si instalas aplicaciones pesadas o varios juegos modernos, pero la versión de 2 TB suele ofrecer mejor coste por gigabyte y el doble de resistencia TBW. Además, los SSD rinden mejor y se desgastan menos cuando no superan el 80 % de ocupación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd",
+    "laptops-con-bahia-sata-vacia-sin-cable-flex-ni-bracket"
+  ]
+}

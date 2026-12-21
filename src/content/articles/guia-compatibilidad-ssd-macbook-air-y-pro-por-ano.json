@@ -1,0 +1,205 @@
+{
+  "id": 66,
+  "slug": "guia-compatibilidad-ssd-macbook-air-y-pro-por-ano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Compatibilidad de SSD en MacBook Air y Pro por Año (2012–2026)",
+  "metaDescription": "Tabla histórica completa: qué modelos usan SATA 2.5\", cuáles aceptan M.2 NVMe con adaptador Sintech y cuáles tienen memoria soldada.",
+  "primaryKeyword": "compatibilidad ssd macbook air pro por ano",
+  "secondaryKeywords": [
+    "compatibilidad ssd macbook air pro por ano paso a paso",
+    "compatibilidad ssd macbook air pro por ano espana latinoamerica",
+    "guia compatibilidad ssd macbook air"
+  ],
+  "amazonBrandsModels": [
+    "Sintech Adaptador MacBook",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SATA 2.5\" / Propietario Apple / Soldado (BGA)",
+    "interfaceBus": "SATA III / PCIe NVMe / Bus unificado Apple Silicon",
+    "compatibleSystems": "MacBook Air (2010–2026) y MacBook Pro (2009–2026)",
+    "keyAlert": "Todos los MacBook con Touch Bar (2016+) y Apple Silicon M1/M2/M3/M4/M5 tienen el SSD soldado a la placa base"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo puedes ampliar el SSD interno en los MacBook Pro no Retina hasta mediados de 2012 (SATA 2.5\"), en los MacBook Pro Retina de 2012 a 2015 y en los MacBook Air de 2013 a 2017 (mediante adaptador M.2 NVMe tipo Sintech, salvo excepciones). Desde 2016 en adelante —incluidos todos los modelos con Apple Silicon M1 a M5— el almacenamiento viene soldado de fábrica.",
+  "products": [
+    {
+      "name": "Sintech Adaptador MacBook",
+      "badge": "Imprescindible Intel 2013–2017",
+      "bestFor": "MacBook Air (2013–2017) y MacBook Pro Retina (finales 2013–2015)",
+      "interfaceSpec": "Adaptador M.2 Key-M NVMe a conector Apple 12+16 pines",
+      "speedReadWrite": "Hasta 3.000 MB/s (según generación PCIe del Mac)",
+      "priceRange": "12 € – 18 € / USD",
+      "keySpecs": [
+        "Compatible con SSD M.2 2280 NVMe estándar",
+        "Versión corta recomendada para evitar presión en la carcasa",
+        "Requiere macOS High Sierra 10.13 o posterior instalado previamente"
+      ],
+      "pros": [
+        "Permite usar SSD NVMe modernos mucho más baratos y rápidos que los repuestos originales",
+        "Instalación sencilla sin soldaduras en menos de 15 minutos"
+      ],
+      "cons": [
+        "Algunos SSD NVMe concretos (como modelos antiguos de Samsung PM981) provocan pánicos de kernel en macOS"
+      ],
+      "analysis": "El adaptador Sintech NGFF M.2 NVMe es la pieza clave para resucitar un MacBook Air o Pro Retina de entre 2013 y 2015/2017 sin pagar precios desorbitados por módulos propietarios usados. Al convertir el conector de 12+16 pines de Apple a M.2 estándar, puedes instalar unidades fiables como el WD Black SN770 o Crucial P3.",
+      "queryES": "Sintech adaptador M.2 NVMe MacBook",
+      "queryUS": "Sintech M.2 NVMe SSD adapter MacBook"
+    },
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Solución MacBook Soldados",
+      "bestFor": "MacBook Air y Pro (2016–2026) con SSD soldado a la placa",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) USB-C",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "90 € – 170 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Chasis de aluminio resistente al agua y polvo (IP55)",
+        "Formato ultracompacto de bolsillo compatible directo con macOS (APFS)",
+        "Cifrado por hardware y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades constantes de ~1.000 MB/s sin sobrecalentarse",
+        "Ideal para bibliotecas de Fotos, proyectos de Final Cut o máquinas virtuales"
+      ],
+      "cons": [
+        "Ocupa un puerto USB-C / Thunderbolt mientras está conectado"
+      ],
+      "analysis": "Cuando tu MacBook tiene la memoria NAND soldada, la única ampliación práctica y segura es un SSD externo rápido conectado por USB-C. El Crucial X9 Pro destaca por su tamaño diminuto, su estabilidad térmica en chasis metálico y la ausencia de caídas bruscas al trabajar con archivos de vídeo o bibliotecas grandes en APFS.",
+      "queryES": "Crucial X9 Pro 1TB SSD externo",
+      "queryUS": "Crucial X9 Pro 1TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-historica-compatibilidad-macbook",
+      "heading": "Tabla histórica de compatibilidad por año y modelo de MacBook",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier unidad de almacenamiento para un portátil de Apple, es fundamental identificar el año exacto y el identificador de modelo (por ejemplo, A1466 o A1502) desde el menú Manzana > Acerca de este Mac o mirando la base de aluminio inferior. Apple ha cambiado de formato varias veces hasta eliminar por completo la posibilidad de actualización interna.",
+        "La siguiente tabla resume qué tipo de SSD utiliza cada generación y si es posible reemplazarlo:"
+      ],
+      "table": {
+        "caption": "Guía rápida de formato SSD en MacBook Air y MacBook Pro (2012–2026)",
+        "headers": [
+          "Modelo y Años",
+          "Tipo de Almacenamiento",
+          "¿Ampliable?",
+          "Qué necesitas para ampliar"
+        ],
+        "rows": [
+          [
+            "MacBook Pro no Retina (hasta med. 2012)",
+            "SATA 2.5\" estándar",
+            "Sí (Directo)",
+            "Cualquier SSD SATA 2.5\" (ej. Crucial MX500)"
+          ],
+          [
+            "MacBook Pro Retina (2012 – prin. 2013)",
+            "mSATA propietario Apple (7+17 pines)",
+            "Sí (Limitado)",
+            "SSD específico OWC Aura o adaptador mSATA"
+          ],
+          [
+            "MacBook Pro Retina (fin. 2013 – med. 2015)",
+            "PCIe propietario Apple (12+16 pines)",
+            "Sí (Con adaptador)",
+            "Adaptador Sintech + SSD M.2 NVMe 2280"
+          ],
+          [
+            "MacBook Air (2013 – 2017)",
+            "PCIe propietario Apple (12+16 pines)",
+            "Sí (Con adaptador)",
+            "Adaptador Sintech + SSD M.2 NVMe 2280"
+          ],
+          [
+            "MacBook Pro sin Touch Bar (2016 – 2017)",
+            "Módulo propietario sin adaptador común",
+            "Muy difícil",
+            "Módulos propietarios escasos y costosos"
+          ],
+          [
+            "MacBook Pro Touch Bar / Air (2016/2018 – 2020)",
+            "NAND soldada a placa base (Chip T2)",
+            "No",
+            "SSD externo USB-C / Thunderbolt"
+          ],
+          [
+            "MacBook Air y Pro Apple Silicon (M1 a M5, 2020–2026)",
+            "NAND soldada a placa base",
+            "No",
+            "SSD externo USB-C 10 Gbps o USB4/Thunderbolt"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "modelos-con-sata-y-adaptador-nvme",
+      "heading": "Cómo ampliar los MacBook compatibles (SATA 2.5\" y NVMe con adaptador)",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un MacBook Pro clásico de 2012 (con lector de DVD), el proceso es idéntico al de un portátil Windows: retiras los tornillos Phillips de la tapa inferior, desconectas la batería por seguridad y sustituyes el disco duro mecánico por un SSD SATA 2.5\" como el Crucial MX500 o Samsung 870 EVO. Incluso puedes retirar la unidad óptica con un caddy para tener dos discos internos.",
+        "En los MacBook Air (2013–2017) y MacBook Pro Retina (finales 2013–2015), Apple utilizó un conector propietario de 12+16 pines. Aquí la solución más rentable es comprar un adaptador Sintech de perfil corto junto a un SSD M.2 2280 NVMe estándar como el WD_BLACK SN770 o WD Blue SN580. Eso sí, asegúrate de haber actualizado previamente el Mac a macOS High Sierra (10.13) o superior con el disco original puesto; de lo contrario, el firmware de la placa base no reconocerá unidades NVMe de terceros."
+      ],
+      "callout": {
+        "label": "Precaución Firmware",
+        "text": "Nunca formatees ni vendas el SSD original de Apple antes de comprobar que el MacBook tiene el BootROM actualizado a macOS 10.13 o posterior y que el nuevo NVMe entra en suspensión sin reinicios."
+      }
+    },
+    {
+      "id": "que-hacer-si-tu-macbook-tiene-ssd-soldado",
+      "heading": "Qué hacer si tu MacBook tiene el SSD soldado (2016–2026)",
+      "level": 2,
+      "paragraphs": [
+        "A partir de los modelos con Touch Bar en 2016 y en absolutamente todos los MacBook Air desde 2018 y MacBook con procesadores M1, M2, M3, M4 y M5, los chips de memoria flash están soldados directamente sobre la placa lógica junto al controlador integrado en el procesador o el chip de seguridad T2. Intentar desoldarlos requiere microsoldadura avanzada y no es viable como ampliación doméstica.",
+        "La alternativa más limpia es delegar los archivos pesados en un SSD externo formateado en APFS. Para la mayoría de usuarios (bibliotecas de Lightroom, vídeos, copias de Time Machine), un disco USB 3.2 Gen 2 de 10 Gbps como el Crucial X9 Pro o Samsung T7 ofrece unos 1.000 MB/s reales por un precio razonable. Si editas vídeo ProRes 4K/8K o quieres ejecutar macOS desde fuera, busca una carcasa USB4 / Thunderbolt 4 de 40 Gbps acompañada de un NVMe rápido."
+      ],
+      "bullets": [
+        "Formatea el SSD externo en APFS (no exFAT) si solo lo usarás en Mac para evitar corrupción de archivos.",
+        "Puedes mover tu fototeca de Apple Fotos o la carpeta de música/proyectos directamente al disco externo.",
+        "En MacBook con Apple Silicon es posible instalar y arrancar macOS desde un SSD externo Thunderbolt si el interno está casi lleno."
+      ]
+    },
+    {
+      "id": "consejos-bateria-y-reposo-nvme",
+      "heading": "Consumo en reposo y errores comunes al cambiar el SSD en Mac",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los problemas clásicos al instalar un SSD M.2 NVMe de terceros con adaptador en un MacBook Intel de 2013 a 2017 es el consumo excesivo durante la hibernación o los reinicios tras despertar de reposo. Esto ocurre especialmente con unidades equipadas con controladoras antiguas o modelos OEM como los Samsung PM981.",
+        "Para evitarlo, conviene elegir SSD con buena compatibilidad probada en macOS (como la serie WD Blue SN580, WD_BLACK SN770 o Crucial P3) y, si notas drenaje nocturno de batería, ajustar el modo de hibernación mediante el comando pmset en Terminal para desactivar el standby profundo conflictivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo ampliar el SSD interno de un MacBook Air M1, M2, M3 o M4?",
+      "answer": "No. Todos los MacBook con chips Apple Silicon llevan los módulos de memoria NAND soldados directamente a la placa base y cifrados por hardware. La única forma de ganar espacio es mediante almacenamiento en la nube o un SSD externo conectado por puerto USB-C / Thunderbolt."
+    },
+    {
+      "question": "¿Qué SSD M.2 NVMe funciona mejor con el adaptador Sintech en un MacBook Air 2015 o 2017?",
+      "answer": "Los modelos basados en controladoras Western Digital / SanDisk (como WD Blue SN580 o WD_BLACK SN770) y Crucial P3 ofrecen una excelente estabilidad en macOS tras actualizar el BootROM a High Sierra o superior, evitando los reinicios en reposo que afectan a ciertos modelos OEM de Samsung."
+    },
+    {
+      "question": "¿Merece la pena un SSD Thunderbolt frente a uno USB-C normal de 10 Gbps para Mac?",
+      "answer": "Solo si editas vídeo de muy alto bitrate, manejas grandes proyectos de audio o quieres arrancar el sistema operativo desde el disco externo. Para guardar documentos, fotos y copias de seguridad, un SSD USB-C de 10 Gbps (1.050 MB/s) como el Crucial X9 Pro cuesta la mitad y rinde de sobra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

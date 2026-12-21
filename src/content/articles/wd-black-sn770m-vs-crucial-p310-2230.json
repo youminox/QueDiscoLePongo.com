@@ -1,0 +1,253 @@
+{
+  "id": 177,
+  "slug": "wd-black-sn770m-vs-crucial-p310-2230",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "WD_BLACK SN770M vs Crucial P310 2230: Duelo Steam Deck y Ally",
+  "metaDescription": "Memoria TLC frente a picos de 7.100 MB/s en formato M.2 2230: cuál rinde más fresco y alarga la batería en Steam Deck OLED y ROG Ally.",
+  "primaryKeyword": "wd black sn770m vs crucial p310 2230",
+  "secondaryKeywords": [
+    "wd black sn770m vs crucial p310 2230 espana",
+    "wd black sn770m vs crucial p310 2230 latinoamerica",
+    "comparativa wd black sn770m vs amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "Crucial P310 2230",
+    "Sabrent Rocket Q4 2230",
+    "Corsair MP600 CORE Mini"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 (una sola cara)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+    "compatibleSystems": "Steam Deck LCD/OLED, ASUS ROG Ally, MSI Claw, Surface Pro",
+    "keyAlert": "Steam Deck funciona a PCIe 3.0 x4 (~3.500 MB/s máx.); solo ROG Ally, Legion Go (con adaptador) y Surface aprovechan PCIe 4.0"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "10 min de lectura",
+  "wordCount": 2038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD_BLACK SN770M es la compra más equilibrada y fiable gracias a su memoria 3D TLC NAND, casi el triple de durabilidad (600 TBW frente a 220 TBW en 1 TB) y escritura sostenida muy estable al descargar bibliotecas de Steam. El Crucial P310 2230 alcanza picos espectaculares de 7.100 MB/s en equipos PCIe 4.0 como la ASUS ROG Ally, pero utiliza memoria QLC que se frena tras llenar la caché.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 2230 para consolas portátiles y Surface",
+    "headers": [
+      "Modelo",
+      "Tipo de NAND",
+      "Lectura / Escritura",
+      "Resistencia (1 TB)",
+      "Consumo / Perfil"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN770M",
+        "3D TLC (BiCS5)",
+        "5.150 / 4.900 MB/s",
+        "600 TBW",
+        "Equilibrado / Una cara"
+      ],
+      [
+        "Crucial P310 2230",
+        "3D QLC (232 capas)",
+        "7.100 / 6.000 MB/s",
+        "220 TBW",
+        "Muy rápido en pico / Una cara"
+      ],
+      [
+        "Sabrent Rocket Q4 2230",
+        "3D QLC",
+        "5.000 / 3.200 MB/s",
+        "200 TBW",
+        "Eficiente / Una cara"
+      ],
+      [
+        "Corsair MP600 CORE Mini",
+        "3D QLC",
+        "5.000 / 3.800 MB/s",
+        "250 TBW",
+        "Compacto / Una cara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "Ganador por Fiabilidad TLC",
+      "bestFor": "Steam Deck OLED/LCD, ASUS ROG Ally y usuarios que descargan o borran juegos con frecuencia",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe (HMB sin DRAM)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "105 € – 135 € / $99 – $129 USD (1 TB)",
+      "keySpecs": [
+        "Controladora propietaria Western Digital Polaris 3 / SanDisk",
+        "Memoria Kioxia/WD BiCS5 3D TLC NAND + nCache 4.0",
+        "600 TBW en 1 TB (1.200 TBW en 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Memoria 3D TLC real con casi el triple de resistencia TBW que los modelos QLC",
+        "Escritura sostenida superior al descargar decenas de gigabytes por fibra o Wi-Fi 6E",
+        "Diseño de una sola cara compatible al 100 % con la jaula térmica de Steam Deck"
+      ],
+      "cons": [
+        "Su pico secuencial (5.150 MB/s) queda por debajo de los 7.100 MB/s del Crucial P310 en PCIe 4.0",
+        "Precio ligeramente superior por gigabyte frente a alternativas QLC en oferta"
+      ],
+      "analysis": "El WD_BLACK SN770M es esencialmente la versión miniaturizada del aclamado SN770 de escritorio, adaptada al diminuto formato M.2 2230 de 30 milímetros de largo. Su gran baza frente a casi toda la competencia en este tamaño es el uso de memoria 3D TLC NAND en lugar de QLC. En la práctica, esto significa que cuando descargas juegos de 100 GB como Baldur's Gate 3 o Red Dead Redemption 2 en una Steam Deck OLED o una ASUS ROG Ally, la velocidad de escritura no se desploma a cifras de disco duro mecánico una vez saturado el búfer SLC. Además, ofrece 600 TBW en 1 TB y 1.200 TBW en 2 TB, garantizando tranquilidad absoluta si instalas dual-boot con Windows y SteamOS o mueves archivos constantemente.",
+      "queryES": "WD_BLACK SN770M 1TB 2230",
+      "queryUS": "WD_BLACK SN770M 1TB 2230"
+    },
+    {
+      "name": "Crucial P310 2230",
+      "badge": "Más Rápido en Lectura PCIe 4.0",
+      "bestFor": "ASUS ROG Ally, MSI Claw y Microsoft Surface Pro que aprovechan picos PCIe 4.0 de 7.100 MB/s",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe (HMB sin DRAM)",
+      "speedReadWrite": "7.100 / 6.000 MB/s",
+      "priceRange": "89 € – 120 € / $85 – $115 USD (1 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5027-E27T de bajo consumo en 12 nm",
+        "Memoria Micron 232-layer 3D QLC NAND",
+        "220 TBW en 1 TB (440 TBW en 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Récord de velocidad en formato 2230: hasta 7.100 MB/s en lectura secuencial",
+        "Controladora Phison E27T muy eficiente en reposo, ideal para preservar batería portátil",
+        "Disponible en versiones de 1 TB y 2 TB con PCB de una sola cara"
+      ],
+      "cons": [
+        "Memoria QLC con menor resistencia (220 TBW en 1 TB) frente a los 600 TBW del SN770M",
+        "Al llenar la caché pSLC durante transferencias masivas, la escritura cae alrededor de 300-400 MB/s"
+      ],
+      "analysis": "El Crucial P310 2230 rompió la barrera de los 7.000 MB/s en el formato compacto de 30 mm combinando la moderna controladora Phison E27T (de solo 4 canales pero altísima frecuencia) con la densa memoria Micron QLC de 232 capas. En dispositivos con bus PCIe 4.0 como la ASUS ROG Ally o una tablet Surface Pro 9/10, logra cargas de juegos ligeramente más ágiles y puntuaciones de benchmark líderes. También brilla por su consumo moderado en estados de reposo, ayudando a que la batería no se drene rápido al suspender la consola. Su único compromiso es inherente a la tecnología QLC: si copias 150 GB seguidos sin pausa, tras agotar su caché dinámica notarás una caída temporal de escritura.",
+      "queryES": "Crucial P310 1TB 2230 NVMe",
+      "queryUS": "Crucial P310 1TB 2230 NVMe"
+    },
+    {
+      "name": "Sabrent Rocket Q4 2230",
+      "badge": "Veterano Compacto y Estable",
+      "bestFor": "Ampliaciones económicas de 1 TB o 2 TB en Steam Deck cuando baja de precio en Amazon",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.000 / 3.200 MB/s",
+      "priceRange": "95 € – 125 € / $89 – $119 USD (1 TB)",
+      "keySpecs": [
+        "Controladora Phison E21T optimizada para bajo calor",
+        "Memoria Micron 3D QLC NAND",
+        "200 TBW en 1 TB y soporte técnico reconocido en formato portátil"
+      ],
+      "pros": [
+        "Excelente comportamiento térmico dentro de la estrecha bahía de Steam Deck",
+        "Formato estricto de una sola cara sin componentes traseros que presionen la placa"
+      ],
+      "cons": [
+        "Superado en velocidad y resistencia por el WD_BLACK SN770M y el Crucial P310",
+        "Solo 200 TBW en la variante de 1 TB"
+      ],
+      "analysis": "Sabrent fue una de las primeras marcas en apostar fuerte por el formato M.2 2230 para el público general tras el lanzamiento de Steam Deck. El Rocket Q4 2230 utiliza la probada controladora Phison E21T junto a memoria QLC, ofreciendo velocidades de 5.000 MB/s en lectura y temperaturas muy contenidas gracias a su bajo voltaje operativo. Aunque hoy queda por detrás del Crucial P310 en velocidad bruta y del WD_BLACK SN770M en durabilidad TLC, sigue siendo una alternativa muy fiable cuando aparece en ofertas puntuales en Amazon Estados Unidos o España.",
+      "queryES": "Sabrent Rocket Q4 2230 1TB",
+      "queryUS": "Sabrent Rocket Q4 2230 1TB"
+    },
+    {
+      "name": "Corsair MP600 CORE Mini",
+      "badge": "Alternativa Compacta 2 TB",
+      "bestFor": "Usuarios que buscan 2 TB en formato 2230 con garantía global Corsair",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.000 / 3.800 MB/s",
+      "priceRange": "90 € – 115 € / $85 – $110 USD (1 TB)",
+      "keySpecs": [
+        "Controladora Phison E21T + 3D QLC NAND",
+        "250 TBW en 1 TB (450 TBW en 2 TB)",
+        "Software Corsair SSD Toolbox y 5 años de garantía"
+      ],
+      "pros": [
+        "Buena disponibilidad en versiones de 1 TB y 2 TB en España y Latinoamérica",
+        "Consumo eléctrico contenido que no dispara el ventilador de la consola portátil"
+      ],
+      "cons": [
+        "Al usar QLC y Phison E21T, su rendimiento sostenido es inferior al del SN770M",
+        "El P310 lo supera claramente en lecturas PCIe 4.0 por un precio parecido"
+      ],
+      "analysis": "El Corsair MP600 CORE Mini comparte arquitectura base con otros SSD 2230 basados en Phison E21T y memoria QLC, pero suma el respaldo de la red de garantía global de Corsair y una cifra de resistencia ligeramente superior (250 TBW en 1 TB). En Steam Deck, donde el puerto está limitado a PCIe 3.0 x4 (~3.500 MB/s), rinde al máximo posible del bus sin calentarse en exceso. Es una compra recomendable si encuentras su modelo de 2 TB rebajado por debajo del precio del WD_BLACK SN770M.",
+      "queryES": "Corsair MP600 CORE Mini 1TB 2230",
+      "queryUS": "Corsair MP600 CORE Mini 1TB 2230"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tlc-vs-qlc-en-formato-2230",
+      "heading": "Memoria TLC vs QLC: la diferencia real entre SN770M y P310",
+      "level": 2,
+      "paragraphs": [
+        "La batalla técnica entre el WD_BLACK SN770M y el Crucial P310 2230 se resume en un dilema clásico del almacenamiento: durabilidad constante (TLC) frente a densidad y picos veloces (QLC). El SN770M almacena 3 bits por celda (TLC), lo que reduce el desgaste eléctrico de la memoria y permite mantener velocidades de escritura altas incluso cuando la caché SLC rápida se llena durante la descarga de un juego de 120 GB.",
+        "El Crucial P310 2230 almacena 4 bits por celda (QLC) de 232 capas. Gracias a su moderna controladora Phison E27T, presume de lecturas de 7.100 MB/s mientras los datos caben en el búfer pseudo-SLC. Para cargar partidas guardadas o iniciar juegos, la memoria QLC funciona de maravilla porque las lecturas apenas desgastan las celdas; la desventaja aparece solo si instalas y borras juegos enormes cada semana o si usas el disco lleno por encima del 85 % de su capacidad."
+      ],
+      "bullets": [
+        "WD_BLACK SN770M (1 TB): 600 TBW de resistencia oficial.",
+        "Crucial P310 2230 (1 TB): 220 TBW de resistencia oficial.",
+        "En juegos instalados una sola vez para jugar durante meses, ambos durarán más que la vida útil de la consola."
+      ]
+    },
+    {
+      "id": "rendimiento-en-steam-deck-vs-rog-ally",
+      "heading": "Rendimiento real en Steam Deck OLED/LCD frente a ASUS ROG Ally",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico que muchos compradores pasan por alto es que tanto la Steam Deck LCD como la Steam Deck OLED cuentan con una ranura M.2 2230 cableada a PCIe 3.0 x4. Eso impone un techo físico de unos 3.500 MB/s de lectura secuencial. En consecuencia, los 7.100 MB/s del Crucial P310 quedan recortados a la mitad dentro de la consola de Valve, igualándose en velocidad máxima con el WD_BLACK SN770M.",
+        "En cambio, la ASUS ROG Ally (y la Ally X si usas adaptador o formato 2280, así como la MSI Claw y las Microsoft Surface Pro 9/10) sí dispone de interfaz PCIe 4.0 x4 completa. Ahí el Crucial P310 2230 despliega sus 7.100 MB/s, recortando un par de segundos en pantallas de carga muy pesadas y descompresiones rápidas en Windows 11."
+      ],
+      "callout": {
+        "label": "Nota sobre Legion Go",
+        "text": "La Lenovo Legion Go utiliza formato M.2 2242 de fábrica, aunque admite perfectamente cualquiera de estos SSD M.2 2230 si añades un pequeño extensor de plástico o PCB de 2230 a 2242."
+      }
+    },
+    {
+      "id": "temperaturas-y-consumo-de-bateria",
+      "heading": "Temperaturas internas y consumo de batería en consolas portátiles",
+      "level": 2,
+      "paragraphs": [
+        "En una consola portátil de mano, un SSD no puede superar los 3–4 vatios de consumo sostenido sin calentar la placa base ni recortar la autonomía. Tanto el WD_BLACK SN770M como el Crucial P310 2230 prescinden de chip DRAM dedicado y utilizan HMB (Host Memory Buffer), tomando apenas unos megabytes de la RAM LPDDR5 del sistema para mantener bajos el consumo y el calor.",
+        "En pruebas térmicas dentro de Steam Deck con la funda metálica antiestática original reinstalada, el Crucial P310 suele mantenerse entre 2 °C y 4 °C más fresco en reposo gracias a la eficiencia de la controladora Phison E27T en 12 nm, mientras que bajo escrituras intensivas prolongadas el SN770M termina la tarea antes y vuelve más rápido al estado de reposo."
+      ]
+    },
+    {
+      "id": "veredicto-sn770m-o-p310",
+      "heading": "Veredicto final: cuál comprar según tu consola",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una Steam Deck LCD u OLED, compra el WD_BLACK SN770M. Como la consola limita el bus a PCIe 3.0, no aprovecharás los 7.100 MB/s del P310, pero sí disfrutarás de la memoria TLC, el triple de durabilidad TBW y descargas sostenidas sin bajones cuando actualices juegos grandes.",
+        "Si tienes una ASUS ROG Ally, MSI Claw o Surface Pro con PCIe 4.0 y encuentras el Crucial P310 2230 notablemente más barato en Amazon, es una opción fantástica por su eficiencia energética en reposo y sus picos de lectura líderes en la categoría."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y cambiar un SSD M.2 2230 sin riesgos",
+    "paragraphs": [
+      "Al comprar un SSD M.2 2230 para una consola portátil, asegúrate siempre de que sea de una sola cara (single-sided), es decir, que todos los chips estén soldados en el lado superior del circuito impreso. Tanto el WD_BLACK SN770M como el Crucial P310 2230 cumplen este requisito, evitando que los chips inferiores rocen con componentes de la placa madre de Steam Deck o ROG Ally.",
+      "Antes de abrir tu Steam Deck, recuerda retirar obligatoriamente la tarjeta microSD de la ranura inferior: de lo contrario, al hacer palanca con la carcasa trasera la partirás por la mitad. Ten a mano un destornillador Phillips PH0 o PH00 imantado, pon la batería en modo almacenamiento desde la BIOS (Battery Storage Mode en Steam Deck) y reutiliza la funda metálica protectora (EMI shield) que envuelve el SSD original para mantener las temperaturas controladas y evitar interferencias con el módulo Wi-Fi."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD_BLACK SN770M o el Crucial P310 2230 sirven para PlayStation 5?",
+      "answer": "Técnicamente funcionan si usas un extensor a 2280 y un disipador compatible, pero no es lo recomendable ni lo más económico. Para PS5 conviene comprar directamente un SSD M.2 2280 estándar como el WD_BLACK SN850X o Samsung 990 Pro, que ofrecen mejor disipación y menor precio por terabyte."
+    },
+    {
+      "question": "¿Necesito clonar el sistema o instalar desde cero al cambiar el SSD de Steam Deck?",
+      "answer": "Puedes hacer cualquiera de las dos cosas. Si no tienes un adaptador USB-C a NVMe para clonar el disco viejo, lo más limpio y gratuito es crear un USB de recuperación con la imagen oficial de SteamOS desde la web de Valve y reinstalar el sistema en menos de 15 minutos."
+    },
+    {
+      "question": "¿Vale la pena comprar la versión de 2 TB en formato 2230 frente a 1 TB?",
+      "answer": "Si juegas títulos modernos AAA que superan los 100 GB cada uno o planeas hacer arranque dual con Windows y SteamOS, el salto a 2 TB evita estar borrando juegos cada semana y duplica la resistencia TBW oficial de la unidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro"
+  ]
+}

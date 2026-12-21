@@ -1,0 +1,183 @@
+{
+  "id": 88,
+  "slug": "por-que-adaptador-usb-sata-sin-fuente-no-mueve-hdd-3-5",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Por Qué un Cable USB-SATA Sin Fuente 12V No Mueve un HDD de 3.5\"",
+  "metaDescription": "Los puertos USB entregan 5V (suficientes para SSD/HDD de 2.5\"), pero el motor de un disco de escritorio de 3.5\" exige obligatoriamente 12V.",
+  "primaryKeyword": "por que cable sata usb no funciona disco 3 5",
+  "secondaryKeywords": [
+    "por que cable sata usb no funciona disco 3 5 paso a paso",
+    "por que cable sata usb no funciona disco 3 5 espana latinoamerica",
+    "guia por que cable sata"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa 3.5 USB 3.0",
+    "Sabrent EC-HD2B"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" (Sobremesa) vs 2.5\" (Portátil/SSD)",
+    "interfaceBus": "SATA III a USB 3.0 / USB-C con Fuente 12V",
+    "compatibleSystems": "PC Windows, macOS, Linux",
+    "keyAlert": "Un puerto USB estándar solo entrega 5V; sin un transformador externo de 12V (2A o superior), el motor del HDD de 3,5\" ni siquiera girará."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cable adaptador USB a SATA sin fuente de alimentación externa no puede mover un disco duro de escritorio de 3,5 pulgadas porque los puertos USB estándar solo suministran 5 voltios, mientras que el motor de giro y los actuadores de un HDD de 3,5\" requieren obligatoriamente una línea de 12 voltios y picos de hasta 2 amperios para arrancar.",
+  "products": [
+    {
+      "name": "UGREEN Carcasa 3.5 USB 3.0",
+      "badge": "Solución Cerrada con Fuente 12V",
+      "bestFor": "Convertir un disco duro de escritorio de 3,5\" en almacenamiento externo fijo",
+      "interfaceSpec": "USB 3.0 (5 Gbps) con soporte UASP + Fuente 12V 2A",
+      "speedReadWrite": "Hasta 220 MB/s (límite mecánico del HDD)",
+      "priceRange": "22 € – 32 € / USD",
+      "keySpecs": [
+        "Adaptador de corriente incluido 12V / 2A (24 W)",
+        "Compatible con discos SATA III de 2,5\" y 3,5\" hasta 20 TB",
+        "Instalación sin herramientas y modo reposo automático"
+      ],
+      "pros": [
+        "Entrega energía estable en arranque para discos de 7.200 RPM",
+        "Protege la placa electrónica y el disco frente a golpes o polvo"
+      ],
+      "cons": [
+        "Requiere enchufe de pared siempre que se quiera usar",
+        "Más voluminosa para guardar que un simple cable adaptador"
+      ],
+      "analysis": "La carcasa UGREEN de 3,5 pulgadas resuelve de raíz el problema eléctrico al incluir un transformador dedicado de 12 voltios y 2 amperios (24 W). Permite montar sin tornillos cualquier disco duro SATA rescatado de un PC de sobremesa antiguo o un disco NAS de gran capacidad y conectarlo por USB 3.0 con protocolo UASP. Al proteger el chasis y ofrecer buena ventilación pasiva, es la alternativa más segura para copias de seguridad continuas.",
+      "queryES": "UGREEN Carcasa disco duro 3.5 USB 3.0",
+      "queryUS": "UGREEN 3.5 External Hard Drive Enclosure"
+    },
+    {
+      "name": "Sabrent EC-HD2B",
+      "badge": "Alternativa Base / Adaptador 12V",
+      "bestFor": "Técnicos y usuarios que intercambian varios discos de 2,5\" y 3,5\" con frecuencia",
+      "interfaceSpec": "USB 3.0 / USB 3.2 Gen 1 con Fuente 12V",
+      "speedReadWrite": "Hasta 250 MB/s en HDD / 450 MB/s en SSD SATA",
+      "priceRange": "25 € – 38 € / USD",
+      "keySpecs": [
+        "Fuente de alimentación externa de 12V incluida",
+        "Compatible con discos duros de 3,5\" y SSD/HDD de 2,5\"",
+        "Interruptor de encendido físico e indicador LED"
+      ],
+      "pros": [
+        "Permite cambiar de disco en segundos sin abrir carcasas",
+        "El interruptor físico evita desconectar el disco en caliente por error"
+      ],
+      "cons": [
+        "El disco queda expuesto al aire mientras está conectado",
+        "Ocupa más espacio sobre el escritorio que un cable simple"
+      ],
+      "analysis": "Si tienes varios discos duros antiguos de 3,5 pulgadas guardados en un cajón y solo quieres recuperar fotos o clonar su contenido, una solución abierta con alimentación de 12V como la línea Sabrent de escritorio resulta mucho más práctica que atornillar y desatornillar carcasas. Incluye su propio adaptador de corriente de 12V capaz de superar el pico de arranque de discos de 7.200 RPM e interruptor de corriente independiente.",
+      "queryES": "Sabrent base disco duro 3.5 USB 3.0 12V",
+      "queryUS": "Sabrent EC-HD2B 3.5 enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-electrica-5v-vs-12v",
+      "heading": "La razón eléctrica: por qué 5V bastan para 2,5\" pero jamás para 3,5\"",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas un adaptador USB a SATA económico —de esos que consisten únicamente en un cable sin enchufe a la pared— a un SSD SATA o a un disco de portátil de 2,5 pulgadas, el sistema lo reconoce al instante. Sin embargo, al enchufar ese mismo cable a un disco duro de 3,5 pulgadas extraído de un ordenador de sobremesa, el disco permanece completamente mudo, no vibra y no aparece ni en el Explorador de archivos ni en la Utilidad de Discos.",
+        "La explicación no está en los datos SATA, sino en el conector de alimentación de 15 pines. El estándar de alimentación SATA reparte tres voltajes distintos: 3,3 V, 5 V y 12 V. Los discos de 2,5 pulgadas y los SSD SATA solo utilizan la línea de 5 V para alimentar tanto su placa controladora como el pequeño motor de giro. Por el contrario, los discos mecánicos de 3,5 pulgadas tienen platos mucho más pesados y utilizan los 5 V únicamente para la electrónica lógica, exigiendo de forma obligatoria 12 V para hacer girar el motor principal y mover el brazo actuador de los cabezales."
+      ],
+      "table": {
+        "caption": "Requisitos eléctricos reales según el tipo de unidad SATA",
+        "headers": [
+          "Tipo de unidad",
+          "Voltaje requerido",
+          "Consumo en arranque",
+          "¿Funciona solo por USB 5V?"
+        ],
+        "rows": [
+          [
+            "SSD SATA 2,5\"",
+            "Solo 5 V",
+            "2 W – 4 W (0,4 – 0,8 A)",
+            "Sí, sin problemas"
+          ],
+          [
+            "HDD Portátil 2,5\"",
+            "Solo 5 V",
+            "3,5 W – 5 W (0,7 – 1,0 A)",
+            "Sí (en USB 3.0 o superior)"
+          ],
+          [
+            "HDD Escritorio 3,5\"",
+            "5 V (lógica) + 12 V (motor)",
+            "18 W – 26 W (1,5 – 2,2 A en 12 V)",
+            "No, imposible sin fuente 12 V"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-puerto-usb-no-basta",
+      "heading": "Límites de potencia de los puertos USB y el pico de arranque (spin-up)",
+      "level": 2,
+      "paragraphs": [
+        "Un puerto USB 2.0 entrega un máximo nominal de 5 V a 0,5 A (2,5 vatios), mientras que un puerto USB 3.0/3.2 estándar sube a 5 V y 0,9 A (4,5 vatios). En un cable adaptador pasivo sin transformador externo, los pines correspondientes a los 12 voltios del conector SATA directamente no están conectados a ninguna fuente de energía.",
+        "Incluso si intentaras conectar un disco duro de 3,5 pulgadas a un puerto USB-C moderno, el adaptador barato carecería de chip de negociación USB Power Delivery (PD) para solicitar 12 V al cargador o al portátil, y de circuito elevador capaz de soportar la corriente inicial. Durante los primeros dos segundos de encendido (spin-up), un HDD de 3,5 pulgadas y 7.200 RPM demanda un pico de entre 1,5 A y 2,2 A en el raíl de 12 V (más de 20 vatios solo para vencer la inercia de los platos)."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Si conectas un cable USB-SATA sin fuente de 12 V a un disco de 3,5\" y escuchas un ligero zumbido o clic, desconéctalo de inmediato. La placa lógica recibe 5 V y trata de iniciar el firmware, pero al no tener 12 V el motor no gira y puedes provocar intentos fallidos de inicialización innecesarios."
+      }
+    },
+    {
+      "id": "como-elegir-adaptador-o-carcasa-correcta",
+      "heading": "Cómo elegir un adaptador o carcasa que sí mueva discos de 3,5 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Para leer o reutilizar cualquier disco duro SATA de 3,5 pulgadas por USB necesitas obligatoriamente un dispositivo que incluya conector de corriente DC y su propio adaptador de pared de 12 voltios. Lo ideal es verificar en la ficha técnica que la fuente entregará al menos 12 V y 2 A (24 W) para un solo disco, o 12 V y 3 A (36 W) si compras una base clonadora de dos bahías.",
+        "Además de la fuente de alimentación, fíjate en dos detalles técnicos para evitar cuellos de botella o problemas de reconocimiento en Windows y macOS:"
+      ],
+      "bullets": [
+        "Protocolo UASP sobre USB 3.0 o USB-C: reduce la latencia de comandos y acelera las transferencias en un 15–20 % frente al modo clásico BOT.",
+        "Compatibilidad con discos de gran capacidad (> 2 TB / 4 TB): los adaptadores muy antiguos limitaban el direccionamiento LBA a 2 TB; asegúrate de que indique soporte para 16 TB o 20 TB.",
+        "Controladora fiable (ASMedia ASM1153E, JMicron JMS578 o Realtek): ofrecen mejor estabilidad en copias largas sin desconexiones aleatorias."
+      ]
+    },
+    {
+      "id": "diagnostico-rapido-si-ya-tienes-fuente",
+      "heading": "Qué revisar si ya tienes fuente de 12V y el disco sigue sin aparecer",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones el usuario sí cuenta con una carcasa con enchufe de 12 V, el disco gira y vibra ligeramente al tacto, pero aun así no aparece una letra de unidad en Windows o en el escritorio de Mac. En ese escenario el problema ya no es eléctrico, sino lógico o de particiones.",
+        "Abre el Administrador de discos en Windows (clic derecho en el botón Inicio) o la Utilidad de Discos en macOS. Si el disco venía de un PC con Linux, de un grabador de cámaras CCTV o de un NAS Synology, tendrá un sistema de archivos (ext4, XFS o Btrfs) que Windows no monta de forma nativa. Si el disco es completamente nuevo de fábrica, aparecerá como 'No inicializado' y bastará con crear una tabla de particiones GPT y formatearlo en NTFS o exFAT."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cable USB-SATA con doble conector USB (cable en Y) para un disco de 3,5\"?",
+      "answer": "No. Un cable en Y suma el amperaje de dos puertos USB, pero sigue entregando únicamente 5 voltios. Sin una fuente externa que proporcione 12 voltios, el motor de un disco de 3,5 pulgadas nunca arrancará."
+    },
+    {
+      "question": "¿Una carcasa de 3,5 pulgadas con fuente de 12V sirve también para SSD o discos de 2,5\"?",
+      "answer": "Sí, el conector SATA de datos y alimentación es físicamente idéntico. El disco de 2,5 pulgadas o el SSD tomará únicamente los 5 voltios que necesita e ignorará la línea de 12 voltios sin sufrir ningún daño."
+    },
+    {
+      "question": "¿Cuántos amperios necesita el transformador de 12V para un disco duro de 3,5\"?",
+      "answer": "Lo recomendable es una fuente de al menos 12 V y 2 A (24 vatios) por cada disco duro conectado. Los adaptadores de 12 V y 1 A suelen quedarse cortos durante el pico de arranque de modelos de 7.200 RPM o discos de alta capacidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol"
+  ]
+}

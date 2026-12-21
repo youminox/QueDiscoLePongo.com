@@ -1,0 +1,204 @@
+{
+  "id": 31,
+  "slug": "diferencia-ssd-m2-nvme-y-m2-sata-muescas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Diferencia entre SSD M.2 NVMe y M.2 SATA (Muescas Key M vs B+M)",
+  "metaDescription": "Aprende a distinguir visualmente un SSD M.2 NVMe de un M.2 SATA por sus muescas, velocidad real y compatibilidad para no equivocarte al comprar.",
+  "primaryKeyword": "diferencia ssd m2 nvme y m2 sata",
+  "secondaryKeywords": [
+    "diferencia ssd m2 nvme y m2 sata paso a paso",
+    "diferencia ssd m2 nvme y m2 sata espana latinoamerica",
+    "guia diferencia ssd m2 nvme"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "WD Blue SA510 M.2 SATA"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / 2242 / 2230",
+    "interfaceBus": "PCIe NVMe (Key M) vs SATA III (Key B+M)",
+    "compatibleSystems": "PC de escritorio, portátiles Windows, Mac antiguos con adaptador",
+    "keyAlert": "Una ranura M.2 exclusiva para SATA no detectará un SSD NVMe aunque encaje físicamente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre un SSD M.2 NVMe y un M.2 SATA está en el protocolo de comunicación y las muescas del conector. Los SSD M.2 NVMe usan el bus PCIe, alcanzan entre 3.000 y más de 7.000 MB/s y casi siempre tienen una sola muesca (Key M). Los M.2 SATA usan el bus SATA III, están limitados a 550 MB/s y presentan dos muescas (Key B+M). Comprueba siempre qué protocolo admite tu placa base o portátil antes de comprar.",
+  "products": [
+    {
+      "name": "WD Blue SN580 1TB (M.2 NVMe)",
+      "badge": "Estándar NVMe Recomendado",
+      "bestFor": "PC de escritorio y laptops modernos con ranura M.2 PCIe",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (Key M)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD",
+      "keySpecs": [
+        "Factor de forma M.2 2280 con conector Key M (1 muesca)",
+        "Memoria NAND TLC sin DRAM con tecnología HMB",
+        "Resistencia de 600 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Multiplica por siete la velocidad secuencial frente a cualquier M.2 SATA",
+        "Consumo energético contenido ideal para portátiles",
+        "Precio prácticamente idéntico al de unidades SATA antiguas"
+      ],
+      "cons": [
+        "Incompatible con ranuras M.2 exclusivas para protocolo SATA",
+        "Sin disipador integrado de fábrica"
+      ],
+      "analysis": "El WD Blue SN580 representa el ejemplo claro de un SSD M.2 NVMe moderno de una sola muesca (Key M). Gracias al bus PCIe 4.0 x4 alcanza hasta 4.150 MB/s de lectura y escritura, manteniendo temperaturas bajas incluso dentro de portátiles delgados sin disipador grueso. Su tecnología nCache 4.0 agiliza copias pesadas y el uso de Host Memory Buffer (HMB) compensa la ausencia de DRAM dedicada sin disparar el coste.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "WD Blue SA510 1TB (M.2 SATA)",
+      "badge": "Reemplazo M.2 SATA Legacy",
+      "bestFor": "Portátiles antiguos (2015–2019) con ranura M.2 exclusiva para SATA",
+      "interfaceSpec": "SATA III 6 Gbps (Key B+M)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "70 € – 90 € / USD",
+      "keySpecs": [
+        "Factor de forma M.2 2280 con conector Key B+M (2 muescas)",
+        "Protocolo AHCI sobre interfaz SATA III",
+        "Resistencia de 400 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Solución directa para laptops viejos que no soportan NVMe",
+        "Temperaturas muy estables sin necesidad de disipador",
+        "Compatible con carcasas externas M.2 SATA económicas"
+      ],
+      "cons": [
+        "Limitado por el cuello de botella de 560 MB/s del bus SATA III",
+        "Cuesta igual o más que un NVMe mucho más rápido"
+      ],
+      "analysis": "El WD Blue SA510 en formato M.2 2280 conserva las dos muescas clásicas (Key B+M) y trabaja bajo el protocolo SATA III. Aunque su rendimiento está topado a 560 MB/s, sigue siendo indispensable cuando necesitas ampliar o reparar un portátil o mini PC fabricado entre 2014 y 2019 cuya ranura M.2 carece de líneas PCIe habilitadas. Si tu equipo sí admite NVMe, conviene evitarlo y elegir un modelo PCIe.",
+      "queryES": "WD Blue SA510 M.2 SATA 1TB",
+      "queryUS": "WD Blue SA510 M.2 SATA 1TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "muescas-conector-m2-key-m-vs-bm",
+      "heading": "Cómo distinguir un SSD M.2 NVMe de un M.2 SATA por sus muescas",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, un SSD M.2 NVMe y un SSD M.2 SATA comparten exactamente el mismo formato físico rectangular: suelen medir 22 milímetros de ancho por 80 milímetros de largo (estándar 2280), aunque también existen variantes más cortas como 2242 o 2230 en portátiles compactos y consolas portátiles. El detalle visual más rápido para diferenciarlos está en el borde de los contactos dorados.",
+        "Un SSD M.2 SATA tradicional cuenta casi siempre con dos muescas o cortes en el conector, denominadas Key B y Key M (en conjunto, Key B+M). La muesca izquierda (Key B) deja un bloque de seis pines, mientras que la derecha (Key M) deja cinco pines en el extremo opuesto. En cambio, prácticamente todos los SSD M.2 NVMe actuales utilizan una única muesca en el lado derecho, conocida como Key M, aprovechando así las cuatro líneas PCIe de alta velocidad.",
+        "Ten precaución con una excepción frecuente: algunos SSD NVMe antiguos o de gama básica (PCIe x2, como ciertos modelos de entrada o unidades OEM) también se fabrican con doble muesca Key B+M para encajar en zócalos variados. Por eso, las muescas son una pista excelente, pero conviene confirmar la etiqueta del disco antes de asumir el protocolo."
+      ],
+      "bullets": [
+        "Key M (1 muesca a la derecha): exclusivo de SSD M.2 NVMe con interfaz PCIe x4 (3.0, 4.0 o 5.0).",
+        "Key B+M (2 muescas): habitual en SSD M.2 SATA III y en un puñado de NVMe PCIe x2 antiguos.",
+        "Key B (1 muesca a la izquierda): rara en almacenamiento de consumo; reservada a módulos LTE/5G o SATA antiguos."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Mira la pegatina del fabricante: si ves las siglas 'NVMe' o 'PCIe', usa líneas PCI Express; si indica 'SATA', '6Gb/s' o 'NGFF SATA', trabaja bajo el antiguo bus SATA III."
+      }
+    },
+    {
+      "id": "diferencia-velocidad-protocolo-nvme-sata",
+      "heading": "Velocidad real y arquitectura: por qué NVMe es muy superior a SATA",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos formatos se conecten directamente a la placa base sin cables, por dentro hablan idiomas completamente distintos. Un SSD M.2 SATA utiliza el mismo controlador y protocolo AHCI que un disco duro mecánico o un SSD de 2,5 pulgadas clásico. Su techo teórico es de 6 Gbps, lo que en la práctica se traduce en transferencias máximas de unos 550 MB/s en lectura secuencial y una sola cola de 32 comandos simultáneos.",
+        "Por su parte, un SSD M.2 NVMe (Non-Volatile Memory Express) se comunica directamente con el procesador o el chipset a través de líneas PCI Express, eliminando el intermediario SATA. Esto permite gestionar hasta 64.000 colas con 64.000 comandos cada una y alcanzar velocidades de entre 3.500 MB/s (PCIe 3.0 x4) y más de 14.000 MB/s (PCIe 5.0 x4).",
+        "En tareas cotidianas como encender Windows o abrir el navegador, la diferencia frente a un SATA es de apenas un par de segundos. Donde el NVMe marca una distancia abismal es al mover archivos pesados, editar vídeo 4K, compilar código, descomprimir paquetes grandes o cargar juegos modernos que utilizan DirectStorage."
+      ],
+      "table": {
+        "caption": "Comparativa técnica directa: SSD M.2 SATA vs SSD M.2 NVMe",
+        "headers": [
+          "Característica",
+          "SSD M.2 SATA",
+          "SSD M.2 NVMe (PCIe 3.0 / 4.0 / 5.0)"
+        ],
+        "rows": [
+          [
+            "Muescas habituales",
+            "2 muescas (Key B+M)",
+            "1 muesca (Key M)"
+          ],
+          [
+            "Protocolo de comunicación",
+            "AHCI sobre bus SATA III",
+            "NVMe sobre bus PCI Express x4"
+          ],
+          [
+            "Velocidad secuencial máxima",
+            "Hasta 560 MB/s",
+            "3.500 MB/s (Gen3) / 7.400 MB/s (Gen4) / 14.500 MB/s (Gen5)"
+          ],
+          [
+            "Latencia y colas de comandos",
+            "1 cola / 32 comandos",
+            "Hasta 64.000 colas / 64.000 comandos"
+          ],
+          [
+            "Temperatura bajo carga",
+            "Baja (35 °C – 50 °C)",
+            "Media a alta (50 °C – 75 °C; Gen5 requiere disipador)"
+          ],
+          [
+            "Compatibilidad con PS5",
+            "No compatible",
+            "Sí (solo PCIe 4.0 x4 o superior con disipador)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-ranuras-placa-base-laptop",
+      "heading": "Compatibilidad en placas base y portátiles: evita el error de compra",
+      "level": 2,
+      "paragraphs": [
+        "El mayor quebradero de cabeza con el formato M.2 es que una ranura física idéntica puede aceptar solo NVMe, solo SATA o ambos protocolos a la vez. Si tienes un portátil antiguo y compras un SSD NVMe Key M, es muy probable que la unidad ni siquiera entre en la ranura si el zócalo de la placa tiene un bloque físico para Key B, o que entre pero la BIOS no lo reconozca porque carece de líneas PCIe.",
+        "En PC de escritorio modernos (chipsets Intel serie 500/600/700/800 o AMD B550/X570/B650/X670/B850), casi todas las ranuras M.2 principales son exclusivamente PCIe NVMe y ya no admiten unidades M.2 SATA. Si instalas un M.2 SATA en una de esas ranuras modernas, el disco encajará sin problemas por tener dos muescas, pero el sistema operativo nunca lo detectará.",
+        "También ocurre en muchas placas base de gama media que el segundo o tercer puerto M.2 comparte ancho de banda con dos puertos SATA tradicionales de la placa. Al insertar un M.2 SATA en ese puerto concreto, los puertos SATA 5 y 6 de la placa base suelen quedar desactivados automáticamente."
+      ],
+      "bullets": [
+        "Revisa el manual de tu placa base o la hoja de especificaciones de tu portátil buscando 'M.2 PCIe' o 'M.2 SATA'.",
+        "En Windows, abre el Administrador de dispositivos o CrystalDiskInfo: si aparece 'NVMe' en el nombre del disco actual, tu equipo soporta NVMe.",
+        "Para PlayStation 5, descarta cualquier M.2 SATA o PCIe 3.0; la consola exige obligatoriamente SSD M.2 NVMe PCIe 4.0 x4."
+      ]
+    },
+    {
+      "id": "carcasas-externas-m2-nvme-sata",
+      "heading": "Ojo con las carcasas externas USB para M.2",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a reutilizar un SSD M.2 antiguo como pendrive gigante mediante una carcasa USB-C externa, la distinción entre NVMe y SATA vuelve a ser crítica. Las carcasas económicas con chip puente JMS576 o ASM1351 solo leen discos M.2 SATA, mientras que las carcasas con chip RTL9210 o ASM2362 están diseñadas para NVMe.",
+        "Afortunadamente, hoy existen carcasas externas de protocolo dual (como las basadas en el controlador Realtek RTL9210B) que incorporan un zócalo Key M compatible tanto con SSD NVMe como con M.2 SATA. Si sueles dar mantenimiento a distintos ordenadores o clonar discos en laptops y PC de sobremesa, invertir unos pocos euros extra en una carcasa dual te ahorrará incompatibilidades."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 NVMe en una ranura M.2 SATA?",
+      "answer": "No. Si la ranura de tu portátil o placa base es exclusivamente SATA, carece de las líneas PCIe necesarias para comunicarse con un disco NVMe. Además, si el conector de la placa tiene un zócalo Key B, el SSD NVMe Key M ni siquiera entrará físicamente sin forzar el conector."
+    },
+    {
+      "question": "¿Cuál es la diferencia de precio entre un M.2 NVMe y un M.2 SATA?",
+      "answer": "Hoy en día cuestan prácticamente lo mismo, e incluso los modelos NVMe PCIe 3.0 o PCIe 4.0 de entrada suelen ser más baratos que los M.2 SATA equivalentes debido a su mayor volumen de fabricación. Solo conviene comprar un M.2 SATA si tu equipo antiguo no admite NVMe."
+    },
+    {
+      "question": "¿Un SSD M.2 NVMe se calienta más que un M.2 SATA?",
+      "answer": "Sí. Al mover datos a velocidades de entre 3.500 y más de 7.000 MB/s, la controladora NVMe genera más calor bajo escritura sostenida. En PCIe 3.0 y 4.0 de gama media basta con el flujo de aire de la caja o una lámina térmica sencilla, mientras que en unidades PCIe 4.0 de alto rendimiento y PCIe 5.0 es muy recomendable usar disipador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

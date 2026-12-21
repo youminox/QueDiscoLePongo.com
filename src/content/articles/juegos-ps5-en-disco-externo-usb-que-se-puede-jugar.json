@@ -1,0 +1,182 @@
+{
+  "id": 41,
+  "slug": "juegos-ps5-en-disco-externo-usb-que-se-puede-jugar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "¿Qué Juegos Funcionan en un Disco Externo USB en PS5 y Cuáles No?",
+  "metaDescription": "Diferencia práctica entre ejecutar juegos de PS4 directamente por USB y usar el disco externo como archivo frío ultrarrápido para títulos PS5.",
+  "primaryKeyword": "se puede jugar juegos ps5 desde disco externo usb",
+  "secondaryKeywords": [
+    "se puede jugar juegos ps5 desde disco externo usb paso a paso",
+    "se puede jugar juegos ps5 desde disco externo usb espana latinoamerica",
+    "guia se puede jugar juegos"
+  ],
+  "amazonBrandsModels": [
+    "Seagate Game Drive PS5",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 2.5\" / SSD Externo USB-C o USB-A",
+    "interfaceBus": "SuperSpeed USB 5 Gbps / 10 Gbps (USB 3.0 / 3.2)",
+    "compatibleSystems": "PS5 Original, PS5 Slim, PS5 Pro (puertos traseros o USB-C frontal rápido)",
+    "keyAlert": "Los juegos nativos de PS5 solo pueden archivarse en USB; para jugarlos deben estar en el SSD interno o M.2."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1352,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No puedes ejecutar juegos nativos de PS5 directamente desde un disco duro o SSD externo por USB; la consola te obliga a tenerlos en el SSD interno o en un M.2 PCIe 4.0. En cambio, sí puedes jugar directamente todos tus juegos de PS4 desde el disco USB y usar esa misma unidad externa como archivo frío para guardar títulos de PS5 sin tener que volver a descargarlos.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield SSD Externo (1 TB / 2 TB / 4 TB)",
+      "badge": "Archivo Frío Ultrarrápido",
+      "bestFor": "Mover juegos de PS5 en minutos y acelerar cargas de títulos de PS4",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) USB-C / USB-A",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "100 € – 290 € / USD",
+      "keySpecs": [
+        "Memoria flash NVMe interna sin partes móviles",
+        "Certificación IP65 contra polvo y agua, carcasa de goma antideslizante",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A"
+      ],
+      "pros": [
+        "Transfiere un juego de 100 GB entre el USB y el SSD interno en unos 3 minutos",
+        "Silencio absoluto y cero riesgo de daño por vibración o caídas",
+        "Reduce a la mitad los tiempos de carga en juegos de PS4 respecto a un HDD"
+      ],
+      "cons": [
+        "Coste por terabyte superior al de un disco duro mecánico externo",
+        "No permite lanzar juegos nativos de PS5 directamente desde el cable"
+      ],
+      "analysis": "El Samsung T7 Shield aprovecha al máximo los puertos USB de 10 Gbps de la PS5 gracias a su velocidad sostenida cercana a 1.000 MB/s. Frente a un disco mecánico tradicional de 120 MB/s, copiar un juego pesado de PS5 de vuelta a la memoria interna resulta hasta seis veces más rápido, convirtiéndolo en un complemento práctico si tienes fibra lenta o límite de datos.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    },
+    {
+      "name": "Seagate Game Drive para PS5 (2 TB / 5 TB HDD)",
+      "badge": "Máxima Capacidad Económica",
+      "bestFor": "Colecciones grandes de juegos de PS4 y almacenamiento en frío barato",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) Micro-B a USB-A",
+      "speedReadWrite": "130 / 120 MB/s",
+      "priceRange": "85 € – 150 € / USD",
+      "keySpecs": [
+        "Disco mecánico de 2,5 pulgadas con licencia oficial de PlayStation",
+        "Alimentación directa por el puerto USB sin enchufe de pared",
+        "Compatible con PS4 y PS5 para almacenamiento ampliado"
+      ],
+      "pros": [
+        "Ofrece hasta 5 TB por el precio de un SSD externo de 1 TB o 2 TB",
+        "Listo para conectar y formatear como almacenamiento ampliado USB",
+        "Ideal para dejar instalada toda tu biblioteca clásica de PS4"
+      ],
+      "cons": [
+        "Transferir juegos grandes de PS5 de vuelta a la consola toma entre 12 y 20 minutos",
+        "Tiempos de carga más lentos en juegos de PS4 que un SSD externo"
+      ],
+      "analysis": "Si acumulas decenas de juegos de PS4 o quieres guardar copias de títulos de PS5 que ya terminaste pero no deseas borrar, el Seagate Game Drive de 2 TB o 5 TB sigue siendo la opción más económica por gigabyte. Su velocidad de unos 125 MB/s es suficiente para ejecutar cualquier juego de PS4 sin tirones.",
+      "queryES": "Seagate Game Drive PS5",
+      "queryUS": "Seagate Game Drive PS5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ps4-vs-ps5-usb",
+      "heading": "Por qué los juegos de PS4 sí funcionan por USB y los de PS5 no",
+      "level": 2,
+      "paragraphs": [
+        "La limitación no es un bloqueo comercial arbitrario, sino una barrera física de ancho de banda y arquitectura. Los juegos de PlayStation 4 fueron programados pensando en un disco duro mecánico interno SATA II de unos 100 MB/s. Cualquier disco externo USB 3.0 moderno (incluso un HDD mecánico básico) supera esa velocidad sin problemas, por lo que la PS5 los ejecuta directamente desde el puerto USB sin perder rendimiento.",
+        "En cambio, los juegos nativos de PlayStation 5 están diseñados alrededor del bus PCIe 4.0 interno y del chip de descompresión por hardware Kraken, que mueve datos comprimidos a más de 5.500 MB/s. Incluso el puerto USB más rápido de la consola (USB 3.2 Gen 2 de 10 Gbps) tiene un techo teórico real de unos 1.050 MB/s: cinco veces menos de lo que exige el motor del juego para cargar texturas y geometría en tiempo real."
+      ],
+      "table": {
+        "caption": "Qué puedes hacer exactamente con cada tipo de juego en un disco externo USB en PS5",
+        "headers": [
+          "Tipo de contenido",
+          "¿Se puede guardar en USB?",
+          "¿Se puede jugar desde USB?",
+          "Comportamiento práctico en consola"
+        ],
+        "rows": [
+          [
+            "Juegos nativos de PS5",
+            "Sí (archivo en frío)",
+            "No",
+            "Debes copiarlos de vuelta al SSD interno o M.2 antes de abrirlos"
+          ],
+          [
+            "Juegos de PS4 retrocompatibles",
+            "Sí",
+            "Sí (directamente)",
+            "Se ejecutan sin copiar nada; con un SSD USB cargan mucho más rápido"
+          ],
+          [
+            "Partidas guardadas (Saves)",
+            "Solo copias de PS4",
+            "No aplica",
+            "Los saves de PS5 solo se respaldan en la nube de PS Plus o copia completa"
+          ],
+          [
+            "Capturas y clips de vídeo",
+            "Sí (en formato exFAT)",
+            "Visualización en PC",
+            "Requiere una partición distinta; no convive con el almacenamiento ampliado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "archivo-frio-estrategia-practica",
+      "heading": "El truco del archivo frío: cuándo compensa guardar juegos de PS5 por USB",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no puedas pulsar «Jugar» sobre un título de PS5 almacenado en el disco USB, Sony permite copiarlo y moverlo libremente entre el almacenamiento interno y el disco externo desde el menú de Almacenamiento. Esta función convierte a cualquier unidad USB en un «archivo frío» muy práctico.",
+        "Imagina que tienes instalados Call of Duty, Red Dead Redemption o Baldur's Gate 3 ocupando 130 GB cada uno. Si quieres hacer hueco sin eliminar el juego, moverlo a un SSD externo rápido como el Samsung T7 Shield tarda alrededor de 3 minutos. Cuando te apetezca rejugarlo meses después, copiarlo de vuelta a la PS5 será mucho más rápido y cómodo que descargar 130 GB completos junto con sus parches desde PlayStation Network."
+      ],
+      "callout": {
+        "label": "Consejo de Velocidad",
+        "text": "Al mover un juego de PS5 del disco USB al SSD interno, la consola utiliza la lectura secuencial del USB. Un SSD USB de 10 Gbps (1.000 MB/s) realiza el traspaso entre 6 y 8 veces más rápido que un disco duro mecánico externo (120 MB/s)."
+      }
+    },
+    {
+      "id": "requisitos-puerto-usb-ps5",
+      "heading": "Requisitos del disco externo y en qué puerto USB conectarlo",
+      "level": 2,
+      "paragraphs": [
+        "Para que la PS5 reconozca un disco duro o SSD como almacenamiento ampliado USB, la unidad debe tener una capacidad mínima de 250 GB y máxima de 8 TB, además de usar conexión SuperSpeed USB de al menos 5 Gbps (USB 3.0 o superior). No es posible usar concentradores o hubs USB intermedios: el cable debe ir directo a la consola.",
+        "Un detalle que confunde a muchos usuarios es la velocidad de los puertos frontales. En la PS5 original (Fat), el puerto USB-A delantero es USB 2.0 (480 Mbps) y la consola rechazará cualquier disco conectado allí; debes usar los dos puertos USB-A traseros o el USB-C delantero. En las PS5 Slim y PS5 Pro, los dos puertos frontales son USB-C, pero solo uno es de 10 Gbps (marcado con el icono SS10) y el otro es USB 2.0 para cargar mandos."
+      ],
+      "bullets": [
+        "Formatea la unidad desde Ajustes > Almacenamiento > Almacenamiento ampliado USB > Formatear.",
+        "Un disco formateado para juegos en PS5 no puede usarse a la vez en un PC para guardar fotos o películas.",
+        "Puedes activar la opción «Instalar siempre juegos de PS4 en almacenamiento ampliado USB» para que el SSD interno quede reservado exclusivamente a títulos de PS5."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si conecto una carcasa externa con un SSD NVMe de 7.000 MB/s por USB, podré jugar juegos de PS5?",
+      "answer": "No. Aunque el SSD dentro de la carcasa sea PCIe 4.0 de gama alta, el puerto USB de PS5 está limitado a 10 Gbps (unos 1.050 MB/s reales). El sistema operativo de PlayStation 5 bloquea el arranque de juegos nativos de PS5 desde cualquier puerto USB sin excepciones."
+    },
+    {
+      "question": "¿Puedo conectar el mismo disco USB de mi antigua PS4 directamente a la PS5?",
+      "answer": "Sí, es totalmente plug-and-play. Si ya tenías un disco externo con tus juegos de PS4 formateado en tu anterior consola, solo tienes que conectarlo a un puerto USB trasero (o USB-C de 10 Gbps) de la PS5, iniciar sesión con tu cuenta de PlayStation y todos tus juegos aparecerán listos para jugar al instante."
+    },
+    {
+      "question": "¿Es mejor comprar un disco externo USB o un SSD M.2 interno para PS5?",
+      "answer": "Si quieres ampliar espacio para juegos nativos de PS5 y jugar sin estar moviendo archivos, el SSD M.2 interno PCIe 4.0 es muy superior porque actúa como memoria nativa. El disco externo USB solo compensa si ya tienes uno por casa, si tienes decenas de juegos de PS4 o si buscas 4–5 TB baratos para archivar juegos sin volver a descargarlos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

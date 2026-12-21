@@ -1,0 +1,202 @@
+{
+  "id": 170,
+  "slug": "adaptador-pcie-x4-vs-pcie-x1-velocidad-m2-nvme",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Adaptador M.2 en Ranura PCIe x1 vs PCIe x4: Límites de Velocidad",
+  "metaDescription": "Por qué enchufar un adaptador M.2 en una ranura corta x1 te frena a ~850 MB/s y cómo identificar una ranura física x16 cableada a x4.",
+  "primaryKeyword": "adaptador m2 pcie x1 vs pcie x4 velocidad",
+  "secondaryKeywords": [
+    "adaptador m2 pcie x1 vs pcie x4 velocidad paso a paso",
+    "adaptador m2 pcie x1 vs pcie x4 velocidad espana latinoamerica",
+    "guia adaptador m2 pcie x1"
+  ],
+  "amazonBrandsModels": [
+    "Sabrent EC-PCIE Adaptador M.2",
+    "UGREEN Adaptador PCIe x4 M.2"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Tarjeta PCIe x1 / x4 a M.2 2280",
+    "interfaceBus": "PCIe 3.0 / 4.0 x1 vs x4 NVMe",
+    "compatibleSystems": "PC de escritorio, Workstations, Placas ATX / mATX",
+    "keyAlert": "Una ranura PCIe 3.0 x1 limita cualquier SSD NVMe a ~850-900 MB/s reales; necesitas una ranura eléctrica x4 para superar los 3.000 MB/s."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1588,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Enchufar un adaptador M.2 NVMe en una ranura PCIe x1 reduce drásticamente el ancho de banda a un solo carril: en PCIe 3.0 el techo real ronda los 850-900 MB/s, aunque tu SSD alcance 7.000 MB/s. Para aprovechar velocidades completas necesitas un adaptador x4 conectado a una ranura PCIe física x4 o x16 que esté cableada eléctricamente a cuatro carriles (x4).",
+  "products": [
+    {
+      "name": "Sabrent EC-PCIE Adaptador M.2 NVMe a PCIe x4",
+      "badge": "Referencia Fiable",
+      "bestFor": "Añadir un SSD M.2 NVMe 2280 en ranuras PCIe x4 o x16 libres",
+      "interfaceSpec": "PCIe 3.0 / 4.0 x4 (compatible M-Key)",
+      "speedReadWrite": "Hasta 7.000 MB/s (según versión PCIe de la placa)",
+      "priceRange": "14 € – 20 € / USD",
+      "keySpecs": [
+        "Soporta M.2 2230, 2242, 2260 y 2280 NVMe",
+        "Incluye disipador de aluminio y almohadilla térmica",
+        "Circuito pasivo sin pérdida de latencia"
+      ],
+      "pros": [
+        "Aprovecha los 4 carriles PCIe completos",
+        "Disipador integrado para evitar estrangulamiento térmico",
+        "Compatible con placas base antiguas y modernas"
+      ],
+      "cons": [
+        "No cabe en ranuras cortas PCIe x1 cerradas",
+        "No admite discos M.2 SATA (B-Key)"
+      ],
+      "analysis": "El Sabrent EC-PCIE es un adaptador pasivo directo que respeta las pistas de datos PCIe x4 sin introducir controladoras puente que añadan latencia. Su placa de aluminio frontal ayuda a mantener por debajo de 65 °C incluso unidades PCIe 4.0 exigentes bajo cargas sostenidas.",
+      "queryES": "Sabrent EC-PCIE adaptador M2 NVMe PCIe",
+      "queryUS": "Sabrent NVMe M.2 SSD to PCIe X16/X8/X4 Card EC-PCIE"
+    },
+    {
+      "name": "UGREEN Adaptador PCIe x4 a M.2 NVMe",
+      "badge": "Alternativa Sólida",
+      "bestFor": "PCs de sobremesa con segundo puerto PCIe x16 libre",
+      "interfaceSpec": "PCIe 3.0 / 4.0 x4 (M-Key)",
+      "speedReadWrite": "Hasta 64 Gbps teóricos en PCIe 4.0",
+      "priceRange": "13 € – 19 € / USD",
+      "keySpecs": [
+        "Indicador LED de actividad de lectura/escritura",
+        "Compatible con formatos 2230 hasta 2280",
+        "Incluye soporte de perfil estándar y bajo perfil"
+      ],
+      "pros": [
+        "Incluye bracket de perfil bajo para cajas SFF",
+        "Buena calidad de soldadura y pistas PCIe",
+        "Fácil instalación sin drivers en Windows 10/11 y Linux"
+      ],
+      "cons": [
+        "Versión básica sin disipador grueso incluido",
+        "Requiere BIOS con soporte NVMe si se usa para arrancar el sistema"
+      ],
+      "analysis": "La tarjeta de UGREEN ofrece una solución económica y estable para ampliar almacenamiento en sobremesas cuya placa base solo tenía una ranura M.2 ocupada. Al incluir el soporte de bajo perfil, encaja también en equipos de oficina compactos siempre que dispongan de un zócalo PCIe x4 o x16.",
+      "queryES": "UGREEN adaptador PCIe M2 NVMe",
+      "queryUS": "UGREEN M.2 NVMe to PCIe Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pcie-x1-limita-velocidad-nvme",
+      "heading": "Por qué una ranura PCIe x1 frena en seco a cualquier SSD NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Un SSD M.2 NVMe estándar está diseñado para comunicarse mediante cuatro carriles PCI Express simultáneos (x4). Cada carril transmite datos de forma bidireccional a una tasa fija según la generación de la placa base: alrededor de 985 MB/s brutos en PCIe 3.0 y unos 1.970 MB/s en PCIe 4.0.",
+        "Cuando utilizas un adaptador PCIe x1 en una ranura corta de un solo carril, estás eliminando el 75 % de las autopistas de datos. Después de descontar la sobrecarga del protocolo de codificación 128b/130b y el control de errores, un adaptador PCIe 3.0 x1 entrega entre 800 y 900 MB/s reales como máximo. Aunque instales un Samsung 990 PRO o un WD Black SN850X de 7.450 MB/s, el cuello de botella eléctrico de la placa base impedirá superar esa barrera.",
+        "Aun así, 850 MB/s siguen siendo superiores a los 550 MB/s máximos de un disco SATA III de 2,5 pulgadas y mantienen la baja latencia aleatoria propia del protocolo NVMe. Por eso, un adaptador x1 sigue teniendo sentido para reciclar un SSD antiguo como unidad secundaria de juegos o descargas en placas base muy básicas sin otras ranuras libres."
+      ],
+      "bullets": [
+        "PCIe 2.0 x1: techo real aproximado de 400 MB/s (más lento que un SSD SATA III).",
+        "PCIe 3.0 x1: techo real aproximado de 850 a 900 MB/s.",
+        "PCIe 4.0 x1: techo real aproximado de 1.700 a 1.800 MB/s (poco común en ranuras x1 secundarias).",
+        "PCIe 3.0 x4: techo real de 3.400 a 3.550 MB/s.",
+        "PCIe 4.0 x4: techo real de 7.000 a 7.450 MB/s."
+      ],
+      "table": {
+        "caption": "Ancho de banda teórico vs velocidad real esperada en adaptadores M.2 NVMe",
+        "headers": [
+          "Generación y Carriles",
+          "Ancho de Banda Bruto",
+          "Velocidad Real Máxima (NVMe)",
+          "Escenario Recomendado"
+        ],
+        "rows": [
+          [
+            "PCIe 2.0 x1",
+            "500 MB/s",
+            "~380 – 420 MB/s",
+            "Solo rescate en PCs muy antiguos"
+          ],
+          [
+            "PCIe 3.0 x1",
+            "985 MB/s",
+            "~820 – 900 MB/s",
+            "Unidad secundaria o biblioteca de juegos"
+          ],
+          [
+            "PCIe 3.0 x4",
+            "3.940 MB/s",
+            "~3.350 – 3.550 MB/s",
+            "Sistema operativo, edición y gaming"
+          ],
+          [
+            "PCIe 4.0 x4",
+            "7.880 MB/s",
+            "~6.800 – 7.450 MB/s",
+            "Máximo rendimiento en SSD Gen4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-identificar-ranura-fisica-x16-cableada-x4",
+      "heading": "Cómo identificar si una ranura larga x16 está cableada a x4 o a x1",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar un adaptador PCIe x4 es asumir que cualquier ranura larga del tamaño de una tarjeta gráfica funciona a x16 o x4 completos. En muchas placas base económicas de gama de entrada o media (como modelos B450, B550, B660 o H610), la segunda ranura larga tiene el tamaño físico de un zócalo x16, pero por dentro solo tiene pines metálicos soldados en el primer tramo.",
+        "Puedes comprobarlo en diez segundos mirando directamente la ranura con una linterna antes de comprar el adaptador. Si ves los contactos dorados únicamente en el primer cuarto del conector y el resto del canal de plástico está vacío, esa ranura es físicamente x16 pero eléctricamente x4 o incluso x1. Si los pines llegan aproximadamente hasta la mitad de la ranura larga, suele ser eléctrica x4 u x8.",
+        "Además del examen visual, conviene revisar el manual de tu placa base en la sección de especificaciones de expansión. Muchos fabricantes comparten el ancho de banda del chipset: por ejemplo, al conectar un adaptador en la segunda ranura x16 (cableada a x4 desde el chipset), es habitual que se desactiven uno o dos puertos SATA, o que la ranura baje a x2 si ya hay otra tarjeta conectada en un puerto x1."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Comprueba en el manual de tu placa base si la segunda ranura PCIe larga comparte carriles con puertos SATA o con la ranura M.2 inferior. En muchas placas ATX, ocuparla desactiva los puertos SATA 5 y 6."
+      }
+    },
+    {
+      "id": "diferencias-fisicas-adaptador-x1-vs-x4-y-arranque",
+      "heading": "Compatibilidad física, adaptadores de perfil bajo y arranque de Windows",
+      "level": 2,
+      "paragraphs": [
+        "Un adaptador PCIe x4 tiene un peine de contactos más largo que una ranura x1. Si la ranura x1 de tu placa base tiene el extremo trasero cerrado (con un tope de plástico), el adaptador x4 no entrará físicamente y forzarlo rompería la placa. Algunas placas profesionales y servidores dejan el extremo de la ranura x1 abierto precisamente para aceptar tarjetas x4, pero funcionan igualmente a velocidad x1.",
+        "Por el contrario, un adaptador PCIe x1 sí encaja perfectamente dentro de una ranura x4, x8 o x16 sin ningún riesgo eléctrico, aunque seguirá limitado a un solo carril. Por eso, si tu placa base tiene una ranura larga x16 libre en la parte inferior, compra siempre un adaptador PCIe x4: cuesta prácticamente lo mismo y evitarás estrangular tu disco.",
+        "Respecto al arranque del sistema operativo, prácticamente cualquier placa base fabricada a partir de 2015 con BIOS UEFI reconoce un SSD NVMe pinchado en un adaptador PCIe para instalar Windows 10 u 11. En ordenadores más antiguos con chipsets Intel serie 7 u 8 (Haswell/Ivy Bridge) o placas AM3+, el disco aparecerá dentro de Windows como unidad secundaria de datos, pero la BIOS no permitirá arrancar el sistema operativo desde él salvo que se modifique el firmware para inyectar el módulo NVMe."
+      ],
+      "bullets": [
+        "Los adaptadores PCIe pasivos no necesitan controladores ni software adicional.",
+        "Si tu caja es compacta (SFF), verifica que el adaptador incluya chapa metálica de perfil bajo (low profile).",
+        "No confundas M-Key (NVMe) con B-Key (SATA): un adaptador PCIe simple no leerá un SSD M.2 SATA porque el bus PCIe no transporta señales SATA sin un cable adicional hacia la placa."
+      ]
+    },
+    {
+      "id": "cuando-conviene-adaptador-x1-o-carcasa-usb",
+      "heading": "Cuándo elegir un adaptador x1, uno x4 o una carcasa externa USB",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una ranura x4 o x16 secundaria libre en tu PC de escritorio, el adaptador PCIe x4 interno es la opción ganadora por precio, estabilidad térmica y latencia cero. Por menos de 20 euros obtienes el mismo rendimiento que en una ranura M.2 directa de la placa base.",
+        "Si tu placa base solo tiene disponible una ranura PCIe 3.0 x1 y necesitas almacenamiento interno fijo para juegos, máquinas virtuales o caché de edición ligera, un adaptador x1 sigue siendo más rápido y ordenado que colgar un disco externo por USB, alcanzando alrededor de 850 MB/s estables.",
+        "En cambio, si tu placa base solo dispone de ranuras PCIe 2.0 x1 (limitadas a ~400 MB/s) y cuenta con puertos USB 3.2 Gen 2 (10 Gbps) en el panel trasero, rendirá más conectar el SSD mediante una carcasa externa USB-C NVMe, con la que rondarás los 1.000 MB/s."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un adaptador PCIe x4 en una ranura PCIe x16?",
+      "answer": "Sí, es totalmente compatible. El estándar PCI Express permite insertar tarjetas cortas (x1, x4, x8) en ranuras físicas más largas (x16). El adaptador utilizará cuatro carriles y funcionará a su máxima velocidad siempre que la ranura x16 esté cableada al menos a x4 en la placa base."
+    },
+    {
+      "question": "¿Se pierde vida útil o se daña un SSD PCIe 4.0 si lo uso en un adaptador x1 o PCIe 3.0?",
+      "answer": "No sufre ningún daño ni pierde vida útil. Al contrario: al transferir datos a menor velocidad máxima, la controladora y la memoria NAND trabajan más frescas y consumen menos vatios que a plena carga Gen4, manteniendo intacta su durabilidad."
+    },
+    {
+      "question": "¿Sirve un adaptador PCIe simple para un SSD M.2 SATA?",
+      "answer": "No de forma directa. Los SSD M.2 SATA utilizan el protocolo SATA, no PCIe. Para leer un M.2 SATA en una tarjeta PCIe necesitas un adaptador específico que incluya un conector SATA en la propia tarjeta para enlazarlo con un cable SATA hacia un puerto de tu placa base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

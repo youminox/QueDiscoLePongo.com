@@ -1,0 +1,205 @@
+{
+  "id": 296,
+  "slug": "por-que-se-calientan-ssd-externos-metalicos-es-normal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "¿Es Normal que un SSD Externo de Aluminio Queme al Tacto?",
+  "metaDescription": "Cuándo el calor en la carcasa metálica indica que la disipación pasiva está funcionando correctamente y cuándo debes vigilar la temperatura.",
+  "primaryKeyword": "es normal que se caliente un ssd externo",
+  "secondaryKeywords": [
+    "es normal que se caliente un ssd externo paso a paso",
+    "es normal que se caliente un ssd externo espana latinoamerica",
+    "guia es normal que se"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN CM559 10Gbps",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C / Carcasa M.2 de Aluminio",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) / Gen 2x2 (20 Gbps) / USB4",
+    "compatibleSystems": "PC Windows, Mac, PS5, Xbox y iPad/Android USB-C",
+    "keyAlert": "Que el aluminio alcance 45–52 °C al tacto suele indicar buena transferencia térmica desde el chip interno; preocúpate si supera 65 °C S.M.A.R.T. en reposo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1561,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, es completamente normal que un SSD externo con chasis de aluminio se note muy caliente al tacto durante copias largas de archivos o edición de vídeo. Ese calor en la superficie significa que el aluminio y la almohadilla térmica están extrayendo el calor de la controladora NVMe y del chip puente USB, evitando que el disco interno alcance los 70–80 °C donde empieza a frenar su velocidad.",
+  "products": [
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe y SATA 10Gbps",
+      "badge": "Disipación Pasiva Eficiente",
+      "bestFor": "Usuarios que montan su propio SSD M.2 y quieren vigilar las temperaturas reales",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) / Chip RTL9210B",
+      "speedReadWrite": "Hasta 1.000 MB/s en NVMe",
+      "priceRange": "18 € – 24 € / USD",
+      "keySpecs": [
+        "Cuerpo completo de aluminio con acanalado lateral",
+        "Incluye almohadilla térmica de silicona para contactar con el chasis",
+        "Compatible con M.2 NVMe y SATA 2230/2242/2260/2280"
+      ],
+      "pros": [
+        "Controladora RTL9210B de bajo consumo térmico en reposo",
+        "El aluminio evacua rápido el calor de la controladora del SSD",
+        "Funda de silicona protectora incluida para evitar quemaduras leves en la mano"
+      ],
+      "cons": [
+        "Al copiar más de 100 GB seguidos, el aluminio supera los 45 °C al tacto",
+        "Limitada a 10 Gbps (no aprovecha discos de 2.000 MB/s)"
+      ],
+      "analysis": "La UGREEN CM559 ejemplifica por qué el aluminio se calienta rápido: incluye un pad térmico que une el SSD M.2 directamente con la carcasa metálica exterior. Gracias a su chip puente Realtek RTL9210B, el consumo en reposo es muy bajo y entra en modo suspensión tras unos minutos de inactividad, manteniendo el SSD interno entre 32 °C y 38 °C cuando no transfiere datos.",
+      "queryES": "UGREEN CM559 carcasa M2 NVMe aluminio",
+      "queryUS": "UGREEN M.2 NVMe Enclosure CM559 10Gbps"
+    },
+    {
+      "name": "Samsung T7 Shield 1TB / 2TB / 4TB",
+      "badge": "Referencia Térmica Externa",
+      "bestFor": "Creadores y fotógrafos que copian cientos de gigabytes seguidos sin throttling",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s sostenidos",
+      "priceRange": "105 € – 320 € / USD",
+      "keySpecs": [
+        "Chasis interno de aluminio recubierto de elastómero",
+        "Controladora Pablo optimizada para consumo USB reducido",
+        "Protección IP65 contra agua y polvo"
+      ],
+      "pros": [
+        "Mantiene ~1.000 MB/s constantes incluso tras llenar la caché SLC",
+        "El recubrimiento exterior de goma evita la sensación de quemar al tacto",
+        "Temperaturas internas muy controladas bajo carga prolongada"
+      ],
+      "cons": [
+        "Precio superior al de montar un SSD básico en carcasa genérica",
+        "No alcanza los 2.000 MB/s de modelos USB 3.2 Gen 2x2"
+      ],
+      "analysis": "El Samsung T7 Shield resuelve de raíz dos problemas habituales: por un lado, su estructura interna disipa el calor de forma homogénea para evitar caídas de rendimiento; por otro, la cubierta exterior de goma actúa como aislante táctil para que no sientas los 46–50 °C del aluminio interior cuando lo desconectas tras una copia pesada.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-aluminio-quema-pero-protege-tu-ssd",
+      "heading": "Por qué la carcasa de aluminio quema al tacto (y por qué es buena señal)",
+      "level": 2,
+      "paragraphs": [
+        "La piel humana empieza a percibir un objeto metálico como incómodamente caliente a partir de los 44–46 °C, y a los 50 °C la sensación ya es de quemazón si lo sujetas varios segundos. Sin embargo, para los semiconductores de un SSD NVMe y su chip puente USB-C, trabajar a 50 °C es una temperatura completamente segura y saludable.",
+        "Cuando una carcasa de aluminio se calienta rápido al transferir 80 o 100 GB de vídeo, significa que la almohadilla térmica interior está haciendo bien su trabajo: está transfiriendo el calor concentrado en la controladora del SSD hacia toda la superficie metálica exterior para disiparlo al aire por convección.",
+        "El escenario verdaderamente peligroso es el contrario: un SSD externo rápido metido en una carcasa de plástico barato o sin pad térmico de contacto. En ese caso, el exterior se siente tibio o frío al tacto, pero el SSD atrapado dentro puede estar rozando los 80–85 °C, sufriendo recortes severos de velocidad (thermal throttling) y degradando la retención de datos de su memoria NAND."
+      ],
+      "bullets": [
+        "Umbral de percepción humana en metal: 44–46 °C ya se sienten muy calientes en la palma de la mano.",
+        "Temperatura normal de trabajo de un SSD NVMe externo bajo carga: 45 °C a 62 °C internos (sensor S.M.A.R.T.).",
+        "Umbral habitual de thermal throttling en controladoras NVMe: entre 70 °C y 80 °C internos.",
+        "Doble fuente de calor: en una carcasa externa no solo se calienta el SSD M.2, también el chip puente USB-to-NVMe (Realtek, ASMedia o JMicron) que consume entre 1,5 W y 3 W adicionales."
+      ]
+    },
+    {
+      "id": "rangos-temperatura-ssd-externo-cuando-preocuparse",
+      "heading": "Tabla de temperaturas: cuándo es normal y cuándo debes actuar",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si tu unidad está dentro de márgenes seguros o tiene un problema real de disipación, no te fíes únicamente de lo que sientes con los dedos. Utiliza programas gratuitos como CrystalDiskInfo (Windows) o DriveDx (macOS) para leer el sensor S.M.A.R.T. interno mientras copias archivos pesados.",
+        "Si la temperatura interna se mantiene por debajo de 65 °C durante escrituras largas y desciende por debajo de 42 °C unos minutos después de terminar, el comportamiento es totalmente normal."
+      ],
+      "table": {
+        "caption": "Guía de temperaturas externas (carcasa) vs internas (sensor S.M.A.R.T.) en SSD externos",
+        "headers": [
+          "Temperatura exterior (aluminio)",
+          "Temperatura interna (S.M.A.R.T.)",
+          "Estado de la unidad",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "30 °C – 38 °C (tibio)",
+            "32 °C – 45 °C",
+            "Normal en reposo o lectura ligera",
+            "Ninguna, funcionamiento óptimo"
+          ],
+          [
+            "42 °C – 52 °C (muy caliente al tacto)",
+            "48 °C – 63 °C",
+            "Normal bajo copia pesada o edición 4K",
+            "Usar funda de silicona si molesta al agarrarlo; dejarlo sobre superficie dura"
+          ],
+          [
+            "53 °C – 60 °C (quema al sostener)",
+            "65 °C – 75 °C",
+            "Límite alto (posible throttling en Gen 2x2 o USB4)",
+            "Mejorar flujo de aire, evitar sol directo o usar disipador acanalado"
+          ],
+          [
+            "Carcasa fría + cortes de velocidad",
+            "> 78 °C",
+            "Fallo de contacto térmico o chip defectuoso",
+            "Abrir carcasa (si es DIY) y revisar el pad térmico; en unidad sellada, tramitar garantía"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Dato Crítico",
+        "text": "Un SSD externo conectado sin transferir archivos que supera los 55 °C en reposo suele indicar que el chip puente USB de la carcasa (frecuente en modelos JMicron antiguos o ciertos ASMedia sin firmware actualizado) no está entrando en modo de ahorro de energía (LPM/U1/U2)."
+      }
+    },
+    {
+      "id": "diferencia-10gbps-20gbps-y-usb4",
+      "heading": "Por qué los SSD de 20 Gbps y USB4 se calientan mucho más que los de 10 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "No todos los SSD externos generan la misma potencia térmica. Una unidad USB 3.2 Gen 2 de 10 Gbps (~1.000 MB/s) consume alrededor de 3 W a 4,5 W en escritura continua. En cambio, un SSD externo USB 3.2 Gen 2x2 (20 Gbps) o una carcasa USB4 / Thunderbolt 4 (40 Gbps, hasta 3.200 MB/s) pueden demandar entre 7 W y 11 W constantes del puerto USB-C.",
+        "Disipar 9 o 10 vatios en un rectángulo de aluminio del tamaño de un paquete de chicles sin ventilador supone un reto físico evidente. Por eso muchas carcasas USB4 modernas incorporan aletas de aluminio más profundas o incluso un microventilador interno, mientras que las de 10 Gbps se conforman con un chasis liso."
+      ],
+      "bullets": [
+        "Carcasas 10 Gbps (USB 3.2 Gen 2): consumo moderado (3–4,5 W); temperatura manejable en aluminio pasivo.",
+        "Carcasas 20 Gbps (USB 3.2 Gen 2x2): consumo medio-alto (5–7 W); requieren buen pad térmico de silicona.",
+        "Carcasas USB4 / Thunderbolt (40 Gbps): consumo elevado (8–11 W); conviene elegir modelos con aletas grandes o ventilación activa si editas vídeo durante horas."
+      ]
+    },
+    {
+      "id": "consejos-practicos-bajar-temperatura-ssd-externo",
+      "heading": "5 medidas prácticas para bajar entre 6 °C y 12 °C la temperatura de tu SSD externo",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que tu unidad externa se calienta en exceso durante copias de seguridad masivas o al ejecutar juegos desde ella en PC o consola, no hace falta comprar otro disco. Unos simples cambios de colocación y configuración reducen notablemente la temperatura de trabajo.",
+        "Sobre todo, evita apoyar el SSD sobre telas, alfombrillas de ratón gruesas o encima de la propia salida de aire caliente del portátil: esas superficies actúan como manta térmica e impiden que la base de aluminio libere calor."
+      ],
+      "bullets": [
+        "Apoya la carcasa sobre una mesa de madera, piedra o metal despejada, nunca sobre tela o papel.",
+        "Evita dejar el SSD externo justo delante de las rejillas de escape de aire caliente de un portátil gaming.",
+        "En carcasas montables (DIY), comprueba que quitaste el plástico protector azul/transparente de ambas caras de la almohadilla térmica.",
+        "Si usas un SSD NVMe interno dentro de una carcasa 10 Gbps, evita modelos conocidos por su alto consumo en reposo si hay opciones más eficientes como el WD Blue SN580 o Lexar NM790.",
+        "Si el equipo permanece encendido 24/7, configura la suspensión selectiva USB o expulsa la unidad cuando no la vayas a usar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede quemar o perder datos un SSD externo por estar caliente al tacto?",
+      "answer": "No por el simple hecho de sentirse caliente en la mano (45–52 °C). Las controladoras modernas incorporan protección térmica que reduce la velocidad de transferencia antes de llegar a temperaturas dañinas (~75–80 °C internos). Solo existe riesgo de degradación prematura o desconexiones si supera los 80 °C internos de forma habitual."
+    },
+    {
+      "question": "¿Es mejor una carcasa externa de aluminio con ventilador o pasiva?",
+      "answer": "Para unidades de 10 Gbps (~1.000 MB/s), una carcasa pasiva de aluminio con buena almohadilla térmica es más silenciosa, resistente al polvo y suficiente. El ventilador activo solo compensa en carcasas USB4 / Thunderbolt de 40 Gbps usadas bajo cargas continuas de edición de vídeo o renderizado."
+    },
+    {
+      "question": "¿Por qué mi SSD externo sigue caliente aunque no esté copiando nada?",
+      "answer": "Puede deberse a que Windows o macOS están indexando archivos en segundo plano, a un programa de respaldo activo o a que el chip puente USB de la carcasa no soporta correctamente el estado de bajo consumo en reposo. Desactiva la indexación de búsqueda en esa unidad si no la necesitas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

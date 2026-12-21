@@ -1,0 +1,201 @@
+{
+  "id": 230,
+  "slug": "como-silenciar-vibraciones-discos-duros-3-5-pc-nas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Cómo Silenciar las Vibraciones de Discos Duros 3.5\" en PC o NAS",
+  "metaDescription": "Trucos físicos efectivos (tiras de velcro en bahías Synology, arandelas de silicona y bases antivibración) para reducir decibelios en casa.",
+  "primaryKeyword": "como silenciar vibraciones ruido disco duro 3 5",
+  "secondaryKeywords": [
+    "como silenciar vibraciones ruido disco duro 3 5 paso a paso",
+    "como silenciar vibraciones ruido disco duro 3 5 espana latinoamerica",
+    "guia como silenciar vibraciones ruido"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "WD Blue PC HDD 3.5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" SATA",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "PC de escritorio, NAS Synology / QNAP",
+    "keyAlert": "La resonancia del chasis amplifica hasta 10 dBA el zumbido mecánico del motor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1514,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para silenciar un disco duro de 3,5 pulgadas en un PC o NAS hay que desacoplar físicamente sus vibraciones del chasis y del mueble. El truco más efectivo en NAS Synology o QNAP es pegar tiras de velcro suave en los rieles internos de las bahías; en PC, sustituir los tornillos metálicos directos por arandelas de silicona y colocar pies de goma o sorbothane bajo la torre.",
+  "products": [
+    {
+      "name": "WD Red Plus",
+      "badge": "Silencioso para NAS",
+      "bestFor": "Usuarios de Synology y QNAP en salón o dormitorio",
+      "interfaceSpec": "SATA III 6 Gbps · CMR",
+      "speedReadWrite": "175 – 215 MB/s",
+      "priceRange": "115 € – 290 € / USD",
+      "keySpecs": [
+        "Velocidad de giro 5400 RPM (modelos de hasta 6 TB) y 5640 RPM",
+        "Tecnología de grabación magnética convencional CMR",
+        "Sensores RV de vibración rotacional y 3 años de garantía"
+      ],
+      "pros": [
+        "Nivel acústico en reposo muy contenido (23–25 dBA)",
+        "Menor vibración armónica que los modelos de 7200 RPM",
+        "Fiabilidad 24/7 sin penalizaciones de caché SMR"
+      ],
+      "cons": [
+        "Las capacidades de 8 TB o más suelen girar a 7200 RPM y son más sonoras",
+        "Precio superior frente a unidades de escritorio básicas"
+      ],
+      "analysis": "El WD Red Plus en capacidades de 4 TB y 6 TB sigue siendo una de las opciones más discretas para montar un NAS en casa. Al girar a 5400 RPM genera menos vibración continua y menos calor que los discos empresariales de 7200 RPM, aunque al escribir datos aleatorios el cabezal sigue produciendo el clásico golpeteo seco que conviene amortiguar en la bandeja.",
+      "queryES": "WD Red Plus 4TB CMR",
+      "queryUS": "WD Red Plus 4TB CMR"
+    },
+    {
+      "name": "WD Blue PC HDD 3.5",
+      "badge": "Económico para PC",
+      "bestFor": "Almacenamiento secundario silencioso en sobremesa",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "150 – 185 MB/s",
+      "priceRange": "55 € – 110 € / USD",
+      "keySpecs": [
+        "5400 RPM en versiones de 2 TB a 6 TB (7200 RPM en 1 TB)",
+        "Caché de 64 MB a 256 MB según capacidad",
+        "Consumo eléctrico bajo en reposo y carga ligera"
+      ],
+      "pros": [
+        "Zumbido de motor muy bajo en versiones de 5400 RPM",
+        "Ideal para bibliotecas multimedia o copias en PC de escritorio",
+        "Precio accesible por terabyte"
+      ],
+      "cons": [
+        "Versiones superiores a 2 TB usan tecnología SMR",
+        "No está diseñado para funcionar en RAID ni encendido 24/7"
+      ],
+      "analysis": "Si tu prioridad en una PC de escritorio es guardar fotos, vídeos o juegos antiguos sin sufrir el zumbido agudo de un disco de alto rendimiento, el WD Blue de 5400 RPM cumple con creces. Combinado con arandelas de goma en la caja del ordenador, pasa prácticamente desapercibido frente a los ventiladores del sistema.",
+      "queryES": "WD Blue 4TB disco duro 3.5",
+      "queryUS": "WD Blue 4TB 3.5 internal hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenan-y-vibran-los-hdd-3-5",
+      "heading": "Por qué vibran y hacen tanto ruido los discos duros de 3,5 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Un disco duro mecánico de 3,5 pulgadas alberga varios platos metálicos girando sin descanso a 5400 o 7200 revoluciones por minuto, además de un brazo actuador que se desplaza decenas de veces por segundo para leer sectores dispersos. Ese movimiento genera dos tipos de ruido muy distintos: el zumbido grave y constante del motor, y el golpeteo seco o chasquido intermitente del cabezal durante las búsquedas aleatorias.",
+        "El problema real rara vez es el disco por sí solo. Cuando atornillas la unidad directamente a una jaula metálica fina o la encajas en una bandeja de plástico rígido dentro de un NAS, toda la estructura entra en resonancia. La chapa del PC o la carcasa del servidor doméstico actúan como la caja de resonancia de una guitarra, amplificando entre 6 y 10 decibelios una vibración que en el aire sería apenas perceptible. Si el equipo descansa sobre un escritorio hueco de aglomerado o una estantería ligera, el mueble entero termina vibrando."
+      ],
+      "bullets": [
+        "Zumbido armónico (90–120 Hz): causado por el giro continuo de los platos; se nota más en discos de 7200 RPM.",
+        "Golpeteo de búsqueda (seek noise): chasquidos secos cuando el sistema indexa archivos, descarga torrents o reconstruye un RAID.",
+        "Resonancia estructural: ocurre cuando varios discos giran a frecuencias casi idénticas y suman sus ondas vibratorias."
+      ]
+    },
+    {
+      "id": "truco-del-velcro-en-nas-synology-y-qnap",
+      "heading": "El truco del velcro en bahías de NAS Synology y QNAP",
+      "level": 2,
+      "paragraphs": [
+        "Quienes instalan discos de gran capacidad en un NAS Synology DiskStation o QNAP suelen sorprenderse por un retumbar grave cada pocos segundos. Aunque muchas bandejas incluyen pequeños tacos de goma en los laterales, la holgura entre el plástico de la bandeja y el riel metálico interno de la bahía sigue permitiendo que el conjunto golpetee.",
+        "La solución más popular y efectiva en la comunidad NAS consiste en usar cinta de velcro adhesiva, utilizando únicamente la parte suave (el lado de bucle o felpa, nunca el lado de ganchos). Basta con cortar cuatro tiras finas de unos 5 milímetros de ancho y pegarlas en los carriles internos inferiores y superiores de cada bahía del chasis, justo donde desliza la bandeja."
+      ],
+      "bullets": [
+        "Usa velcro de 1 a 1,5 mm de grosor: si es demasiado grueso, la bandeja no entrará o forzará el conector SATA trasero.",
+        "Pega las tiras en los rieles del chasis o en los bordes lisos de la bandeja, evitando tapar orificios de ventilación.",
+        "Comprueba que el disco encaja firme pero sin tener que empujar con fuerza excesiva al cerrar el pestillo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de pegar el velcro, limpia los rieles con un poco de alcohol isopropílico para que el adhesivo no se despegue con el calor interno del NAS tras unos meses de uso."
+      }
+    },
+    {
+      "id": "arandelas-silicona-y-aislamiento-en-pc",
+      "heading": "Arandelas de silicona, gomas y bases antivibración para PC y muebles",
+      "level": 2,
+      "paragraphs": [
+        "En una PC de escritorio o torre, la regla de oro es eliminar el contacto directo metal con metal. Muchas cajas modernas traen bandejas con topes de goma integrados, pero los gabinetes económicos siguen fijando los discos con cuatro tornillos metálicos directos a la chapa. Sustituir esos tornillos por kits de tornillos largos con arandelas de silicona amortigua de inmediato el traspaso de vibraciones hacia el chasis.",
+        "Si tu torre tiene bahías antiguas de 5,25 pulgadas libres (las de los lectores de DVD), puedes montar un adaptador con tirantes elásticos de goma que deje el disco literalmente suspendido en el aire. Es el método con mayor reducción acústica en PCs silenciosos, aunque requiere vigilar que la goma sea resistente al calor y nunca mover la torre con el disco suspendido."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos físicos para reducir vibraciones en HDD 3,5\"",
+        "headers": [
+          "Método físico",
+          "Reducción estimada",
+          "Coste aprox.",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Tiras de velcro suave en rieles",
+            "3 a 5 dBA (elimina traqueteo)",
+            "3 € – 6 €",
+            "NAS Synology, QNAP, Asustor"
+          ],
+          [
+            "Arandelas de silicona y tornillos largos",
+            "2 a 4 dBA",
+            "5 € – 10 €",
+            "Cajas de PC con jaula metálica"
+          ],
+          [
+            "Pies de sorbothane o goma espuma densa",
+            "4 a 7 dBA en mueble",
+            "10 € – 25 €",
+            "Base de NAS y PC sobre madera"
+          ],
+          [
+            "Suspensión elástica en bahía 5,25\"",
+            "6 a 9 dBA",
+            "10 € – 18 €",
+            "PCs silenciosos sin movimiento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-y-ajustes-de-software",
+      "heading": "Errores comunes al intentar silenciar discos duros y ajustes de software",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más habituales es colocar el NAS dentro de un armario cerrado o envolverlo con espuma acústica para tapar el ruido. Los discos duros necesitan flujo de aire constante: superar los 45–50 °C de forma sostenida degrada los lubricantes del motor y acorta la vida útil de la unidad. Es mucho mejor aislar la base con patas de goma densa o una alfombrilla gruesa de neopreno y mantener el equipo en un lugar ventilado.",
+        "En el apartado de software, tanto Windows como DSM (Synology) o QTS (QNAP) permiten programar la hibernación del disco duro tras cierto tiempo de inactividad. Aunque apagar los platos elimina el ruido por completo mientras no usas el equipo, ten presente que forzar demasiados ciclos de arranque y parada diarios desgasta la mecánica más rápido que dejar el disco girando de forma continua. Configura la hibernación solo si el equipo pasa bloques largos de varias horas sin accesos ni tareas en segundo plano."
+      ],
+      "bullets": [
+        "Evita encerrar el NAS en muebles sin ventilación trasera: ganarás silencio a costa de temperaturas peligrosas.",
+        "Comprueba que no haya tornillos sueltos en paneles laterales o ventiladores que vibren por simpatía.",
+        "Si el NAS tiene varios discos, elige unidades de 5400 RPM (como WD Red Plus de 4–6 TB) antes que modelos empresariales de 7200 RPM llenos de helio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve poner un disco duro sobre espuma dentro del PC?",
+      "answer": "Colocar el HDD suelto sobre espuma sin fijación mecánica es arriesgado si mueves la torre, pero además la espuma blanda actúa como aislante térmico en la parte inferior donde suele ir la placa electrónica (PCB). Es preferible usar arandelas de silicona en los tornillos laterales o pies de goma bajo el chasis."
+    },
+    {
+      "question": "¿Por qué mi NAS hace más ruido después de añadir un segundo disco duro?",
+      "answer": "Dos discos girando a velocidades casi idénticas producen un efecto de batido o resonancia constructiva: sus vibraciones se suman y se amplifican en la estructura del NAS. Aplicar tiras de velcro suave en las guías de ambas bahías y colocar una base de goma bajo el equipo suele eliminar ese zumbido cíclico."
+    },
+    {
+      "question": "¿Es malo activar la hibernación de discos para evitar ruido por la noche?",
+      "answer": "No es malo si el disco realmente permanece apagado durante toda la noche (6 u 8 horas seguidas). El problema surge cuando hay aplicaciones, copias o indexación que despiertan el disco cada 20 minutos; cientos de ciclos de arranque diarios aceleran el desgaste del motor y los cabezales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

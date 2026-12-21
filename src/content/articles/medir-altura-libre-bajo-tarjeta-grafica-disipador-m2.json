@@ -1,0 +1,187 @@
+{
+  "id": 266,
+  "slug": "medir-altura-libre-bajo-tarjeta-grafica-disipador-m2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Cómo Medir el Espacio Bajo tu GPU Antes de Comprar un Disipador M.2",
+  "metaDescription": "Guía rápida para no chocar con el backplate de tu tarjeta gráfica al elegir entre disipador plano de 8 mm y disipador de torre de 35 mm.",
+  "primaryKeyword": "medir espacio disipador m2 debajo tarjeta grafica",
+  "secondaryKeywords": [
+    "medir espacio disipador m2 debajo tarjeta grafica paso a paso",
+    "medir espacio disipador m2 debajo tarjeta grafica espana latinoamerica",
+    "guia medir espacio disipador m2"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "Thermalright HR-09 2280"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (bajo GPU o sobre PCIe x16)",
+    "interfaceBus": "Ranura M.2 NVMe PCIe 3.0 / 4.0 / 5.0",
+    "compatibleSystems": "PC de sobremesa ATX, Micro-ATX y Mini-ITX",
+    "keyAlert": "Una tarjeta gráfica de 2,5 o 3 slots suele dejar entre 5 mm y 9 mm bajo su disipador: un disipador de torre impedirá encajarla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1625,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué disipador M.2 cabe en tu placa base sin chocar con la tarjeta gráfica, localiza primero si la ranura M.2 está encima o debajo del puerto PCIe x16. Si queda debajo de la GPU, mide la distancia desde el conector M.2 hasta la base del disipador de la gráfica (normalmente entre 5 mm y 10 mm). Si está encima, mide la separación lateral hasta el backplate de la GPU y la altura libre frente al cooler del procesador.",
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Perfil Compacto con Heatpipe",
+      "bestFor": "Ranuras M.2 con margen moderado (13–15 mm) o bahía de PS5",
+      "interfaceSpec": "M.2 2280 pasivo (12 mm de altura total)",
+      "speedReadWrite": "Baja entre 18 °C y 25 °C en SSDs Gen4",
+      "priceRange": "16 € – 22 € / USD",
+      "keySpecs": [
+        "Altura total de 12 mm incluyendo bandeja inferior",
+        "1 heatpipe de cobre integrada",
+        "Compatible con SSD single y double-sided"
+      ],
+      "pros": [
+        "Mucho más compacto que los disipadores tipo torre",
+        "Excelente rendimiento térmico en solo 12 mm de alto"
+      ],
+      "cons": [
+        "Sigue siendo demasiado alto si la ranura está tapada directamente por el cuerpo del disipador de una GPU"
+      ],
+      "analysis": "El be quiet! MC1 Pro es la referencia cuando necesitas buen rendimiento térmico sin el volumen de una torre de aletas. Sus 12 mm de altura total permiten instalarlo en ranuras superiores con poco margen o en puertos secundarios que no quedan directamente bajo el bloque de la tarjeta gráfica, aunque si el hueco debajo de tu GPU es inferior a 10 mm deberás optar por placas ultrafinas de 5–8 mm.",
+      "queryES": "be quiet MC1 Pro disipador M.2",
+      "queryUS": "be quiet MC1 Pro M.2 heatsink"
+    },
+    {
+      "name": "Thermalright HR-09 2280",
+      "badge": "Máxima Disipación en Torre",
+      "bestFor": "Ranuras M.2 superiores despejadas (con refrigeración líquida AIO o coolers estrechos)",
+      "interfaceSpec": "M.2 2280 torre pasiva (48 mm de altura total)",
+      "speedReadWrite": "Baja entre 22 °C y 30 °C en carga continua",
+      "priceRange": "14 € – 20 € / USD",
+      "keySpecs": [
+        "Altura total de 48 mm con 32 aletas de aluminio",
+        "1 heatpipe de cobre de 6 mm",
+        "Pads térmicos Extreme Odyssey de 14,8 W/mK"
+      ],
+      "pros": [
+        "Refrigeración pasiva de primer nivel para SSDs PCIe 4.0 y 5.0",
+        "Aprovecha el flujo de aire frontal de la caja"
+      ],
+      "cons": [
+        "Imposible de instalar debajo de cualquier tarjeta gráfica o junto a coolers de CPU muy anchos"
+      ],
+      "analysis": "El Thermalright HR-09 2280 solo debe comprarse tras confirmar con una regla que dispones de al menos 50 mm libres en vertical y suficiente espacio lateral respecto al backplate de la gráfica y al disipador del procesador. Cuando encaja en la ranura M.2 superior de una placa ATX, ofrece una capacidad de enfriamiento muy superior a cualquier bloque plano.",
+      "queryES": "Thermalright HR-09 2280 disipador M.2",
+      "queryUS": "Thermalright HR-09 2280 M.2 heatsink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-ranura-m2-respecto-gpu",
+      "heading": "Paso 1: Identifica en qué zona de la placa está tu ranura M.2",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la regla o el pie de rey, abre la tapa lateral de tu PC y observa dónde está situada la ranura M.2 que vas a utilizar. En las placas base ATX y Micro-ATX actuales existen tres ubicaciones habituales, y cada una impone restricciones mecánicas completamente distintas.",
+        "La primera ubicación es la ranura M.2 principal, situada entre el zócalo del procesador y el primer puerto PCIe x16 de la tarjeta gráfica. Aquí no hay nada directamente encima tapando el SSD, pero sí tienes dos vecinos peligrosos: el backplate metálico de la GPU por debajo y el disipador del procesador por arriba. La segunda ubicación son las ranuras M.2 secundarias, que suelen quedar justo debajo del primer puerto PCIe x16 y quedan literalmente sepultadas bajo los ventiladores y el carenado de la tarjeta gráfica. La tercera, propia de placas Mini-ITX, está en la parte trasera de la placa base, donde manda la separación hasta la chapa del chasis."
+      ],
+      "table": {
+        "caption": "Altura libre habitual y tipo de disipador M.2 recomendado según la posición de la ranura",
+        "headers": [
+          "Ubicación de la ranura M.2",
+          "Obstáculo principal",
+          "Espacio libre habitual",
+          "Disipador compatible"
+        ],
+        "rows": [
+          [
+            "Encima del PCIe x16 (con AIO líquida)",
+            "Solo backplate de GPU en el borde",
+            "50 mm – 100 mm+",
+            "Torre alta (35–48 mm como HR-09)"
+          ],
+          [
+            "Encima del PCIe x16 (con cooler de aire)",
+            "Aletas del disipador de CPU",
+            "15 mm – 40 mm",
+            "Perfil medio/bajo (10–15 mm como MC1 Pro)"
+          ],
+          [
+            "Debajo del PCIe x16 (cubierta por GPU)",
+            "Carenado y ventiladores de la GPU",
+            "5 mm – 10 mm",
+            "Placa plana ultrafina (5–8 mm) o escudo de placa"
+          ],
+          [
+            "Parte trasera de placa Mini-ITX",
+            "Bandeja metálica de la caja",
+            "4 mm – 8 mm",
+            "Lámina de cobre/grafeno de 1–3 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-bajo-tarjeta-grafica",
+      "heading": "Paso 2: Cómo medir la altura real debajo de la tarjeta gráfica",
+      "level": 2,
+      "paragraphs": [
+        "Si la ranura M.2 que quieres usar queda por debajo del puerto PCIe x16 principal, el grosor de tu tarjeta gráfica determinará todo. Las tarjetas de 2 slots dejan un margen algo más generoso, pero los modelos modernos de 2,5, 3 o incluso 3,5 slots (como muchas RTX 4070 Ti, 4080 o RX 7900 XT) invaden por completo la zona inferior.",
+        "Para medir con precisión sin arriesgarte a romper un condensador, apaga el equipo, desconecta el cable de corriente y deja puesta la tarjeta gráfica. Coloca una regla rígida de plástico o un cartón cortado perpendicularmente sobre la placa base (justo al lado del tornillo del SSD M.2) y observa dónde toca la parte más baja del carenado o los ventiladores de la GPU. Ten en cuenta que la altura estándar de los postes separadores M.2 en una placa base es de unos 2,5 mm a 3 mm, a lo que hay que sumar 1 mm del PCB del SSD y otro 1 mm de los chips NAND. Si entre el PCB de la placa base y la gráfica solo hay 10 mm, el disipador por sí solo no puede superar los 5–6 mm de espesor."
+      ],
+      "bullets": [
+        "No midas solo hasta los ventiladores: comprueba si el marco plástico de la GPU o algún tubo de calor sobresale más abajo.",
+        "Descuenta siempre 2 mm de margen de seguridad para evitar que el disipador del SSD presione el plástico de la gráfica o bloquee las aspas del ventilador.",
+        "Si tu placa base ya trae un escudo térmico plano de fábrica en esa ranura, casi nunca conviene quitarlo para poner otro más alto debajo de la GPU."
+      ]
+    },
+    {
+      "id": "margen-frente-backplate-y-cooler-cpu",
+      "heading": "Paso 3: Comprueba el backplate de la GPU y el disipador del procesador",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el SSD va en la ranura superior (encima de la gráfica), el problema ya no es que la GPU lo tape desde arriba, sino el roce lateral. Muchas tarjetas gráficas modernas incluyen un backplate grueso o pestañas de retención que sobresalen 4 o 5 mm hacia arriba respecto al conector PCIe x16. Además, los disipadores M.2 tipo torre como el Thermalright HR-09 2280 tienen un ancho de unos 24 mm, ligeramente superior a los 22 mm exactos del SSD.",
+        "Mide la distancia desde el centro del conector M.2 hacia abajo (hasta el backplate de la GPU) y hacia arriba (hasta el primer bloque de aletas del disipador del procesador). Si tienes un disipador de aire de doble torre, es muy frecuente que sus aletas inferiores vuelen justo por encima de la ranura M.2 dejando apenas 20 o 30 mm de altura. En ese caso, un disipador de 35 a 48 mm chocará con el cooler del procesador, mientras que un modelo de 12 mm como el be quiet! MC1 Pro encajará sin problemas."
+      ],
+      "callout": {
+        "label": "Regla rápida antes de comprar",
+        "text": "Si tu disipador mide 12 mm de alto, el conjunto total instalado sobre la placa base rondará los 14–15 mm debido a la altura del propio conector M.2. Si es una torre de 48 mm, reserva al menos 52 mm libres en vertical y 13 mm desde el eje del SSD hacia cada lado."
+      }
+    },
+    {
+      "id": "soluciones-si-no-hay-espacio",
+      "heading": "Qué hacer si solo tienes 5 o 6 mm libres bajo la GPU",
+      "level": 2,
+      "paragraphs": [
+        "Si tras medir compruebas que tu tarjeta gráfica deja un hueco mínimo de 5 o 6 mm, no intentes forzar un disipador grueso ni dejes la GPU mal encajada en el puerto PCIe. Tampoco es recomendable usar un SSD PCIe 4.0 de alto rendimiento completamente desnudo justo debajo de una gráfica que expulsa aire caliente a 65 °C.",
+        "La solución más limpia en estos casos es instalar un disipador plano ultrafino de aluminio fresado o cobre puro de entre 2 mm y 4 mm de grosor con almohadilla térmica de 0,5 mm, o bien utilizar un SSD NVMe eficiente de gama media (como un WD Blue SN580) que genere muy poco calor y trabaje estable incluso con flujo de aire reducido. También puedes valorar mover el SSD más caliente a la ranura superior (si está libre) y dejar la ranura bajo la GPU para un disco secundario de juegos o almacenamiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un disipador de torre de 35 mm o 48 mm debajo de la tarjeta gráfica?",
+      "answer": "No, salvo que utilices un cable extensor vertical (riser PCIe) para montar la tarjeta gráfica en vertical y dejar totalmente despejada la placa base. En un montaje horizontal convencional, cualquier disipador de torre por encima de los 10–12 mm impedirá que la tarjeta gráfica encaje en su ranura PCIe x16."
+    },
+    {
+      "question": "¿Cuánto espacio extra ocupa el conector M.2 además de la altura del disipador?",
+      "answer": "El zócalo M.2 y el poste separador elevan el circuito impreso del SSD unos 2,5 a 3 mm sobre la superficie de la placa base. A esto hay que sumar el grosor de la bandeja inferior o del pad térmico trasero si el disipador rodea el SSD. Como margen práctico, suma siempre 3 o 4 mm a la altura declarada por el fabricante del disipador."
+    },
+    {
+      "question": "¿Es malo que el disipador del SSD M.2 toque el backplate de la tarjeta gráfica?",
+      "answer": "Sí, debes evitar el contacto directo. Por un lado, puede generar presión mecánica sobre el puerto PCIe o el conector M.2; por otro, si el disipador es metálico y toca un punto conductor sin aislar o transmite las vibraciones de los ventiladores de la GPU, puede provocar ruidos molestos o transferir calor desde el backplate hacia el SSD."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 40,
+  "slug": "como-instalar-ssd-m2-ps5-slim-pro-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Instalar un SSD M.2 en PS5 Fat, Slim y Pro Paso a Paso",
+  "metaDescription": "Guía ilustrada de texto para retirar la placa lateral, colocar el espaciador en el agujero 80, atornillar sin pasar rosca y formatear en consola.",
+  "primaryKeyword": "como instalar ssd m2 en ps5 paso a paso",
+  "secondaryKeywords": [
+    "como instalar ssd m2 en ps5 paso a paso paso a paso",
+    "como instalar ssd m2 en ps5 paso a paso espana latinoamerica",
+    "guia como instalar ssd m2"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X Heatsink",
+    "iFixit Essential Electronics Toolkit"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (estándar) con disipador",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "PS5 Original (Fat), PS5 Slim, PS5 Pro",
+    "keyAlert": "Usa un destornillador Phillips PH1 exacto para no barrer la cabeza blanda del tornillo M.2."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1388,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un SSD M.2 en PS5, Slim o Pro, apaga la consola por completo y desconecta todos los cables. Retira la placa lateral inferior (donde está el lector o el hueco equivalente), quita la tapa metálica con un destornillador Phillips PH1, mueve el espaciador al agujero 80, inserta el SSD en ángulo, atorníllalo con suavidad, vuelve a cerrar todo y sigue el asistente de formateo al encender.",
+  "products": [
+    {
+      "name": "WD_BLACK SN850X NVMe SSD con Disipador (2 TB)",
+      "badge": "Instalación Directa",
+      "bestFor": "Quienes desean abrir la consola una sola vez y olvidarse de montar disipadores",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "155 € – 195 € / USD",
+      "keySpecs": [
+        "Formato M.2 2280 listo para el agujero 80 de PS5",
+        "Disipador integrado de aluminio compatible con PS5 Fat, Slim y Pro",
+        "Hasta 1.200 TBW de resistencia en la versión de 2 TB"
+      ],
+      "pros": [
+        "No requiere manipular almohadillas térmicas ni montar placas aparte",
+        "Encaja sin rozar la tapa metálica de la bahía de expansión",
+        "Velocidad real superior a 6.300 MB/s en el test de PlayStation 5"
+      ],
+      "cons": [
+        "La versión de 2 TB tiene un coste por GB mayor que modelos sin disipador",
+        "No incluye tornillo M.2 adicional (la PS5 ya trae el suyo)"
+      ],
+      "analysis": "Al venir con el bloque disipador ensamblado de fábrica, el WD_BLACK SN850X ahorra el paso más delicado del montaje. Solo tienes que alinearlo con la muesca de la ranura, presionar suavemente y fijarlo con el tornillo de la consola. Es el modelo más cómodo para usuarios que abren su PlayStation por primera vez.",
+      "queryES": "WD BLACK SN850X 2TB con disipador",
+      "queryUS": "WD BLACK SN850X 2TB heatsink"
+    },
+    {
+      "name": "iFixit Essential Electronics Toolkit",
+      "badge": "Herramienta Precisa",
+      "bestFor": "Evitar dañar los tornillos blandos de la tapa metálica y del espaciador M.2",
+      "interfaceSpec": "Kit de 16 puntas de precisión (incluye PH0 y PH1)",
+      "speedReadWrite": "No aplica (herramienta manual)",
+      "priceRange": "25 € – 35 € / USD",
+      "keySpecs": [
+        "Puntas magnetizadas de acero S2 con ajuste exacto PH1 y PH0",
+        "Mango ergonómico con cabezal giratorio para controlar el par de apriete",
+        "Incluye espátula y pinzas útiles para manipular el espaciador metálico"
+      ],
+      "pros": [
+        "Punta magnetizada que impide que el diminuto tornillo caiga dentro del ventilador",
+        "Ajuste perfecto que evita barrer la rosca del tornillo interno de Sony",
+        "Útil también para limpiar polvo del ventilador o abrir laptops"
+      ],
+      "cons": [
+        "Precio superior al de un destornillador genérico de ferretería",
+        "La caja no trae tornillos de repuesto M.2"
+      ],
+      "analysis": "El tornillo interno de la bahía M.2 de PS5 está fabricado en una aleación relativamente blanda y viene apretado de fábrica con cierta firmeza. Utilizar un destornillador demasiado pequeño o desgastado suele redondear la cruz en segundos. El kit de iFixit aporta la punta PH1 exacta y el imán necesario para extraer e insertar el tornillo con seguridad.",
+      "queryES": "iFixit Essential Electronics Toolkit",
+      "queryUS": "iFixit Essential Electronics Toolkit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-herramientas",
+      "heading": "Preparación previa: seguridad eléctrica y herramientas necesarias",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la consola, asegúrate de apagarla por completo desde el menú de alimentación: nunca realices este proceso en modo reposo. Desconecta el cable de corriente, el HDMI, el cable Ethernet y cualquier unidad USB externa. Si acabas de jugar, espera unos 15 minutos para que el chasis interno y la fuente de alimentación se enfríen.",
+        "Prepara una mesa amplia, limpia y bien iluminada. Coloca un paño suave o una toalla fina debajo de la PS5 para no rayar el acabado brillante central ni las carcasas mate. Antes de manipular el SSD nuevo, toca un objeto metálico sin pintar (como un radiador o la carcasa de un PC) para descargar cualquier electricidad estática acumulada.",
+        "Solo necesitarás un destornillador de estrella Phillips número 1 (PH1) con punta imantada. Evita usar puntas PH0 demasiado finas o destornilladores planos, ya que resbalan con facilidad sobre el tornillo de la tapa metálica y el del soporte M.2."
+      ]
+    },
+    {
+      "id": "retirar-placa-lateral-modelos",
+      "heading": "Cómo retirar la placa lateral según tu modelo (PS5 Fat, Slim o Pro)",
+      "level": 2,
+      "paragraphs": [
+        "La ranura de expansión siempre se encuentra en el lado opuesto al logotipo de PlayStation (es decir, en el lado donde está la unidad de discos o su equivalente en la edición Digital). Sin embargo, el sistema de anclaje de la carcasa cambia entre la PS5 original y las revisiones Slim y Pro."
+      ],
+      "table": {
+        "caption": "Diferencias para abrir la carcasa en PS5 Fat, PS5 Slim y PS5 Pro",
+        "headers": [
+          "Modelo de consola",
+          "Posición de trabajo",
+          "Movimiento exacto para quitar la tapa"
+        ],
+        "rows": [
+          [
+            "PS5 Original (Fat)",
+            "Logo PS hacia abajo; lector arriba a la izquierda",
+            "Levanta suavemente la esquina superior derecha y desliza toda la placa hacia abajo"
+          ],
+          [
+            "PS5 Slim (CFI-2000)",
+            "Logo PS hacia abajo; mitad inferior con lector o placa lisa",
+            "Tira hacia arriba desde el borde inferior exterior para soltar los clips (no requiere deslizar)"
+          ],
+          [
+            "PS5 Pro",
+            "Logo PS hacia abajo; placa inferior marcada con el triángulo",
+            "Levanta la esquina de la placa inferior desde el borde exterior hasta desenganchar las pestañas"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Precaución al abrir",
+        "text": "En PS5 Slim y Pro las placas van divididas en dos mitades y salen haciendo un ligero clic vertical hacia arriba. No intentes deslizarlas lateralmente con fuerza como en la PS5 Fat o podrías doblar las pestañas plásticas."
+      }
+    },
+    {
+      "id": "colocar-espaciador-y-atornillar",
+      "heading": "Abrir la bahía, mover el espaciador al agujero 80 y fijar el SSD",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retirada la placa plástica, verás una tapa metálica rectangular sujeta por un único tornillo. Retíralo con el destornillador PH1 y guarda el tornillo en un lugar visible. Al levantar la tapa quedará expuesta la ranura verde M.2.",
+        "Fíjate en el interior de la bahía: el tornillo de fijación y una pequeña arandela cilíndrica llamada espaciador vienen preinstalados de fábrica en el agujero marcado como 110. Desatornilla ese conjunto con cuidado, extrae el espaciador metálico y colócalo en el agujero correspondiente al largo de tu SSD, que en el 99 % de los casos será el agujero 80 (para discos M.2 2280).",
+        "A continuación, sujeta tu SSD por los bordes sin tocar los contactos dorados. Alinea la muesca única del conector con la pestaña de la ranura PCIe 4.0 e insértalo con un ángulo de unos 30 grados hasta que haga tope firme. Empuja suavemente el extremo opuesto hacia abajo hasta que repose plano sobre el espaciador que pusiste en el paso 80."
+      ],
+      "bullets": [
+        "Coloca el tornillo M.2 sobre el extremo del SSD y gíralo en sentido horario sin forzar hasta notar un tope firme.",
+        "Comprueba que el SSD queda paralelo a la placa base y no doblado hacia abajo (señal de que olvidaste poner el espaciador debajo).",
+        "Vuelve a colocar la tapa metálica protectora y atorníllala; es obligatoria para mantener el flujo de aire dentro de la bahía.",
+        "Encaja de nuevo la placa lateral de plástico hasta escuchar el clic de los anclajes."
+      ]
+    },
+    {
+      "id": "formatear-ssd-en-ps5",
+      "heading": "Primer arranque y formateo automático en el sistema de PS5",
+      "level": 2,
+      "paragraphs": [
+        "Conecta de nuevo el cable de alimentación y el HDMI, y enciende la consola. Si el SSD ha quedado bien encajado, la PS5 mostrará automáticamente una pantalla titulada «Formatear almacenamiento SSD M.2» antes de cargar el menú principal.",
+        "Selecciona «Formatear SSD M.2». El proceso dura apenas 10 o 15 segundos y, al finalizar, la consola ejecutará una prueba rápida de velocidad de lectura, mostrándote el resultado en MB/s en pantalla. Una vez aceptado, podrás ir a Ajustes > Almacenamiento > Ubicación de instalación para elegir si los juegos nuevos de PS5 y PS4 se descargan directamente en el nuevo SSD M.2 o en la memoria interna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si la PS5 no enciende la pantalla de formateo tras instalar el SSD?",
+      "answer": "Apaga la consola por completo, desconecta la corriente y vuelve a abrir la bahía. El 95 % de las veces el problema se debe a que el SSD no entró hasta el fondo del conector M.2 antes de bajarlo y atornillarlo. Retira el tornillo, extrae el disco e insértalo de nuevo presionando con firmeza en ángulo de 30 grados hasta que desaparezcan casi por completo los pines dorados."
+    },
+    {
+      "question": "¿Puedo instalar un SSD que ya tenía juegos o datos de Windows sin borrarlo antes?",
+      "answer": "Sí, no hace falta formatearlo previamente en un PC. Al arrancar la consola, la PS5 detectará la unidad y te pedirá formatearla con su propio sistema de archivos cifrado, lo cual borrará todo el contenido previo que hubiera en ese SSD en pocos segundos."
+    },
+    {
+      "question": "¿Puedo mover mis juegos ya instalados desde la memoria interna al SSD M.2?",
+      "answer": "Sí, y es muy rápido. Ve a Ajustes > Almacenamiento > Almacenamiento de la consola > Juegos y aplicaciones, selecciona los títulos que quieras trasladar y pulsa «Mover juegos y aplicaciones». Transferir 100 GB hacia un SSD M.2 PCIe 4.0 suele tardar entre 60 y 90 segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

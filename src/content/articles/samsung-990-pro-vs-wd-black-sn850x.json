@@ -1,0 +1,251 @@
+{
+  "id": 97,
+  "slug": "samsung-990-pro-vs-wd-black-sn850x",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-nvme-m2",
+  "title": "Samsung 990 PRO vs WD_BLACK SN850X: ¿Cuál Comprar?",
+  "metaDescription": "Enfrentamos los dos reyes PCIe 4.0 en velocidad aleatoria 4K, temperaturas en PC y PS5, eficiencia energética y precio por TB en Amazon.",
+  "primaryKeyword": "samsung 990 pro vs wd black sn850x",
+  "secondaryKeywords": [
+    "samsung 990 pro vs wd black sn850x espana",
+    "samsung 990 pro vs wd black sn850x latinoamerica",
+    "comparativa samsung 990 pro vs amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD_BLACK SN850X",
+    "Crucial T500",
+    "Kingston FURY Renegade"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (con o sin disipador para PC/PS5)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "PC de sobremesa, Portátiles Gaming, PlayStation 5",
+    "keyAlert": "En capacidad de 4 TB, el 990 PRO es de una sola cara (ideal para laptops), mientras el SN850X es de doble cara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1895,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung 990 PRO y el WD_BLACK SN850X empatan prácticamente en carga de juegos y velocidad secuencial (~7.300-7.450 MB/s). Compra el Samsung 990 PRO si priorizas rendimiento aleatorio 4K para edición/IA, eficiencia energética en portátil o necesitas 4 TB en una sola cara; elige el WD_BLACK SN850X si lo encuentras más barato en Amazon o buscas el modelo de 8 TB para PC y PS5.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Samsung 990 PRO vs WD_BLACK SN850X y alternativas PCIe 4.0",
+    "headers": [
+      "Modelo",
+      "Controladora y DRAM",
+      "Lectura / Escritura",
+      "IOPS Aleatorios (4K)",
+      "Capacidades y Cara PCB"
+    ],
+    "rows": [
+      [
+        "Samsung 990 PRO",
+        "Samsung Pascal (8 nm) + LPDDR4",
+        "7.450 / 6.900 MB/s",
+        "1.400K / 1.550K IOPS",
+        "1 / 2 / 4 TB (1 cara)"
+      ],
+      [
+        "WD_BLACK SN850X",
+        "WD G2 (SanDisk) + DDR4",
+        "7.300 / 6.600 MB/s",
+        "1.200K / 1.100K IOPS",
+        "1 / 2 TB (1 cara) · 4 / 8 TB (2 caras)"
+      ],
+      [
+        "Crucial T500",
+        "Phison E25 + LPDDR4",
+        "7.400 / 7.000 MB/s",
+        "1.180K / 1.440K IOPS",
+        "1 / 2 / 4 TB (1 cara en 1-2 TB)"
+      ],
+      [
+        "Kingston FURY Renegade",
+        "Phison E18 + DDR4",
+        "7.300 / 7.000 MB/s",
+        "1.000K / 1.000K IOPS",
+        "500 GB a 4 TB (1 y 2 caras)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Ganador Técnico · Eficiencia y 4K",
+      "bestFor": "Workstations, portátiles exigentes, creación 4K/8K y PS5",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 340 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm y memoria V-NAND TLC",
+        "Caché DRAM LPDDR4 de bajo consumo (1 GB por cada TB)",
+        "600 TBW por TB, cifrado AES-256 TCG Opal 2.0 y 5 años de garantía"
+      ],
+      "pros": [
+        "Líder absoluto en lectura/escritura aleatoria 4K y eficiencia por vatio",
+        "Incluso la versión de 4 TB utiliza PCB de una sola cara (single-sided)",
+        "Software Samsung Magician impecable para firmware y clonación"
+      ],
+      "cons": [
+        "Suele costar entre un 10 % y un 20 % más que el SN850X en ofertas",
+        "No existe variante de 8 TB como en la gama WD_BLACK"
+      ],
+      "analysis": "El Samsung 990 PRO representa el techo técnico de la interfaz PCIe 4.0 gracias a su controladora propia Pascal fabricada en 8 nanómetros. Esa ventaja litográfica se traduce en dos puntos reales frente al SN850X: entrega mayor velocidad en operaciones aleatorias 4K (donde el sistema operativo, las bases de datos y los motores de juegos pasan la mayor parte del tiempo) y consume menos energía bajo carga, generando menos calor en portátiles delgados. Además, su versión de 4 TB mantiene todos los chips en una sola cara del PCB, facilitando la instalación en laptops con poco espacio vertical. Tras los parches de firmware iniciales de 2023, su fiabilidad está plenamente consolidada.",
+      "queryES": "Samsung 990 PRO NVMe",
+      "queryUS": "Samsung 990 PRO NVMe"
+    },
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Mejor Relación Precio-Rendimiento",
+      "bestFor": "PC Gaming, PlayStation 5 y bibliotecas masivas de hasta 8 TB",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "90 € – 650 € / USD",
+      "keySpecs": [
+        "Controladora propia WD G2 con memoria Kioxia/WD BiCS TLC",
+        "Caché DRAM DDR4 dedicada y función Game Mode 2.0 en Windows",
+        "Disponible en 1 TB, 2 TB, 4 TB y 8 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Precio habitualmente más atractivo en Amazon que el Samsung 990 PRO",
+        "Rendimiento sostenido sobresaliente en copias de archivos grandes y PS5",
+        "Único de esta comparativa con opción masiva de 8 TB en M.2 2280"
+      ],
+      "cons": [
+        "Consumo eléctrico y temperatura ligeramente superiores en laptops finos",
+        "Los modelos de 4 TB y 8 TB son de doble cara (double-sided)"
+      ],
+      "analysis": "El WD_BLACK SN850X es el rival histórico que ha mantenido a raya a Samsung en la gama alta PCIe 4.0. En tiempos de carga de videojuegos en PC con DirectStorage o en PlayStation 5, la diferencia real frente al 990 PRO es prácticamente indistinguible (décimas de segundo). Donde brilla el SN850X es en su agresivo precio en campañas de Amazon y en su escritura sostenida muy estable tras llenar la caché SLC. En PC de escritorio con el disipador de la placa base o en PS5 con la versión Heatsink de fábrica, funciona con total soltura. Solo debes vigilar que los modelos de 4 TB y 8 TB llevan chips por ambas caras.",
+      "queryES": "WD_BLACK SN850X NVMe",
+      "queryUS": "WD_BLACK SN850X NVMe"
+    },
+    {
+      "name": "Crucial T500",
+      "badge": "Alternativa Ultraeficiente",
+      "bestFor": "Portátiles ligeros y usuarios que buscan máximo rendimiento por vatio",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "95 € – 290 € / USD",
+      "keySpecs": [
+        "Controladora Phison E25 de 4 canales con Micron TLC de 232 capas",
+        "Caché DRAM LPDDR4 integrada",
+        "Disponible con y sin disipador compatible con PS5"
+      ],
+      "pros": [
+        "La mejor eficiencia energética del segmento PCIe 4.0 en carga ligera/media",
+        "Excelente rendimiento en 4K y carga de juegos a precio competitivo"
+      ],
+      "cons": [
+        "En escrituras continuas gigantes (>300 GB) cae más rápido que el 990 PRO y SN850X"
+      ],
+      "analysis": "El Crucial T500 aprovecha la densa memoria TLC de 232 capas de Micron junto a la controladora Phison E25 para igualar las cifras pico de Samsung y WD consumiendo aún menos batería en portátiles. Para gaming, Windows y uso mixto es un competidor formidable, aunque si realizas volcado continuo de cientos de gigabytes de vídeo sin pausas, el SN850X y el 990 PRO mantienen mejor la velocidad sostenida tras saturar la caché.",
+      "queryES": "Crucial T500 NVMe",
+      "queryUS": "Crucial T500 NVMe"
+    },
+    {
+      "name": "Kingston FURY Renegade",
+      "badge": "Campeón en Durabilidad TBW",
+      "bestFor": "Edición intensiva, scratch disk y quienes buscan el máximo TBW",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.300 / 7.000 MB/s",
+      "priceRange": "95 € – 310 € / USD",
+      "keySpecs": [
+        "Controladora Phison E18 de 8 canales con DRAM DDR4",
+        "Resistencia de hasta 1.000 TBW por cada terabyte de capacidad",
+        "Disipador de grafeno y aluminio de perfil bajo o versión Heatsink"
+      ],
+      "pros": [
+        "Resistencia oficial (TBW) un 66 % superior a Samsung 990 PRO y WD SN850X",
+        "Disipador ultrafino de grafeno ideal para portátiles gaming ajustados"
+      ],
+      "cons": [
+        "Controladora Phison E18 más veterana y algo más tragona en reposo"
+      ],
+      "analysis": "El Kingston FURY Renegade mantiene su atractivo gracias a una especificación difícil de ignorar: ofrece 1.000 TBW en 1 TB, 2.000 TBW en 2 TB y 4.000 TBW en 4 TB, frente a los 600/1.200/2.400 TBW de Samsung y WD. Si usas el SSD como disco de caché para After Effects, Premiere o máquinas virtuales con escrituras constantes, es una alternativa muy sólida.",
+      "queryES": "Kingston FURY Renegade NVMe",
+      "queryUS": "Kingston FURY Renegade NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-velocidad-4k",
+      "heading": "Arquitectura, controladora y rendimiento real 4K",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, tanto el Samsung 990 PRO (7.450 / 6.900 MB/s) como el WD_BLACK SN850X (7.300 / 6.600 MB/s) saturan prácticamente el techo físico del bus PCIe 4.0 x4. En transferencias secuenciales de archivos grandes, la diferencia de 150 a 300 MB/s es imperceptible en el uso diario.",
+        "La verdadera batalla se libra en las operaciones aleatorias 4K de baja profundidad de cola (Q1T1) y alta concurrencia. Aquí la controladora Samsung Pascal de 8 nm y las memorias V-NAND de menor latencia otorgan al 990 PRO una ventaja de entre el 10 % y el 18 % en IOPS respecto al SN850X. Esto se nota ligeramente al compilar código, indexar miles de fotografías RAW en Lightroom o ejecutar cargas de trabajo mixtas pesadas."
+      ],
+      "bullets": [
+        "Lectura aleatoria máxima: 1.400K IOPS (990 PRO) frente a 1.200K IOPS (SN850X).",
+        "Escritura aleatoria máxima: 1.550K IOPS (990 PRO) frente a 1.100K IOPS (SN850X).",
+        "En tiempos de carga de juegos AAA actuales, ambos se mueven en un empate técnico de menos de 0,3 segundos de diferencia."
+      ]
+    },
+    {
+      "id": "temperaturas-y-eficiencia-portatil-ps5",
+      "heading": "Temperaturas, consumo en portátil y rendimiento en PS5",
+      "level": 2,
+      "paragraphs": [
+        "La litografía de 8 nm de la controladora del Samsung 990 PRO le permite trabajar con un consumo máximo algo menor y, sobre todo, entrar en estados de bajo consumo (PS3/PS4) de forma más eficiente que la controladora G2 del WD_BLACK SN850X. En un portátil fino sin flujo de aire activo, el 990 PRO tarda más en alcanzar el umbral de estrangulamiento térmico (~80 °C).",
+        "En PlayStation 5, tanto el Samsung 990 PRO con disipador como el WD_BLACK SN850X Heatsink superan con holgura los 5.500 MB/s recomendados por Sony, marcando alrededor de 6.500 MB/s en el test interno de la consola. Ambos disipadores oficiales caben sin roces bajo la tapa de la bahía de expansión de PS5, PS5 Slim y PS5 Pro."
+      ],
+      "callout": {
+        "label": "Atención al Formato de 4 TB",
+        "text": "Si vas a instalar 4 TB en un portátil ultrafino con ranura M.2 pegada a la placa base, elige el Samsung 990 PRO (una sola cara). El WD_BLACK SN850X de 4 TB y 8 TB lleva chips de memoria en ambas caras y podría doblarse o no encajar."
+      }
+    },
+    {
+      "id": "durabilidad-firmware-y-software",
+      "heading": "Durabilidad TBW, software de gestión y fiabilidad histórica",
+      "level": 2,
+      "paragraphs": [
+        "En resistencia oficial, ambos fabricantes empatan exactamente con 600 TBW por cada terabyte de capacidad (600 TBW en 1 TB, 1.200 TBW en 2 TB, 2.400 TBW en 4 TB) y 5 años de garantía. Para un usuario doméstico o gamer que escribe entre 15 y 30 TB al año, eso equivale a décadas de vida útil teórica.",
+        "Conviene recordar que en 2023 las primeras remesas del Samsung 990 PRO sufrieron un error de firmware que hacía caer el porcentaje de salud S.M.A.R.T. de forma prematura; Samsung lo resolvió definitivamente mediante actualización de firmware. Hoy, tanto Samsung Magician como Western Digital Dashboard permiten actualizar el microcódigo en dos clics, aunque Samsung Magician sigue siendo más completo al incluir clonación de disco integrada y cifrado avanzado."
+      ]
+    },
+    {
+      "id": "veredicto-cuando-comprar-cada-uno",
+      "heading": "Veredicto final: cuándo comprar el 990 PRO y cuándo el SN850X",
+      "level": 2,
+      "paragraphs": [
+        "Si ambos modelos cuestan exactamente lo mismo el día que vayas a comprar, el Samsung 990 PRO es un producto ligeramente superior en eficiencia, rendimiento aleatorio 4K y diseño single-sided en 4 TB. Sin embargo, el mercado de almacenamiento se mueve por ofertas constantes y es muy frecuente ver el WD_BLACK SN850X entre 15 y 35 euros/dólares más barato en capacidades de 2 TB o 4 TB.",
+        "Cuando esa diferencia de precio aparece, el WD_BLACK SN850X es la compra más inteligente para cualquier PC gaming de sobremesa o PlayStation 5, porque en juegos no notarás ninguna pérdida de velocidad y te llevarás el mismo respaldo de 5 años de garantía y DRAM dedicada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Samsung 990 PRO, WD_BLACK SN850X y sus rivales",
+    "paragraphs": [
+      "Lo primero es decidir si necesitas versión con disipador (Heatsink) o sin él. Si vas a montarlo en un portátil, compra siempre la versión sin disipador: los bloques metálicos de fábrica no caben dentro de un laptop. Si tu placa base de sobremesa ya incluye sus propios escudos térmicos M.2, compra también el modelo estándar sin disipador. Reserva las versiones Heatsink únicamente para PlayStation 5 o para placas base económicas que dejan la ranura M.2 al desnudo.",
+      "En segundo lugar, ajusta la capacidad a tu biblioteca real. El punto dulce actual en relación precio por gigabyte está en los 2 TB, donde los juegos modernos de 100-150 GB respiran sin obligarte a desinstalar cada semana. Si necesitas 4 TB para un portátil, prioriza el Samsung 990 PRO por su PCB de una sola cara; si necesitas 8 TB en una torre o PS5, el WD_BLACK SN850X es prácticamente tu única opción de gama alta con DRAM."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más rápido en juegos de PC y PS5: Samsung 990 PRO o WD_BLACK SN850X?",
+      "answer": "En la práctica están empatados. En pruebas de carga de juegos en PC con DirectStorage y en PlayStation 5, la diferencia entre ambos suele ser inferior a medio segundo, totalmente imperceptible jugando."
+    },
+    {
+      "question": "¿Sigue teniendo el Samsung 990 PRO el fallo de desgaste rápido de salud?",
+      "answer": "No. Ese error afectó a unidades tempranas de 2023 y quedó corregido por completo en el firmware actual. Las unidades nuevas ya salen de fábrica actualizadas, aunque siempre es recomendable verificar Samsung Magician tras instalarlo."
+    },
+    {
+      "question": "¿Puedo usar cualquiera de los dos en una placa base PCIe 3.0?",
+      "answer": "Sí, ambos son totalmente retrocompatibles con ranuras M.2 NVMe PCIe 3.0. Funcionarán sin problemas, aunque su velocidad máxima quedará limitada al techo de la ranura PCIe 3.0 (unos 3.500 MB/s)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

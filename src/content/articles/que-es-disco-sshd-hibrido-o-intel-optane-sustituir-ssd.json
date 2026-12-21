@@ -1,0 +1,193 @@
+{
+  "id": 208,
+  "slug": "que-es-disco-sshd-hibrido-o-intel-optane-sustituir-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Intel Optane Memory y Discos SSHD: Cómo Sustituirlos por un SSD Real",
+  "metaDescription": "Paso crítico para desactivar el emparejamiento Intel Optane en Windows antes de retirarlo y no corromper tus archivos al migrar a NVMe.",
+  "primaryKeyword": "sustituir intel optane o sshd por ssd",
+  "secondaryKeywords": [
+    "sustituir intel optane o sshd por ssd paso a paso",
+    "sustituir intel optane o sshd por ssd espana latinoamerica",
+    "guia sustituir intel optane o"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 NVMe (para Optane) / SATA 2.5\" (para SSHD)",
+    "interfaceBus": "PCIe 3.0/4.0 NVMe o SATA III 6 Gbps",
+    "compatibleSystems": "PC de escritorio y Laptops (Intel 7ª-11ª Gen)",
+    "keyAlert": "Deshabilita Intel Optane en Windows antes de desconectar el módulo M.2 o perderás el arranque"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto los discos híbridos SSHD como la memoria Intel Optane Memory de 16 GB o 32 GB eran soluciones puente para acelerar discos duros mecánicos lentos, pero hoy quedan totalmente superados por cualquier SSD moderno. Antes de retirar un módulo Intel Optane de tu portátil o PC, debes desactivar obligatoriamente su emparejamiento desde el software de Intel en Windows; de lo contrario, el disco duro principal quedará ilegible y no arrancará.",
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Reemplazo Ideal para Ranura Optane",
+      "bestFor": "Sustituir módulos Intel Optane M.2 en portátiles y PCs con ranura NVMe",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "62 € – 118 € / USD",
+      "keySpecs": [
+        "Memoria TLC de alta durabilidad con caché nCache 4.0",
+        "Retrocompatible con placas base PCIe 3.0 de portátiles Intel 7ª a 11ª Gen",
+        "5 años de garantía oficial"
+      ],
+      "pros": [
+        "Ocupa exactamente la misma ranura M.2 2280 donde estaba el módulo Optane",
+        "Multiplica por 15 la velocidad de un HDD acelerado por Optane",
+        "Consumo eléctrico bajo y temperaturas muy estables en laptops finos"
+      ],
+      "cons": [
+        "En placas PCIe 3.0 antiguas trabajará limitado a ~3.500 MB/s (sigue siendo rapidísimo)",
+        "Sin DRAM dedicada"
+      ],
+      "analysis": "Cuando retiras un módulo Intel Optane de 16 GB o 32 GB de la placa base, queda libre una ranura M.2 2280 NVMe perfecta para instalar un SSD completo como el WD Blue SN580. Incluso en portátiles con procesadores Intel de 8ª, 9ª o 10ª generación limitados a PCIe 3.0, este SSD funcionará a unos 3.400-3.500 MB/s reales, eliminando para siempre los cuellos de botella del disco mecánico que tenía debajo.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    },
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Reemplazo Directo de SSHD 2.5\"",
+      "bestFor": "Sustituir discos híbridos SSHD de 2.5 pulgadas en portátiles y consolas",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Memoria V-NAND TLC con caché DRAM LPDDR4 integrada",
+        "Controladora Samsung MKX de altísima fiabilidad",
+        "Incluye acceso a Samsung Magician y Data Migration para clonar"
+      ],
+      "pros": [
+        "Encaja sin adaptadores en la misma bahía SATA donde iba el SSHD",
+        "Rendimiento sostenido constante gracias a su DRAM dedicada",
+        "Software gratuito integrado para clonar el SSHD antes de cambiarlo"
+      ],
+      "cons": [
+        "Limitado por el bus SATA III a ~560 MB/s frente a un NVMe",
+        "Precio algo superior a modelos SATA económicos sin DRAM"
+      ],
+      "analysis": "Si tu ordenador portátil antiguo o tu PS4 monta un disco híbrido SSHD (como los populares Seagate FireCuda de 2.5 pulgadas con 8 GB de caché NAND) y no tiene ranura M.2, el Samsung 870 EVO es el sustituto directo más fiable. Al mantener el formato exacto de 2.5 pulgadas y 7 mm de grosor, basta con clonar el SSHD mediante un cable USB-SATA y atornillar el 870 EVO en su lugar.",
+      "queryES": "Samsung 870 EVO 1TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-sshd-e-intel-optane",
+      "heading": "Qué es un disco SSHD híbrido y cómo funcionaba Intel Optane Memory",
+      "level": 2,
+      "paragraphs": [
+        "Entre 2014 y 2020, cuando los SSD de 1 TB eran todavía muy caros, los fabricantes lanzaron dos soluciones intermedias para acelerar ordenadores con discos duros mecánicos (HDD). La primera fue el SSHD (Solid State Hybrid Drive), un disco mecánico tradicional de 5.400 o 7.200 RPM que integraba una diminuta memoria flash de 8 GB en su propia placa electrónica para guardar automáticamente los archivos más usados del arranque de Windows.",
+        "La segunda fue Intel Optane Memory: un módulo M.2 NVMe pequeño (generalmente de 16 GB o 32 GB) basado en memoria 3D XPoint que actuaba como caché inteligente emparejada por software con el disco duro SATA principal. El problema de ambos sistemas es idéntico: en cuanto abres un programa nuevo, copias archivos grandes o cargas un juego que no cabe en esos 8 o 32 GB de caché, el rendimiento se desploma a la lentitud habitual de un disco duro mecánico (~100 MB/s) con latencias de varios milisegundos."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: SSHD vs Intel Optane + HDD vs SSD NVMe real",
+        "headers": [
+          "Tecnología",
+          "Capacidad flash útil",
+          "Velocidad fuera de caché",
+          "Dificultad de reemplazo"
+        ],
+        "rows": [
+          [
+            "Disco SSHD Híbrido",
+            "8 GB ocultos (solo lectura frecuente)",
+            "90 – 130 MB/s (HDD mecánico)",
+            "Baja (clonación directa SATA a SSD)"
+          ],
+          [
+            "Intel Optane (16/32 GB) + HDD",
+            "16 GB o 32 GB (emparejado por IRST)",
+            "100 – 140 MB/s (HDD mecánico)",
+            "Media (exige desvincular antes en Windows)"
+          ],
+          [
+            "SSD SATA 2.5\" Real",
+            "100 % memoria NAND sólida",
+            "500 – 560 MB/s constantes",
+            "Máxima compatibilidad en equipos antiguos"
+          ],
+          [
+            "SSD M.2 NVMe Real",
+            "100 % memoria NAND sólida",
+            "3.000 – 7.400 MB/s constantes",
+            "Reemplaza al módulo Optane en la misma ranura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-critico-desactivar-intel-optane",
+      "heading": "Paso obligatorio antes de quitar Intel Optane: desactivar el emparejamiento",
+      "level": 2,
+      "paragraphs": [
+        "Nunca apagues el ordenador y arranques físicamente el módulo Intel Optane de la placa base sin desvincularlo primero. Cuando Optane está activo, parte de los metadatos del sistema de archivos y bloques recientes del sistema operativo residen únicamente en el módulo M.2 de 16/32 GB mientras el resto está en el disco duro SATA. Si lo retiras en frío, Windows mostrará un pantallazo azul de dispositivo de arranque inaccesible y podrías perder datos recientes.",
+        "Para hacerlo de forma segura, sigue este procedimiento exacto dentro de Windows antes de abrir el equipo:"
+      ],
+      "bullets": [
+        "1. Abre la aplicación 'Intel Optane Memory and Storage Management' (o 'Tecnología de almacenamiento Intel Rapid' en equipos más antiguos) desde el menú Inicio.",
+        "2. Ve a la pestaña 'Intel Optane Memory' y pulsa el botón 'Deshabilitar' (Disable).",
+        "3. Espera entre 5 y 15 minutos sin apagar el PC mientras el software vuelca toda la caché pendiente de vuelta al disco duro mecánico.",
+        "4. Reinicia Windows cuando el programa lo solicite y comprueba en la misma aplicación que el estado aparezca como 'Deshabilitado'.",
+        "5. Opcional pero recomendable: entra en la BIOS/UEFI y verifica que el modo SATA esté configurado en AHCI en lugar de 'Intel RST Premium with Optane' antes de instalar el nuevo SSD."
+      ],
+      "callout": {
+        "label": "Alerta de Datos",
+        "text": "Si tu PC ya no arranca porque retiraste el módulo Optane sin deshabilitarlo, vuelve a conectarlo en la misma ranura M.2 de inmediato antes de intentar reparaciones de inicio o formateos."
+      }
+    },
+    {
+      "id": "como-sustituir-optane-o-sshd-por-ssd",
+      "heading": "Cómo migrar tu sistema a un SSD NVMe o SATA paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Una vez deshabilitado el módulo Intel Optane (o si partes de un disco híbrido SSHD que no requiere desvincular nada), el proceso de actualización es sencillo. Si vas a sustituir un módulo Optane, retira el tornillo M.2, extrae la tarjeta de 16/32 GB e instala en esa misma ranura un SSD NVMe de 1 TB o 2 TB como el WD Blue SN580. Puedes dejar el disco duro mecánico antiguo conectado como unidad secundaria (D:) para guardar películas, documentos o copias de seguridad.",
+        "En el caso de portátiles con un único hueco SATA de 2.5 pulgadas ocupado por un SSHD, conecta el nuevo SSD SATA (como el Samsung 870 EVO) mediante un cable adaptador USB a SATA, clona la unidad con Macrium Reflect, Samsung Magician o Clonezilla, y finalmente intercambia físicamente los discos. Notarás que el arranque de Windows pasa de más de un minuto a menos de 12 segundos."
+      ]
+    },
+    {
+      "id": "que-pasa-con-intel-optane-h10-h20",
+      "heading": "Cuidado con los módulos híbridos Intel Optane H10 y H20 en portátiles",
+      "level": 2,
+      "paragraphs": [
+        "Algunos portátiles HP, Dell y Lenovo fabricados entre 2019 y 2021 montan un módulo llamado Intel Optane Memory H10 o H20 (por ejemplo de 512 GB o 1 TB). A diferencia de los módulos de 16 GB, el H10 integra en una sola tarjeta M.2 dos dispositivos independientes: 32 GB de Optane y 512 GB/1 TB de memoria QLC lenta, unidos mediante bifurcación PCIe (x2 + x2).",
+        "Si intentas usar un Intel Optane H10 en una carcasa USB externa o en una placa base que no soporte bifurcación PCIe x2+x2, solo verás la parte pequeña de 32 GB o no funcionará. La buena noticia es que sustituirlo por un SSD NVMe estándar PCIe 3.0 o 4.0 de 1 TB o 2 TB es totalmente compatible con la ranura M.2 de esos portátiles, mejorando tanto la velocidad como la compatibilidad futura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar el módulo Intel Optane de 16 GB o 32 GB quitado en otro ordenador?",
+      "answer": "Técnicamente funciona como un SSD NVMe diminuto de 16 o 32 GB si lo colocas en una ranura M.2 o una carcasa USB-C, pero su capacidad es demasiado pequeña para Windows moderno. Su único uso práctico hoy es como unidad de caché en servidores Linux/TrueNAS antiguos o como pendrive ultrarrápido para documentos pequeños."
+    },
+    {
+      "question": "¿Un disco SSHD de 2.5 pulgadas requiere desactivar algo por software antes de cambiarlo?",
+      "answer": "No. A diferencia de Intel Optane, un disco híbrido SSHD gestiona sus 8 GB de memoria flash internamente mediante su propio firmware y aparece ante Windows o macOS como un único disco SATA normal. Puedes clonarlo o sustituirlo por un SSD SATA directamente sin pasos previos."
+    },
+    {
+      "question": "¿Si cambio el modo SATA de Intel RST a AHCI en la BIOS después de quitar Optane, Windows arrancará?",
+      "answer": "Si Windows se instaló originalmente bajo el controlador Intel RST, cambiar directamente a AHCI puede provocar un pantallazo azul INACCESSIBLE_BOOT_DEVICE. Para evitarlo, antes de reiniciar entra en Windows, activa el arranque en Modo Seguro (msconfig), cambia a AHCI en la BIOS, arranca una vez en Modo Seguro para que Windows cargue el driver AHCI estándar y desactiva el Modo Seguro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

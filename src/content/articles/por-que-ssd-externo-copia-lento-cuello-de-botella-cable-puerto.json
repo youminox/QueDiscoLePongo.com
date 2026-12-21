@@ -1,0 +1,190 @@
+{
+  "id": 51,
+  "slug": "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Por Qué tu SSD Externo Copia a 40 MB/s o 400 MB/s (y Solución)",
+  "metaDescription": "Cómo identificar en 1 minuto si el culpable es un cable USB-C de carga USB 2.0, el puerto frontal del PC o la caché SLC llena.",
+  "primaryKeyword": "por que ssd externo copia lento 40 mbs",
+  "secondaryKeywords": [
+    "por que ssd externo copia lento 40 mbs paso a paso",
+    "por que ssd externo copia lento 40 mbs espana latinoamerica",
+    "guia por que ssd externo"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7 Shield",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C y Carcasas NVMe/SATA",
+    "interfaceBus": "USB 2.0 / USB 3.2 Gen 1 / Gen 2 / UASP",
+    "compatibleSystems": "Windows 10/11, macOS, Linux, Consoles",
+    "keyAlert": "Un tope clavado entre 35 y 43 MB/s indica casi siempre un cable USB-C de carga (solo líneas USB 2.0) o un puerto USB 2.0."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu SSD externo copia clavado a 35-43 MB/s, el problema no es el disco: estás sufriendo un cuello de botella de USB 2.0 provocado en el 90 % de los casos por usar un cable USB-C de cargador de móvil o un puerto antiguo. Si se queda en ~400-450 MB/s, estás en un puerto USB 3.0 (5 Gbps). Si empieza rápido y cae en picado tras unos segundos, se llenó la caché SLC o hay sobrecalentamiento.",
+  "products": [
+    {
+      "name": "Crucial X9 Pro 1 TB / 2 TB",
+      "badge": "Escritura Sostenida Estable",
+      "bestFor": "Creadores de contenido que copian carpetas de 100+ GB sin querer caídas bruscas de caché",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Memoria Micron TLC NAND de 176 capas con controladora SM2320",
+        "Chasis de aluminio anodizado con resistencia IP55",
+        "Cifrado por hardware AES-256 y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene escrituras sostenidas cercanas a 850-950 MB/s durante todo el disco",
+        "Muy compacto (65 x 50 mm) y ligero para llevar en el bolsillo",
+        "No sufre los desplomes a 50-80 MB/s típicos de unidades QLC baratas"
+      ],
+      "cons": [
+        "Solo incluye cable USB-C a USB-C corto en la caja (sin adaptador USB-A)",
+        "El aluminio se nota templado al tacto tras transferencias muy largas"
+      ],
+      "analysis": "Muchos usuarios culpan al puerto cuando su SSD externo barato cae de 900 MB/s a 70 MB/s a mitad de copia, pero el culpable real suele ser la memoria NAND QLC tras agotar su caché SLC. El Crucial X9 Pro evita ese problema combinando memoria TLC de Micron con una controladora nativa USB-NVMe muy eficiente, logrando mantener velocidades altas de principio a fin.",
+      "queryES": "Crucial X9 Pro SSD externo",
+      "queryUS": "Crucial X9 Pro portable SSD"
+    },
+    {
+      "name": "Samsung T7 Shield 1 TB / 2 TB",
+      "badge": "Control Térmico Superior",
+      "bestFor": "Transferencias pesadas en exteriores, edición directa y copias largas sin throttling",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "99 € – 179 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pablo con memoria V-NAND TLC",
+        "Carcasa de goma IP65 con disipador interno de aluminio",
+        "Incluye cables certificados 10 Gbps USB-C a C y USB-C a A"
+      ],
+      "pros": [
+        "Resiste copias continuas de cientos de gigabytes sin estrangulamiento térmico",
+        "Viene con dos cables originales certificados para evitar cuellos de botella",
+        "Excelente fiabilidad a largo plazo y software Samsung Magician"
+      ],
+      "cons": [
+        "Algo más voluminoso y pesado que el Crucial X9 Pro",
+        "La superficie de goma atrae pelusas en el bolsillo"
+      ],
+      "analysis": "El Samsung T7 Shield resuelve dos de las causas más comunes de lentitud en SSD portátiles: el sobrecalentamiento y los cables inadecuados. Mientras su hermano T7 estándar podía reducir la velocidad tras unos minutos copiando vídeo 4K por temperatura, el Shield disipa mejor el calor e incluye en la caja cables tanto Tipo-C como Tipo-A certificados a 10 Gbps.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-segun-velocidad",
+      "heading": "Cómo identificar el culpable según los MB/s exactos que ves en pantalla",
+      "level": 2,
+      "paragraphs": [
+        "La ventana de transferencia de Windows o una prueba rápida con CrystalDiskMark (en Mac, AmorphousDiskMark) te da la pista definitiva en menos de 60 segundos. La velocidad límite a la que se queda clavada la barra de copia corresponde casi siempre a un estándar físico concreto o a un comportamiento del controlador.",
+        "Usa esta tabla de diagnóstico rápido para localizar el cuello de botella exacto antes de comprar nada:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de cuellos de botella en SSD externos según la velocidad observada",
+        "headers": [
+          "Velocidad observada",
+          "Culpable más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "35 – 43 MB/s constantes",
+            "Cable USB-C de carga (USB 2.0) o puerto USB 2.0 negro",
+            "Usar cable certificado USB 3.2 (10 Gbps) y puerto azul/rojo o USB-C trasero"
+          ],
+          [
+            "400 – 450 MB/s constantes",
+            "Puerto USB 3.0 / 3.2 Gen 1 (5 Gbps) o hub USB antiguo",
+            "Conectar directo al puerto USB 3.2 Gen 2 (10 Gbps) de la placa o portátil"
+          ],
+          [
+            "950 MB/s al inicio, luego cae a 60-150 MB/s",
+            "Caché SLC llena (SSD con memoria QLC) o disco casi lleno (>85 %)",
+            "Dejar al menos 15-20 % libre y evitar copias gigantes seguidas en SSD QLC"
+          ],
+          [
+            "950 MB/s al inicio, luego oscila o cae tras 2-3 min",
+            "Estrangulamiento térmico (Thermal Throttling) >70 °C",
+            "Mejorar ventilación, usar almohadilla térmica en carcasa DIY o no tapar el SSD"
+          ],
+          [
+            "Baja a 10-80 MB/s solo con fotos/código",
+            "Miles de archivos pequeños (lectura/escritura aleatoria 4K) + antivirus",
+            "Comprimir la carpeta en un .zip/.tar antes de copiar o excluir la unidad en el antivirus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cable-usb-c-de-carga-culpable-numero-uno",
+      "heading": "El cable USB-C de cargador: la causa número 1 de copiar a 40 MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente todos los teléfonos móviles, auriculares y tabletas incluyen hoy un cable USB-C a USB-C en la caja. Aunque el conector físico es idéntico al de tu SSD externo, la mayoría de esos cables solo incorporan en su interior los cuatro hilos básicos de alimentación y datos USB 2.0 (480 Mbps).",
+        "Al conectar un SSD de 1.000 o 2.000 MB/s con uno de esos cables, el sistema negocia automáticamente la velocidad máxima del cable: USB 2.0, cuyo techo real tras descontar la sobrecarga del protocolo es exactamente entre 35 y 43 MB/s. Si además usas un adaptador barato de USB-C a USB-A de tamaño diminuto, ocurre exactamente lo mismo si le faltan las líneas SuperSpeed (los 5 pines adicionales al fondo del conector)."
+      ],
+      "callout": {
+        "label": "Truco Visual",
+        "text": "Mira el interior del conector USB-A si usas uno: los conectores USB 3.x tienen 5 contactos metálicos adicionales en la parte trasera además de los 4 frontales. En cables USB-C a USB-C, busca el logotipo '10Gbps', '20Gbps' o '40Gbps' en la funda."
+      }
+    },
+    {
+      "id": "puertos-frontales-hubs-y-protocolo-uasp",
+      "heading": "Puertos frontales de torre, hubs baratos y protocolo UASP",
+      "level": 2,
+      "paragraphs": [
+        "Si el cable es el original del SSD pero sigues por debajo de lo esperado, revisa dónde lo estás enchufando. En ordenadores de sobremesa, los puertos USB frontales de la caja suelen ir conectados a la placa base mediante cables internos largos y a veces limitados a USB 3.0 (5 Gbps) o incluso USB 2.0 en torres antiguas. Conectar el SSD directamente a los puertos traseros de la placa base suele resolver pérdidas de velocidad e intermitencias de energía.",
+        "También conviene revisar los concentradores (hubs) y docks USB-C económicos: muchos comparten un único enlace de 5 Gbps entre HDMI, lector SD, Ethernet y varios puertos USB. Por último, en Windows 10 y 11 puedes comprobar en el Administrador de dispositivos (bajo 'Controladoras de almacenamiento') si el SSD está operando como 'Dispositivo de almacenamiento masivo USB' (lento) o como 'Dispositivo SCSI conectado por USB (UAS)' (UASP, mucho más rápido y con menor latencia)."
+      ],
+      "bullets": [
+        "Evita cables alargadores USB pasivos de más de 1 metro: degradan la señal de 10 Gbps y provocan desconexiones.",
+        "En Windows, dentro de Propiedades del disco > Directivas, activar 'Mejor rendimiento' habilita la caché de escritura del sistema, acelerando copias de archivos pequeños (recuerda usar 'Expulsar con seguridad' después)."
+      ]
+    },
+    {
+      "id": "cache-slc-llena-y-miles-de-archivos",
+      "heading": "Por qué cae la velocidad a mitad de copia: caché SLC, QLC y archivos pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con el mejor puerto y cable, la velocidad de escritura de un SSD externo no es infinita. Todos los SSD modernos reservan una porción de su memoria flash para trabajar en modo SLC (1 bit por celda) como búfer ultrarrápido. Mientras copias archivos que caben en esa caché dinámica, verás 900-1.000 MB/s estables.",
+        "Sin embargo, si copias 150 GB seguidos en un SSD basado en memoria QLC económica (o si el disco está lleno al 85 % y queda poca caché disponible), la controladora se queda sin búfer y tiene que escribir directamente en celdas QLC, cayendo la velocidad real a 60-150 MB/s, más lento incluso que un disco duro mecánico. Por otro lado, copiar 20.000 archivos de 100 KB nunca alcanzará 1.000 MB/s porque el sistema operativo pierde la mayor parte del tiempo creando entradas en la tabla de archivos (MFT) y escaneando cada fichero con el antivirus."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué Windows marca 1.000 MB/s los primeros 3 segundos y luego baja a 300 MB/s?",
+      "answer": "Eso ocurre por la caché en memoria RAM de Windows. Durante los primeros segundos, el sistema operativo vuelca el archivo primero a tu RAM (que es rapidísima) y muestra esa velocidad irreal en la gráfica. Cuando la RAM asignada al búfer de escritura se llena, la gráfica baja a la velocidad real a la que el SSD externo y el puerto USB están absorbiendo los datos."
+    },
+    {
+      "question": "¿Afecta el formato del disco (exFAT vs NTFS vs APFS) a la velocidad de copia?",
+      "answer": "En transferencias secuenciales de archivos grandes la diferencia suele ser pequeña (apenas un 5-10 %), pero en miles de archivos pequeños o en discos externos usados entre Windows y Mac, exFAT puede resultar algo más lento que NTFS en Windows o APFS en macOS debido a cómo gestiona la asignación de clústeres y metadatos."
+    },
+    {
+      "question": "¿Cómo compruebo si mi puerto USB-C entrega suficiente energía al SSD externo?",
+      "answer": "Si el SSD se desconecta solo al empezar a copiar o desaparece del sistema, es falta de corriente (habitual en carcasas NVMe de alto consumo conectadas a puertos USB-A antiguos de 900 mA o hubs sin fuente). Conecta el SSD a un puerto USB-C nativo o a un puerto USB 3.2 trasero directo en la placa base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

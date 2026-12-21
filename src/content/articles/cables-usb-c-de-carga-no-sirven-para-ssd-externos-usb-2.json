@@ -1,0 +1,199 @@
+{
+  "id": 216,
+  "slug": "cables-usb-c-de-carga-no-sirven-para-ssd-externos-usb-2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Por Qué un Cable USB-C de Carga Frena tu SSD Externo a 40 MB/s",
+  "metaDescription": "Cómo distinguir cables USB 2.0 (480 Mbps) de cables USB 3.2 Gen 2 (10 Gbps) y USB4 (40 Gbps) para no estrangular tu disco.",
+  "primaryKeyword": "cable usb c carga lento ssd externo",
+  "secondaryKeywords": [
+    "cable usb c carga lento ssd externo paso a paso",
+    "cable usb c carga lento ssd externo espana latinoamerica",
+    "guia cable usb c carga"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa USB4 40Gbps",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Cables USB-C a USB-C / USB-A",
+    "interfaceBus": "USB 2.0 (480 Mbps) vs USB 3.2 (10-20 Gbps) vs USB4 (40 Gbps)",
+    "compatibleSystems": "PC Windows, Mac, iPhone 15/16 Pro, iPad, Consolas",
+    "keyAlert": "Un cable de carga de 100W o 240W suele llevar solo líneas de datos USB 2.0 (máximo ~42 MB/s reales)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cables USB-C incluidos con cargadores de móviles, portátiles o power banks están diseñados para entregar energía (60 W, 100 W o 240 W), pero casi siempre recortan los hilos internos de datos a estándar USB 2.0 (480 Mbps). Esto provoca un cuello de botella físico que limita cualquier SSD externo de 1.000 o 3.800 MB/s a unos míseros 35–42 MB/s.",
+  "products": [
+    {
+      "name": "UGREEN Carcasa USB4 40Gbps",
+      "badge": "Incluye Cable Certificado 40 Gbps",
+      "bestFor": "Usuarios que necesitan exprimir SSD NVMe PCIe 4.0 a 3.800 MB/s sin cuellos de botella",
+      "interfaceSpec": "USB4 / Thunderbolt 4 (40 Gbps)",
+      "speedReadWrite": "3.800 / 3.400 MB/s",
+      "priceRange": "85 € – 115 € / USD",
+      "keySpecs": [
+        "Controladora ASMedia ASM2464PD",
+        "Incluye cable trenzado USB-C a USB-C de 40 Gbps",
+        "Chasis de aluminio con disipación pasiva y ventilador opcional"
+      ],
+      "pros": [
+        "Viene de serie con un cable certificado de 40 Gbps para evitar errores de compra",
+        "Retrocompatible con puertos USB 3.2 de 10 Gbps y Thunderbolt 3/4"
+      ],
+      "cons": [
+        "El cable incluido es corto (~30 cm) para mantener la integridad de la señal"
+      ],
+      "analysis": "Cuando montas un SSD NVMe interno dentro de una carcasa externa de alto rendimiento como esta UGREEN USB4, el cable que conecta el disco al ordenador es tan crítico como la propia controladora. UGREEN incluye un cable USB-C corto y grueso con chip E-Marker capaz de negociar 40 Gbps reales en Mac y PC modernos, evitando que el usuario sufra caídas de velocidad por reutilizar cables de cargador.",
+      "queryES": "UGREEN Carcasa SSD M.2 NVMe USB4 40Gbps",
+      "queryUS": "UGREEN USB4 M.2 NVMe SSD Enclosure 40Gbps"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "SSD Externo Fiable 10 Gbps",
+      "bestFor": "Fotógrafos, creadores y copias de seguridad rápidas en PC, Mac y iPhone Pro",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "95 € – 180 € / USD",
+      "keySpecs": [
+        "Resistencia IP65 frente a agua y polvo",
+        "Incluye dos cables de 10 Gbps (USB-C a USB-C y USB-C a USB-A)",
+        "Rendimiento sostenido superior a 900 MB/s"
+      ],
+      "pros": [
+        "Trae en la caja cables certificados de 10 Gbps que garantizan ~1.000 MB/s reales",
+        "No sufre caídas bruscas de velocidad en transferencias largas"
+      ],
+      "cons": [
+        "Si pierdes el cable original y usas el del cargador del móvil, bajará a 40 MB/s"
+      ],
+      "analysis": "El Samsung T7 Shield es uno de los discos externos más afectados por la confusión de cables: muchos usuarios lo conectan con el cable USB-C del cargador del portátil o del teléfono porque resulta más largo, y piensan que el SSD está roto al ver copias a 38 MB/s. Con su cable original de 10 Gbps o cualquier reemplazo certificado USB 3.2 Gen 2, vuelve de inmediato a superar los 1.000 MB/s.",
+      "queryES": "Samsung T7 Shield 1TB 2TB SSD Externo",
+      "queryUS": "Samsung T7 Shield 1TB 2TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-cable-usb-c-carga-vs-datos",
+      "heading": "El engaño del conector idéntico: qué hay dentro de un cable USB-C",
+      "level": 2,
+      "paragraphs": [
+        "El conector USB-C unificó la forma física del puerto en ordenadores, teléfonos, consolas y cargadores, pero no unificó lo que viaja por dentro del cable. Dos cables visualmente idénticos pueden pertenecer a generaciones tecnológicas separadas por más de veinte años en capacidad de transmisión de datos.",
+        "Un cable de carga rápida —incluso uno caro trenzado de 100 W o 240 W incluido con un MacBook Pro o un cargador GaN— solo necesita cuatro o cinco hilos internos gruesos para transportar corriente eléctrica y un par trenzado básico (D+ y D-) para negociar el voltaje y mover datos a velocidad USB 2.0. Al prescindir de los cuatro pares de alta velocidad SuperSpeed (TX/RX), el fabricante ahorra cobre, reduce el grosor del cable y lo hace mucho más flexible y barato.",
+        "El resultado práctico al enchufar tu SSD externo con ese cable es brutal: el puerto USB 3.2 o Thunderbolt de tu PC negocia el enlace al mínimo común denominador disponible en el cable (480 Mbps teóricos). Descontando la sobrecarga del protocolo USB, la velocidad real de transferencia queda clavada entre 35 MB/s y 42 MB/s, exactamente igual que un pendrive barato de hace quince años."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Que en la caja o en el conector del cable ponga '100W' o '240W Power Delivery' NO garantiza velocidad de datos. Un cable de 240W puede seguir siendo USB 2.0 (40 MB/s) para transferencia de archivos."
+      }
+    },
+    {
+      "id": "tabla-comparativa-cables-usb-c",
+      "heading": "Tabla de velocidades reales según el estándar del cable USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Para saber exactamente cuánto rendimiento estás perdiendo o qué cable necesitas comprar en Amazon para tu disco externo, conviene comparar el ancho de banda teórico frente a la tasa real sostenida que verás en la ventana de copia de Windows o macOS."
+      ],
+      "table": {
+        "caption": "Diferencias reales entre cables USB-C de carga y cables de datos de alta velocidad",
+        "headers": [
+          "Tipo de cable",
+          "Ancho de banda teórico",
+          "Velocidad real en SSD",
+          "Longitud habitual",
+          "Uso correcto"
+        ],
+        "rows": [
+          [
+            "Cable de carga (USB 2.0)",
+            "480 Mbps",
+            "35 – 42 MB/s",
+            "1 a 2 metros (fino/flexible)",
+            "Solo cargar móviles, tablets o portátiles"
+          ],
+          [
+            "USB 3.2 Gen 1 (5 Gbps)",
+            "5 Gbps",
+            "420 – 460 MB/s",
+            "0,5 a 1 metro",
+            "HDD externos y SSD SATA externos"
+          ],
+          [
+            "USB 3.2 Gen 2 (10 Gbps)",
+            "10 Gbps",
+            "950 – 1.050 MB/s",
+            "0,3 a 1 metro (grueso)",
+            "SSD portátiles como Samsung T7 o SanDisk Extreme"
+          ],
+          [
+            "USB 3.2 Gen 2x2 (20 Gbps)",
+            "20 Gbps",
+            "1.800 – 2.000 MB/s",
+            "0,3 a 0,8 metros",
+            "Samsung T9 o WD Black P50 en PC compatibles"
+          ],
+          [
+            "USB4 / Thunderbolt 4 (40 Gbps)",
+            "40 Gbps",
+            "3.000 – 3.800 MB/s",
+            "0,3 a 0,8 metros (muy grueso)",
+            "Carcasas NVMe USB4 en Mac Apple Silicon y PC modernos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-identificar-cable-sin-empaque",
+      "heading": "Cómo identificar tus cables en casa sin tener la caja original",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un cajón lleno de cables USB-C mezclados y no recuerdas cuál venía con el SSD y cuál venía con el cargador del teléfono, hay pistas físicas y pruebas rápidas en el ordenador que te sacan de dudas en segundos."
+      ],
+      "bullets": [
+        "Grosor y rigidez: los cables de 10 Gbps, 20 Gbps y 40 Gbps llevan muchos más hilos internos y apantallamiento metálico; son notablemente más gruesos y rígidos que un cable de carga flexible de 2 metros.",
+        "Longitud física: desconfía de cualquier cable USB-C de 1,5 o 2 metros para un SSD rápido. Mantener 10 Gbps o 40 Gbps a esa distancia requiere cables activos muy caros; los cables pasivos de SSD casi siempre miden entre 25 cm y 80 cm.",
+        "Logotipos grabados en el conector: busca los símbolos 'SS' (SuperSpeed) acompañados de un '10', un '20' o el icono de un rayo (Thunderbolt) o el número '40' (USB4). Si no tiene ningún icono de velocidad, probablemente sea USB 2.0.",
+        "Comprobación por software en Mac y Windows: en macOS mantén pulsada la tecla Opción > menú Apple > Información del sistema > USB/Thunderbolt para ver si la velocidad negociada marca 'Hasta 10 Gb/s' o '480 Mb/s'. En Windows, herramientas gratuitas como USB Device Tree Viewer muestran al instante si el enlace está en High-Speed (USB 2.0) o SuperSpeed (USB 3.x)."
+      ]
+    },
+    {
+      "id": "que-cable-comprar-para-reemplazar",
+      "heading": "Qué especificaciones exigir si vas a comprar un cable de repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesites un cable nuevo para tu SSD externo o para grabar vídeo ProRes directamente desde un iPhone 15 Pro o 16 Pro, no busques únicamente 'cable USB-C rápido', porque los vendedores suelen referirse a la carga rápida.",
+        "Asegúrate de que el título y la ficha técnica indiquen explícitamente '10 Gbps' (USB 3.2 Gen 2), '20 Gbps' o 'USB4 40 Gbps'. Si además vas a usar ese cable para todo (cargar el portátil y conectar un monitor o un SSD), un cable certificado USB4 de 40 Gbps con soporte Power Delivery de 240 W es la inversión definitiva: cubre todas las velocidades retrocompatibles y no volverá a frenar ningún disco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cable blanco USB-C que viene con el iPhone 15, iPhone 16 o iPad sirve para un SSD externo?",
+      "answer": "No para máxima velocidad. El cable trenzado blanco USB-C incluido de serie en la caja de los iPhone y la mayoría de iPad es únicamente USB 2.0 (480 Mbps). Si conectas un SSD externo con ese cable para pasar fotos o vídeos, la velocidad quedará limitada a unos 35-40 MB/s y no te dejará grabar vídeo ProRes 4K60 directamente al SSD."
+    },
+    {
+      "question": "¿Puedo dañar mi SSD externo por usar un cable de carga USB-C de 100W?",
+      "answer": "No lo vas a dañar físicamente. El protocolo USB Power Delivery negocia el voltaje seguro (normalmente 5 V para discos externos) de forma automática. El único problema es que la transferencia de archivos será muy lenta al quedar restringida a 480 Mbps por falta de líneas de datos SuperSpeed."
+    },
+    {
+      "question": "¿Un cable Thunderbolt 4 o USB4 de 40 Gbps funciona con un SSD USB 3.2 de 10 Gbps?",
+      "answer": "Sí, funciona perfectamente. Los cables USB4 y Thunderbolt 4 certificados incluyen todos los hilos internos necesarios para negociar cualquier velocidad inferior (20 Gbps, 10 Gbps o 5 Gbps), por lo que exprimirán sin problemas un Samsung T7, un SanDisk Extreme o cualquier carcasa M.2 convencional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

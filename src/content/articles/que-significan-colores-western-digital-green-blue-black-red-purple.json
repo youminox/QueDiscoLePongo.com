@@ -1,0 +1,217 @@
+{
+  "id": 72,
+  "slug": "que-significan-colores-western-digital-green-blue-black-red-purple",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Qué Significan los Colores de Western Digital (Green a Gold)",
+  "metaDescription": "Diferencias de firmware, TLER, carga de trabajo anual y sensores de vibración entre las 7 etiquetas cromáticas de Western Digital.",
+  "primaryKeyword": "colores western digital significado diferencias",
+  "secondaryKeywords": [
+    "colores western digital significado diferencias paso a paso",
+    "colores western digital significado diferencias espana latinoamerica",
+    "guia colores western digital significado"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "WD Purple"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" SATA / SSD M.2 y 2.5\"",
+    "interfaceBus": "SATA III 6 Gbps / PCIe NVMe (gama Blue y Black)",
+    "compatibleSystems": "PC de escritorio, NAS Synology/QNAP, Grabadores NVR/CCTV, Servidores",
+    "keyAlert": "Nunca uses WD Green o WD Blue en un RAID de NAS: carecen de TLER y sensores RV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Western Digital clasifica sus discos duros y SSD por colores según el firmware, la tecnología de grabación (CMR o SMR), los sensores de vibración rotacional y la carga anual soportada: Green (básico/económico), Blue (uso diario en PC), Black (alto rendimiento y gaming), Red/Red Plus/Red Pro (NAS 24/7), Purple (videovigilancia CCTV) y Gold (servidores empresariales).",
+  "products": [
+    {
+      "name": "WD Red Plus 4 TB / 8 TB (CMR)",
+      "badge": "Estándar para NAS",
+      "bestFor": "Servidores NAS Synology, QNAP o TrueNAS domésticos y de pequeñas oficinas (1 a 8 bahías)",
+      "interfaceSpec": "SATA III 6 Gbps · 3.5 pulgadas CMR",
+      "speedReadWrite": "175 – 215 MB/s",
+      "priceRange": "115 € – 225 € / USD",
+      "keySpecs": [
+        "Grabación magnética convencional (CMR) apta para reconstrucción RAID",
+        "Firmware NASware 3.0 con recuperación de errores TLER",
+        "Carga de trabajo de 180 TB/año y funcionamiento continuo 24/7"
+      ],
+      "pros": [
+        "Evita caídas de volumen RAID gracias a la compatibilidad TLER",
+        "Menor nivel de ruido y consumo que los discos empresariales Gold",
+        "Excelente fiabilidad a largo plazo en entornos multi-bahía"
+      ],
+      "cons": [
+        "No confundir con 'WD Red' a secas (que usa tecnología SMR más lenta)",
+        "Rendimiento secuencial inferior a WD Black o WD Gold"
+      ],
+      "analysis": "El WD Red Plus es el disco correcto cuando buscas montar un NAS fiable. A diferencia del WD Red estándar (SMR), el apellido 'Plus' garantiza grabación CMR, evitando cuellos de botella severos al reconstruir arreglos RAID 5 o SHR.",
+      "queryES": "WD Red Plus 4TB NAS CMR",
+      "queryUS": "WD Red Plus 4TB NAS CMR HDD"
+    },
+    {
+      "name": "WD Purple 4 TB / 8 TB",
+      "badge": "Especialista CCTV",
+      "bestFor": "Grabadores NVR/DVR de cámaras IP y sistemas de videovigilancia 24/7",
+      "interfaceSpec": "SATA III 6 Gbps · 3.5 pulgadas",
+      "speedReadWrite": "150 – 195 MB/s",
+      "priceRange": "105 € – 215 € / USD",
+      "keySpecs": [
+        "Firmware AllFrame AI que prioriza escritura continua sin pérdida de fotogramas",
+        "Soporte hasta 64 cámaras HD simultáneas según capacidad",
+        "Carga de trabajo de 180 TB/año (360 TB/año en Purple Pro)"
+      ],
+      "pros": [
+        "Optimizado para escritura secuencial ininterrumpida (90 % escritura / 10 % lectura)",
+        "Baja temperatura y vibración reducida en grabadores compactos",
+        "Garantía de 3 años (5 años en Purple Pro)"
+      ],
+      "cons": [
+        "No está pensado como disco principal de PC ni para juegos",
+        "Tiempos de acceso aleatorio más lentos que un WD Black"
+      ],
+      "analysis": "Diseñado para escribir flujos de vídeo de cámaras de seguridad día y noche sin interrupciones. Su firmware evita pausas largas por corrección de errores, priorizando que ningún segundo de grabación se pierda.",
+      "queryES": "WD Purple 4TB disco videovigilancia",
+      "queryUS": "WD Purple 4TB surveillance HDD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-color-mas-alla-del-marketing",
+      "heading": "Más allá de la etiqueta: qué cambia realmente entre cada color de WD",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios creen que los colores de Western Digital son simples nombres comerciales para cobrar más por el mismo disco duro mecánico o SSD. En realidad, aunque compartan interfaz SATA III o NVMe, cada familia incorpora diferencias críticas en su firmware, en el método de grabación magnética (CMR frente a SMR), en los sensores de vibración rotacional (RV) y en el límite de terabytes escritos por año.",
+        "Elegir el color equivocado puede provocar que un arreglo RAID en un NAS expulse un disco sano por exceso de tiempo de respuesta, o que un grabador de cámaras de seguridad pierda fotogramas clave justo cuando ocurre un incidente."
+      ]
+    },
+    {
+      "id": "tabla-maestra-7-colores-wd",
+      "heading": "Tabla comparativa de los 7 colores de Western Digital",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las especificaciones reales de las siete líneas cromáticas de Western Digital para que identifiques de un vistazo qué disco corresponde a tu equipo."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre las gamas WD Green, Blue, Black, Red, Purple y Gold",
+        "headers": [
+          "Color / Gama",
+          "Tipo de Unidad",
+          "Carga Anual / Régimen",
+          "Característica Clave",
+          "Uso Ideal"
+        ],
+        "rows": [
+          [
+            "WD Green",
+            "SSD SATA / NVMe básico (y HDD antiguos)",
+            "Uso ligero (8h/día)",
+            "Sin DRAM, bajo consumo, garantía 3 años",
+            "Equipos antiguos o almacenamiento secundario económico"
+          ],
+          [
+            "WD Blue",
+            "HDD 3.5\"/2.5\" y SSD SATA/NVMe",
+            "Uso diario PC (8h/día)",
+            "Equilibrio precio-rendimiento (ojo: HDD Blue suelen ser SMR)",
+            "PC de escritorio doméstico, ofimática y archivo"
+          ],
+          [
+            "WD_BLACK",
+            "HDD 3.5\" (7200 RPM CMR) y SSD NVMe",
+            "Intensivo gaming / trabajo",
+            "Máxima velocidad, doble procesador en HDD, 5 años garantía",
+            "PC Gaming, PS5 (NVMe), edición de vídeo y apps pesadas"
+          ],
+          [
+            "WD Red (SMR)",
+            "HDD 3.5\" SATA (2-6 TB)",
+            "180 TB/año · 24/7",
+            "Firmware NASware, tecnología SMR (evitar en RAID ZFS)",
+            "NAS domésticos de 1-2 bahías con copias puntuales"
+          ],
+          [
+            "WD Red Plus / Pro",
+            "HDD 3.5\" SATA (CMR)",
+            "180–550 TB/año · 24/7",
+            "Grabación CMR, TLER, sensores RV, 3 a 5 años garantía",
+            "NAS Synology/QNAP/TrueNAS de 2 a 24 bahías en RAID"
+          ],
+          [
+            "WD Purple / Pro",
+            "HDD 3.5\" SATA",
+            "180–550 TB/año · 24/7",
+            "Firmware AllFrame para streaming de vídeo continuo",
+            "Sistemas CCTV, grabadores NVR/DVR y cámaras IP"
+          ],
+          [
+            "WD Gold",
+            "HDD 3.5\" SATA / SAS",
+            "550 TB/año · 24/7",
+            "MTBF 2,5 millones horas, relleno de Helio en altas capacidades",
+            "Servidores empresariales, centros de datos y RAID críticos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-green-blue-black-pc",
+      "heading": "Gama de consumo y alto rendimiento: Green, Blue y Black",
+      "level": 2,
+      "paragraphs": [
+        "WD Green representa el escalón de entrada. Actualmente apenas se comercializa en discos duros mecánicos nuevos, centrándose en SSD SATA 2.5\" y M.2 económicos (como el SN350). Carecen de caché DRAM y usan memorias QLC o TLC de baja resistencia TBW, por lo que sirven para revivir un portátil viejo, pero no para edición de vídeo.",
+        "WD Blue es el comodín para PC de escritorio. En formato SSD NVMe (como el SN580 o SN5000) ofrece un rendimiento estupendo con caché HMB para usuarios generales. En formato disco duro mecánico de 3.5\", ten precaución: la mayoría de los WD Blue de 2 TB a 6 TB actuales funcionan a 5.400 RPM con grabación SMR, lo que los hace lentos si copias cientos de gigabytes seguidos.",
+        "WD_BLACK apunta al público exigente. Sus discos duros mecánicos giran a 7.200 RPM con grabación CMR y 5 años de garantía, mientras que sus SSD NVMe PCIe 4.0 (como el SN850X) compiten en lo más alto del mercado."
+      ]
+    },
+    {
+      "id": "diferencias-red-purple-gold-24-7",
+      "heading": "Gama profesional 24/7: Red, Purple y Gold (TLER, CMR y sensores RV)",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia crítica al pasar a Red, Purple o Gold está en el firmware y la mecánica para funcionar 8.760 horas al año sin apagarse.",
+        "Los WD Red Plus y Red Pro incorporan TLER (Time-Limited Error Recovery): si un sector falla, el disco intenta leerlo durante máximo 7 segundos y devuelve el control a la controladora RAID para que reconstruya el dato con la paridad. Un WD Blue puede quedarse bloqueado 60 segundos intentando leer un sector, provocando que el NAS marque el disco como muerto y rompa el volumen."
+      ],
+      "bullets": [
+        "Sensores RV (Vibración Rotacional): presentes en Red Plus, Red Pro, Purple (capacidades altas) y Gold. Compensan las microvibraciones generadas por varios discos girando juntos en una misma caja.",
+        "AllFrame en WD Purple: permite ignorar errores mínimos de lectura/escritura en milisegundos para no cortar la grabación continua de decenas de cámaras.",
+        "WD Gold: añade tolerancia a cargas de 550 TB al año y sellado con Helio en modelos de gran capacidad para reducir fricción y temperatura en racks de servidores."
+      ],
+      "callout": {
+        "label": "Advertencia sobre WD Red sin apellido",
+        "text": "Si compras para un NAS, exige siempre 'WD Red Plus' o 'WD Red Pro' (ambos son CMR). El modelo 'WD Red' básico utiliza grabación SMR, mucho más lenta y problemática al reconstruir un RAID."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un disco WD Purple o WD Red Plus dentro de un PC normal?",
+      "answer": "Sí, físicamente utilizan la misma conexión SATA III que cualquier disco de PC y Windows los reconocerá sin problemas como almacén de archivos. Sin embargo, un WD Purple no es recomendable para instalar programas o juegos por su firmware optimizado para escritura secuencial de vídeo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre WD Red Plus y WD Red Pro?",
+      "answer": "Ambos son discos CMR para NAS, pero el Red Plus está pensado para NAS de hasta 8 bahías (180 TB/año, 5.400-7.200 RPM según capacidad, 3 años de garantía) y el Red Pro sube hasta 24 bahías, 550 TB/año de carga, 7.200 RPM fijas y 5 años de garantía."
+    },
+    {
+      "question": "¿Es mejor un WD Blue SN580 o un WD_BLACK SN770?",
+      "answer": "Ambos son SSD M.2 NVMe PCIe 4.0 sin DRAM (usan HMB) muy fiables. El SN770 ofrece velocidades algo mayores (5.150 MB/s frente a 4.150 MB/s) y mejor respuesta en cargas sostenidas de juegos, pero en uso ofimático o navegación la diferencia es mínima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

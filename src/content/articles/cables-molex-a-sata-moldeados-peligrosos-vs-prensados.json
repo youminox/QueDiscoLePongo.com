@@ -1,0 +1,194 @@
+{
+  "id": 282,
+  "slug": "cables-molex-a-sata-moldeados-peligrosos-vs-prensados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Cables Molex a SATA: Cómo Distinguir los Moldeados Peligrosos",
+  "metaDescription": "Por qué los adaptadores moldeados baratos provocan cortocircuitos en discos duros y cómo identificar conectores seguros tipo crimp/prensado.",
+  "primaryKeyword": "adaptador molex a sata peligroso vs prensado",
+  "secondaryKeywords": [
+    "adaptador molex a sata peligroso vs prensado paso a paso",
+    "adaptador molex a sata peligroso vs prensado espana latinoamerica",
+    "guia adaptador molex a sata"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Cable SATA III",
+    "Sabrent Bandeja 2.5 a 3.5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Conectores de Alimentación SATA 15 pines y Molex 4 pines",
+    "interfaceBus": "Líneas de +3.3V (opcional), +5V y +12V DC",
+    "compatibleSystems": "PC de escritorio, fuentes ATX, discos HDD 3.5\" y SSD SATA 2.5\"",
+    "keyAlert": "Evita los conectores SATA de plástico inyectado (moldeados en una sola pieza): sus pines internos pueden desplazarse al inyectar PVC y provocar fuego o quemar tu disco."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los adaptadores Molex a SATA moldeados (donde el conector negro forma un bloque macizo de plástico inyectado alrededor de los cables) son peligrosos porque el proceso de inyección puede desplazar los hilos de 5V y 12V hasta que se tocan, provocando cortocircuitos o incendios. Para evitarlo, utiliza siempre conectores SATA prensados/crimp (donde los cables entran en ranuras individuales visibles o tapas desmontables) o cables SATA nativos de tu fuente.",
+  "products": [
+    {
+      "name": "UGREEN Cable SATA III de Datos (6 Gbps) con Cierre Metálico",
+      "badge": "Conexión Segura de Datos",
+      "bestFor": "Conectar nuevos SSD SATA o HDD 3.5\" a la placa base junto a tomas de alimentación nativas",
+      "interfaceSpec": "SATA III 6 Gbps (7 pines) con clip metálico de retención",
+      "speedReadWrite": "Hasta 600 MB/s (ancho de banda SATA III completo)",
+      "priceRange": "7 € – 10 € / USD",
+      "keySpecs": [
+        "Conductores de cobre estañado 26 AWG con doble blindaje anti-interferencias",
+        "Clips de acero inoxidable en ambos extremos para evitar desconexiones accidentales",
+        "Disponible en versión recta y en ángulo de 90 grados"
+      ],
+      "pros": [
+        "Evita errores CRC y caídas de enlace por cables flojos dentro de la torre",
+        "Compatible con SSD 2.5\", HDD 3.5\" y unidades ópticas",
+        "Materiales flexibles que facilitan la gestión de cables"
+      ],
+      "cons": [
+        "Es un cable de datos SATA, no de alimentación eléctrica",
+        "En cajas muy pequeñas la versión recta puede chocar con el panel lateral"
+      ],
+      "analysis": "Al añadir un disco duro o SSD SATA adicional en tu torre, muchas veces el cable que falta es el de datos hacia la placa base, mientras que la fuente sí tiene tomas SATA libres ocultas tras la bandeja. El cable SATA III de UGREEN ofrece conectores prensados con pestillo metálico firme, evitando falsos contactos que corrompen transferencias.",
+      "queryES": "UGREEN Cable SATA III 6Gbps",
+      "queryUS": "UGREEN SATA III Cable 6Gbps"
+    },
+    {
+      "name": "Sabrent Bandeja Adaptadora 2.5\" a 3.5\" para SSD/HDD",
+      "badge": "Montaje Físico Seguro en Torre",
+      "bestFor": "Instalar SSD SATA 2.5\" en bahías de 3.5\" manteniendo cables de alimentación alineados sin tensiones",
+      "interfaceSpec": "Soporte metálico/plástico para bahía estándar de 3,5 pulgadas",
+      "speedReadWrite": "Soporte mecánico pasivo (sin pérdida de velocidad)",
+      "priceRange": "8 € – 11 € / USD",
+      "keySpecs": [
+        "Permite fijar uno o dos discos de 2,5 pulgadas en bahías clásicas de 3,5\"",
+        "Alineación limpia que evita doblar en exceso los conectores de alimentación SATA",
+        "Incluye tornillería completa para chasis y discos"
+      ],
+      "pros": [
+        "Elimina la tensión mecánica sobre el conector de corriente SATA del SSD",
+        "Evita dejar el SSD colgando dentro del PC cerca de ventiladores o chapas",
+        "Instalación rápida en cajas antiguas sin bahías dedicadas de 2,5\""
+      ],
+      "cons": [
+        "No incluye cables SATA ni adaptadores de corriente",
+        "En algunas cajas sin tornillos (tool-less) puede requerir ajustar la posición"
+      ],
+      "analysis": "Muchos incidentes con conectores SATA ocurren porque el SSD queda colgando o mal apoyado y el peso del cable de la fuente fuerza el plástico del conector. La bandeja Sabrent fija el disco firmemente en la bahía de 3,5\", permitiendo enchufar el conector de alimentación SATA nativo de la fuente recto y sin torsiones peligrosas.",
+      "queryES": "Sabrent bandeja adaptadora 2.5 a 3.5 SSD",
+      "queryUS": "Sabrent 2.5 to 3.5 SSD Mounting Bracket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-queman-los-molex-a-sata-moldeados",
+      "heading": "Por qué los adaptadores Molex a SATA moldeados provocan cortocircuitos e incendios",
+      "level": 2,
+      "paragraphs": [
+        "El refrán técnico 'Molex to SATA, lose all your data' (de Molex a SATA, pierde todos tus datos) nació en foros de hardware y centros de recuperación de datos por un motivo físico muy concreto, no por una simple manía estética. El problema no está en convertir 4 pines Molex a alimentación SATA, sino en cómo se fabrican los conectores SATA baratos mediante moldeo por inyección de PVC.",
+        "En un conector moldeado, los operarios sueldan o sujetan los cables de +5V (rojo), masa (negro) y +12V (amarillo) a las láminas metálicas y luego meten todo el conjunto en un molde donde se inyecta plástico fundido a alta presión. Si el molde no sujeta perfectamente los contactos, la presión del plástico caliente puede doblar las patas metálicas o derretir el aislamiento fino entre cables adyacentes, dejando los carriles de 5V y 12V separados por menos de una décima de milímetro. Con el calor del PC y la vibración del disco duro, ese punto débil acaba haciendo arco eléctrico, derritiendo el conector y quemando la placa controladora del HDD o SSD."
+      ],
+      "bullets": [
+        "A diferencia de un cortocircuito franco, este fallo suele generar una fuga de corriente progresiva: el plástico se carboniza y se vuelve conductor, alimentando el calor sin disparar siempre la protección OCP de la fuente.",
+        "El conector SATA es especialmente vulnerable porque sus 15 pines están muy juntos y una gota de PVC mal curado basta para generar un punto caliente."
+      ]
+    },
+    {
+      "id": "como-distinguir-moldeado-vs-prensado-crimp",
+      "heading": "Cómo distinguir a simple vista un conector moldeado peligroso de uno prensado (crimp) seguro",
+      "level": 2,
+      "paragraphs": [
+        "Identificar si el adaptador que tienes en la mano (o en la foto de una tienda online) es seguro o peligroso lleva menos de cinco segundos si sabes exactamente dónde mirar. No te fíes del color del cable: existen adaptadores peligrosos tanto con cables de colores (amarillo/rojo/negro) como con cables totalmente negros.",
+        "Fíjate en la parte trasera del conector SATA negro, justo por donde entran los cables:"
+      ],
+      "table": {
+        "caption": "Diferencias visuales y técnicas entre conectores SATA moldeados y prensados",
+        "headers": [
+          "Característica",
+          "Conector Moldeado (Peligroso)",
+          "Conector Prensado / Crimp (Seguro)",
+          "Cable Nativo de Fuente ATX"
+        ],
+        "rows": [
+          [
+            "Aspecto de entrada de cables",
+            "Bloque de plástico sólido sin huecos; los cables salen fundidos de la goma",
+            "Cables insertados en ranuras individuales o bajo una tapa trasera encajada",
+            "Prensado de precisión con contactos metálicos independientes"
+          ],
+          [
+            "Separación entre +5V y +12V",
+            "Oculta dentro del plástico inyectado; riesgo de desplazamiento",
+            "Aislada por tabiques rígidos de plástico ABS/nylon",
+            "Tabiques rígidos + calibre de cable certificado (18 AWG)"
+          ],
+          [
+            "Mantenimiento / Inspección",
+            "Imposible ver si un pin está torcido por dentro",
+            "Se puede retirar la tapa trasera y comprobar cada pin",
+            "Control de calidad de fábrica de la fuente"
+          ],
+          [
+            "Recomendación de uso",
+            "Descartar y no conectar jamás a discos con datos",
+            "Aceptable en casos necesarios si es de marca fiable",
+            "Primera opción siempre recomendada"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si en un adaptador Molex a SATA ves que la zona trasera por donde entran los cables tiene pequeñas muescas metálicas o una tapita de plástico duro con ranuras donde encaja cada cable por separado (tipo IDC o crimp), es un conector prensado seguro."
+      }
+    },
+    {
+      "id": "alternativas-seguras-antes-de-usar-adaptador",
+      "heading": "Alternativas más seguras que usar un adaptador Molex a SATA",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier adaptador Molex a SATA, revisa a fondo el manojo de cables de tu fuente de alimentación. En muchos PCs premontados o montados hace años, los técnicos esconden el segundo o tercer ramal de cables SATA detrás de la placa base o en el compartimento inferior de la fuente para que no se vean por la ventana lateral.",
+        "Si tu fuente es semi-modular o modular y te quedaste sin tomas SATA libres en el cable conectado, usa un multiplicador SATA a SATA de tipo prensado (1 conector SATA macho a 2 o 3 SATA hembra) en lugar de convertir desde Molex, ya que un cable SATA estándar de 18 AWG soporta sin problemas entre dos y tres discos SSD o HDD modernos (siempre que no conectes seis discos mecánicos arrancando a la vez en un solo hilo). Y si tu fuente es modular, compra únicamente un cable SATA original compatible exactamente con el modelo concreto de tu fuente."
+      ],
+      "bullets": [
+        "No mezcles cables modulares entre marcas distintas de fuentes de alimentación: el pinout en el lado de la fuente no es estándar y puedes quemar todos tus discos al instante al encender el PC.",
+        "Para usar discos sueltos temporalmente (clonar o recuperar archivos), es mucho más seguro utilizar una base clonadora o adaptador USB-SATA externo con su propia fuente regulada."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-tienes-uno-instalado",
+      "heading": "Qué hacer si descubres que ya tienes un cable moldeado en tu PC",
+      "level": 2,
+      "paragraphs": [
+        "Si abres tu ordenador y ves un adaptador Molex a SATA con el cabezal de goma maciza alimentando tu SSD o disco duro, apaga el equipo, desconecta el cable de la corriente y retíralo en cuanto te sea posible. Aunque lleve meses funcionando sin problemas aparentes, la degradación térmica del plástico o cualquier ligero movimiento al limpiar el polvo puede desencadenar el cortocircuito.",
+        "Al desconectarlo, inspecciona con una linterna los pines dorados del conector de alimentación de tu disco duro o SSD. Si ves alguna marca marrón, plástico ligeramente derretido u olor a ozono/quemado, limpia suavemente los contactos con alcohol isopropílico antes de conectar un cable SATA prensado o nativo de la fuente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los cables Molex a SATA son peligrosos sin excepción?",
+      "answer": "No. El riesgo grave está en los conectores SATA moldeados por inyección de plástico macizo. Los adaptadores que utilizan conectores SATA tipo crimp o IDC prensados —donde cada cable queda separado en su propia cavidad de plástico rígido— no sufren desplazamiento interno de pines y son seguros para cargas normales de discos."
+    },
+    {
+      "question": "¿Es mejor usar un divisor SATA a SATA (Y-splitter) que un Molex a SATA?",
+      "answer": "Sí, siempre que el divisor SATA a SATA también tenga conectores prensados (no moldeados) y no sobrecargues una sola línea con demasiados discos mecánicos de 3,5 pulgadas (máximo 2 o 3 discos por ramal). Un SSD SATA consume apenas 2 a 4 W, por lo que no supone carga relevante."
+    },
+    {
+      "question": "¿Por qué algunos discos duros modernos no arrancan con ciertos adaptadores Molex?",
+      "answer": "El conector Molex solo entrega +5V y +12V, omitiendo la línea de +3.3V del estándar SATA. Casi ningún SSD o HDD doméstico usa +3.3V hoy en día, pero algunos discos enterprise de servidor (como modelos con función Power Disable / PWDIS) requieren precisamente ausencia de +3.3V en el pin 3 para arrancar, mientras que otros equipos muy antiguos sí la esperaban."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

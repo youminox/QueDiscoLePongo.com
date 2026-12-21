@@ -1,0 +1,213 @@
+{
+  "id": 204,
+  "slug": "crear-usb-booteable-windows-11-media-creation-tool-rufus",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Crear un USB Booteable de Windows 11 para tu SSD Nuevo",
+  "metaDescription": "Paso a paso con la herramienta oficial de Microsoft y Rufus (esquema GPT/UEFI) para dejar tu SSD NVMe funcionando desde cero en 15 minutos.",
+  "primaryKeyword": "crear usb booteable windows 11 instalar en ssd nuevo",
+  "secondaryKeywords": [
+    "crear usb booteable windows 11 instalar en ssd nuevo paso a paso",
+    "crear usb booteable windows 11 instalar en ssd nuevo espana latinoamerica",
+    "guia crear usb booteable windows"
+  ],
+  "amazonBrandsModels": [
+    "SanDisk Ultra Dual Drive Luxe",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Pendrive USB >= 8 GB + SSD M.2 NVMe / SATA nuevo",
+    "interfaceBus": "USB 3.2 (arranque UEFI GPT) hacia PCIe NVMe / SATA",
+    "compatibleSystems": "PC de escritorio y portátiles Windows 11",
+    "keyAlert": "Para instalar Windows 11 en un SSD NVMe nuevo debes formatear el USB en esquema GPT para UEFI y tener TPM 2.0 y Secure Boot activos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear un USB booteable de Windows 11 e instalarlo en un SSD nuevo necesitas una memoria USB de al menos 8 GB (recomendado 16 GB o 32 GB USB 3.0+) y descargar la herramienta oficial Media Creation Tool de Microsoft si quieres el proceso automático, o usar Rufus junto a la imagen ISO oficial si prefieres esquema GPT/UEFI personalizado, omitir la cuenta obligatoria de Microsoft o instalar en equipos sin TPM 2.0.",
+  "products": [
+    {
+      "name": "SanDisk Ultra Dual Drive Luxe",
+      "badge": "Pendrive Recomendado",
+      "bestFor": "Crear instaladores rápidos compatibles con puertos USB-A y USB-C modernos",
+      "interfaceSpec": "USB 3.2 Gen 1 (Tipo-A y Tipo-C reversible)",
+      "speedReadWrite": "Hasta 400 MB/s de lectura",
+      "priceRange": "12 € – 18 € / USD (64 GB – 128 GB)",
+      "keySpecs": [
+        "Doble conector físico USB-C y USB-A en cuerpo metálico",
+        "Compatible con arranque UEFI directo en portátiles modernos sin adaptadores",
+        "Transferencia rápida al grabar la ISO desde Rufus"
+      ],
+      "pros": [
+        "Te evita depender de adaptadores si tu portátil solo tiene puertos USB-C",
+        "Acelera mucho la copia de los ~6 GB de archivos de instalación frente a un USB 2.0",
+        "Útil después para copias de drivers o rescate del sistema"
+      ],
+      "cons": [
+        "El cuerpo metálico se calienta ligeramente en escrituras largas",
+        "Tamaño compacto fácil de extraviar si no lo pones en un llavero"
+      ],
+      "analysis": "Usar un pendrive USB 2.0 lento convierte la creación del instalador de Windows 11 y la posterior copia de archivos al SSD en un proceso eterno. El SanDisk Ultra Dual Drive Luxe resuelve dos problemas de golpe: ofrece velocidades de lectura de hasta 400 MB/s y cuenta con conector USB-A clásico por un lado y USB-C por el otro, perfecto para ultrabooks actuales.",
+      "queryES": "SanDisk Ultra Dual Drive Luxe USB-C 64GB",
+      "queryUS": "SanDisk Ultra Dual Drive Luxe USB Type-C"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "SSD Destino Ideal",
+      "bestFor": "Instalación limpia de Windows 11 en PC de escritorio o portátil PCIe 3.0/4.0",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 130 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Memoria 3D TLC NAND con nCache 4.0",
+        "Formato de una sola cara compatible con portátiles finos",
+        "Bajo consumo y temperaturas contenidas tras instalar el sistema"
+      ],
+      "pros": [
+        "Instalación limpia de Windows 11 completa en menos de 10 minutos",
+        "Excelente durabilidad TBW frente a unidades QLC económicas",
+        "Retrocompatible con ranuras M.2 NVMe PCIe 3.0"
+      ],
+      "cons": [
+        "No incluye tornillo M.2 en la caja (usa el de tu placa base)",
+        "Sin disipador preinstalado"
+      ],
+      "analysis": "Estrenar un SSD NVMe como el WD Blue SN580 con una instalación limpia de Windows 11 elimina basura acumulada, errores de registro y particiones mal alineadas de discos antiguos. Gracias a su arquitectura TLC y bajas temperaturas, es una de las opciones más fiables para alojar el sistema operativo principal.",
+      "queryES": "WD Blue SN580 1TB SSD NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-pendrive-gpt-uefi",
+      "heading": "Requisitos previos: pendrive de 8 GB mínimo, esquema GPT y modo UEFI",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, prepara una memoria USB vacía de al menos 8 GB (todos los archivos que contenga se borrarán durante el proceso) y asegúrate de tener conexión estable a internet para descargar los aproximadamente 5,5 GB – 6 GB de la imagen de Windows 11.",
+        "Un detalle técnico fundamental al instalar Windows 11 en un SSD NVMe moderno es que el arranque debe hacerse en modo UEFI nativo sobre una tabla de particiones GPT (GUID Partition Table), nunca en el antiguo modo Legacy/CSM con particiones MBR. Los SSD NVMe necesitan UEFI/GPT para poder iniciar el sistema operativo correctamente y activar funciones de seguridad como Secure Boot."
+      ],
+      "bullets": [
+        "Pendrive USB 3.0 o superior de 8 GB, 16 GB o 32 GB (evita memorias USB 2.0 muy lentas).",
+        "Ordenador funcional con Windows para ejecutar la herramienta de creación.",
+        "Si vas a instalar en un portátil Intel de 11.ª generación en adelante, ten a mano la carpeta del driver Intel RST/VMD por si el instalador no detecta el SSD NVMe."
+      ]
+    },
+    {
+      "id": "metodo-1-media-creation-tool-oficial",
+      "heading": "Método 1: Crear el USB oficial con Windows 11 Media Creation Tool paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si tu ordenador cumple todos los requisitos oficiales de Windows 11 (TPM 2.0, Secure Boot y procesador compatible) y quieres una instalación estándar sin complicaciones, la herramienta oficial de Microsoft es el camino más directo porque descarga y formatea el USB en un solo flujo.",
+        "Solo tienes que descargar 'Crear soportes de instalación de Windows 11' desde la web oficial de Microsoft y seguir estos pasos:"
+      ],
+      "bullets": [
+        "Conecta tu pendrive al puerto USB y ejecuta MediaCreationToolW11.exe como administrador.",
+        "Acepta los términos de licencia y elige idioma y edición (por defecto viene marcada la configuración recomendada para tu equipo).",
+        "En la pantalla 'Elegir qué medio usar', selecciona 'Unidad flash USB' (no archivo ISO) y pulsa Siguiente.",
+        "Selecciona la letra de tu pendrive en la lista (verifica dos veces que no sea un disco duro externo con datos) y espera entre 10 y 20 minutos mientras descarga y verifica los archivos."
+      ]
+    },
+    {
+      "id": "metodo-2-rufus-gpt-uefi-personalizado",
+      "heading": "Método 2: Usar Rufus para tener control total (GPT/UEFI y opciones avanzadas)",
+      "level": 2,
+      "paragraphs": [
+        "Rufus es la utilidad gratuita preferida por técnicos y entusiastas porque ofrece mucho más control que la herramienta de Microsoft, suele ser más rápido al grabar el USB y te permite personalizar la experiencia inicial de Windows 11 antes de arrancar.",
+        "Para usarlo, primero descarga la imagen ISO de Windows 11 desde la propia web de Microsoft (opción 'Descargar imagen de disco (ISO) de Windows 11'), abre Rufus y configura exactamente estos parámetros:"
+      ],
+      "bullets": [
+        "En 'Dispositivo', selecciona tu memoria USB.",
+        "En 'Elección de arranque', pulsa 'SELECCIONAR' y carga el archivo Win11_Spanish_x64.iso.",
+        "En 'Esquema de partición', asegúrate de elegir 'GPT' y en 'Sistema destino' deja 'UEFI (no CSM)'.",
+        "En 'Sistema de archivos', deja NTFS (Rufus crea automáticamente una pequeña partición FAT32 UEFI de arranque para superar el límite de 4 GB del archivo install.wim).",
+        "Al pulsar 'EMPEZAR', Rufus abrirá una ventana emergente muy útil donde puedes marcar 'Eliminar el requisito de conexión a internet y cuenta Microsoft' (para crear una cuenta local sin internet) o desactivar los requisitos de TPM 2.0/Secure Boot si instalas en un PC antiguo."
+      ],
+      "table": {
+        "caption": "Media Creation Tool vs Rufus: qué herramienta elegir según tu caso",
+        "headers": [
+          "Característica",
+          "Media Creation Tool (Microsoft)",
+          "Rufus + ISO Oficial"
+        ],
+        "rows": [
+          [
+            "Facilidad de uso",
+            "Muy alta (100 % guiado en un clic)",
+            "Media-alta (requiere bajar la ISO antes)"
+          ],
+          [
+            "Esquema de arranque",
+            "FAT32 / UEFI automático",
+            "GPT / UEFI configurable (con NTFS para archivos >4 GB)"
+          ],
+          [
+            "Omitir cuenta Microsoft obligatoria",
+            "No (exige internet o truco en consola)",
+            "Sí (casilla directa antes de grabar)"
+          ],
+          [
+            "Instalar en PC sin TPM 2.0",
+            "No permitido (bloquea instalación)",
+            "Sí (permite saltar comprobación TPM/RAM)"
+          ],
+          [
+            "Velocidad de grabación",
+            "Más lenta (descarga y comprime al vuelo)",
+            "Más rápida (copia directa desde ISO local)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalar-windows-11-en-ssd-nuevo",
+      "heading": "Arrancar desde el USB e instalar Windows 11 limpio en el SSD nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Con el pendrive listo y el SSD nuevo ya atornillado en su ranura M.2 (recomendamos desconectar temporalmente cualquier otro disco duro secundario del PC para evitar que Windows coloque por error la partición de arranque EFI en el disco antiguo), enciende el equipo y pulsa repetidamente la tecla de menú de arranque rápido (F8, F11, F12 o Esc según la marca de tu placa base o portátil).",
+        "Selecciona tu pendrive anteponiendo la etiqueta 'UEFI:' (por ejemplo, 'UEFI: SanDisk Ultra'). En el asistente de Windows, elige 'Instalación personalizada'. Verás el SSD nuevo como 'Espacio sin asignar'; no hace falta crear particiones manualmente: selecciónalo y pulsa 'Siguiente' para que el instalador genere automáticamente la partición EFI, la de recuperación y la partición principal NTFS en formato GPT."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Desconecta el cable de red Ethernet o no te conectes al Wi-Fi durante el primer arranque si creaste el USB con Rufus para usar cuenta local. Además, al terminar la instalación, recuerda volver a entrar en la BIOS únicamente si quitaste algún disco secundario y verifica que el SSD nuevo figure como primera prioridad en Windows Boot Manager."
+      }
+    },
+    {
+      "id": "errores-comunes-ssd-nvme-no-aparece",
+      "heading": "Errores comunes: el SSD NVMe no aparece en el instalador de Windows 11",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al instalar Windows 11 en un portátil moderno (especialmente ASUS, HP, Lenovo o Acer con procesadores Intel Core de 11.ª, 12.ª, 13.ª o 14.ª generación) es llegar a la pantalla de selección de disco y encontrar la lista completamente vacía, pese a que la BIOS sí detecta el SSD.",
+        "Esto ocurre porque el controlador Intel Volume Management Device (VMD) viene activado por defecto en la BIOS y el instalador estándar de Windows 11 no trae el driver integrado. Tienes dos soluciones rápidas: entrar en la BIOS y desactivar 'Intel VMD Controller' (cambiándolo a AHCI/NVMe estándar), o descargar el driver 'Intel Rapid Storage Technology (IRST)' comprimido en la web de tu portátil, descomprimirlo dentro del propio USB booteable y pulsar 'Cargar controlador' en la pantalla de discos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo crear el USB booteable de Windows 11 usando una memoria de 8 GB?",
+      "answer": "Sí, 8 GB es el mínimo oficial requerido tanto por Media Creation Tool como por Rufus. Sin embargo, como las imágenes actuales de Windows 11 rondan los 6 GB, usar un pendrive de 16 GB o 32 GB USB 3.0 te dará margen extra para guardar drivers de red o Intel IRST en la misma unidad."
+    },
+    {
+      "question": "¿Qué pasa si elijo MBR en lugar de GPT en Rufus para un SSD NVMe?",
+      "answer": "Si creas el USB en MBR para BIOS Legacy, es muy probable que la placa base no permita instalar Windows 11 o que el SSD NVMe no sea arrancable tras el primer reinicio. Utiliza siempre el esquema de partición GPT con sistema destino UEFI (no CSM)."
+    },
+    {
+      "question": "¿Tengo que formatear o inicializar el SSD nuevo antes de instalar Windows 11?",
+      "answer": "No es necesario. Cuando el SSD es nuevo de fábrica aparece como 'Espacio sin asignar' dentro del instalador de Windows 11. Al seleccionarlo y pulsar Siguiente, Windows lo inicializa automáticamente en GPT y crea todas las particiones necesarias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

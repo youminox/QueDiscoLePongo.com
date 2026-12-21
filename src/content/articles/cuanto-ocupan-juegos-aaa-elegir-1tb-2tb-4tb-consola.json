@@ -1,0 +1,203 @@
+{
+  "id": 274,
+  "slug": "cuanto-ocupan-juegos-aaa-elegir-1tb-2tb-4tb-consola",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cuánto Ocupan los Juegos AAA Actuales: ¿1 TB, 2 TB o 4 TB en Consola?",
+  "metaDescription": "Cálculo realista de cuántos juegos modernos caben tras descontar el sistema operativo y cuál es el punto dulce de precio por TB.",
+  "primaryKeyword": "cuanto ocupan juegos ps5 elegir 1tb 2tb 4tb",
+  "secondaryKeywords": [
+    "cuanto ocupan juegos ps5 elegir 1tb 2tb 4tb paso a paso",
+    "cuanto ocupan juegos ps5 elegir 1tb 2tb 4tb espana latinoamerica",
+    "guia cuanto ocupan juegos ps5"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X Heatsink",
+    "Corsair MP600 PRO LPX"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 con disipador (PS5) / Tarjeta Xbox / 2230",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (>= 5.500 MB/s en PS5)",
+    "compatibleSystems": "PS5, PS5 Slim, PS5 Pro, Xbox Series X/S, Handhelds",
+    "keyAlert": "Un SSD interno de consola de 825 GB o 1 TB deja entre 667 y 848 GB útiles; los juegos AAA actuales pesan entre 75 y 170 GB cada uno."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1496,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los juegos AAA actuales en PS5 y Xbox Series X/S ocupan de media entre 75 y 160 GB cada uno, por lo que una consola de fábrica (667 GB libres en PS5 estándar u 802 GB en Series X) se llena con apenas 5 a 8 títulos. Ampliar con un SSD de 2 TB es hoy el punto dulce por precio por terabyte; 1 TB sirve para bibliotecas moderadas y 4 TB solo compensa en jugadores muy coleccionistas.",
+  "products": [
+    {
+      "name": "WD_BLACK SN850X con Disipador (1 TB / 2 TB / 4 TB)",
+      "badge": "Referencia en PS5 y PC",
+      "bestFor": "Ampliar PS5, PS5 Slim o PS5 Pro con velocidad tope y disipador oficial",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280 (con disipador integrado)",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "105 € – 320 € / USD",
+      "keySpecs": [
+        "Supera con holgura el requisito de 5.500 MB/s de Sony para PS5",
+        "Disipador de aluminio de perfil bajo diseñado para la bahía de PS5",
+        "Disponible en 1 TB, 2 TB y 4 TB con caché DRAM dedicada"
+      ],
+      "pros": [
+        "El corte de 2 TB suele tener el mejor equilibrio precio por gigabyte en ofertas",
+        "Cargas idénticas o incluso ligeramente más rápidas que el SSD interno de PS5",
+        "Instalación en 5 minutos sin piezas adicionales"
+      ],
+      "cons": [
+        "La versión de 4 TB sigue teniendo un precio elevado por terabyte",
+        "No compatible con Xbox Series X/S (que exige tarjetas propietarias)"
+      ],
+      "analysis": "El WD_BLACK SN850X con disipador de fábrica es uno de los SSD más vendidos para PS5 porque cumple todos los requisitos físicos y térmicos de Sony sin necesidad de comprar nada aparte. Su versión de 2 TB permite mantener instalados más de veinte juegos AAA simultáneamente junto al almacenamiento interno de la consola.",
+      "queryES": "WD BLACK SN850X 2TB disipador PS5",
+      "queryUS": "WD_BLACK 2TB SN850X NVMe SSD with Heatsink"
+    },
+    {
+      "name": "Corsair MP600 PRO LPX (1 TB / 2 TB / 4 TB)",
+      "badge": "Alternativa Sólida para PS5",
+      "bestFor": "Jugadores de PS5 que buscan disipador compacto y gran resistencia TBW",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280 (disipador aluminio LPX)",
+      "speedReadWrite": "7.100 / 6.800 MB/s",
+      "priceRange": "99 € – 310 € / USD",
+      "keySpecs": [
+        "Controladora Phison E18 con caché DRAM y NAND 3D TLC de alta densidad",
+        "Disipador de bajo perfil preinstalado adaptado al hueco de PS5 y PS5 Slim",
+        "Resistencia de 700 TBW (1 TB), 1.400 TBW (2 TB) y 3.000 TBW (4 TB)"
+      ],
+      "pros": [
+        "Excelente resistencia TBW en las versiones de 2 TB y 4 TB",
+        "Disipador sobrio que encaja sin rozar la tapa metálica de PS5",
+        "Rendimiento muy estable en descargas y copias pesadas"
+      ],
+      "cons": [
+        "El modelo de 1 TB a veces cuesta casi lo mismo que ofertas de 2 TB de otras marcas",
+        "Sin utilidad en Xbox Series X/S o Switch 2"
+      ],
+      "analysis": "El Corsair MP600 PRO LPX fue diseñado expresamente para la ranura de expansión de PlayStation 5. Combina memoria TLC de alta durabilidad con un disipador de aluminio de perfil exacto, asegurando temperaturas seguras durante sesiones largas y una velocidad sostenida de más de 6.500 MB/s en el test interno de la consola.",
+      "queryES": "Corsair MP600 PRO LPX 2TB PS5",
+      "queryUS": "Corsair MP600 PRO LPX 2TB M.2 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "espacio-real-consolas-tras-sistema-operativo",
+      "heading": "Cuánto espacio real queda libre en tu consola antes de instalar el primer juego",
+      "level": 2,
+      "paragraphs": [
+        "Al encender una consola nueva por primera vez, el almacenamiento anunciado en la caja nunca coincide con el espacio disponible para juegos. Entre la conversión decimal a binaria (GiB) y la partición reservada para el sistema operativo, la caché de grabación de vídeo (clip de los últimos 15-60 minutos), la función Quick Resume en Xbox y las futuras actualizaciones de firmware, desaparecen entre 150 y 200 GB desde el día uno.",
+        "En una PS5 original de 825 GB solo dispones de 667 GB libres; en una PS5 Slim de 1 TB quedan aproximadamente 848 GB; en Xbox Series X (1 TB) tienes 802 GB útiles; y en Xbox Series S de 512 GB apenas quedan 364 GB reales. Si tenemos en cuenta los parches de lanzamiento y las expansiones DLC, ese espacio se evapora mucho más rápido de lo que parece."
+      ],
+      "table": {
+        "caption": "Capacidad real libre de fábrica vs estimación de juegos AAA actuales (~100 GB de media)",
+        "headers": [
+          "Consola / Ampliación",
+          "Espacio Útil Real",
+          "Juegos AAA (~100 GB)",
+          "Juegos Mixtos (AAA + Indies)"
+        ],
+        "rows": [
+          [
+            "PS5 Estándar (825 GB internos)",
+            "~667 GB",
+            "5 a 6 juegos",
+            "8 a 12 juegos"
+          ],
+          [
+            "PS5 Slim / Xbox Series X (1 TB interno)",
+            "~802 – 848 GB",
+            "7 a 8 juegos",
+            "12 a 16 juegos"
+          ],
+          [
+            "PS5 Pro (2 TB internos)",
+            "~1.750 GB",
+            "15 a 17 juegos",
+            "25 a 35 juegos"
+          ],
+          [
+            "Ampliación SSD 1 TB extra",
+            "+931 GB",
+            "+8 a 10 juegos",
+            "+15 a 20 juegos"
+          ],
+          [
+            "Ampliación SSD 2 TB extra",
+            "+1.862 GB",
+            "+17 a 20 juegos",
+            "+30 a 40 juegos"
+          ],
+          [
+            "Ampliación SSD 4 TB extra",
+            "+3.725 GB",
+            "+35 a 40 juegos",
+            "+60 a 80 juegos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peso-real-juegos-aaa-actuales",
+      "heading": "Cuánto pesan los juegos AAA modernos y por qué crecen cada año",
+      "level": 2,
+      "paragraphs": [
+        "El salto a texturas 4K sin compresión agresiva, el audio multicanal de alta fidelidad y los mundos abiertos repletos de recursos únicos han disparado el tamaño de los juegos modernos. Aunque la tecnología de compresión Kraken en PS5 ayuda a que muchos títulos pesen entre un 15 % y un 30 % menos que en PC o Xbox, las cifras siguen siendo enormes.",
+        "Títulos multijugador como Call of Duty (con Warzone y campañas instaladas) superan con facilidad los 150-200 GB; RPGs masivos como Baldur's Gate 3 o Final Fantasy VII Rebirth rondan los 110 a 145 GB; simuladores deportivos como NBA 2K o EA Sports FC oscilan entre 60 y 150 GB; y aventuras de mundo abierto como Horizon Forbidden West, Spider-Man 2 o God of War Ragnarök se sitúan entre 85 y 110 GB cada una."
+      ],
+      "bullets": [
+        "Juegos competitivos como servicio (Call of Duty, Fortnite, Apex Legends, Destiny 2): entre 60 y 190 GB con actualizaciones mensuales.",
+        "Grandes producciones para un jugador (RPG y mundo abierto): entre 80 y 145 GB.",
+        "Juegos independientes y AA: entre 3 y 25 GB."
+      ]
+    },
+    {
+      "id": "analisis-precio-por-tb-1tb-2tb-4tb",
+      "heading": "1 TB vs 2 TB vs 4 TB: dónde está el punto dulce del precio por terabyte",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar las ofertas de SSD M.2 PCIe 4.0 compatibles con PS5 (como el WD_BLACK SN850X o el Corsair MP600 PRO LPX), la relación coste-capacidad muestra un claro ganador. Un SSD de 1 TB con disipador suele costar entre 95 y 115 €, lo que deja el terabyte alrededor de 100 €. En cambio, el salto a 2 TB suele situarse entre 150 y 175 € (unos 75-85 € por terabyte), ofreciendo el doble de capacidad por apenas un 50 % más de dinero.",
+        "Por el contrario, los SSD de 4 TB siguen teniendo un coste elevado porque requieren chips NAND de altísima densidad y doble cara: suelen rondar entre 290 y 350 €, manteniendo prácticamente el mismo precio por TB que el modelo de 2 TB o incluso algo más caro en épocas sin rebajas. En Xbox Series X/S la brecha es aún más marcada porque las tarjetas propietarias de Seagate y WD_BLACK C50 solo llegan hasta 2 TB (con precios mucho más altos por gigabyte que un M.2 estándar)."
+      ],
+      "callout": {
+        "label": "Truco Económico con Disco USB Externo",
+        "text": "Tanto en PS5 como en Xbox Series X/S puedes conectar un HDD o SSD USB externo barato de 2 TB o 4 TB para archivar juegos de nueva generación que no estás jugando ahora (y jugar directamente los títulos de PS4/Xbox One). Mover un juego de 100 GB desde un SSD USB tarda unos 4 minutos, mucho menos que volver a descargarlo."
+      }
+    },
+    {
+      "id": "que-capacidad-elegir-segun-jugador",
+      "heading": "Qué capacidad elegir según tu forma de jugar",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas principalmente a un título competitivo fijo (como FIFA o Fortnite) y alternas uno o dos juegos de historia al mes que borras al terminarlos, una ampliación de 1 TB sumada al disco interno de tu consola te dará margen de sobra durante toda la generación.",
+        "Si compartes la consola en familia, tienes suscripciones como PlayStation Plus Extra o Xbox Game Pass, o te gusta tener instalados siempre cinco o seis multijugadores pesados junto a varios RPGs largos, ve directo a por 2 TB. Dejarás de hacer malabares con el almacenamiento y aprovecharás el mejor precio por gigabyte del mercado. Reserva los 4 TB únicamente para coleccionistas digitales que odian borrar juegos o usuarios con conexiones a internet muy lentas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un SSD M.2 NVMe normal de 2 TB en Xbox Series X o Series S?",
+      "answer": "No. Xbox Series X/S utiliza una ranura propietaria CFexpress modificada; solo admite las tarjetas oficiales Seagate Storage Expansion Card o WD_BLACK C50 para ejecutar juegos optimizados de nueva generación."
+    },
+    {
+      "question": "¿Un SSD de 4 TB se calienta más dentro de una PS5 que uno de 1 TB?",
+      "answer": "Ligeramente sí, porque las unidades de 4 TB suelen llevar chips de memoria en ambas caras de la placa (double-sided) y mayor densidad energética. Por eso es fundamental comprar un modelo con disipador de aluminio de doble cara bien diseñado, como el WD_BLACK SN850X Heatsink o el Corsair MP600 PRO LPX."
+    },
+    {
+      "question": "¿Es obligatorio que el SSD de PS5 alcance exactamente 5.500 MB/s?",
+      "answer": "Es la velocidad mínima recomendada por Sony para garantizar tiempos de carga idénticos al almacenamiento interno. Aunque algunos SSD de ~4.800-5.000 MB/s funcionan en la práctica, por la mínima diferencia de precio actual conviene comprar siempre modelos de 7.000+ MB/s."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

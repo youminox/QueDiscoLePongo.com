@@ -1,0 +1,251 @@
+{
+  "id": 299,
+  "slug": "mejores-ssd-m2-nvme-2tb-4tb-una-sola-cara-ultrabooks",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD M.2 de 2 TB y 4 TB de Una Sola Cara (Single-Sided)",
+  "metaDescription": "Los únicos NVMe de 2 TB y 4 TB con chips en una sola cara que encajan sin doblarse en ultrabooks finos, Razer Blade, Zephyrus y Mini PCs.",
+  "primaryKeyword": "mejores ssd m2 4tb una sola cara single sided",
+  "secondaryKeywords": [
+    "mejores ssd m2 4tb una sola cara single sided espana",
+    "mejores ssd m2 4tb una sola cara single sided latinoamerica",
+    "comparativa mejores ssd m2 4tb amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO 4TB",
+    "Lexar NM790 4TB",
+    "Samsung 990 EVO Plus 4TB",
+    "Crucial P3 Plus 4TB"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 Single-Sided (2,38 mm máx.)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (y PCIe 5.0 x2 en 990 EVO Plus)",
+    "compatibleSystems": "Ultrabooks, Razer Blade, ASUS Zephyrus, Lenovo ThinkPad, Mini PCs",
+    "keyAlert": "Muchos SSDs de 4 TB (como WD_BLACK SN850X o Kingston KC3000) son de doble cara y se doblan o no encajan en ranuras M.2 bajas de portátiles finos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "10 min de lectura",
+  "wordCount": 2030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si necesitas ampliar un portátil ultrafino, Razer Blade, ASUS ROG Zephyrus o Mini PC a 4 TB sin forzar ni curvar el circuito impreso, los mejores SSD M.2 de una sola cara (single-sided) son el Samsung 990 PRO 4TB (máximo rendimiento con DRAM) y el Lexar NM790 4TB (mejor eficiencia energética y calidad-precio). El Samsung 990 EVO Plus 4TB y el Crucial P3 Plus 4TB completan las opciones seguras de cara única.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 NVMe de 2 TB y 4 TB de una sola cara (single-sided)",
+    "headers": [
+      "Modelo (4 TB / 2 TB)",
+      "Diseño PCB",
+      "Lectura / Escritura",
+      "Memoria NAND y Caché",
+      "Eficiencia en portátil",
+      "Precio aprox. (4 TB)"
+    ],
+    "rows": [
+      [
+        "Samsung 990 PRO 4TB",
+        "Single-sided (2,3 mm)",
+        "7.450 / 6.900 MB/s",
+        "TLC 236 capas + 4 GB DRAM",
+        "Muy buena (8 nm)",
+        "310 € – 360 € / USD"
+      ],
+      [
+        "Lexar NM790 4TB",
+        "Single-sided (2,4 mm)",
+        "7.400 / 6.500 MB/s",
+        "TLC 232 capas + HMB (DRAM-less)",
+        "Sobresaliente (muy fresco)",
+        "245 € – 295 € / USD"
+      ],
+      [
+        "Samsung 990 EVO Plus 4TB",
+        "Single-sided (2,38 mm)",
+        "7.250 / 6.300 MB/s",
+        "TLC 236 capas + HMB (5 nm)",
+        "Líder en consumo bajo",
+        "265 € – 320 € / USD"
+      ],
+      [
+        "Crucial P3 Plus 4TB",
+        "Single-sided (2,4 mm)",
+        "4.800 / 4.100 MB/s",
+        "QLC 176 capas + HMB",
+        "Buena (uso ligero)",
+        "215 € – 260 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 990 PRO 4TB (sin disipador)",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Workstations móviles, Razer Blade, ROG Zephyrus y edición 4K/8K en portátil",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "310 € – 360 € / USD (4 TB)",
+      "keySpecs": [
+        "Todos los chips NAND V-NAND de 236 capas y 4 GB LPDDR4 DRAM en una sola cara",
+        "Controladora Samsung Pascal de 8 nm con etiqueta trasera difusora de cobre",
+        "Resistencia de 2.400 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Único SSD tope de gama con 4 GB de caché DRAM física en formato single-sided de 4 TB",
+        "Rendimiento aleatorio IOPS líder para compilación, bases de datos y vídeo pesado",
+        "Compatible con las ranuras M.2 secundarias más estrechas de laptops"
+      ],
+      "cons": [
+        "Precio notablemente más alto que las alternativas DRAM-less",
+        "Asegúrate de comprar la versión SIN disipador (MZ-V9P4T0BW), la versión Heatsink no cabe en portátiles"
+      ],
+      "analysis": "Hasta la llegada del Samsung 990 PRO 4TB, quien necesitaba 4 TB con caché DRAM dedicada estaba obligado a aceptar un PCB de doble cara (como el WD_BLACK SN850X 4TB o el Kingston KC3000 4TB), incompatible con decenas de portátiles finos. Samsung logró apilar chips V-NAND de 1 Tb de alta densidad para mantener todos los componentes en la cara superior, dejando la parte trasera completamente plana con una fina lámina de cobre. En carga mixta profesional, edición de vídeo multipista o máquinas virtuales simultáneas, la DRAM dedicada evita caídas de fluidez cuando el disco supera el 75 % de ocupación, manteniendo tiempos de acceso mínimos y una durabilidad certificada de 2.400 TBW.",
+      "queryES": "Samsung 990 PRO 4TB sin disipador",
+      "queryUS": "Samsung 990 PRO 4TB PCIe 4.0 M.2"
+    },
+    {
+      "name": "Lexar NM790 4TB",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Portátiles gaming delgados, ultrabooks y Mini PCs que priorizan frescura y autonomía",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "245 € – 295 € / USD (4 TB)",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 de 12 nm sin DRAM (usa HMB)",
+        "Memoria YMTC 3D TLC de 232 capas en configuración de una sola cara",
+        "Resistencia de 3.000 TBW (la más alta de la comparativa) y 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo eléctrico bajísimo en carga y reposo: ideal para alargar la batería del portátil",
+        "Temperaturas entre 6 °C y 10 °C inferiores a SSDs Gen4 con DRAM",
+        "Hasta 3.000 TBW de resistencia declarada en la versión de 4 TB"
+      ],
+      "cons": [
+        "Al carecer de DRAM, las escrituras aleatorias extremas tras llenar su caché SLC bajan más que en el 990 PRO",
+        "No incluye software de gestión tan pulido como Samsung Magician"
+      ],
+      "analysis": "El Lexar NM790 4TB (y su hermano de 2 TB) es el favorito indiscutible para portátiles con poca ventilación interna. Su controladora Maxio MAP1602 combinada con memoria TLC de 232 capas prescinde de chip DRAM físico —usando una pequeña porción de la RAM del sistema mediante HMB— y logra velocidades secuenciales de 7.400 MB/s con un consumo máximo en torno a 4–4,5 W. En un chasis cerrado como un ASUS Zenbook, Lenovo Yoga o Mini PC Geekom/Minisforum, esa eficiencia se traduce en menos ruido de ventiladores y cero estrangulamiento térmico durante instalaciones de juegos de 150 GB.",
+      "queryES": "Lexar NM790 4TB M2 NVMe",
+      "queryUS": "Lexar NM790 4TB PCIe Gen4 NVMe M.2"
+    },
+    {
+      "name": "Samsung 990 EVO Plus 4TB",
+      "badge": "Más Eficiente (5 nm)",
+      "bestFor": "Ultrabooks Windows modernos, laptops Copilot+ y ranuras PCIe 5.0 x2",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe 2.0 (Single-Sided)",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "265 € – 320 € / USD (4 TB)",
+      "keySpecs": [
+        "Controladora Piccolo fabricada en nodo de 5 nm de consumo ultra bajo",
+        "Memoria Samsung V-NAND TLC de 8.ª generación (236 capas) en una sola cara",
+        "Compatible con PCIe 4.0 x4 y PCIe 5.0 x2, cifrado TCG Opal 2.0"
+      ],
+      "pros": [
+        "Eficiencia energética líder en su categoría gracias al nodo de 5 nm",
+        "Diseño completamente plano por detrás, perfecto para bahías ultradelgadas",
+        "Soporte completo en Samsung Magician para actualizaciones de firmware"
+      ],
+      "cons": [
+        "Sin caché DRAM física (usa HMB), aunque su caché TurboWrite es muy amplia",
+        "Precio cercano al 990 PRO en algunas ofertas puntuales"
+      ],
+      "analysis": "El Samsung 990 EVO Plus 4TB corrige todas las limitaciones del 990 EVO original y sube el listón hasta los 7.250 MB/s manteniendo una controladora fabricada en 5 nanómetros. Para usuarios de ultrabooks corporativos o laptops ultraligeros que pasan horas trabajando con batería, este chip consume menos vatios que casi cualquier otro SSD de 4 TB del mercado. Además, su PCB de una sola cara y su compatibilidad con cifrado por hardware BitLocker (TCG Opal 2.0) lo convierten en una apuesta segura para entornos profesionales móviles.",
+      "queryES": "Samsung 990 EVO Plus 4TB",
+      "queryUS": "Samsung 990 EVO Plus 4TB M.2"
+    },
+    {
+      "name": "Crucial P3 Plus 4TB",
+      "badge": "Opción Económica 4 TB",
+      "bestFor": "Ampliar biblioteca de juegos, archivos multimedia y copias locales con presupuesto ajustado",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "4.800 / 4.100 MB/s",
+      "priceRange": "215 € – 260 € / USD (4 TB)",
+      "keySpecs": [
+        "Diseño single-sided con memoria Micron QLC de 176 capas",
+        "Controladora Phison E21T de bajo consumo (sin DRAM)",
+        "Resistencia de 800 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Uno de los SSDs de 4 TB de una sola cara más baratos de marca reconocida",
+        "Fresco y compatible con cualquier portátil o carcasa USB-C",
+        "Rendimiento más que sobrado para cargar juegos y abrir archivos pesados"
+      ],
+      "cons": [
+        "Memoria QLC: tras copiar más de 300–400 GB seguidos de golpe, la velocidad cae a ~150–250 MB/s",
+        "Menor resistencia (800 TBW frente a 2.400–3.000 TBW de modelos TLC)"
+      ],
+      "analysis": "El Crucial P3 Plus 4TB demuestra que tener 4 TB de una sola cara no tiene por qué superar los 300 euros. Aunque sacrifica la memoria TLC en favor de NAND QLC de Micron, para un usuario cuyo objetivo es almacenar una enorme biblioteca de Steam, fotografías o proyectos ya terminados en un portátil, la diferencia en lectura diaria es prácticamente imperceptible. Eso sí, conviene evitarlo como disco principal para edición intensiva diaria de vídeo o descargas masivas continuas, donde su menor resistencia TBW y la caída de escritura tras saturar la caché SLC sí se notan frente al Lexar NM790.",
+      "queryES": "Crucial P3 Plus 4TB M2",
+      "queryUS": "Crucial P3 Plus 4TB PCIe Gen4 M.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-single-sided-en-portatiles",
+      "heading": "Por qué un SSD de doble cara puede doblarse o no caber en tu ultrabook",
+      "level": 2,
+      "paragraphs": [
+        "El estándar M.2 2280 define el largo (80 mm) y el ancho (22 mm), pero permite distintos grosores según si el fabricante coloca chips en una cara (single-sided, código S2/S3, ~2,3 mm de grosor) o en ambas caras (double-sided, código D2/D3, ~3,6 mm de grosor).",
+        "En un PC de sobremesa con ranuras M.2 elevadas unos milímetros sobre la placa base, esa diferencia de 1,3 mm en la cara inferior no suele importar. Sin embargo, en portátiles delgados como los Razer Blade 14/15/16, ASUS ROG Zephyrus G14/G16, Dell XPS o Lenovo ThinkPad, el zócalo M.2 suele ir soldado muy pegado a la placa base o justo encima de pistas y conectores planos."
+      ],
+      "bullets": [
+        "Riesgo mecánico: si intentas atornillar un SSD de 4 TB double-sided en una ranura diseñada para single-sided, los chips traseros chocan contra la placa base y el PCB del SSD queda arqueado como un plátano.",
+        "Riesgo eléctrico y térmico: los chips inferiores sin disipación quedan atrapados contra componentes SMD del portátil, provocando sobrecalentamiento rápido o falsos contactos.",
+        "Modelos de 4 TB que SÍ son doble cara (evitar en ultrabooks estrechos): WD_BLACK SN850X 4TB, Kingston KC3000 4TB, Kingston Fury Renegade 4TB y Sabrent Rocket 4 Plus 4TB."
+      ],
+      "callout": {
+        "label": "Nota sobre 2 TB",
+        "text": "En capacidad de 2 TB, la mayoría de modelos modernos (incluidos el WD_BLACK SN850X 2TB, Crucial T500 2TB, Samsung 990 PRO 2TB y Lexar NM790 2TB) ya son de una sola cara. El verdadero cuello de botella físico aparece al dar el salto a los 4 TB."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-portatil-admite-doble-cara",
+      "heading": "Cómo comprobar si tu portátil o Mini PC exige SSD de una sola cara",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un SSD de 4 TB, conviene verificar físicamente o en el manual de servicio de tu equipo qué altura admite el conector M.2. Algunos portátiles gaming tienen dos ranuras M.2 distintas: la ranura principal acepta doble cara, pero la ranura secundaria está tan pegada a la batería o a la placa que solo admite una sola cara.",
+        "Si abres la tapa inferior del portátil, fíjate en la altura del poste donde va el tornillo M.2 y en si hay componentes soldados debajo del hueco del SSD. Si el SSD original de fábrica viene completamente plano por debajo y hay menos de 1,5 mm entre su cara trasera y la placa base, necesitas obligatoriamente un modelo single-sided."
+      ]
+    },
+    {
+      "id": "dram-vs-hmb-en-portatiles-de-4tb",
+      "heading": "Caché DRAM vs HMB en portátiles: qué afecta más a la batería y temperatura",
+      "level": 2,
+      "paragraphs": [
+        "En un ordenador de escritorio con buen flujo de aire, elegir un SSD con DRAM dedicada suele ser la opción automática. En un portátil fino, la ecuación cambia: los chips DRAM consumen energía extra y generan calor adicional incluso en tareas ligeras.",
+        "Los SSDs modernos DRAM-less con protocolo HMB (Host Memory Buffer), como el Lexar NM790 o el Samsung 990 EVO Plus, reservan unos 32 a 64 MB de la RAM principal del portátil para la tabla de direcciones. En la práctica, ofrecen tiempos de carga idénticos en juegos y aplicaciones, pero trabajan más frescos y consumen menos batería que los diseños tradicionales con DRAM."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu SSD single-sided de 2 TB o 4 TB según el portátil",
+    "paragraphs": [
+      "El primer paso es definir la carga real de trabajo. Si usas un portátil para editar vídeo 4K/8K en DaVinci Resolve o Premiere Pro, compilar proyectos grandes o mover máquinas virtuales pesadas, merece la pena pagar el extra del Samsung 990 PRO 4TB (o 2TB): su caché DRAM física y su controladora mantienen velocidades de escritura altas incluso cuando la unidad supera el 80 % de capacidad ocupada.",
+      "Para el 85 % restante de usuarios —gaming en portátiles Zephyrus, Lenovo Legion, Razer Blade, Mini PCs de salón o ultrabooks de trabajo—, el Lexar NM790 4TB y el Samsung 990 EVO Plus 4TB son compras más equilibradas: cuestan menos, mantienen el portátil más silencioso y ofrecen memoria TLC de larga duración. Reserva el Crucial P3 Plus 4TB únicamente si buscas el menor coste por gigabyte posible para almacenar juegos o archivos multimedia que apenas reescribes. Por último, recuerda revisar si tu portátil trae una lámina térmica adhesiva sobre el SSD original y traspásala con cuidado al nuevo disco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 990 PRO de 4 TB cabe en un Razer Blade o ASUS ROG Zephyrus?",
+      "answer": "Sí, siempre que compres la versión estándar sin disipador (MZ-V9P4T0BW). Al tener todos sus chips en una sola cara y un grosor de unos 2,3 mm, encaja sin doblarse tanto en la ranura principal como en las ranuras secundarias más estrechas de Razer Blade, ASUS Zephyrus y ultrabooks finos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión de 2 TB y 4 TB en formato single-sided?",
+      "answer": "En los cuatro modelos analizados (990 PRO, Lexar NM790, 990 EVO Plus y Crucial P3 Plus), tanto la versión de 2 TB como la de 4 TB son de una sola cara. La diferencia está en la densidad de cada chip NAND apilado y en que la versión de 4 TB duplica la resistencia garantizada en TBW."
+    },
+    {
+      "question": "¿Puedo poner un SSD single-sided de 4 TB en una PS5?",
+      "answer": "Sí, perfectamente, pero en PlayStation 5 deberás añadirle un disipador metálico M.2 2280 compatible (como un be quiet! MC1 o Arctic M2 Pro) o comprar la versión con disipador de fábrica, ya que Sony exige refrigeración pasiva en la bahía de expansión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

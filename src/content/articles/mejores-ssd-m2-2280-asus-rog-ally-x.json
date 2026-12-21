@@ -1,0 +1,263 @@
+{
+  "id": 287,
+  "slug": "mejores-ssd-m2-2280-asus-rog-ally-x",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Mejores SSD M.2 2280 de 2 TB y 4 TB para ASUS ROG Ally X",
+  "metaDescription": "Aprovecha la ranura completa 2280 de la ROG Ally X con SSDs Single-Sided fríos y eficientes: Lexar NM790, Samsung 990 EVO Plus y WD_BLACK SN850X.",
+  "primaryKeyword": "mejores ssd m2 2280 asus rog ally x",
+  "secondaryKeywords": [
+    "mejores ssd m2 2280 asus rog ally x espana",
+    "mejores ssd m2 2280 asus rog ally x latinoamerica",
+    "comparativa mejores ssd m2 2280 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Lexar NM790",
+    "Samsung 990 EVO Plus",
+    "WD_BLACK SN850X",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (preferible Single-Sided)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "ASUS ROG Ally X (2024+)",
+    "keyAlert": "Evita modelos con disipador grueso preinstalado (tipo PS5) y extrema precaución con SSDs de 4 TB de doble cara que rozan los componentes inferiores."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "11 min de lectura",
+  "wordCount": 2102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ASUS ROG Ally X sustituye el formato corto 2230 del modelo original por una ranura M.2 2280 completa PCIe 4.0 x4, abriendo la puerta a SSDs de 2 TB y 4 TB mucho más rápidos y económicos. El Lexar NM790 es el ganador indiscutible para la consola gracias a su diseño de una sola cara (incluso en 4 TB) y su bajísimo consumo eléctrico; el Samsung 990 EVO Plus destaca en eficiencia térmica, mientras que el Crucial T500 y el WD_BLACK SN850X suman caché DRAM para transferencias masivas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 2280 de 2 TB y 4 TB compatibles con ASUS ROG Ally X",
+    "headers": [
+      "Modelo",
+      "Diseño PCB (2 TB / 4 TB)",
+      "Lectura / Escritura",
+      "Caché",
+      "Eficiencia térmica",
+      "Precio aprox. (2 TB)"
+    ],
+    "rows": [
+      [
+        "Lexar NM790 (sin disipador)",
+        "Single-Sided en 2 TB y 4 TB",
+        "7.400 / 6.500 MB/s",
+        "HMB (DRAM-less)",
+        "Excelente (muy frío)",
+        "125 € – 155 € / USD"
+      ],
+      [
+        "Samsung 990 EVO Plus",
+        "Single-Sided en 2 TB y 4 TB",
+        "7.250 / 6.300 MB/s",
+        "HMB (DRAM-less)",
+        "Sobresaliente (5 nm)",
+        "135 € – 165 € / USD"
+      ],
+      [
+        "Crucial T500 (sin disipador)",
+        "Single-Sided (2 TB)",
+        "7.400 / 7.000 MB/s",
+        "DRAM LPDDR4",
+        "Muy buena",
+        "140 € – 175 € / USD"
+      ],
+      [
+        "WD_BLACK SN850X (sin disipador)",
+        "Single-Sided (2 TB) / Double-Sided (4 TB)",
+        "7.300 / 6.600 MB/s",
+        "DRAM DDR4",
+        "Media (algo más cálido)",
+        "145 € – 175 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar NM790 (2 TB / 4 TB sin disipador)",
+      "badge": "Ganador / Ideal Para Portátiles",
+      "bestFor": "Conseguir 2 TB o 4 TB en la ROG Ally X con el menor consumo de batería y temperaturas bajas",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "125 € – 155 € (2 TB) / 250 € – 295 € (4 TB)",
+      "keySpecs": [
+        "Diseño Single-Sided (chips en una sola cara) tanto en 2 TB como en 4 TB",
+        "Controladora Maxio MAP1602 de 12 nm sin DRAM con HMB",
+        "1.500 TBW de resistencia en 2 TB y 3.000 TBW en 4 TB"
+      ],
+      "pros": [
+        "Encaja totalmente plano en la Ally X incluso en su versión de 4 TB",
+        "Consumo eléctrico muy bajo en reposo y bajo carga de juegos",
+        "Precio por terabyte más competitivo que sus rivales con DRAM"
+      ],
+      "cons": [
+        "Sin DRAM dedicada (irrelevante en carga de juegos, solo se nota en copias de cientos de GB)",
+        "Asegúrate de comprar la versión sin disipador metálico grueso"
+      ],
+      "analysis": "El Lexar NM790 se ha convertido en la referencia para ampliar la ASUS ROG Ally X, especialmente si apuntas a los 4 TB. Mientras otros modelos de 4 TB obligan a colocar chips NAND por ambas caras del circuito impreso —presionando la placa o la batería de la consola—, el NM790 mantiene todos sus componentes en la cara superior. Su controladora sin DRAM gestionada mediante HMB consume mucha menos energía que los controladores PCIe 4.0 antiguos de gama alta, manteniendo las temperaturas bajo control dentro del chasis compacto de ASUS y sin penalizar ni un segundo en las pantallas de carga de Windows 11.",
+      "queryES": "Lexar NM790 2TB 4TB SSD NVMe M2",
+      "queryUS": "Lexar NM790 SSD 2TB 4TB PCIe Gen4 NVMe M.2 2280"
+    },
+    {
+      "name": "Samsung 990 EVO Plus (2 TB / 4 TB)",
+      "badge": "Mejor Eficiencia y Marca",
+      "bestFor": "Quienes buscan fiabilidad Samsung, diseño Single-Sided en 4 TB y bajo consumo",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 / PCIe 5.0 x2 NVMe",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "135 € – 165 € (2 TB) / 270 € – 320 € (4 TB)",
+      "keySpecs": [
+        "Controladora Samsung Piccolo fabricada en 5 nanómetros",
+        "Diseño de una sola cara incluso en la capacidad de 4 TB",
+        "Etiqueta trasera de cobre disipador integrada y gestión vía Samsung Magician"
+      ],
+      "pros": [
+        "Excelente eficiencia energética por vatio gracias al nodo de 5 nm",
+        "No requiere disipador adicional gracias a su lámina térmica trasera",
+        "Soporte técnico y actualizaciones de firmware muy sencillas"
+      ],
+      "cons": [
+        "Ligeramente más caro que el Lexar NM790 en ofertas puntuales",
+        "No es un SSD con caché DRAM independiente"
+      ],
+      "analysis": "El Samsung 990 EVO Plus corrige las limitaciones del 990 EVO original y ofrece una combinación sobresaliente para consolas portátiles con Windows. Su controladora fabricada en 5 nanómetros logra superar los 7.200 MB/s consumiendo menos energía que un 990 PRO, lo que se traduce en menos calor acumulado junto a la batería de 80 Wh de la ROG Ally X. Además, tanto la variante de 2 TB como la de 4 TB son completamente planas por debajo (Single-Sided), facilitando una instalación limpia sin forzar el tornillo M.2.",
+      "queryES": "Samsung 990 EVO Plus 2TB 4TB NVMe",
+      "queryUS": "Samsung 990 EVO Plus SSD 2TB 4TB PCIe Gen 4x4 M.2"
+    },
+    {
+      "name": "Crucial T500 (2 TB sin disipador)",
+      "badge": "Mejor Con Caché DRAM",
+      "bestFor": "Usuarios que mueven bibliotecas enormes de juegos y quieren DRAM física con bajo consumo",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "140 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Phison E25 de cuatro canales optimizada en consumo",
+        "Memoria NAND TLC Micron de 232 capas con caché DRAM LPDDR4",
+        "Diseño Single-Sided en la versión de 2 TB"
+      ],
+      "pros": [
+        "Mantiene velocidades de escritura muy estables al instalar juegos pesados de 100 GB+",
+        "Consume menos que otros SSD con DRAM de ocho canales",
+        "Compatible con Crucial Storage Executive para actualizar firmware"
+      ],
+      "cons": [
+        "La versión de 4 TB suele tardar más en encontrarse o sube mucho de precio",
+        "Cuando se satura la caché pseudo-SLC en copias extremas, cae la velocidad"
+      ],
+      "analysis": "Si quieres un SSD con memoria caché DRAM dedicada para que las descargas rápidas de Steam o Xbox Game Pass y las descompresiones de archivos no decaigan nunca, el Crucial T500 de 2 TB es la alternativa más equilibrada para la ROG Ally X. A diferencia de los SSD de ocho canales más antiguos, la controladora Phison E25 de cuatro canales reduce el calor generado sin renunciar a los 7.400 MB/s secuenciales, encajando plano gracias a su diseño de una sola cara en 2 TB.",
+      "queryES": "Crucial T500 2TB SSD NVMe M2 sin disipador",
+      "queryUS": "Crucial T500 2TB Gen4 NVMe M.2 Internal Gaming SSD"
+    },
+    {
+      "name": "WD_BLACK SN850X (2 TB / 4 TB sin disipador)",
+      "badge": "Máxima Potencia Bruta (Ojo en 4 TB)",
+      "bestFor": "Jugadores que priorizan rendimiento sostenido en 2 TB y aprovechan ofertas frecuentes",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "145 € – 175 € (2 TB)",
+      "keySpecs": [
+        "Controladora propia WD con caché DRAM DDR4 dedicada",
+        "Diseño Single-Sided en 1 TB y 2 TB (Double-Sided en 4 TB)",
+        "Modo Gaming 2.0 y gestión mediante WD Dashboard"
+      ],
+      "pros": [
+        "Rendimiento de primer nivel en cargas aleatorias y descompresión de juegos",
+        "Muy fiable bajo cargas continuas en su versión de 2 TB",
+        "Suele encontrarse con descuentos frecuentes en 2 TB"
+      ],
+      "cons": [
+        "La versión de 4 TB lleva chips en ambas caras (Double-Sided), menos recomendable para la Ally X",
+        "Alcanza temperaturas algo más altas que el Lexar NM790 o el Samsung 990 EVO Plus"
+      ],
+      "analysis": "El WD_BLACK SN850X es un veterano indiscutible del gaming en PC, pero en la ASUS ROG Ally X conviene hacer una distinción importante por capacidad. La variante de 2 TB sin disipador es de una sola cara y funciona de maravilla, aunque resulta recomendable conservar la lámina negra protectora de serie de la consola sobre el SSD para ayudar a repartir el calor. En cambio, si buscas 4 TB, es preferible optar por el Lexar NM790 o el Samsung 990 EVO Plus porque el SN850X de 4 TB es de doble cara y queda muy justo sobre los componentes de la placa.",
+      "queryES": "WD_BLACK SN850X 2TB NVMe M2 sin disipador",
+      "queryUS": "WD_BLACK 2TB SN850X NVMe Internal Gaming SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ranura-2280-rog-ally-x",
+      "heading": "Qué cambia en la ranura M.2 de la ASUS ROG Ally X frente al modelo original",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mejoras más celebradas de la ASUS ROG Ally X respecto a la primera ROG Ally de 2023 es el rediseño interno de su placa base para alojar un zócalo M.2 2280 completo (22 mm de ancho por 80 mm de largo) conectado a cuatro carriles PCIe 4.0.",
+        "Esto elimina la necesidad de comprar unidades M.2 2230 más caras y limitadas a 2 TB, o de recurrir a adaptadores en ángulo de 90 grados que aumentaban la temperatura. Ahora puedes montar discos estándar de portátil y PC de sobremesa con capacidades de 2 TB y 4 TB a un precio por gigabyte mucho más razonable."
+      ]
+    },
+    {
+      "id": "single-sided-vs-double-sided-disipadores",
+      "heading": "Single-Sided vs Double-Sided y disipadores: qué cabe realmente sin forzar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el largo ahora sea estándar 2280, el espacio vertical dentro de una consola portátil sigue siendo reducido. El SSD queda posicionado justo encima de componentes de la placa y muy cerca de la batería y los conductos de refrigeración.",
+        "Por ese motivo debes comprar siempre el SSD en versión 'sin disipador' (bare drive). Los bloques de aluminio gruesos pensados para PlayStation 5 o PC de escritorio impiden cerrar la carcasa trasera de la ROG Ally X. En su lugar, reutiliza la funda térmica negra que trae instalada el SSD de 1 TB original de ASUS o añade una lámina ultrafina de grafeno/cobre de menos de 0,5 mm."
+      ],
+      "bullets": [
+        "Elige unidades Single-Sided (chips solo arriba) especialmente si compras 4 TB, como el Lexar NM790 o el Samsung 990 EVO Plus.",
+        "Evita apretar en exceso el tornillo M.2 si notas resistencia en un SSD de doble cara: doblar el PCB puede dañar las soldaduras BGA.",
+        "No compres versiones 'With Heatsink' a menos que planees retirar el disipador (algo que suele anular la garantía o arriesgar los chips)."
+      ]
+    },
+    {
+      "id": "consumo-electrico-y-calor",
+      "heading": "Por qué un SSD sin DRAM moderno suele ser mejor idea en consola portátil",
+      "level": 2,
+      "paragraphs": [
+        "En un PC de sobremesa con buena ventilación, el consumo de 2 vatios extra en un SSD apenas importa. En una consola portátil alimentada por batería, cada vatio que ahorra el almacenamiento se traduce en menos calor dentro del chasis y unos minutos adicionales de autonomía.",
+        "Los SSD modernos basados en arquitectura HMB (Host Memory Buffer) de cuatro canales, como el Lexar NM790 o el Samsung 990 EVO Plus, prescinden del chip físico de memoria DRAM tomando prestados unos 64 MB de la rápida memoria LPDDR5X de la propia ROG Ally X (que cuenta con 24 GB). En cargas de juegos, tiempos de arranque de Windows y sombreado de shaders ofrecen exactamente la misma fluidez que un SSD con DRAM, pero con temperaturas entre 6 °C y 10 °C más bajas."
+      ],
+      "callout": {
+        "label": "Nota de Rendimiento",
+        "text": "La única ventaja perceptible de un SSD con DRAM (como el Crucial T500 o el WD_BLACK SN850X) ocurre cuando copias archivos enormes de más de 150 GB seguidos o si usas la ROG Ally X como PC de edición de vídeo 4K conectada a un monitor."
+      }
+    },
+    {
+      "id": "clonar-o-cloud-recovery-ally-x",
+      "heading": "Cómo instalar Windows 11 tras cambiar el SSD: clonación vs ASUS Cloud Recovery",
+      "level": 2,
+      "paragraphs": [
+        "Tienes dos caminos limpios para dejar tu nuevo SSD de 2 TB o 4 TB funcionando en unos 25 minutos tras abrir los seis tornillos traseros de la consola y desconectar el cable de la batería:"
+      ],
+      "bullets": [
+        "Opción A (ASUS Cloud Recovery): Instala el SSD nuevo vacío, conecta el cargador, entra en la BIOS pulsando Volumen Abajo al encender, ve a Advanced > ASUS Cloud Recovery y conecta el Wi-Fi. La consola descargará e instalará automáticamente Windows 11, Armoury Crate SE y todos los drivers oficiales.",
+        "Opción B (Clonación USB): Si ya tienes decenas de juegos y emuladores configurados, coloca el SSD nuevo en una carcasa USB M.2 temporal, clona el disco original con Macrium Reflect o Clonezilla y luego intercámbialos físicamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre 2 TB y 4 TB para tu ASUS ROG Ally X",
+    "paragraphs": [
+      "Con el tamaño actual de los lanzamientos AAA (entre 100 GB y 160 GB por título entre Call of Duty, Baldur's Gate 3 o Forza Horizon), el SSD de 1 TB de serie se llena con cinco o seis juegos instalados. Dar el salto a 2 TB representa el punto dulce en precio por gigabyte y te permite convivir cómodamente con una colección de 15 a 20 juegos modernos sin estar desinstalando cada semana.",
+      "Si además planeas hacer arranque dual (dual-boot) manteniendo Windows 11 en una partición y Bazzite o SteamOS en otra, o si viajas mucho sin conexión rápida para volver a descargar bibliotecas, ir directamente a 4 TB es la inversión más inteligente. En ese escenario de 4 TB, prioriza obligatoriamente modelos Single-Sided como el Lexar NM790 o el Samsung 990 EVO Plus para garantizar un ajuste físico plano, temperaturas contenidas y cero roces internos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo aprovechar el SSD 2230 que tenía en mi ROG Ally antigua dentro de la ROG Ally X?",
+      "answer": "Sí, pero necesitarás un pequeño adaptador extensor metálico o de plástico de 2230 a 2280 (cuestan unos 5 euros) para que llegue al poste del tornillo. Aun así, si vas a abrir la consola, resulta mucho más recomendable vender o reutilizar ese 2230 y montar un 2280 nativo de mayor capacidad y velocidad."
+    },
+    {
+      "question": "¿Se pierde la garantía de ASUS al cambiar el SSD de la ROG Ally X?",
+      "answer": "No. ASUS contempla el cambio de almacenamiento como una actualización válida para el usuario, siempre que no dañes ningún componente interno ni rompas el conector de la batería al manipularlo. Guarda el SSD original de 1 TB por si alguna vez tuvieras que tramitar una reparación en garantía."
+    },
+    {
+      "question": "¿Es obligatorio ponerle un disipador al nuevo SSD 2280?",
+      "answer": "Un disipador de bloque grueso no cabe, pero sí es muy aconsejable transferir con cuidado la lámina negra térmica que envuelve al SSD original de fábrica hacia tu nueva unidad, o colocar una almohadilla de grafeno ultrafina para ayudar a disipar el calor de la controladora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro"
+  ]
+}

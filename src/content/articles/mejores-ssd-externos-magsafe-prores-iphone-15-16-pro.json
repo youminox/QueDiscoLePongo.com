@@ -1,0 +1,246 @@
+{
+  "id": 233,
+  "slug": "mejores-ssd-externos-magsafe-prores-iphone-15-16-pro",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-y-discos-externos",
+  "title": "Mejores SSD Externos MagSafe y USB-C para iPhone 15/16 Pro (ProRes)",
+  "metaDescription": "Discos de bajo consumo (≤ 4.5 W) y escritura sostenida verificada para grabar Apple ProRes 4K 60/120 fps sin cortes: Crucial X9 Pro, Sharge Disk y Lexar Go.",
+  "primaryKeyword": "mejores ssd externos iphone 15 16 pro prores",
+  "secondaryKeywords": [
+    "mejores ssd externos iphone 15 16 pro prores espana",
+    "mejores ssd externos iphone 15 16 pro prores latinoamerica",
+    "comparativa mejores ssd externos iphone amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial X9 Pro",
+    "Lexar Professional Go SSD",
+    "Sharge Disk M.2 2230",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C / MagSafe / M.2 2230",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps)",
+    "compatibleSystems": "iPhone 15 Pro/Max, iPhone 16 Pro/Max, Mac, iPad",
+    "keyAlert": "El puerto USB-C del iPhone entrega máximo 4,5 W (5V/0,9A); exige escritura sostenida ≥ 440 MB/s para ProRes 4K 120 fps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "11 min de lectura",
+  "wordCount": 2270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar Apple ProRes 4K a 60 o 120 fps en iPhone 15 Pro y 16 Pro necesitas un SSD USB 3.2 Gen 2 (10 Gbps) con consumo inferior a 4,5 W y memoria TLC capaz de mantener al menos 440 MB/s sostenidos tras agotar la caché. El Lexar Professional Go SSD es la opción más cómoda sin cables, el Crucial X9 Pro el más versátil para pegar con imán MagSafe y el Samsung T7 Shield el más fiable en rodajes largos.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD externos para grabar ProRes en iPhone 15/16 Pro",
+    "headers": [
+      "Modelo",
+      "Formato / Montaje",
+      "Velocidad Lec/Esc",
+      "ProRes 4K 120fps",
+      "Resistencia"
+    ],
+    "rows": [
+      [
+        "Lexar Professional Go SSD",
+        "Directo al USB-C (sin cable)",
+        "1.050 / 1.000 MB/s",
+        "Sí (440+ MB/s sostenidos)",
+        "IP65 + funda silicona"
+      ],
+      [
+        "Crucial X9 Pro",
+        "Ultraligero (38 g) · Fácil MagSafe",
+        "1.050 / 1.050 MB/s",
+        "Sí (900+ MB/s en TLC)",
+        "IP55 aluminio"
+      ],
+      [
+        "Sharge Disk M.2 2230",
+        "Carcasa 2230 con ventilador",
+        "1.000 / 1.000 MB/s",
+        "Depende del SSD 2230 instalado",
+        "Funda silicona (no IP)"
+      ],
+      [
+        "Samsung T7 Shield",
+        "Rugerizado (98 g) · Jaula/Clip",
+        "1.050 / 1.000 MB/s",
+        "Sí (950 MB/s sin caídas)",
+        "IP65 goma antiimpactos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar Professional Go SSD",
+      "badge": "Más Cómodo Sin Cables",
+      "bestFor": "Creadores móviles, vlogging y uso en estabilizador (gimbal) sin jaulas pesadas",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) · Conector USB-C macho integrado",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "155 € – 245 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Diseño ultracompacto de solo 13 gramos con conector USB-C directo al iPhone",
+        "Opción de pack con Hub de 4 puertos USB-C y zapata fría para micrófono",
+        "Certificación IP65 contra agua y polvo con funda de silicona incluida"
+      ],
+      "pros": [
+        "Elimina por completo el cable colgando al grabar a mano alzada o en gimbal",
+        "Consumo optimizado por debajo de los 4,5 W del iPhone 15/16 Pro",
+        "Escritura sostenida probada para Apple ProRes 4K 60 fps y 4K 120 fps"
+      ],
+      "cons": [
+        "Precio por terabyte más alto que un SSD externo convencional",
+        "Si usas funda muy gruesa en el iPhone puede requerir adaptador o quitarla"
+      ],
+      "analysis": "El Lexar Professional Go SSD nació específicamente para resolver el mayor incordio de grabar ProRes en iPhone: llevar un ladrillo colgando de un cable USB-C. Pesa apenas 13 gramos y se enchufa directo al puerto inferior del iPhone 15 Pro o 16 Pro (incluye adaptadores macho-hembra para salvar fundas protectoras). En pruebas de grabación continua en ProRes 4K 120 fps Log sobre iPhone 16 Pro, mantiene una escritura sostenida sólida por encima de los 500 MB/s sin cortes de fotogramas ni desconexiones por exceso de amperaje. Si además adquieres la versión con su mini Hub acoplable, puedes conectar simultáneamente un receptor de micrófono inalámbrico DJI/Rode y una powerbank para alimentar el conjunto durante jornadas largas. Es la solución más limpia para quienes buscan portabilidad extrema.",
+      "queryES": "Lexar Professional Go SSD",
+      "queryUS": "Lexar Professional Go Portable SSD"
+    },
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Mejor Calidad-Precio MagSafe",
+      "bestFor": "Montaje con anilla adhesiva MagSafe en la trasera del iPhone y edición en Mac",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "95 € – 240 € / USD (1 TB / 2 TB / 4 TB)",
+      "keySpecs": [
+        "Memoria Micron TLC de alta resistencia (no confundir con Crucial X9 estándar QLC)",
+        "Cuerpo de aluminio anodizado de 65 × 50 mm y solo 38 gramos",
+        "Resistencia IP55 contra agua y polvo con 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo eléctrico bajísimo, 100 % compatible sin alimentación externa en iPhone",
+        "Tamaño y peso ideales para acoplar detrás del teléfono con un aro MagSafe",
+        "Mantiene ~900 MB/s sostenidos en escrituras largas sin desplomarse"
+      ],
+      "cons": [
+        "No incluye imán MagSafe integrado de fábrica (requiere pegatina o clip)",
+        "El cable incluido es corto, conviene usar uno trenzado en ángulo de 90 grados"
+      ],
+      "analysis": "Dentro del catálogo de SSD portátiles convencionales, el Crucial X9 Pro es el aliado favorito de los videógrafos de iPhone. Su secreto está en combinar la controladora Silicon Motion SM2320 (nativa USB sin puente SATA/NVMe que ahorra vatios valiosos) con memoria NAND Micron TLC genuina. Gracias a esa eficiencia, rara vez supera los 3,5–4 W bajo carga, evitando los temidos avisos de 'Accesorio USB requiere demasiada energía'. Con un peso de apenas 38 gramos y un grosor de 10 mm, basta pegarle un anillo metálico MagSafe en su base plana para imantarlo directamente a la parte trasera del iPhone 15 o 16 Pro. ¡Ojo al comprar en Amazon!: elige siempre el modelo 'X9 Pro' (negro/gris), nunca el 'X9' a secas, ya que el X9 estándar usa memoria QLC cuya velocidad cae por debajo de lo que exige ProRes 4K 120 fps.",
+      "queryES": "Crucial X9 Pro SSD externo",
+      "queryUS": "Crucial X9 Pro portable SSD"
+    },
+    {
+      "name": "Sharge Disk M.2 2230",
+      "badge": "Refrigeración Activa DIY",
+      "bestFor": "Usuarios técnicos que quieren reciclar o elegir su propio SSD NVMe 2230",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) · M.2 NVMe 2230",
+      "speedReadWrite": "1.000 / 1.000 MB/s",
+      "priceRange": "45 € – 55 € / USD (solo carcasa)",
+      "keySpecs": [
+        "Chasis diminuto con ventilador activo integrado de 13.000 RPM (conmutable)",
+        "Conector USB-C macho retráctil o cable corto + funda de silicona",
+        "Admite SSDs M.2 2230 NVMe PCIe 3.0/4.0 de hasta 2 TB"
+      ],
+      "pros": [
+        "El ventilador activo evita el estrangulamiento térmico en grabaciones largas al sol",
+        "Permite aprovechar un SSD 2230 sobrante de Steam Deck o ROG Ally",
+        "Diseño futurista transparente y tamaño mínimo para llevar en el llavero"
+      ],
+      "cons": [
+        "Requiere elegir un SSD 2230 de bajo consumo para no superar los 4,5 W del iPhone",
+        "El microventilador emite un leve zumbido audible si grabas con el micrófono del iPhone"
+      ],
+      "analysis": "La carcasa Sharge Disk M.2 2230 (compatible con accesorios magnéticos de la marca y kits de montaje) ofrece una ventaja única frente a los discos sellados: refrigeración activa mediante un pequeño ventilador interno que expulsa el calor del controlador NVMe. Al grabar ProRes en exteriores durante el verano, muchos SSD compactos sufren estrangulamiento térmico (thermal throttling) tras 15 minutos y bajan su velocidad; el flujo de aire del Sharge Disk mitiga ese problema. Sin embargo, exige precaución al elegir el SSD 2230 que metas dentro. El puente USB-C más el ventilador ya consumen cerca de 1 W; si instalas un SSD 2230 muy tragón en picos de escritura, el conjunto puede rozar el límite de 4,5 W del iPhone 15/16 Pro. Combínalo preferiblemente con unidades eficientes como el Sabrent Rocket 2230 o el Micron 2400 (teniendo en cuenta que los QLC pueden sufrir a 120 fps si llenas la caché) o usa un hub con carga PD.",
+      "queryES": "Sharge Disk M.2 2230",
+      "queryUS": "Sharge Disk M.2 2230 NVMe enclosure"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Más Fiable en Rodajes",
+      "bestFor": "Grabación profesional con jaula (SmallRig/Tilta), climas adversos y tomas largas",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "110 € – 260 € / USD (1 TB / 2 TB / 4 TB)",
+      "keySpecs": [
+        "Escritura sostenida real de ~950 MB/s incluso tras llenar el búfer TurboWrite",
+        "Carcasa de aluminio recubierta de elastómero con certificación IP65",
+        "Consumo máximo contenido compatible con el puerto del iPhone 15/16 Pro"
+      ],
+      "pros": [
+        "El rey de la estabilidad sostenida: nunca cae de velocidad en grabaciones de 1 hora",
+        "Resiste caídas de hasta 3 metros, lluvia y polvo en rodajes exteriores",
+        "Disipa el calor de forma homogénea sin ventiladores ruidosos"
+      ],
+      "cons": [
+        "Más grande y pesado (98 gramos) para pegar solo con imán MagSafe sin jaula",
+        "La goma exterior tiende a atrapar pelusas en el bolsillo"
+      ],
+      "analysis": "Si vas a rodar un cortometraje, una boda o entrevistas largas donde perder un solo clip por un corte de escritura es inaceptable, el Samsung T7 Shield sigue siendo el estándar de oro de la industria. A diferencia de la mayoría de SSD portátiles que presumen de 1.000 MB/s pero se desploman a 250 MB/s en cuanto se agota su caché SLC tras copiar 40 GB, el T7 Shield mantiene una línea plana cerca de los 900–950 MB/s hasta llenar la unidad. Eso le da un margen de seguridad enorme tanto para ProRes 4K 60 fps (~220 MB/s) como para el exigente ProRes 4K 120 fps del iPhone 16 Pro (~440 MB/s). Por su peso de 98 gramos y textura gomosa, no recomendamos pegarlo únicamente con un imán MagSafe débil; brilla cuando lo sujetas con una pinza de zapata fría o una jaula metálica para iPhone.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-tecnicos-prores-iphone-15-16-pro",
+      "heading": "Los 3 requisitos invisibles para grabar ProRes en iPhone sin cortes",
+      "level": 2,
+      "paragraphs": [
+        "Conectar cualquier SSD externo al iPhone 15 Pro o iPhone 16 Pro parece sencillo sobre el papel, pero la aplicación Cámara de Apple es extremadamente estricta. El primer filtro es el consumo eléctrico: el puerto USB-C del iPhone entrega un máximo oficial de 4,5 vatios (5V a 0,9A). Muchos discos ultrarrápidos USB 3.2 Gen 2x2 (20 Gbps) como el Samsung T9 o el SanDisk Extreme Pro v2, así como carcasas NVMe genéricas con chips antiguos, superan ese umbral en picos de escritura y hacen que el disco se desconecte de golpe a mitad de una toma.",
+        "El segundo filtro es la velocidad de escritura sostenida, no la velocidad de pico que anuncia la caja. Grabar Apple ProRes 4K a 60 fps requiere unos 220 MB/s constantes, pero activar el modo ProRes 4K a 120 fps exclusivo del iPhone 16 Pro dispara la tasa de bits hasta los 440 MB/s continuos. Si el SSD utiliza memoria QLC barata y su caché rápida se llena tras 30 segundos de vídeo, la velocidad real caerá a 100 MB/s e iOS detendrá la grabación automáticamente."
+      ],
+      "bullets": [
+        "Sistema de archivos obligatorio: formatea el SSD en exFAT (compatible con Mac y Windows) o APFS sin cifrado.",
+        "Cable certificado USB 3.2 de 10 Gbps: el cable blanco de carga que viene en la caja del iPhone es USB 2.0 (480 Mbps) y NO sirve para ProRes.",
+        "Consumo máximo seguro: busca siempre modelos USB 3.2 Gen 2 (10 Gbps) eficientes por debajo de 4,5 W."
+      ]
+    },
+    {
+      "id": "magsafe-vs-conector-directo-vs-jaula",
+      "heading": "Cómo sujetar el SSD al iPhone: MagSafe, conector directo o jaula",
+      "level": 2,
+      "paragraphs": [
+        "Una vez elegido el disco, toca decidir cómo fijarlo físicamente al teléfono para no arrancar el puerto USB-C de un tirón accidental. El formato más ágil para creadores solitarios es el conector directo sin cables como el Lexar Professional Go SSD, o bien acoplar un disco ultraligero como el Crucial X9 Pro en la espalda del iPhone mediante una anilla magnética MagSafe adhesiva o un soporte magnético específico.",
+        "Eso sí, ten precaución con los imanes si grabas en movimiento o corres con el teléfono: una sacudida fuerte puede soltar un SSD pesado sujeto solo por MagSafe, dejando todo el peso colgado del cable USB-C. Si usas un Samsung T7 Shield de casi 100 gramos o montas también micrófonos y luz LED, lo más seguro es utilizar una jaula (cage) de SmallRig o Tilta con abrazadera atornillada para el SSD y un cable corto con codos de 90 grados."
+      ],
+      "callout": {
+        "label": "Advertencia de Cable",
+        "text": "Nunca intentes grabar ProRes 4K usando el cable USB-C trenzado que incluye Apple con el iPhone 15 o 16 Pro: aunque parece grueso, internamente solo lleva líneas de datos USB 2.0 (60 MB/s máximo)."
+      }
+    },
+    {
+      "id": "cuanto-ocupa-prores-4k-capacidad",
+      "heading": "Cuánto espacio ocupa Apple ProRes 4K: 1 TB frente a 2 TB",
+      "level": 2,
+      "paragraphs": [
+        "El códec Apple ProRes 422 HQ ofrece una calidad cinematográfica fantástica y una fluidez increíble al editar en DaVinci Resolve o Final Cut Pro, pero devora gigabytes a un ritmo vertiginoso. Un minuto de vídeo en ProRes 4K a 30 fps pesa alrededor de 6 GB; subir a 60 fps duplica esa cifra hasta unos 12–13 GB por minuto, y grabar a 120 fps en el iPhone 16 Pro consume más de 25 GB cada sesenta segundos.",
+        "Por esa razón, comprar un SSD de 500 GB se queda corto en apenas media hora de rodaje. El punto dulce actual para la mayoría de videógrafos es la versión de 2 TB, que además suele mantener cachés SLC más amplias y mejor rendimiento sostenido que las variantes de 1 TB."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD externo perfecto para tu flujo de trabajo en iPhone",
+    "paragraphs": [
+      "Antes de pasar por caja en Amazon, define cómo vas a grabar la mayor parte del tiempo. Si haces vlogs, reels verticales o viajas ligero con un estabilizador motorizado (gimbal) donde cada gramo cuenta y los cables estorban al calibrar los motores, el Lexar Professional Go SSD de 1 TB o 2 TB te ahorrará muchos dolores de cabeza al integrarse directamente en el puerto inferior.",
+      "Si prefieres un disco multipropósito que sirva tanto para pegar detrás del iPhone con un adaptador MagSafe como para editar directamente desde tu MacBook o PC Windows sin pagar un sobreprecio por el formato miniatura, el Crucial X9 Pro de 2 TB ofrece la mejor relación entre tamaño, consumo contenido y precio por gigabyte. Recuerda añadir un cable corto USB 3.2 Gen 2 de 10 Gbps con conector en ángulo recto para proteger la clavija del iPhone. Finalmente, si tu prioridad es la máxima fiabilidad bajo lluvia, polvo o sesiones maratonianas en ProRes 4K 120 fps dentro de una jaula de vídeo profesional, apuesta sobre seguro por el Samsung T7 Shield."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un SSD Samsung T9 o SanDisk Extreme Pro (20 Gbps) con el iPhone 15/16 Pro?",
+      "answer": "No es recomendable. El puerto del iPhone está limitado a 10 Gbps (USB 3.2 Gen 2) y entrega máximo 4,5 W de potencia. Muchos discos de 20 Gbps (Gen 2x2) consumen más energía en picos de escritura, provocando que el iPhone los desconecte o muestre error de alimentación, salvo que intercalas un hub USB-C con batería externa."
+    },
+    {
+      "question": "¿En qué formato debo formatear el SSD para que el iPhone lo reconozca?",
+      "answer": "El iPhone 15 Pro y 16 Pro aceptan unidades formateadas en exFAT o APFS (sin cifrado). Si editas también en ordenadores Windows o Linux, elige exFAT desde el Mac o PC; si trabajas exclusivamente en ecosistema Apple (Mac, iPad y iPhone), APFS ofrece una gestión ligeramente más rápida y segura de los archivos."
+    },
+    {
+      "question": "¿Necesito el SSD para grabar ProRes a 60 fps o solo para 120 fps?",
+      "answer": "Aunque el iPhone permite grabar ProRes 4K a 30 fps en el almacenamiento interno (en modelos de 256 GB o más), Apple bloquea por completo la grabación de ProRes 4K a 60 fps (iPhone 15 Pro y 16 Pro) y 4K a 120 fps (iPhone 16 Pro) si no hay un SSD externo compatible conectado al puerto USB-C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

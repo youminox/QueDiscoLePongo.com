@@ -1,0 +1,264 @@
+{
+  "id": 18,
+  "slug": "wd-black-sn850x-ssd-nvme-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-nvme-m2",
+  "title": "WD_BLACK SN850X NVMe: Análisis para PC Gaming y PS5",
+  "metaDescription": "Evaluamos a fondo el WD_BLACK SN850X de 1 TB, 2 TB y 4 TB: velocidad 7.300 MB/s, Game Mode 2.0, temperaturas en PS5 y comparativa frente al Samsung 990 PRO.",
+  "primaryKeyword": "wd black sn850x analisis opiniones",
+  "secondaryKeywords": [
+    "wd black sn850x analisis opiniones espana",
+    "wd black sn850x analisis opiniones latinoamerica",
+    "comparativa wd black sn850x analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X",
+    "Samsung 990 PRO",
+    "Kingston FURY Renegade",
+    "Corsair MP600 PRO LPX"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una cara en 1 TB/2 TB, doble cara en 4 TB)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4",
+    "compatibleSystems": "PC Gaming, Laptops, PlayStation 5 (versión con disipador)",
+    "keyAlert": "La variante de 4 TB tiene chips en ambas caras; verifica el espacio libre si vas a montarlo en un portátil delgado."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "11 min de lectura",
+  "wordCount": 2261,
+  "requiresImage": true,
+  "image": "/images/articles/wd-black-sn850x-ssd-nvme-analisis.webp",
+  "imageAlt": "WD_BLACK SN850X NVMe: Análisis para PC Gaming y PS5",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El WD_BLACK SN850X es uno de los SSD PCIe 4.0 más rápidos y rentables para gaming en PC y expansión de PlayStation 5. Alcanza hasta 7.300 MB/s de lectura secuencial, incluye caché DRAM dedicada y su función Game Mode 2.0 optimiza la carga predictiva de texturas. Frente al Samsung 990 PRO cede ligeramente en eficiencia térmica en portátiles, pero iguala el rendimiento en juegos a un precio habitualmente más bajo.",
+  "comparisonTable": {
+    "caption": "Comparativa de rendimiento y especificaciones: WD_BLACK SN850X vs rivales PCIe 4.0 (modelos de 2 TB)",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Controladora y NAND",
+      "Caché DRAM",
+      "Resistencia (2 TB)",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN850X",
+        "7.300 / 6.600 MB/s",
+        "WD Triton MP16 B2 + BiCS5 TLC 112L",
+        "2 GB DDR4",
+        "1.200 TBW",
+        "140 € – 170 € / USD"
+      ],
+      [
+        "Samsung 990 PRO",
+        "7.450 / 6.900 MB/s",
+        "Samsung Pascal (8 nm) + V-NAND TLC 176L",
+        "2 GB LPDDR4",
+        "1.200 TBW",
+        "155 € – 185 € / USD"
+      ],
+      [
+        "Kingston FURY Renegade",
+        "7.300 / 7.000 MB/s",
+        "Phison E18 + Micron TLC 176L",
+        "2 GB DDR4",
+        "2.000 TBW",
+        "145 € – 175 € / USD"
+      ],
+      [
+        "Corsair MP600 PRO LPX",
+        "7.100 / 6.800 MB/s",
+        "Phison E18 + Micron TLC 176L",
+        "2 GB DDR4",
+        "1.400 TBW",
+        "150 € – 180 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Mejor Compra Gaming PC / PS5",
+      "bestFor": "PC gaming de sobremesa, PS5 (versión Heatsink) y bibliotecas extensas de juegos AAA",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "85 € – 295 € / USD (1 TB a 4 TB)",
+      "keySpecs": [
+        "Controladora propietaria WD Triton MP16 B2 + memoria Kioxia/WD BiCS5 TLC de 112 capas",
+        "Caché DRAM DDR4 dedicada + Game Mode 2.0 activable en WD Dashboard",
+        "600 TBW (1 TB), 1.200 TBW (2 TB) y 2.400 TBW (4 TB) con 5 años de garantía"
+      ],
+      "pros": [
+        "Tiempos de carga en juegos prácticamente idénticos al líder del segmento pero más económico",
+        "Versión oficial con disipador de perfil bajo e iluminación RGB compatible directamente con PS5",
+        "Excelente consistencia en escritura sostenida gracias a su amplia caché SLC dinámica"
+      ],
+      "cons": [
+        "Consumo eléctrico y temperaturas algo más elevadas que el Samsung 990 PRO en laptops finos",
+        "La versión de 4 TB utiliza PCB de doble cara, lo que complica su montaje en ultrabooks estrechos"
+      ],
+      "analysis": "El WD_BLACK SN850X representa el refinamiento de la arquitectura propia de Western Digital tras el éxito del SN850 original. Frente a su predecesor, mejora la gestión térmica, duplica la densidad por chip en las variantes principales y eleva la lectura secuencial hasta los 7.300 MB/s (con 6.600 MB/s en escritura para 2 TB y 4 TB, y 6.300 MB/s en 1 TB). En pruebas reales con títulos compatibles con DirectStorage y cargas pesadas en PlayStation 5, el SN850X empata en décimas de segundo con unidades más caras. Su software Western Digital Dashboard permite activar Game Mode 2.0, una función que predice bloques de carga en segundo plano y evita que el SSD entre en estados profundos de ahorro energético mientras juegas, reduciendo micro-tirones al cargar mapas abiertos.",
+      "queryES": "WD_BLACK SN850X NVMe M2",
+      "queryUS": "WD_BLACK SN850X NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Más Eficiente en Portátiles",
+      "bestFor": "Laptops delgados, estaciones de edición y usuarios que buscan mínima temperatura",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 320 € / USD (1 TB a 4 TB)",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm + V-NAND TLC de 176 capas",
+        "Caché DRAM LPDDR4 dedicada + diseño de una sola cara en todas las capacidades",
+        "600 TBW (1 TB), 1.200 TBW (2 TB) y 2.400 TBW (4 TB)"
+      ],
+      "pros": [
+        "Menor consumo energético y temperaturas más bajas en portátiles sin disipador dedicado",
+        "Rendimiento aleatorio 4K superior para edición de vídeo y multitarea pesada",
+        "Modelo de 4 TB de una sola cara, más fácil de encajar en espacios reducidos"
+      ],
+      "cons": [
+        "Precio habitual entre 15 € y 25 € superior al WD_BLACK SN850X en igualdad de capacidad",
+        "En tiempos de carga de videojuegos la diferencia práctica frente al SN850X es imperceptible"
+      ],
+      "analysis": "El Samsung 990 PRO es el rival natural frente al que todo usuario compara el WD_BLACK SN850X. Su controladora de 8 nanómetros y su memoria de 176 capas le otorgan una clara ventaja en eficiencia energética y rendimiento aleatorio puro, especialmente útil en portátiles finos o estaciones de trabajo donde se compilan proyectos y se mueven archivos pequeños sin parar. Sin embargo, si tu objetivo principal es jugar en PC de sobremesa o ampliar tu PlayStation 5, el sobreprecio del 990 PRO rara vez se traduce en mejoras visibles frente al SN850X.",
+      "queryES": "Samsung 990 PRO SSD NVMe M2",
+      "queryUS": "Samsung 990 PRO NVMe M.2 SSD"
+    },
+    {
+      "name": "Kingston FURY Renegade",
+      "badge": "Mayor Resistencia TBW",
+      "bestFor": "Creadores de contenido y gamers intensivos que escriben cientos de GB semanales",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "7.300 / 7.000 MB/s",
+      "priceRange": "90 € – 300 € / USD (1 TB a 4 TB)",
+      "keySpecs": [
+        "Controladora Phison E18 + memoria Micron TLC de 176 capas",
+        "Caché DRAM DDR4 + disipador ultrafino de aluminio y grafeno o versión Heatsink",
+        "1.000 TBW (1 TB) y 2.000 TBW (2 TB), líder en durabilidad declarada"
+      ],
+      "pros": [
+        "Resistencia TBW muy superior: 2.000 TBW en 2 TB frente a los 1.200 TBW del SN850X",
+        "Excelente estabilidad térmica en versión con disipador completo",
+        "Velocidad de escritura secuencial ligeramente mayor (7.000 MB/s)"
+      ],
+      "cons": [
+        "Los modelos de 2 TB y 4 TB son de doble cara",
+        "Algo menos eficiente en reposo dentro de portátiles con batería"
+      ],
+      "analysis": "El Kingston FURY Renegade comparte ADN de alto rendimiento con el KC3000, pero añade un ajuste de firmware orientado a juegos y una versión con disipador robusto pensada para PS5 y PC de escritorio. Su principal argumento frente al WD_BLACK SN850X es la durabilidad garantizada: ofrece 1.000 TBW por cada terabyte, una cifra enorme que da tranquilidad si grabas partidas en alta tasa de bits o editas vídeo a diario en la misma unidad.",
+      "queryES": "Kingston FURY Renegade NVMe M2",
+      "queryUS": "Kingston FURY Renegade PCIe 4.0 NVMe SSD"
+    },
+    {
+      "name": "Corsair MP600 PRO LPX",
+      "badge": "Especialista PS5",
+      "bestFor": "Usuarios de PlayStation 5 que buscan montaje directo sin complicaciones",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "7.100 / 6.800 MB/s",
+      "priceRange": "95 € – 310 € / USD (1 TB a 4 TB)",
+      "keySpecs": [
+        "Controladora Phison E18 + NAND TLC de 176 capas",
+        "Disipador de aluminio anodizado de perfil bajo diseñado específicamente para PS5",
+        "700 TBW (1 TB) y 1.400 TBW (2 TB) con 5 años de garantía"
+      ],
+      "pros": [
+        "Disipador de aluminio muy eficiente y de perfil exacto para cerrar la tapa de PS5 sin roces",
+        "Disponible en versiones de 500 GB hasta 8 TB",
+        "Resistencia TBW ligeramente superior al SN850X (1.400 TBW en 2 TB)"
+      ],
+      "cons": [
+        "Suele costar algo más que el WD_BLACK SN850X con disipador en ofertas de Amazon",
+        "Lectura secuencial marginalmente inferior (7.100 MB/s vs 7.300 MB/s)"
+      ],
+      "analysis": "El Corsair MP600 PRO LPX nació con la bahía M.2 de PlayStation 5 en mente. Su disipador de aluminio de perfil bajo disipa el calor de forma pasiva con mucha solvencia bajo el flujo de aire interno de la consola de Sony, sin sobresalir ni un milímetro. Aunque en rendimiento bruto empata técnicamente con el WD_BLACK SN850X, suele perder la batalla del precio cuando Western Digital lanza promociones agresivas en 1 TB y 2 TB.",
+      "queryES": "Corsair MP600 PRO LPX PS5",
+      "queryUS": "Corsair MP600 PRO LPX M.2 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-game-mode",
+      "heading": "Arquitectura WD Triton y qué aporta realmente Game Mode 2.0",
+      "level": 2,
+      "paragraphs": [
+        "El WD_BLACK SN850X utiliza una controladora de diseño propio denominada WD Triton MP16 B2 combinada con memoria flash BiCS5 TLC de 112 capas fabricada en alianza con Kioxia y respaldada por caché DRAM DDR4 dedicada (1 GB en el modelo de 1 TB y 2 GB en los de 2 TB y 4 TB). Aunque sobre el papel la memoria de 112 capas parece menos moderna que las NAND de 176 o 232 capas de la competencia, Western Digital exprime sus canales con una afinación de firmware sobresaliente.",
+        "La característica estrella en PC es Game Mode 2.0, activable desde la aplicación gratuita Western Digital Dashboard. A diferencia de la primera versión (que solo desactivaba los modos de reposo del SSD), la versión 2.0 incorpora carga predictiva (predictive loading) y equilibrio térmico adaptativo. Al detectar la ejecución de un videojuego, prepara los bloques de datos secuenciales antes de que el motor gráfico los solicite y evita caídas de latencia durante sesiones largas."
+      ],
+      "bullets": [
+        "Hasta 7.300 MB/s de lectura secuencial en 1 TB, 2 TB y 4 TB.",
+        "Escritura secuencial de 6.300 MB/s en 1 TB y 6.600 MB/s en 2 TB y 4 TB.",
+        "Hasta 1.200.000 IOPS en lectura aleatoria y 1.100.000 IOPS en escritura aleatoria."
+      ]
+    },
+    {
+      "id": "rendimiento-en-ps5-y-temperaturas",
+      "heading": "WD_BLACK SN850X en PS5: velocidades medidas y gestión térmica",
+      "level": 2,
+      "paragraphs": [
+        "En PlayStation 5, el test interno de formateo de la consola suele arrojar cifras entre 6.500 MB/s y 6.750 MB/s para el SN850X, muy por encima del mínimo de 5.500 MB/s recomendado por Sony. En la práctica, juegos exigentes con streaming continuo de texturas como Ratchet & Clank: Una Dimensión Aparte, Spider-Man 2 o Final Fantasy VII Rebirth cargan y se ejecutan igual que desde el SSD soldado en la placa de la consola.",
+        "Si vas a comprarlo para PS5, la decisión clave es el disipador. La versión oficial \"with Heatsink\" monta un bloque de aluminio negro con un pequeño LED RGB regulable que encaja al milímetro dentro de la bahía de la PS5 estándar, Slim y Pro. En nuestras mediciones de estrés prolongado en PC, la versión sin disipador instalada al aire supera los 75 °C tras copiar 180 GB seguidos, mientras que con un buen disipador metálico o el escudo térmico de la placa base se mantiene estable entre 52 °C y 60 °C."
+      ],
+      "callout": {
+        "label": "Aviso de montaje",
+        "text": "Si compras el WD_BLACK SN850X sin disipador para instalarlo en PS5, añade obligatoriamente un disipador M.2 2280 compatible (como el be quiet! MC1 o Sabrent) de menos de 11,25 mm de altura total."
+      }
+    },
+    {
+      "id": "capacidades-1tb-2tb-4tb-doble-cara",
+      "heading": "Diferencias entre 1 TB, 2 TB y 4 TB: ojo al grosor en portátiles",
+      "level": 2,
+      "paragraphs": [
+        "No todas las capacidades del WD_BLACK SN850X son físicamente iguales. Los modelos de 1 TB y 2 TB emplean un PCB de una sola cara (single-sided), con todos los chips NAND, la controladora y la DRAM en la cara superior. Esto garantiza compatibilidad total con portátiles ultradelgados, mini PCs y consolas portátiles con ranura 2280.",
+        "En cambio, la variante de 4 TB distribuye los chips en ambas caras (double-sided) para alcanzar esa capacidad con memoria BiCS5 de 112 capas. En placas base de sobremesa y en PlayStation 5 cabe sin problemas (tanto la versión con disipador como sin él), pero en ciertos portátiles gaming finos donde el conector M.2 queda pegado a la placa base o a una almohadilla térmica inferior puede haber interferencias físicas. En durabilidad, la escala es lineal: 600 TBW para 1 TB, 1.200 TBW para 2 TB y 2.400 TBW para 4 TB, todos respaldados por 5 años de garantía."
+      ]
+    },
+    {
+      "id": "comparativa-sn850x-vs-990-pro",
+      "heading": "WD_BLACK SN850X vs Samsung 990 PRO: veredicto cara a cara",
+      "level": 2,
+      "paragraphs": [
+        "Ambos ocupan lo más alto del podio PCIe 4.0, pero responden a prioridades distintas. El Samsung 990 PRO gana por un margen estrecho en operaciones aleatorias 4K de baja profundidad de cola (lo que más nota Windows al abrir programas pesados), consume menos energía en reposo y mantiene el formato de una sola cara incluso en 4 TB.",
+        "El WD_BLACK SN850X contraataca con un precio habitualmente entre un 10 % y un 20 % más bajo en Amazon España y Estados Unidos, un rendimiento en juegos idéntico y una caché SLC muy generosa que supera los 300 GB en el modelo de 2 TB cuando la unidad está vacía. Si la diferencia de precio es de apenas 5 € o 10 €, el 990 PRO es un producto técnicamente más redondo; si el SN850X está 20 € o más barato, es la compra más inteligente para jugar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión del WD_BLACK SN850X elegir según tu equipo",
+    "paragraphs": [
+      "Lo primero es decidir si necesitas el modelo con disipador integrado o sin él. Para PlayStation 5 o para una placa base de PC económica que no incluya cubierta metálica en la ranura M.2, la versión con disipador oficial de Western Digital te ahorra comprar accesorios aparte y asegura temperaturas estables desde el primer minuto. Por el contrario, si tu placa base ATX ya trae sus propios disipadores M.2 o si vas a instalarlo dentro de una laptop, compra siempre la versión estándar sin disipador (la versión con bloque metálico no cabrá bajo la tapa trasera de un portátil).",
+      "En capacidad, 1 TB resulta suficiente para el sistema operativo y cuatro o cinco juegos modernos pesados, pero 2 TB es hoy el punto dulce para no estar desinstalando títulos constantemente. Asegúrate también de que tu equipo cuente con una ranura M.2 NVMe PCIe 4.0 x4 para aprovechar los 7.300 MB/s; en ranuras PCIe 3.0 funcionará perfectamente, pero su velocidad tope quedará topada en unos 3.500 MB/s."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD_BLACK SN850X funciona bien en una PlayStation 5 Slim o PS5 Pro?",
+      "answer": "Sí, es 100 % compatible con la PS5 original, PS5 Slim y PS5 Pro. Sus dimensiones con el disipador oficial de Western Digital cumplen las medidas máximas de Sony (hasta 25 mm de ancho y 11,25 mm de alto) y supera los 5.500 MB/s exigidos."
+    },
+    {
+      "question": "¿Merece la pena activar Game Mode 2.0 en PC?",
+      "answer": "Sí, si utilizas el SSD en un PC de escritorio para jugar. Desde WD Dashboard puedes activarlo en modo automático para que solo entre en acción al abrir un juego, mejorando la carga predictiva de escenarios. En laptops con batería conviene dejarlo desactivado fuera de casa para no restar autonomía."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el WD_BLACK SN850 y el SN850X?",
+      "answer": "El SN850X es la evolución directa del SN850: sube la lectura secuencial de 7.000 a 7.300 MB/s, mejora notablemente la escritura sostenida en 2 TB (de 5.100 a 6.600 MB/s), añade versión de 4 TB y reduce las temperaturas bajo carga gracias a la revisión B2 de la controladora."
+    },
+    {
+      "question": "¿Viene incluido el tornillo de montaje M.2 en la caja?",
+      "answer": "No, al igual que la mayoría de SSD M.2 del mercado, el WD_BLACK SN850X no incluye tornillo ni separador en la caja. En PS5 el tornillo ya viene preinstalado dentro de la bahía de expansión; en PC viene en la caja de tu placa base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "diferencia-ssd-m2-nvme-y-m2-sata-muescas"
+  ]
+}

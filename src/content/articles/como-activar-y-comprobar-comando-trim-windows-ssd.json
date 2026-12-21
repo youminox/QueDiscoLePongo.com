@@ -1,0 +1,185 @@
+{
+  "id": 224,
+  "slug": "como-activar-y-comprobar-comando-trim-windows-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Cómo Comprobar y Activar TRIM en Windows 10 y 11 para tu SSD",
+  "metaDescription": "Verifica en 10 segundos con PowerShell (`fsutil`) si el comando TRIM limpia correctamente las celdas borradas de tu SSD SATA o NVMe.",
+  "primaryKeyword": "como activar comprobar trim ssd windows",
+  "secondaryKeywords": [
+    "como activar comprobar trim ssd windows paso a paso",
+    "como activar comprobar trim ssd windows espana latinoamerica",
+    "guia como activar comprobar trim"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\" / M.2 SATA / M.2 NVMe",
+    "interfaceBus": "SATA III (TRIM) y PCIe NVMe (Deallocate)",
+    "compatibleSystems": "Windows 10 y Windows 11 (NTFS / ReFS)",
+    "keyAlert": "Si `fsutil behavior query DisableDeleteNotify` devuelve `0`, TRIM está ACTIVO. Si devuelve `1`, está desactivado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si TRIM está activo en Windows 10 u 11, abre PowerShell o Símbolo del sistema como administrador y ejecuta `fsutil behavior query DisableDeleteNotify`. Si el resultado es `NTFS DisableDeleteNotify = 0` (y `ReFS DisableDeleteNotify = 0`), TRIM funciona correctamente. Si aparece `1`, actívalo al instante con `fsutil behavior set DisableDeleteNotify 0`. Conviene no confundir el `0`: en este parámetro significa que 'desactivar notificación de borrado' está apagado, es decir, TRIM habilitado.",
+  "products": [
+    {
+      "name": "Samsung 870 EVO 1 TB SATA 2.5\"",
+      "badge": "Máxima Estabilidad SATA",
+      "bestFor": "Usuarios de PC y portátiles que buscan el SSD SATA más resistente y constante bajo TRIM",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 105 € / USD",
+      "keySpecs": [
+        "Controladora Samsung MKX con 1 GB de caché DRAM LPDDR4",
+        "Garbage Collection agresivo combinado con soporte TRIM completo",
+        "Resistencia de 600 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades de escritura constantes gracias a su gestión rápida de celdas libres",
+        "Software Samsung Magician permite lanzar optimización TRIM manual y revisar salud S.M.A.R.T.",
+        "Fiabilidad probada para uso diario intenso en sistemas Windows"
+      ],
+      "cons": [
+        "Precio superior al de otros SSD SATA básicos de entrada",
+        "Limitado por el bus SATA a 560 MB/s"
+      ],
+      "analysis": "El Samsung 870 EVO combina una controladora propia muy madura con un algoritmo de recolección de basura (Garbage Collection) que trabaja mano a mano con el comando TRIM de Windows 10 y 11. Gracias a su memoria DRAM dedicada, el SSD actualiza al instante su tabla de bloques marcados como borrados, evitando caídas de escritura incluso cuando la unidad lleva meses instalada y supera el 75 % de ocupación.",
+      "queryES": "Samsung 870 EVO 1TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial MX500 1 TB SATA 2.5\"",
+      "badge": "Alternativa Clásica con DRAM",
+      "bestFor": "Actualizar portátiles antiguos y torres de escritorio con excelente equilibrio precio-durabilidad",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "68 € – 88 € / USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 con memoria DRAM dedicada",
+        "Protección integrada frente a cortes de energía en escrituras en curso",
+        "Resistencia de 360 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Caché DRAM real a un precio más accesible que el modelo equivalente de Samsung",
+        "Compatible con Crucial Storage Executive para monitorizar TRIM y firmware",
+        "Excelente comportamiento tras clonar un disco duro antiguo"
+      ],
+      "cons": [
+        "Resistencia TBW algo inferior a la del 870 EVO en la versión de 1 TB",
+        "Carcasa metálica ligera que puede templarse ligeramente en copias muy largas"
+      ],
+      "analysis": "El Crucial MX500 es uno de los SSD SATA favoritos para revivir equipos antiguos mediante clonación. Tras migrar un sistema desde un HDD mecánico, verificar que TRIM esté activo en Windows resulta fundamental para que el MX500 recicle correctamente las páginas vacías y mantenga sus 510 MB/s de escritura secuencial sin degradarse con el paso de los meses.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-el-comando-trim-en-un-ssd",
+      "heading": "Qué hace exactamente TRIM y por qué tu SSD se vuelve lento sin él",
+      "level": 2,
+      "paragraphs": [
+        "En un disco duro mecánico tradicional (HDD), cuando borras un archivo y vacías la papelera, el sistema operativo simplemente marca ese espacio como disponible en la tabla de archivos y, la próxima vez que guarda algo nuevo, sobrescribe directamente encima de los datos viejos sin pérdida de velocidad.",
+        "En la memoria flash NAND de un SSD las reglas físicas son distintas: no se puede sobrescribir una celda ocupada directamente; primero hay que borrar el bloque completo antes de volver a escribir en él. Si TRIM está desactivado, el SSD no se entera de qué archivos eliminaste en Windows y cree que esas páginas siguen conteniendo datos válidos. Cuando el disco se va llenando, la controladora se ve obligada a leer, borrar y reescribir bloques enteros en el mismo instante en que intentas guardar un archivo nuevo (amplificación de escritura), desplomando la velocidad y reduciendo la vida útil de las celdas."
+      ],
+      "bullets": [
+        "Con TRIM activo: Windows envía de inmediato una señal SATA TRIM (o NVMe Deallocate) indicando qué bloques quedaron libres para que el SSD los limpie en segundo plano mientras no usas el PC.",
+        "Menor desgaste: al evitar escrituras y reubicaciones innecesarias de bloques basura, se reduce la amplificación de escritura y se alarga la resistencia TBW.",
+        "Rendimiento sostenido: evita que un SSD de 500 MB/s o 7.000 MB/s acabe rindiendo como un pendrive lento tras varios meses de uso."
+      ]
+    },
+    {
+      "id": "comprobar-y-activar-trim-powershell-paso-a-paso",
+      "heading": "Cómo comprobar y activar TRIM en 10 segundos con PowerShell o CMD",
+      "level": 2,
+      "paragraphs": [
+        "Windows 10 y Windows 11 activan TRIM automáticamente al detectar un SSD durante una instalación limpia, pero hay casos —como tras clonar desde un HDD mecánico, usar ciertos adaptadores SATA antiguos o cambiar controladores en la BIOS— en los que conviene verificarlo manualmente.",
+        "Haz clic derecho sobre el botón de Inicio de Windows y selecciona 'Terminal (Administrador)' o 'PowerShell (Administrador)'. Escribe exactamente el siguiente comando y pulsa Enter: `fsutil behavior query DisableDeleteNotify`."
+      ],
+      "table": {
+        "caption": "Interpretación de los códigos de `fsutil behavior query DisableDeleteNotify` en Windows",
+        "headers": [
+          "Resultado en pantalla",
+          "Significado técnico",
+          "Estado de TRIM",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "NTFS DisableDeleteNotify = 0",
+            "La desactivación de notificaciones de borrado está apagada",
+            "ACTIVO (Correcto)",
+            "Ninguna; Windows envía TRIM en cada borrado"
+          ],
+          [
+            "NTFS DisableDeleteNotify = 1",
+            "Windows tiene bloqueado el envío de avisos TRIM",
+            "DESACTIVADO",
+            "Ejecutar `fsutil behavior set DisableDeleteNotify 0`"
+          ],
+          [
+            "ReFS DisableDeleteNotify = 0",
+            "Estado para particiones con sistema de archivos ReFS",
+            "ACTIVO (Correcto)",
+            "Ninguna (normal en Windows 11 Pro/Workstation)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "No te líes con el cero",
+        "text": "Es el detalle que más confunde a los usuarios: como el comando pregunta por 'Disable' (desactivar), un valor de `0` significa 'No desactivar = TRIM encendido', mientras que `1` significa 'Desactivar = TRIM apagado'."
+      }
+    },
+    {
+      "id": "optimizar-unidades-windows-retrim-manual",
+      "heading": "Cómo ejecutar una limpieza TRIM manual desde 'Optimizar unidades'",
+      "level": 2,
+      "paragraphs": [
+        "Además del TRIM en tiempo real al borrar archivos, Windows incluye una herramienta gráfica heredada del antiguo desfragmentador que se encarga de lanzar un comando Re-TRIM periódico sobre todo el espacio libre del SSD. Nunca debes desfragmentar un SSD como si fuera un HDD, pero Windows ya distingue el tipo de unidad y aplica 'Optimizar' (TRIM) en lugar de desfragmentar.",
+        "Para comprobarlo, pulsa la tecla Windows, escribe `Optimizar unidades` (o `dfrgui`) y abre la aplicación 'Desfragmentar y optimizar unidades'. En la columna 'Tipo de medio', confirma que tu SSD aparece listado como 'Unidad de estado sólido' y no como 'Unidad de disco duro'. Si aparece correctamente, pulsa el botón 'Optimizar': tardará apenas un par de segundos en completar el pase de limpieza y dejará programada la optimización automática semanal."
+      ]
+    },
+    {
+      "id": "cuando-no-funciona-trim-carcasas-usb-raid",
+      "heading": "Casos en los que TRIM puede fallar (carcasas USB, RAID y HDD clonados)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque `fsutil` devuelva un `0`, el comando TRIM solo llegará hasta las celdas de memoria si toda la cadena física entre Windows y el SSD lo soporta. Existen tres escenarios frecuentes donde la señal se queda por el camino.",
+        "El primero ocurre en carcasas externas USB baratas que no implementan el protocolo UASP con passthrough UNMAP/TRIM (por eso en carcasas M.2 conviene buscar chips puente como Realtek RTL9210B o ASMedia ASM2362/ASM2464PD). El segundo caso se da si Windows detecta tu SSD nuevo como 'Unidad de disco duro' tras clonarlo desde un HDD antiguo; en ese supuesto, ejecuta `winsat formal` en Terminal como administrador para que Windows recalcule el perfil del disco. Por último, en arreglos RAID de placas antiguas o controladoras dedicadas sin soporte TRIM passthrough, la limpieza automática puede quedar bloqueada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo desfragmentar mi SSD si acabo de activar TRIM?",
+      "answer": "No manualmente con programas de terceros. Usa únicamente la herramienta nativa 'Optimizar unidades' de Windows: al reconocer que es una 'Unidad de estado sólido', Windows no mueve archivos como en un HDD sino que envía el comando TRIM/Retrim de forma segura."
+    },
+    {
+      "question": "¿Con qué frecuencia conviene ejecutar TRIM en Windows 10 y 11?",
+      "answer": "Con TRIM activado (`0` en fsutil), Windows lo ejecuta automáticamente en tiempo real cada vez que borras archivos. Además, la programación semanal por defecto de 'Optimizar unidades' realiza un repaso completo de mantenimiento en segundo plano sin que tengas que hacer nada."
+    },
+    {
+      "question": "¿El comando TRIM borra mis archivos personales o programas?",
+      "answer": "No. TRIM únicamente actúa sobre bloques de memoria que ya han sido eliminados previamente por el sistema operativo o vaciados de la Papelera de reciclaje. Tus archivos, juegos y programas intactos no se tocan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

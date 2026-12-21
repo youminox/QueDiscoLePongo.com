@@ -1,0 +1,199 @@
+{
+  "id": 116,
+  "slug": "que-discos-admiten-chromebooks-y-chromeos-recovery",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué Discos Admiten las Chromebooks y Cómo Usar ChromeOS Recovery",
+  "metaDescription": "Diferencia entre Chromebooks con eMMC soldado y Chromebook Plus con M.2 reemplazable, más guía para reinstalar ChromeOS tras el cambio.",
+  "primaryKeyword": "ampliar almacenamiento chromebook chromeos recovery",
+  "secondaryKeywords": [
+    "ampliar almacenamiento chromebook chromeos recovery paso a paso",
+    "ampliar almacenamiento chromebook chromeos recovery espana latinoamerica",
+    "guia ampliar almacenamiento chromebook chromeos"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Samsung EVO Select microSD"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "eMMC soldado / M.2 2230-2242-2280 / microSD",
+    "interfaceBus": "PCIe NVMe / eMMC 5.1 / UHS-I",
+    "compatibleSystems": "Chromebook estándar, Chromebook Plus, Chromebox",
+    "keyAlert": "La mayoría de Chromebooks económicos sueldan el chip eMMC a la placa base y solo permiten ampliar vía microSD o USB."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Chromebooks económicas con 32 GB o 64 GB usan memoria eMMC soldada a la placa base y no admiten cambio de disco interno; en ellas solo puedes ampliar mediante tarjeta microSD o pendrive USB. En cambio, la mayoría de Chromebook Plus, modelos empresariales y Chromebox con 128 GB o más integran una ranura M.2 NVMe (2230, 2242 o 2280) reemplazable, tras lo cual debes reinstalar el sistema usando la herramienta oficial Chromebook Recovery Utility.",
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Ideal para Chromebook Plus M.2 2280",
+      "bestFor": "Chromebooks Plus y Chromebox con ranura M.2 2280 NVMe",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "45 € – 75 € / USD (500 GB - 1 TB)",
+      "keySpecs": [
+        "Formato M.2 2280 de una sola cara (single-sided)",
+        "Bajo consumo energético sin caché DRAM física",
+        "Memoria BiCS5 TLC de alta durabilidad"
+      ],
+      "pros": [
+        "Consumo muy contenido que protege la batería del portátil",
+        "Funciona sin problemas en ranuras PCIe 3.0 habituales en Chromebooks"
+      ],
+      "cons": [
+        "Demasiado largo si tu Chromebook usa formato corto M.2 2230 o 2242"
+      ],
+      "analysis": "En las Chromebooks de gama media-alta y Chromebook Plus que montan ranura M.2 2280, el WD Blue SN580 es una apuesta segura por su diseño de una sola cara y su bajo consumo en reposo y carga ligera. Al carecer de DRAM dedicada pero usar memoria TLC fiable, mantiene temperaturas bajas dentro de chasis compactos sin ventilador o con refrigeración mínima.",
+      "queryES": "WD Blue SN580 500GB SSD NVMe",
+      "queryUS": "WD Blue SN580 500GB NVMe SSD"
+    },
+    {
+      "name": "Samsung EVO Select microSD",
+      "badge": "Solución para eMMC soldado",
+      "bestFor": "Chromebooks con almacenamiento eMMC de 32 GB o 64 GB no ampliable",
+      "interfaceSpec": "microSDXC UHS-I U3 A2 V30",
+      "speedReadWrite": "Hasta 160 MB/s lectura",
+      "priceRange": "15 € – 28 € / USD (128 GB - 256 GB)",
+      "keySpecs": [
+        "Certificación A2 para mejor respuesta en lectura aleatoria",
+        "Incluye adaptador a tamaño SD estándar",
+        "Resistente a agua, temperaturas extremas y rayos X"
+      ],
+      "pros": [
+        "Instalación instantánea sin abrir el equipo ni perder garantía",
+        "Permite guardar descargas, archivos multimedia y contenedores Linux"
+      ],
+      "cons": [
+        "Mucho más lenta que un SSD NVMe interno y no permite mover todas las apps Android"
+      ],
+      "analysis": "Cuando tu Chromebook tiene memoria eMMC soldada, la ranura microSD lateral es la vía más limpia para ganar 128 GB o 256 GB sin cables colgando. La Samsung EVO Select con clasificación A2 ofrece tasas de lectura consistentes para reproducir vídeo offline, almacenar documentos escolares y redirigir la carpeta de Descargas de ChromeOS.",
+      "queryES": "Samsung EVO Select microSD 256GB",
+      "queryUS": "Samsung EVO Select 256GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "emmc-soldado-vs-m2-reemplazable",
+      "heading": "Cómo saber si tu Chromebook lleva eMMC soldado o SSD M.2 reemplazable",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar ningún disco, es imprescindible confirmar qué arquitectura interna usa tu modelo exacto de Chromebook. A diferencia de los portátiles Windows económicos que suelen incluir al menos una bahía SATA o M.2 libre, la inmensa mayoría de Chromebooks orientadas a educación o navegación básica integran chips de memoria flash eMMC 5.1 soldados directamente sobre la placa base.",
+        "Por regla general, si tu equipo venía de fábrica con 32 GB o 64 GB de almacenamiento, utiliza memoria eMMC o UFS soldada y no existe ninguna ranura interna para ampliarlo. En cambio, los equipos certificados bajo el sello Chromebook Plus, las series empresariales (como Dell Latitude Chromebook, HP Elite c640 o Lenovo ThinkPad C13/C14) y casi todos los Chromebox de escritorio con 128 GB, 256 GB o 512 GB suelen montar un SSD M.2 NVMe extraíble."
+      ],
+      "table": {
+        "caption": "Tipos de almacenamiento en Chromebooks y opciones reales de ampliación",
+        "headers": [
+          "Almacenamiento original",
+          "¿Es reemplazable?",
+          "Formato habitual",
+          "Mejor método para ampliar"
+        ],
+        "rows": [
+          [
+            "32 GB / 64 GB eMMC",
+            "No (soldado a placa)",
+            "Chip BGA integrado",
+            "Tarjeta microSD A2 o unidad USB-C"
+          ],
+          [
+            "128 GB UFS",
+            "Casi nunca (soldado)",
+            "Chip UFS integrado",
+            "Tarjeta microSD A2 o SSD externo"
+          ],
+          [
+            "128 GB / 256 GB+ NVMe",
+            "Sí (en la mayoría)",
+            "M.2 2230, 2242 o 2280",
+            "Sustitución por SSD NVMe + ChromeOS Recovery"
+          ],
+          [
+            "Chromebox de escritorio",
+            "Sí",
+            "M.2 2280 (NVMe o SATA)",
+            "Sustitución directa por SSD M.2 2280"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Verificación Rápida",
+        "text": "Puedes comprobar si tu disco es NVMe o eMMC sin abrir la carcasa: abre ChromeOS, pulsa Ctrl + Alt + T para lanzar Crosh, escribe «shell» (si tienes modo desarrollador) o entra en chrome://system y busca la sección «storage_info» para leer el nombre del controlador."
+      }
+    },
+    {
+      "id": "formatos-m2-compatibles-en-chromebooks",
+      "heading": "Qué formatos físicos M.2 admiten las Chromebooks ampliables",
+      "level": 2,
+      "paragraphs": [
+        "Confirmar que tu Chromebook tiene ranura M.2 no basta: debes respetar tanto la longitud física como el protocolo eléctrico. En Chromebooks convertibles y ultradelgadas (como algunos modelos de Asus Flip, Acer Spin o Lenovo Flex) es muy frecuente encontrar ranuras cortas M.2 2230 o M.2 2242 en lugar del estándar M.2 2280 de 80 milímetros.",
+        "También conviene revisar el consumo y el grosor del SSD. Las Chromebooks tienen chasis finos y baterías ajustadas, por lo que instalar un SSD PCIe 4.0 de alto consumo con chips en ambas caras (double-sided) puede provocar roces mecánicos contra la tapa inferior o generar calor innecesario. Un SSD M.2 NVMe de una sola cara y bajo consumo (incluso PCIe 3.0 o PCIe 4.0 eficiente como el WD Blue SN580) funcionará con total estabilidad."
+      ],
+      "bullets": [
+        "M.2 2280 (22 x 80 mm): el más común en Chromebook Plus de 14-15 pulgadas y Chromebox.",
+        "M.2 2230 / 2242 (22 x 30 o 42 mm): habitual en convertibles compactas; exige discos cortos específicos.",
+        "Protocolo: las Chromebooks modernas usan NVMe PCIe 3.0/4.0; solo modelos anteriores a 2019 usaban M.2 SATA."
+      ]
+    },
+    {
+      "id": "guia-paso-a-paso-chromeos-recovery",
+      "heading": "Cómo reinstalar ChromeOS tras cambiar el SSD con ChromeOS Recovery",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de Windows, donde puedes clonar un disco o usar un instalador genérico, ChromeOS utiliza una imagen de recuperación firmada específicamente para la placa base (board name) de tu Chromebook. Antes de abrir el equipo para cambiar el SSD M.2, debes crear un USB de recuperación desde el propio navegador Chrome.",
+        "Necesitarás un pendrive USB o una tarjeta microSD de al menos 8 GB (recomendable 16 GB) cuyos datos se borrarán por completo durante el proceso. No olvides respaldar tus archivos locales de la carpeta «Descargas» en Google Drive o en un disco externo, ya que ChromeOS Recovery deja el nuevo SSD completamente limpio de fábrica."
+      ],
+      "bullets": [
+        "1. Instala la extensión oficial «Chromebook Recovery Utility» en Chrome (funciona en ChromeOS, Windows o macOS).",
+        "2. Identifica tu modelo exacto: si la ejecutas en la misma Chromebook, la herramienta lo detecta automáticamente; si no, introduce el código de placa que aparece en la pantalla de recuperación.",
+        "3. Inserta el USB de 8–16 GB y deja que la utilidad descargue y grabe la imagen de ChromeOS.",
+        "4. Apaga la Chromebook, desconecta el cargador, abre la tapa inferior, desconecta la batería por seguridad y reemplaza el SSD M.2 antiguo por el nuevo.",
+        "5. Vuelve a conectar la batería, cierra la tapa y enciende el equipo en Modo Recuperación pulsando Esc + Actualizar (F3/flecha circular) + Botón de encendido.",
+        "6. Cuando aparezca la pantalla «ChromeOS no está disponible o está dañado», inserta el USB de recuperación y espera entre 5 y 10 minutos a que se complete la instalación automática."
+      ],
+      "callout": {
+        "label": "Nota de Seguridad",
+        "text": "Si al pulsar Esc + Actualizar + Encendido la pantalla no muestra el modo recuperación, suelta el botón de encendido mientras mantienes Esc + Actualizar durante dos segundos adicionales."
+      }
+    },
+    {
+      "id": "alternativas-si-tu-chromebook-no-es-ampliable",
+      "heading": "Opciones reales si tu Chromebook tiene memoria soldada",
+      "level": 2,
+      "paragraphs": [
+        "Si tras revisar las especificaciones descubres que tu Chromebook lleva 32 GB o 64 GB eMMC soldados, no todo está perdido. La solución más cómoda es insertar una tarjeta microSD permanente en el lector lateral y configurar la app Archivos de ChromeOS (así como las descargas del navegador Chrome) para que guarden todo por defecto en la tarjeta.",
+        "Para quienes trabajan con vídeos pesados, máquinas virtuales Linux (Crostini) o grandes bibliotecas offline, un SSD externo compacto conectado por USB-C ofrece velocidades de 400 a 1.000 MB/s muy superiores a cualquier microSD. Ten en cuenta, eso sí, que ChromeOS no permite instalar aplicaciones Android de Google Play directamente en tarjetas SD por políticas de cifrado, por lo que conviene dejar el eMMC interno libre exclusivamente para el sistema y las apps."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo clonar el SSD de una Chromebook en lugar de usar ChromeOS Recovery?",
+      "answer": "No es recomendable ni práctico. ChromeOS utiliza un esquema de 12 particiones cifradas y verificadas por hardware (Verified Boot). Clonar sector a sector suele fallar al cambiar de tamaño de disco. La vía oficial y más rápida es crear el USB con Chromebook Recovery Utility, que tarda menos de 10 minutos en dejar el sistema operativo limpio."
+    },
+    {
+      "question": "¿Admite ChromeOS un SSD NVMe de 1 TB o 2 TB?",
+      "answer": "Sí. Cualquier Chromebook con ranura M.2 NVMe estándar reconoce sin problemas unidades de 512 GB, 1 TB o 2 TB, siempre que el tamaño físico (2280, 2242 o 2230) y el grosor (una sola cara) encajen en el chasis del portátil."
+    },
+    {
+      "question": "¿Se pierden mis datos de Google si cambio el disco de la Chromebook?",
+      "answer": "Tus marcadores, contraseñas, extensiones, aplicaciones de Play Store y archivos en Google Drive están sincronizados en la nube y volverán al iniciar sesión. Sin embargo, cualquier archivo guardado únicamente en la carpeta local «Descargas» o dentro del entorno Linux se borrará, por lo que debes copiarlo antes a un USB o a Drive."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

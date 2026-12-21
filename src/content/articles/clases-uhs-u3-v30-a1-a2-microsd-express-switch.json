@@ -1,0 +1,209 @@
+{
+  "id": 132,
+  "slug": "clases-uhs-u3-v30-a1-a2-microsd-express-switch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "UHS-I, U3, V30, A2 y microSD Express: Qué Significa Cada Símbolo",
+  "metaDescription": "Aprende a leer la serigrafía de cualquier tarjeta microSD para elegir la exacta para Nintendo Switch, Switch 2 o Steam Deck sin pagar de más.",
+  "primaryKeyword": "clases microsd u3 v30 a2 switch explicadas",
+  "secondaryKeywords": [
+    "clases microsd u3 v30 a2 switch explicadas paso a paso",
+    "clases microsd u3 v30 a2 switch explicadas espana latinoamerica",
+    "guia clases microsd u3 v30"
+  ],
+  "amazonBrandsModels": [
+    "SanDisk Extreme microSDXC A2",
+    "SanDisk microSD Express"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "microSDXC / microSD Express",
+    "interfaceBus": "UHS-I (104 MB/s) / UHS-II (312 MB/s) / PCIe NVMe (985 MB/s)",
+    "compatibleSystems": "Nintendo Switch, Switch 2, Steam Deck, ROG Ally",
+    "keyAlert": "La Nintendo Switch original no aprovecha UHS-II ni microSD Express (las limita a UHS-I), mientras que Switch 2 exige tarjetas microSD Express."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1513,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada símbolo impreso en una tarjeta microSD mide un aspecto distinto: UHS-I/II indica la velocidad máxima del bus eléctrico, U3 y V30 garantizan al menos 30 MB/s de escritura secuencial continua, y A1/A2 certifican operaciones aleatorias (IOPS) para apps y juegos. Por su parte, microSD Express (EX) añade una interfaz PCIe NVMe de hasta 880–985 MB/s, imprescindible para Nintendo Switch 2.",
+  "products": [
+    {
+      "name": "SanDisk Extreme microSDXC A2 512 GB",
+      "badge": "Estándar Oro en UHS-I",
+      "bestFor": "Nintendo Switch original/OLED, Steam Deck LCD/OLED y ROG Ally",
+      "interfaceSpec": "UHS-I / U3 / V30 / A2",
+      "speedReadWrite": "190 / 130 MB/s (con lector propietario)",
+      "priceRange": "42 € – 60 € / USD",
+      "keySpecs": [
+        "Certificación A2 (4.000 IOPS lectura / 2.000 IOPS escritura)",
+        "Escritura sostenida V30/U3 ideal para descargas rápidas",
+        "Resistente al agua, golpes, temperatura y rayos X"
+      ],
+      "pros": [
+        "Satura al 100% el lector UHS-I de Nintendo Switch y Steam Deck (~95-100 MB/s reales)",
+        "Muy buena consistencia al descargar o parchear juegos pesados sin caídas térmicas",
+        "Precio por gigabyte muy competitivo frente a tarjetas con licencia oficial de Nintendo"
+      ],
+      "cons": [
+        "No sirve para ejecutar juegos nativos de Nintendo Switch 2 (requiere microSD Express)",
+        "Sus 190 MB/s de lectura solo se alcanzan con lectores DDR200 compatibles"
+      ],
+      "analysis": "La SanDisk Extreme A2 sigue siendo la opción más equilibrada para cualquier consola portátil con ranura UHS-I. Aunque la etiqueta anuncia hasta 190 MB/s gracias a extensiones propietarias DDR200, en consolas como Switch OLED o Steam Deck trabaja al tope estándar del bus UHS-I (~100 MB/s), ofreciendo descargas estables gracias a su certificación V30 y cargas de menús ágiles por su perfil A2.",
+      "queryES": "SanDisk Extreme microSDXC 512GB A2 V30",
+      "queryUS": "SanDisk Extreme 512GB microSDXC A2 V30"
+    },
+    {
+      "name": "SanDisk microSD Express 256 GB",
+      "badge": "Nueva Generación PCIe",
+      "bestFor": "Nintendo Switch 2 y lectores SD Express compatibles",
+      "interfaceSpec": "SD 7.1 Express (PCIe Gen3 x1 NVMe)",
+      "speedReadWrite": "880 / 650 MB/s",
+      "priceRange": "55 € – 75 € / USD",
+      "keySpecs": [
+        "Logotipo EX impreso con segunda fila de pines PCIe",
+        "Hasta 4,4 veces más rápida que una microSD UHS-I convencional",
+        "Retrocompatible a velocidad UHS-I en dispositivos antiguos"
+      ],
+      "pros": [
+        "Cumple el requisito obligatorio de Nintendo Switch 2 para almacenamiento ampliado",
+        "Tiempos de carga y transferencia cercanos a un SSD SATA/NVMe básico",
+        "Gestión térmica avanzada para evitar estrangulamiento en sesiones largas"
+      ],
+      "cons": [
+        "Coste por gigabyte bastante más elevado que el de una UHS-I A2",
+        "Desperdiciada si la insertas en una Switch 1 o Steam Deck (bajará a ~100 MB/s)"
+      ],
+      "analysis": "La SanDisk microSD Express abandona las limitaciones históricas del bus SD tradicional al integrar un enlace PCIe NVMe directamente en la segunda fila de contactos traseros. Alcanza hasta 880 MB/s de lectura secuencial, un salto obligatorio para los juegos modernos de Nintendo Switch 2 que transmiten texturas de alta resolución en tiempo real. Si tienes una consola anterior, no la necesitas todavía; si vas a por Switch 2, fíjate siempre en el sello 'EX'.",
+      "queryES": "SanDisk microSD Express 256GB",
+      "queryUS": "SanDisk microSD Express 256GB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bus-de-interfaz-uhs-i-uhs-ii-y-microsd-express",
+      "heading": "El bus de conexión: UHS-I, UHS-II y el salto a microSD Express (EX)",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que aparece en una tarjeta microSD junto al tamaño es la familia del bus eléctrico, representada por números romanos ('I' o 'II') o por el sello 'EX'. Este parámetro define el techo físico de la autopista por donde viajan los datos entre la tarjeta y la consola o cámara.",
+        "UHS-I (Ultra High Speed Fase I) utiliza una sola fila de contactos y tiene un límite estándar de 104 MB/s, aunque marcas como SanDisk o Samsung logran exprimir ~160–200 MB/s en lectores USB especiales mediante modos no estándar DDR200. UHS-II añade una segunda fila de pines para llegar hasta 312 MB/s, pero casi ninguna consola portátil lleva lector UHS-II porque su consumo y coste estaban enfocados a cámaras profesionales.",
+        "El verdadero relevo generacional es microSD Express (especificación SD 7.1/8.0, marcada con el icono 'EX'). Mantiene el tamaño físico exacto de una microSD, pero utiliza su segunda fila de pines para hablar protocolo PCIe Gen3 x1 (hasta 985 MB/s) o Gen3 x2 bajo NVMe, funcionando en la práctica como un diminuto SSD."
+      ],
+      "bullets": [
+        "UHS-I ('I'): hasta 104 MB/s estándar. Es el bus de Nintendo Switch, Switch OLED y Steam Deck.",
+        "UHS-II ('II'): hasta 312 MB/s. Pensado para cámaras 4K/8K; las consolas lo leen como UHS-I.",
+        "microSD Express ('EX'): hasta 880–985 MB/s vía PCIe NVMe. Requerido por Nintendo Switch 2."
+      ]
+    },
+    {
+      "id": "clases-de-escritura-sostenida-u1-u3-y-v30",
+      "heading": "Qué significan U1, U3 y V10/V30/V60 en el mundo real",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cajas anuncian en letras gigantes '190 MB/s' o '200 MB/s', pero esa cifra casi siempre se refiere únicamente a la velocidad máxima de lectura en ráfagas cortas. A la hora de descargar un juego de 40 GB desde la eShop o Steam, o grabar vídeo 4K sin cortes, lo que manda es la escritura secuencial sostenida.",
+        "Ahí entran dos sistemas paralelos que miden exactamente lo mismo en MB/s mínimos garantizados: la clase UHS (una U con un 1 o un 3 dentro) y la clase de vídeo (una V seguida de un número). Así, U1 y V10 garantizan un suelo mínimo de 10 MB/s de escritura continua, mientras que U3 y V30 aseguran al menos 30 MB/s constantes. Las tarjetas V60 (60 MB/s) y V90 (90 MB/s) existen casi exclusivamente en formato UHS-II para cámaras de cine y fotografía deportiva."
+      ],
+      "callout": {
+        "label": "Regla práctica",
+        "text": "Evita tarjetas que solo muestren U1 o Class 10 si vas a descargar juegos pesados: suelen caer a 10–15 MB/s de escritura tras llenar su pequeña caché, haciendo eternas las actualizaciones en Steam Deck o Switch."
+      }
+    },
+    {
+      "id": "clases-de-aplicaciones-a1-y-a2-en-consolas",
+      "heading": "A1 frente a A2: por qué importan las operaciones aleatorias (IOPS)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un sistema operativo o un videojuego carga texturas, archivos de audio y miles de pequeños ficheros de configuración dispersos, la velocidad secuencial deja de ser la protagonista y entran en juego las IOPS (operaciones de entrada/salida por segundo). La SD Association creó la etiqueta Application Performance Class (A1 y A2) precisamente para medir ese rendimiento aleatorio.",
+        "Una tarjeta A1 garantiza un mínimo de 1.500 IOPS en lectura aleatoria y 500 IOPS en escritura aleatoria. Una tarjeta A2 sube el listón a 4.000 IOPS en lectura y 2.000 IOPS en escritura, además de incorporar colas de comandos y caché interna (siempre que el controlador anfitrión soporte dichas funciones). En dispositivos como Steam Deck, ROG Ally o tablets Android, elegir una tarjeta A2 V30 aporta una experiencia notablemente más fluida al instalar parches y abrir juegos desde la SD."
+      ],
+      "table": {
+        "caption": "Resumen de símbolos en tarjetas microSD y qué consola los aprovecha",
+        "headers": [
+          "Símbolo",
+          "Significado Técnico",
+          "Mínimo Garantizado",
+          "Recomendado Para"
+        ],
+        "rows": [
+          [
+            "U1 / V10",
+            "Escritura secuencial mínima",
+            "10 MB/s escritura",
+            "Uso básico, música, cámaras 1080p sencillas"
+          ],
+          [
+            "U3 / V30",
+            "Escritura secuencial mínima",
+            "30 MB/s escritura",
+            "Nintendo Switch, Steam Deck, vídeo 4K"
+          ],
+          [
+            "A1",
+            "Application Class 1",
+            "1.500 / 500 IOPS",
+            "Apps ligeras y juegos en Switch 1"
+          ],
+          [
+            "A2",
+            "Application Class 2",
+            "4.000 / 2.000 IOPS",
+            "Steam Deck, ROG Ally, Legion Go, Android"
+          ],
+          [
+            "UHS-I (I)",
+            "Bus estándar de 1 fila de pines",
+            "Hasta 104 MB/s bus",
+            "Switch 1/OLED, Steam Deck, móviles"
+          ],
+          [
+            "EX (Express)",
+            "Bus PCIe Gen3 NVMe (2 filas)",
+            "Hasta 880–985 MB/s",
+            "Nintendo Switch 2 (obligatorio para juegos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-tarjeta-elegir-switch-switch-2-steam-deck",
+      "heading": "Qué tarjeta comprar según tu consola: Switch, Switch 2, Steam Deck o ROG Ally",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más cara al comprar en Amazon suele darse entre la Nintendo Switch original (2017, Lite y OLED) y la nueva Nintendo Switch 2. En la primera generación, el lector interno está limitado a UHS-I (~104 MB/s teóricos). Comprar una tarjeta UHS-II cara o una microSD Express para una Switch OLED no aportará ni un megabyte extra de velocidad porque la consola no tiene los pines ni el controlador PCIe para leerlas.",
+        "En Nintendo Switch 2 la historia cambia por completo: debido al peso y streaming de texturas de los títulos modernos, la consola exige tarjetas con el sello microSD Express ('EX') para almacenar y ejecutar juegos. Si insertas una tarjeta UHS-I antigua, solo podrás usarla para ver capturas de pantalla o vídeos guardados, no para instalar juegos."
+      ],
+      "bullets": [
+        "Nintendo Switch / Lite / OLED: busca UHS-I + U3 + V30 + A1 o A2 (como SanDisk Extreme o Samsung EVO Plus/PRO Plus).",
+        "Nintendo Switch 2: exige obligatoriamente una tarjeta con logotipo microSD Express ('EX').",
+        "Steam Deck / ASUS ROG Ally / Lenovo Legion Go: lector UHS-I; prioriza siempre tarjetas A2 + V30 para minimizar tiempos de descompresión al descargar juegos de Steam."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta microSD A2 V30 normal en Nintendo Switch 2?",
+      "answer": "No para instalar o ejecutar juegos. Nintendo Switch 2 requiere el ancho de banda PCIe de las tarjetas microSD Express (marcadas con 'EX'). Las tarjetas UHS-I tradicionales A1/A2 solo son compatibles para exportar fotos y vídeos capturados."
+    },
+    {
+      "question": "¿Merece la pena pagar por una tarjeta microSD con logo oficial de Nintendo?",
+      "answer": "A nivel técnico, no. Las tarjetas con licencia de Nintendo suelen ser modelos UHS-I U3 estándar de SanDisk fabricados con los mismos chips que la gama Ultra o Extreme, pero con un sobreprecio por el diseño temático. Una SanDisk Extreme A2 o Samsung PRO Plus ofrece igual o mejor rendimiento por menos dinero."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre U3 y V30 en una tarjeta microSD?",
+      "answer": "Ninguna en cuanto a velocidad mínima garantizada: ambas certifican al menos 30 MB/s de escritura secuencial sostenida. V30 pertenece a la nomenclatura de Video Speed Class más reciente, mientras que U3 es la de UHS Speed Class, por lo que casi todas las tarjetas modernas muestran ambos logos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

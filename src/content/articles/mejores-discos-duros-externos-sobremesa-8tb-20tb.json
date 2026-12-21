@@ -1,0 +1,252 @@
+{
+  "id": 261,
+  "slug": "mejores-discos-duros-externos-sobremesa-8tb-20tb",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-y-discos-externos",
+  "title": "Mejores Discos Duros Externos de Sobremesa (8 TB a 20 TB)",
+  "metaDescription": "Almacenamiento masivo de escritorio con fuente propia para copias 3-2-1 y archivos de estudio: WD Elements Desktop, WD My Book y Seagate Expansion Desktop.",
+  "primaryKeyword": "mejores discos duros externos sobremesa gran capacidad",
+  "secondaryKeywords": [
+    "mejores discos duros externos sobremesa gran capacidad espana",
+    "mejores discos duros externos sobremesa gran capacidad latinoamerica",
+    "comparativa mejores discos duros externos amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Desktop",
+    "WD My Book",
+    "Seagate Expansion Desktop",
+    "SanDisk Desk Drive"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Unidades Externas de Escritorio (HDD 3.5\" / SSD Desk)",
+    "interfaceBus": "USB 3.2 Gen 1 (5 Gbps) y USB 3.2 Gen 2 (10 Gbps)",
+    "compatibleSystems": "PC Windows, Mac, Linux, NAS (como copia USB)",
+    "keyAlert": "Todos los discos de sobremesa de 8 TB a 20 TB requieren enchufe a la red eléctrica (adaptador 12V incluido); no funcionan solo por USB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 2087,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para copias de seguridad masivas de 8 TB a 20 TB al mejor precio por terabyte, el WD Elements Desktop sigue siendo la opción más equilibrada y fácil de encontrar en Amazon. Si necesitas cifrado por hardware con contraseña, elige el WD My Book; si prefieres el menor coste puro en 14–20 TB, el Seagate Expansion Desktop suele liderar ofertas; y si buscas velocidad SSD de 1.000 MB/s en escritorio, el SanDisk Desk Drive juega en otra liga.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores discos externos de sobremesa (8 TB a 20 TB)",
+    "headers": [
+      "Modelo",
+      "Tipo interno",
+      "Capacidades clave",
+      "Velocidad real",
+      "Extras y cifrado",
+      "Precio aprox. (12–16 TB)"
+    ],
+    "rows": [
+      [
+        "WD Elements Desktop",
+        "HDD 3.5\" 5.400/7.200 RPM",
+        "6 TB a 22 TB",
+        "180 – 250 MB/s",
+        "Plug & Play sin software obligatorio",
+        "240 € – 320 €"
+      ],
+      [
+        "WD My Book",
+        "HDD 3.5\" (gama WD)",
+        "4 TB a 22 TB",
+        "180 – 250 MB/s",
+        "Cifrado AES 256-bit por hardware + Acronis",
+        "260 € – 340 €"
+      ],
+      [
+        "Seagate Expansion Desktop",
+        "HDD 3.5\" (Barracuda / Exos según TB)",
+        "4 TB a 24 TB",
+        "170 – 255 MB/s",
+        "Incluye Rescue Data Recovery Services",
+        "225 € – 310 €"
+      ],
+      [
+        "SanDisk Desk Drive",
+        "SSD NVMe interno de escritorio",
+        "4 TB y 8 TB",
+        "~1.000 MB/s",
+        "Silencio total sin vibraciones (USB-C)",
+        "360 € (4 TB) – 650 € (8 TB)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Elements Desktop",
+      "badge": "Mejor Calidad-Precio Global",
+      "bestFor": "Copias de seguridad 3-2-1, archivo fotográfico y biblioteca multimedia doméstica",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A) + Fuente 12V",
+      "speedReadWrite": "190 – 245 MB/s (según capacidad)",
+      "priceRange": "180 € – 390 € / USD (8 TB a 20 TB)",
+      "keySpecs": [
+        "Formato de escritorio vertical con disco duro interno de 3.5 pulgadas",
+        "A partir de 12 TB suele montar unidades llenas de helio más frescas y rápidas",
+        "Compatible directo con Windows (NTFS) y reformateable a exFAT/APFS para Mac"
+      ],
+      "pros": [
+        "Coste por terabyte muy competitivo en capacidades de 12 TB, 16 TB y 20 TB",
+        "Funcionamiento directo Plug & Play sin software intrusivo ni cifrado forzoso",
+        "Carcasa sobria con buena ventilación pasiva trasera y goma antivibración"
+      ],
+      "cons": [
+        "Utiliza conector Micro-B USB 3.0 en lugar de USB-C nativo",
+        "No incluye cifrado por hardware con contraseña (para eso existe el My Book)"
+      ],
+      "analysis": "El WD Elements Desktop es el estándar de facto cuando quieres guardar terabytes de datos fuera del ordenador sin complicarte la vida. A diferencia de los discos portátiles de 2.5 pulgadas (que a partir de 4–5 TB usan grabación SMR lenta), los modelos de sobremesa de 8 TB en adelante montan discos de 3.5 pulgadas con tecnología CMR mucho más estable en copias largas. En pruebas sostenidas copiando carpetas de 500 GB, los modelos de 12 TB a 20 TB mantienen tasas de entre 200 y 245 MB/s sin desplomes bruscos, además de funcionar sorprendentemente frescos gracias a los platos sellados con helio en las capacidades altas. Es la unidad que recomendamos para tener conectada de forma puntual al hacer tu copia semanal y guardarla después desconectada en un lugar seguro.",
+      "queryES": "WD Elements Desktop disco duro externo",
+      "queryUS": "WD Elements Desktop external hard drive"
+    },
+    {
+      "name": "WD My Book",
+      "badge": "Mejor con Cifrado Hardware",
+      "bestFor": "Backup de documentos sensibles, estudios contables y usuarios que exigen contraseña",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B) + Fuente 12V",
+      "speedReadWrite": "190 – 245 MB/s",
+      "priceRange": "200 € – 410 € / USD (8 TB a 22 TB)",
+      "keySpecs": [
+        "Cifrado por hardware AES de 256 bits integrado en la controladora",
+        "Incluye software WD Discovery / Acronis True Image para copias programadas",
+        "3 años de garantía limitada del fabricante (frente a 2 años del Elements en ciertas regiones)"
+      ],
+      "pros": [
+        "Protege tus datos con contraseña sin consumir recursos del procesador",
+        "Diseño tipo libro elegante y estable para tener fijo sobre la mesa",
+        "Suele ofrecer mayor garantía oficial en Europa que la gama Elements"
+      ],
+      "cons": [
+        "Si falla la placa puente USB del My Book, recuperar los datos cifrados es más complejo",
+        "Ligeramente más caro que el WD Elements a igualdad de terabytes"
+      ],
+      "analysis": "Por dentro, el WD My Book comparte la misma base mecánica fiable que el WD Elements Desktop, pero añade una capa de seguridad muy valorada por autónomos y fotógrafos: cifrado AES de 256 bits gestionado directamente por el chip puente de la carcasa. Esto significa que si alguien se lleva el disco de tu estudio o casa, no podrá leer ni un solo archivo sin introducir tu contraseña en WD Security. Además, suele incorporar un año adicional de garantía oficial frente a la serie básica en varios mercados. Eso sí, recuerda que si no activas la contraseña el cifrado sigue ahí de forma transparente en el chip puente, por lo que conviene mantener siempre una segunda copia en otro soporte por si la electrónica externa fallara algún día.",
+      "queryES": "WD My Book disco duro externo",
+      "queryUS": "WD My Book external hard drive"
+    },
+    {
+      "name": "Seagate Expansion Desktop",
+      "badge": "Mejor Precio en 14–20 TB",
+      "bestFor": "Quienes buscan la máxima capacidad al menor precio por terabyte en ofertas",
+      "interfaceSpec": "USB 3.0 / 3.2 Gen 1 + Fuente 12V",
+      "speedReadWrite": "175 – 255 MB/s",
+      "priceRange": "175 € – 380 € / USD (8 TB a 24 TB)",
+      "keySpecs": [
+        "Capacidades hasta 24 TB con discos internos de 3.5 pulgadas de alta densidad",
+        "Incluye servicio Rescue Data Recovery Services durante el periodo de garantía",
+        "Compatible con Windows y Mac sin necesidad de drivers adicionales"
+      ],
+      "pros": [
+        "Frecuentes rebajas en Amazon que lo dejan como el más barato por terabyte",
+        "Incluye servicio oficial de recuperación de datos en laboratorio (Rescue)",
+        "En capacidades de 14 TB+ suele montar discos de gama empresarial Exos muy rápidos"
+      ],
+      "cons": [
+        "Carcasa algo más ruidosa y con mayor resonancia acústica que los modelos de WD",
+        "Las versiones de 8 TB pueden variar en RPM y nivel de ruido según lote"
+      ],
+      "analysis": "El Seagate Expansion Desktop es el rival directo del WD Elements y destaca especialmente cuando buscas capacidades de 14 TB, 16 TB o 20 TB al mínimo coste posible. Un punto diferencial muy relevante es que Seagate incluye en la mayoría de regiones su plan Rescue Data Recovery Services, que cubre un intento de recuperación profesional en laboratorio si el disco sufre un fallo mecánico o accidental durante la garantía. En transferencia secuencial se mueve entre 180 y 250 MB/s en modelos grandes, aunque su chasis plástico transmite ligeramente más vibración sobre escritorios de madera hueca; colocar debajo una pequeña alfombrilla de goma elimina ese zumbido por completo.",
+      "queryES": "Seagate Expansion Desktop disco duro externo",
+      "queryUS": "Seagate Expansion Desktop external hard drive"
+    },
+    {
+      "name": "SanDisk Desk Drive",
+      "badge": "Alternativa SSD Ultra Rápida",
+      "bestFor": "Editores de vídeo, fotógrafos y usuarios de Mac Studio que odian el ruido mecánico",
+      "interfaceSpec": "USB 3.2 Gen 2 Type-C (10 Gbps) + Fuente externa",
+      "speedReadWrite": "1.000 / 900 MB/s",
+      "priceRange": "360 € – 680 € / USD (4 TB y 8 TB)",
+      "keySpecs": [
+        "Almacenamiento 100% en estado sólido (SSD) en formato de escritorio compacto",
+        "Velocidad de lectura hasta 1.000 MB/s (4 veces más rápido que un HDD de sobremesa)",
+        "Cero piezas móviles: silencio absoluto y resistencia a vibraciones en la mesa"
+      ],
+      "pros": [
+        "Multiplica por 4 o 5 la velocidad de copia y permite editar vídeo 4K directamente",
+        "Totalmente silencioso: sin zumbidos de motor ni chasquidos de cabezales",
+        "Conector USB-C moderno y formato reducido ideal junto a un Mac mini o portátil"
+      ],
+      "cons": [
+        "Coste por terabyte mucho más elevado que un HDD de 16 TB",
+        "Tope actual en 8 TB; requiere igualmente enchufe a la pared pese a ser SSD"
+      ],
+      "analysis": "El SanDisk Desk Drive rompe la regla tradicional de los discos de sobremesa al sustituir el disco mecánico de 3.5 pulgadas por un SSD interno de gran capacidad. Aunque sigue necesitando toma de corriente externa y cuesta mucho más por gigabyte, ofrece dos ventajas imposibles para un HDD: silencio absoluto sobre el escritorio y velocidades sostenidas cercanas a 1.000 MB/s mediante USB-C. Si trabajas con bibliotecas enormes de Lightroom, proyectos de DaVinci Resolve o máquinas virtuales y te desespera esperar horas a que termine una copia a 200 MB/s, el modelo de 8 TB ofrece un equilibrio brillante entre capacidad de escritorio y agilidad SSD.",
+      "queryES": "SanDisk Desk Drive 8TB SSD",
+      "queryUS": "SanDisk Desk Drive 8TB SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-disco-sobremesa-y-no-portatil",
+      "heading": "Por qué a partir de 8 TB debes comprar un disco de sobremesa y no portátil",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios buscan discos portátiles de 2.5 pulgadas (sin enchufe) de 5 TB o 6 TB para ahorrar espacio, pero es una trampa técnica cuando necesitas capacidad real y copias fiables. Los discos portátiles de 4 TB a 6 TB utilizan grabación magnética solapada (SMR) de 5.400 RPM muy compacta, cuya velocidad de escritura cae por debajo de 40–50 MB/s en cuanto copias varias decenas de gigabytes seguidos.",
+        "En cambio, los discos duros externos de sobremesa de 8 TB a 20 TB alojan discos internos de 3.5 pulgadas con alimentación dedicada de 12V. Esto permite usar tecnología CMR (Conventional Magnetic Recording) en casi todas las capacidades grandes, ofreciendo velocidades sostenidas de 180 a 250 MB/s de principio a fin y mucha mayor fiabilidad térmica."
+      ],
+      "bullets": [
+        "Un HDD portátil de 5 TB tarda ~30 horas en llenarse si cae en zona SMR; uno de sobremesa de 8 TB tarda ~10 horas.",
+        "Los discos de 3.5 pulgadas tienen menor densidad forzada por plato y soportan mejor ciclos largos de escritura.",
+        "El precio por terabyte en 12 TB o 16 TB de escritorio suele ser entre un 35% y un 45% más barato que comprar varios discos portátiles."
+      ]
+    },
+    {
+      "id": "estrategia-3-2-1-y-temperatura",
+      "heading": "Cómo usarlos en una estrategia de copias 3-2-1 sin acortar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Aunque estos discos pueden permanecer encendidos en un escritorio, están pensados principalmente para copias de seguridad externas o archivo frío/templado, no para operar 24/7 como un servidor NAS con múltiples usuarios simultáneos.",
+        "Si vas a volcar 6 TB de golpe el primer día, deja la unidad en posición vertical sobre una superficie plana y con al menos cinco centímetros libres detrás para que el aire circule por las rejillas. Evita apilar libros encima de la carcasa o meterla dentro de un cajón cerrado mientras trabaja."
+      ],
+      "callout": {
+        "label": "Regla de Oro para Backup",
+        "text": "Nunca confíes tus fotos o proyectos a un solo disco externo. Mantén siempre 3 copias de tus datos, en 2 soportes distintos, con al menos 1 copia desconectada de la corriente (para protegerte contra ransomware y subidas de tensión)."
+      }
+    },
+    {
+      "id": "formato-windows-mac-y-cableado",
+      "heading": "Qué sistema de archivos elegir (NTFS, exFAT o APFS)",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los modelos de WD y Seagate vienen formateados de fábrica en NTFS (listos para Windows) o exFAT. Si solo trabajas en Windows, deja NTFS porque es mucho más resistente a cortes de luz inesperados gracias a su registro de transacciones (journaling).",
+        "Si usas un Mac de forma exclusiva (por ejemplo con Time Machine), reformatea el disco en APFS desde Utilidad de Discos antes de copiar nada. Reserva el formato exFAT únicamente si necesitas enchufar ese mismo disco alternativamente en Windows y macOS, y recuerda expulsar siempre la unidad de forma segura antes de desenchufar el cable USB o la fuente de alimentación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la capacidad y modelo ideal entre 8 TB y 20 TB",
+    "paragraphs": [
+      "El punto dulce actual en relación precio por terabyte suele situarse entre los 12 TB y los 16 TB. Comprar un modelo de 8 TB a veces cuesta apenas 30 o 40 euros menos que el de 12 TB, por lo que merece la pena calcular cuánto espacio ocuparán tus copias de seguridad en los próximos tres o cuatro años antes de decidir.",
+      "Otro detalle práctico es el tipo de disco interno que contienen: a partir de 12 TB, tanto WD Elements/My Book como Seagate Expansion suelen utilizar unidades selladas con helio derivadas de gamas empresariales o NAS. Estas unidades consumen menos vatios, vibran menos y trabajan entre 5 y 8 °C más frescas que los discos tradicionales llenos de aire de 8 TB o 10 TB.",
+      "Finalmente, decide si necesitas velocidad extrema o capacidad pura. Para archivar vídeos terminados, copias de fotos RAW y backups del sistema, un WD Elements Desktop o Seagate Expansion Desktop de 16 TB es imbatible. Si en cambio necesitas acceder al instante a librerías activas de edición sin escuchar el giro de un disco mecánico, el SanDisk Desk Drive de 8 TB ofrece una experiencia mucho más ágil aunque cueste el doble por terabyte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un disco duro externo de sobremesa solo con el cable USB sin enchufarlo a la luz?",
+      "answer": "No. Los discos internos de 3.5 pulgadas requieren líneas de 12 voltios y picos de amperaje en el arranque que un puerto USB convencional de 5V no puede suministrar. Siempre debes usar el adaptador de corriente incluido en la caja."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre WD Elements Desktop y WD My Book?",
+      "answer": "En rendimiento mecánico son prácticamente idénticos. La diferencia es que el WD My Book incorpora cifrado por hardware AES de 256 bits para proteger el disco con contraseña, incluye software de respaldo Acronis y suele ofrecer un año más de garantía en Europa."
+    },
+    {
+      "question": "¿Se puede sacar el disco duro de la carcasa para meterlo dentro de un PC o NAS (shucking)?",
+      "answer": "Técnicamente sí, pero anula la garantía en la mayoría de casos y los discos WD modernos suelen requerir tapar el pin 3 de alimentación SATA (3.3V) para arrancar en fuentes de PC antiguas. Si quieres un disco interno para NAS o PC, suele ser mejor comprar directamente un WD Red Plus o Seagate IronWolf."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

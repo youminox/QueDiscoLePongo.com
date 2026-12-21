@@ -1,0 +1,181 @@
+{
+  "id": 38,
+  "slug": "como-reemplazar-lector-dvd-laptop-por-segundo-ssd-caddy",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Cómo Sustituir el Lector DVD de tu Laptop por un Segundo Disco (Caddy)",
+  "metaDescription": "Paso a paso para medir si tu lector óptico es de 9.5 mm o 12.7 mm, traspasar el embellecedor frontal y añadir un segundo almacenamiento.",
+  "primaryKeyword": "reemplazar lector dvd por segundo disco ssd caddy",
+  "secondaryKeywords": [
+    "reemplazar lector dvd por segundo disco ssd caddy paso a paso",
+    "reemplazar lector dvd por segundo disco ssd caddy espana latinoamerica",
+    "guia reemplazar lector dvd por"
+  ],
+  "amazonBrandsModels": [
+    "Salcar Caddy 9.5mm",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Optical Bay Caddy (9.5 mm o 12.7 mm)",
+    "interfaceBus": "SATA II / SATA III Slimline 13 pines",
+    "compatibleSystems": "Laptops con unidad óptica DVD/Blu-ray",
+    "keyAlert": "Mide con regla el grosor exacto de tu lector DVD (9.5 mm o 12.7 mm) antes de pedir el Caddy"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1387,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sustituir el lector de DVD de un portátil por un adaptador Caddy permite tener dos discos internos a la vez: un SSD nuevo para Windows y el HDD antiguo para datos. Solo debes retirar un tornillo inferior para extraer la grabadora, medir si mide 9,5 mm o 12,7 mm de grosor, traspasar su embellecedor frontal al Caddy y atornillar el segundo disco dentro.",
+  "products": [
+    {
+      "name": "Salcar Adaptador Caddy SATA 9.5mm (2nd HDD/SSD)",
+      "badge": "Caddy Universal Recomendado",
+      "bestFor": "Portátiles con lector óptico delgado de 9,5 mm (verifica si necesitas 12,7 mm)",
+      "interfaceSpec": "Slimline SATA 13 pines a SATA 22 pines (2,5\")",
+      "speedReadWrite": "Hasta 6 Gbps (depende del puerto de la placa)",
+      "priceRange": "10 € – 15 € / USD",
+      "keySpecs": [
+        "Chasis de aluminio ligero que ayuda a disipar calor",
+        "Compatible con SSD/HDD SATA de 2,5\" (7 mm y 9,5 mm)",
+        "Incluye mini destornillador y tornillos de fijación lateral"
+      ],
+      "pros": [
+        "Instalación limpia aprovechando el embellecedor original de la laptop",
+        "Interruptor interno de compatibilidad para placas HP/Lenovo/Dell",
+        "Precio muy bajo frente a comprar un SSD de gran capacidad"
+      ],
+      "cons": [
+        "Debes elegir exactamente la versión de 9,5 mm o 12,7 mm según tu lector",
+        "En algunos portátiles muy antiguos el puerto del DVD es SATA I/II"
+      ],
+      "analysis": "El adaptador Caddy de Salcar resuelve la ampliación de almacenamiento en laptops veteranas sin renunciar al disco duro original. Su chasis de aluminio y los cuatro tornillos laterales mantienen el disco firme sin vibraciones, mientras que las pestañas frontales estándar permiten encajar la tapa plástica de tu lector DVD para que el lateral del portátil conserve su estética de fábrica.",
+      "queryES": "Salcar Caddy 9.5mm segundo disco duro laptop",
+      "queryUS": "Salcar 9.5mm SATA HDD SSD Caddy"
+    },
+    {
+      "name": "Crucial BX500 500GB SATA 2.5\"",
+      "badge": "Compañero Ideal para el Sistema",
+      "bestFor": "Instalar Windows y programas en la bahía principal mientras el HDD pasa al Caddy",
+      "interfaceSpec": "SATA III 6 Gbps (7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "35 € – 48 € / USD",
+      "keySpecs": [
+        "Formato 2,5 pulgadas y 7 mm de grosor",
+        "Bajo consumo eléctrico ideal para uso en batería",
+        "120 TBW de resistencia y 3 años de garantía"
+      ],
+      "pros": [
+        "Coste muy contenido para combinarlo con un Caddy",
+        "Mejora radical de tiempos de arranque frente al HDD original",
+        "Ligero y fresco para trabajar junto a otro disco en el chasis"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada para cargas pesadas continuas",
+        "Capacidades altas pueden utilizar memoria QLC"
+      ],
+      "analysis": "Combinar un Crucial BX500 de 500 GB con un Caddy de 12 euros es la fórmula más rentable para revitalizar un portátil con lector óptico. Colocando el BX500 en el hueco principal del disco duro y moviendo tu HDD de 1 TB al Caddy, consigues velocidad de SSD en el sistema operativo y mantienes todo tu archivo histórico de fotos y vídeos.",
+      "queryES": "Crucial BX500 500GB SSD SATA",
+      "queryUS": "Crucial BX500 500GB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-95mm-vs-127mm",
+      "heading": "Paso 1: Cómo Saber si Tu Lector DVD Es de 9,5 mm o 12,7 mm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el Caddy en Amazon o cualquier tienda, debes comprobar el grosor exacto de tu unidad óptica. Existen dos estándares universales para portátiles: 9,5 mm (habitual en equipos desde 2012 en adelante) y 12,7 mm (común en laptops más gruesas fabricadas entre 2007 y 2013). Si pides el tamaño equivocado, el Caddy de 12,7 mm no entrará en un hueco de 9,5 mm, y uno de 9,5 mm quedará bailando y sin alinear en un hueco de 12,7 mm.",
+        "La forma más precisa de comprobarlo es extraer el lector DVD en un minuto. Apaga el portátil, desconecta el cargador y retira la batería si es extraíble. En la base inferior verás un único tornillo marcado con un icono de disco óptico (suele estar a unos 10 o 12 cm del borde del lector). Quita ese tornillo, introduce un clip o destornillador fino en el agujero de expulsión de emergencia frontal o tira suavemente de la bandeja hacia fuera, y mide el grosor de la carcasa metálica del lector con una regla."
+      ],
+      "table": {
+        "caption": "Comparativa de medidas de Caddy para bahía óptica de portátil",
+        "headers": [
+          "Medida del Caddy",
+          "Época habitual del portátil",
+          "Conector interno",
+          "Qué ocurre si te equivocas"
+        ],
+        "rows": [
+          [
+            "9,5 mm (Slim)",
+            "Portátiles 2012 – 2018",
+            "SATA Slimline (13 pines)",
+            "No encaja en huecos de 12,7 mm (queda suelto y desalineado)"
+          ],
+          [
+            "12,7 mm (Standard)",
+            "Portátiles 2007 – 2013",
+            "SATA Slimline (13 pines)",
+            "Físicamente imposible de introducir en bahías de 9,5 mm"
+          ],
+          [
+            "IDE / PATA antiguo",
+            "Portátiles anteriores a 2007",
+            "Conector ancho de 50 pines",
+            "No compatible con Caddy SATA estándar (requiere Caddy IDE a SATA)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-poner-ssd-principal",
+      "heading": "Paso 2: Qué Disco Va en la Bahía Principal y Cuál en el Caddy",
+      "level": 2,
+      "paragraphs": [
+        "Este es el detalle técnico que mucha gente pasa por alto y que marca la diferencia en rendimiento y estabilidad. Aunque el Caddy funciona con cualquier disco de 2,5 pulgadas, en muchos portátiles antiguos el puerto SATA donde iba conectado el lector de DVD está limitado a velocidad SATA II (3 Gbps) o incluso SATA I, mientras que la bahía principal del disco duro funciona a SATA III (6 Gbps).",
+        "Por esa razón, la regla recomendada es instalar siempre el SSD nuevo con el sistema operativo en la bahía principal interna del portátil, y colocar el disco duro mecánico viejo (o un segundo SSD secundario de datos) dentro del Caddy. Además, muchas BIOS antiguas no permiten arrancar Windows desde el puerto del lector óptico con la misma facilidad que desde el puerto SATA primario."
+      ],
+      "callout": {
+        "label": "Ahorra Energía y Ruido",
+        "text": "Si colocas tu HDD mecánico antiguo en el Caddy solo para guardar películas o copias de seguridad, puedes configurar Windows en Opciones de Energía para que apague ese segundo disco tras 5 o 10 minutos de inactividad, ahorrando batería y eliminando zumbidos cuando no lo usas."
+      }
+    },
+    {
+      "id": "traspasar-embellecedor-y-soporte",
+      "heading": "Paso 3: Traspasar el Soporte Trasero y el Embellecedor Frontal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tengas ambos componentes en la mano, fíjate en dos piezas metálicas o plásticas atornilladas a tu lector DVD original que debes reutilizar en el Caddy para que quede idéntico al de fábrica:",
+        "En primer lugar, en la parte trasera del lector DVD suele haber una pequeña pletina metálica con dos mini tornillos; es el anclaje donde entra el tornillo inferior del portátil para que la unidad no se salga. Desatorníllala del DVD y móntala exactamente en los mismos agujeros traseros del Caddy.",
+        "En segundo lugar, presiona con cuidado las dos o tres pestañas plásticas que sujetan el embellecedor frontal (la tapita del color de tu laptop con el botón de expulsión) al lector DVD, retíralo sin forzar y encájalo a presión en el frontal del Caddy. Por último, introduce tu segundo disco en el Caddy, aprieta los cuatro tornillos laterales incluidos, desliza el conjunto en la laptop y coloca el tornillo inferior de bloqueo."
+      ]
+    },
+    {
+      "id": "que-hacer-si-no-arranca-o-se-cuelga",
+      "heading": "Solución Rápida si el Caddy No Detecta el Disco o Impide Apagar el PC",
+      "level": 2,
+      "paragraphs": [
+        "Algunos portátiles de marcas como HP, Dell o Lenovo utilizan una señal de diagnóstico en uno de los pines del conector Slimline del DVD que, en casos concretos, puede impedir que el equipo reconozca el disco en el Caddy o provocar que Windows se reinicie en lugar de apagarse por completo.",
+        "Por eso la mayoría de Caddys modernos de calidad (como el Salcar o similares) esconden un diminuto interruptor deslizante de 2 o 3 posiciones en la parte trasera de su placa electrónica. Si al encender el equipo no aparece el segundo disco en Administración de discos de Windows, apaga el portátil, extrae el Caddy, mueve ese pequeño interruptor a la siguiente posición y vuelve a probar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir usando mi lector de DVD fuera del portátil después de quitarlo?",
+      "answer": "Sí. Por unos 8 a 12 euros puedes comprar una carcasa externa USB Slimline SATA para unidades ópticas de 9,5 mm o 12,7 mm. Solo tienes que deslizar tu grabadora antigua dentro y tendrás un lector de DVD externo por USB para cuando necesites leer algún disco puntual."
+    },
+    {
+      "question": "¿El Caddy afecta a la ventilación o al calentamiento del portátil?",
+      "answer": "Prácticamente no. El hueco de la unidad óptica está aislado en el borde del chasis, lejos del disipador del procesador. Un SSD de 2,5 pulgadas consume poca energía y genera menos calor y vibraciones que el propio motor del lector de DVD girando un disco."
+    },
+    {
+      "question": "¿Tengo que formatear mi disco duro antiguo si lo paso al Caddy?",
+      "answer": "No es obligatorio de inmediato, pero si antes tenía instalado Windows y vas a arrancar desde el nuevo SSD, conviene asegurarse en la BIOS de que el orden de arranque prioriza el SSD. Una vez dentro de Windows, puedes copiar tus carpetas y formatear las particiones antiguas de sistema del HDD para recuperar todo su espacio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

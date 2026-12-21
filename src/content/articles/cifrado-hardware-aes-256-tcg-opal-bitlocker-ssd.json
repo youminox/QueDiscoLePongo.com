@@ -1,0 +1,194 @@
+{
+  "id": 254,
+  "slug": "cifrado-hardware-aes-256-tcg-opal-bitlocker-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Cifrado por Hardware AES-256, TCG Opal y BitLocker en SSD",
+  "metaDescription": "Impacto real de BitLocker por software frente al cifrado por hardware del SSD en rendimiento, seguridad en portátiles y recuperación de claves.",
+  "primaryKeyword": "cifrado hardware aes 256 bitlocker ssd",
+  "secondaryKeywords": [
+    "cifrado hardware aes 256 bitlocker ssd paso a paso",
+    "cifrado hardware aes 256 bitlocker ssd espana latinoamerica",
+    "guia cifrado hardware aes 256"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "Kingston KC600"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe / SATA 2.5\" / mSATA",
+    "interfaceBus": "PCIe 4.0 x4 NVMe / SATA III 6 Gbps",
+    "compatibleSystems": "PC y portátiles Windows 10/11 Pro/Home (con TPM 2.0)",
+    "keyAlert": "Windows usa cifrado por software por defecto incluso en SSDs con TCG Opal 2.0, salvo que configures eDrive manualmente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1542,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cifrado por hardware AES-256 (TCG Opal 2.0 / eDrive) delega el cálculo criptográfico al propio controlador del SSD sin penalizar la CPU ni la velocidad aleatoria 4K. Sin embargo, Windows 10 y 11 activan BitLocker por software de forma predeterminada por seguridad frente a fallos de firmware antiguos, lo que reduce entre un 10 % y un 25 % el rendimiento aleatorio en SSDs NVMe muy rápidos, aunque resulta imperceptible en uso cotidiano.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "NVMe SED con TCG Opal 2.0",
+      "bestFor": "Estaciones de trabajo y portátiles de alto rendimiento que requieren NVMe PCIe 4.0 con cifrado hardware completo",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 175 € / USD",
+      "keySpecs": [
+        "Soporte completo AES 256-bit por hardware, TCG Opal 2.0 e IEEE 1667 (eDrive)",
+        "Controladora Samsung Pascal con DRAM LPDDR4 y V-NAND TLC",
+        "Gestión de cifrado y PSID Revert desde Samsung Magician"
+      ],
+      "pros": [
+        "Mantiene velocidades de hasta 7.450 MB/s sin carga adicional de CPU cuando opera en modo eDrive/Opal",
+        "Permite borrado criptográfico instantáneo y recuperación PSID desde su etiqueta"
+      ],
+      "cons": [
+        "Para que Windows delegue BitLocker al hardware requiere configuración previa en Directiva de grupo y reinstalación",
+        "Su ventaja sobre BitLocker por software solo se aprecia en cargas muy intensivas de E/S aleatoria"
+      ],
+      "analysis": "El Samsung 990 PRO es uno de los pocos SSD NVMe de consumo que conserva compatibilidad completa con TCG Opal 2.0 y Microsoft eDrive (IEEE 1667), funciones que muchos competidores económicos eliminan para ahorrar costes de validación. Si trabajas con grandes bases de datos locales o compilaciones en un portátil corporativo con políticas de cifrado obligatorio, aprovechar su motor criptográfico integrado evita el consumo extra de batería y la ligera caída en escrituras aleatorias 4K que introduce el cifrado por software.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    },
+    {
+      "name": "Kingston KC600",
+      "badge": "SATA con Cifrado Completo",
+      "bestFor": "Portátiles antiguos y PCs de oficina que necesitan actualizar a SSD SATA seguro con TCG Opal",
+      "interfaceSpec": "SATA III 6 Gbps (2,5\" y mSATA)",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "58 € – 115 € / USD",
+      "keySpecs": [
+        "Cifrado hardware XTS-AES 256-bit, TCG Opal 2.0 y eDrive (IEEE 1667)",
+        "Controladora Silicon Motion SM2259 con caché DRAM física",
+        "Memoria 3D TLC NAND con resistencia hasta 600 TBW (1 TB)"
+      ],
+      "pros": [
+        "No satura procesadores antiguos de 2 o 4 núcleos al cifrar o descifrar datos",
+        "Disponible en formatos de 2,5 pulgadas y mSATA para flotas empresariales"
+      ],
+      "cons": [
+        "Limitado al techo de 550 MB/s propios del bus SATA III",
+        "Algo más caro que modelos SATA básicos sin DRAM ni soporte Opal"
+      ],
+      "analysis": "En portátiles empresariales con procesadores más modestos o en equipos sin ranura NVMe, activar BitLocker por software puede notarse más durante transferencias largas. El Kingston KC600 resuelve ese cuello de botella integrando cifrado XTS-AES de 256 bits directamente en su controladora SM2259 junto a memoria 3D TLC y caché DRAM. Además, facilita el despliegue en entornos de empresa compatibles con consolas de gestión TCG Opal o el uso seguro de herramientas como BitLocker eDrive.",
+      "queryES": "Kingston KC600 SSD SATA",
+      "queryUS": "Kingston KC600 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cifrado-hardware-sed-tcg-opal",
+      "heading": "Cómo funciona el cifrado por hardware (SED, TCG Opal 2.0 y eDrive)",
+      "level": 2,
+      "paragraphs": [
+        "Un SSD con autocifrado o SED (Self-Encrypting Drive) genera y almacena una clave de cifrado aleatoria de 256 bits directamente dentro de su propia controladora desde el primer día de fábrica. Todo lo que entra en las celdas NAND se cifra y descifra al vuelo mediante un bloque de hardware AES dedicado en el silicio del SSD, de modo que la unidad trabaja exactamente a su velocidad máxima nominal y sin consumir ciclos de tu procesador.",
+        "Para que ese cifrado sea realmente seguro y no un simple adorno transparente, necesita un estándar de autenticación que bloquee la clave hasta que el usuario introduzca su contraseña o el chip TPM del portátil la valide. Ahí entran TCG Opal 2.0 (el estándar abierto del Trusted Computing Group) e IEEE 1667 (conocido en Windows como eDrive), que permiten a sistemas operativos o software especializado tomar el control del bloqueo previo al arranque."
+      ],
+      "bullets": [
+        "Cifrado por hardware AES-256: ocurre en la controladora del SSD con impacto nulo en CPU y velocidad.",
+        "TCG Opal 2.0: estándar de gestión de claves utilizado por herramientas empresariales, VeraCrypt/sedutil y fabricantes como Samsung o Kingston.",
+        "Microsoft eDrive (IEEE 1667): extensión que permite a BitLocker delegar el cifrado al propio SSD en lugar de hacerlo por software."
+      ]
+    },
+    {
+      "id": "por-que-windows-usa-bitlocker-software-por-defecto",
+      "heading": "Por qué Windows activa BitLocker por software incluso en SSDs compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un SSD con sello TCG Opal 2.0 esperando que BitLocker lo utilice automáticamente sin perder rendimiento, pero al comprobarlo con el comando manage-bde -status descubren que el método dice XTS-AES 128 o XTS-AES 256 (software). Esto no es un error de tu PC: tras descubrirse vulnerabilidades graves en el firmware de varios SSDs SED comerciales en 2018, Microsoft cambió la política predeterminada de Windows 10 y Windows 11 para forzar el cifrado por software.",
+        "El cifrado por software de BitLocker utiliza las instrucciones AES-NI integradas en todos los procesadores Intel y AMD modernos. Aunque exige que la CPU cifre cada bloque antes de enviarlo al SSD, ofrece una ventaja de seguridad importante: la implementación criptográfica es auditada y parcheada directamente por Windows Update, sin depender de que el fabricante del SSD publique actualizaciones de firmware."
+      ],
+      "callout": {
+        "label": "Cómo Comprobar tu Modo Actual en Windows",
+        "text": "Abre Símbolo del sistema como administrador y ejecuta: manage-bde -status C:. Si indica Cifrado por hardware, tu SSD está trabajando con eDrive; si muestra XTS-AES 128 o 256 sin mención a hardware, Windows está cifrando mediante la CPU."
+      }
+    },
+    {
+      "id": "impacto-real-rendimiento-y-bateria",
+      "heading": "Impacto real en rendimiento, latencia y batería frente a un SSD sin cifrar",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas sintéticas sobre SSDs NVMe PCIe 4.0 de gama alta capaces de superar los 7.000 MB/s, activar BitLocker por software suele dejar casi intacta la lectura secuencial, pero puede recortar entre un 10 % y un 25 % las operaciones aleatorias 4K de baja profundidad de cola (QD1) y aumentar ligeramente el consumo de CPU en copias sostenidas. En un SSD PCIe 3.0 o SATA, la diferencia es aún menor.",
+        "En el uso real diario —arrancar Windows, abrir el navegador, editar documentos o jugar— ese margen resulta prácticamente imperceptible. Solo los usuarios que mueven gigabytes constantes en portátiles ultrafinos con batería justa o en estaciones de trabajo con cargas intensas de E/S notan un beneficio tangible al configurar el cifrado por hardware."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: BitLocker por software vs. Cifrado por hardware (Opal/eDrive)",
+        "headers": [
+          "Característica",
+          "BitLocker por Software (Windows)",
+          "Hardware SED (TCG Opal / eDrive)",
+          "SSD sin cifrado"
+        ],
+        "rows": [
+          [
+            "Impacto en lectura/escritura 4K",
+            "Reducción del 10 % – 25 % en NVMe rápidos",
+            "0 % (velocidad nativa completa)",
+            "0 % (velocidad nativa)"
+          ],
+          [
+            "Carga sobre la CPU / batería",
+            "Ligero incremento bajo E/S intensa",
+            "Nula; todo ocurre en el SSD",
+            "Nula"
+          ],
+          [
+            "Seguridad ante robo del portátil",
+            "Muy alta (auditada por Microsoft + TPM 2.0)",
+            "Alta (depende de la calidad del firmware)",
+            "Nula; datos legibles al sacar el SSD"
+          ],
+          [
+            "Facilidad de activación",
+            "Inmediata en 1 clic sin formatear",
+            "Compleja (requiere BIOS, directiva y reinstalar)",
+            "Por defecto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "recuperacion-claves-tpm-y-psid-revert",
+      "heading": "Claves de recuperación, chip TPM y qué es el código PSID Revert",
+      "level": 2,
+      "paragraphs": [
+        "El mayor peligro del cifrado en un portátil o PC doméstico no es perder rendimiento, sino perder el acceso a tus propios archivos. En Windows 11, muchos equipos activan el cifrado del dispositivo automáticamente al iniciar sesión con una cuenta Microsoft, guardando la clave de recuperación de 48 dígitos en la nube. Si actualizas la BIOS, cambias la placa base o desactivas el módulo TPM 2.0 en la configuración, Windows te pedirá esa clave exacta en el arranque.",
+        "Por su parte, si alguna vez bloqueas un SSD mediante TCG Opal y olvidas la contraseña de administrador, no podrás formatearlo ni siquiera desde otro PC. Para esos casos, unidades como el Samsung 990 PRO y el Kingston KC600 llevan impreso en la pegatina física un código alfanumérico de 32 caracteres llamado PSID. Introduciendo ese código en la utilidad del fabricante (PSID Revert), la controladora destruye la clave interna y devuelve el SSD a estado de fábrica vacío en segundos."
+      ],
+      "bullets": [
+        "Guarda siempre una copia impresa o en un gestor de contraseñas externo de tu clave de recuperación de 48 dígitos de BitLocker.",
+        "Antes de actualizar la BIOS de tu portátil, suspende temporalmente BitLocker desde la configuración de Windows para evitar bloqueos inesperados.",
+        "No retires ni rayes la etiqueta física de tu SSD si usas TCG Opal, ya que allí viene impreso el código PSID de rescate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo rendimiento en juegos si tengo BitLocker activado en Windows 11?",
+      "answer": "En la gran mayoría de juegos el impacto en FPS es prácticamente cero. Como los procesadores actuales disponen de aceleración AES-NI dedicada, los tiempos de carga de niveles apenas varían unas décimas de segundo frente a un SSD sin cifrar."
+    },
+    {
+      "question": "¿Puedo pasar de BitLocker por software a cifrado por hardware sin borrar el disco?",
+      "answer": "No. Para usar Microsoft eDrive (IEEE 1667) en un SSD compatible con TCG Opal 2.0 debes habilitar la directiva de grupo correspondiente, asegurarte de que la unidad esté en estado de fábrica sin inicializar (o hacer un Secure Erase / PSID Revert) e instalar Windows desde cero en modo UEFI."
+    },
+    {
+      "question": "¿Qué hago si Windows me pide la clave de recuperación de BitLocker tras actualizar la BIOS?",
+      "answer": "Inicia sesión desde tu móvil u otro ordenador en account.microsoft.com/devices/recoverykey con la cuenta asociada al equipo para consultar los 48 dígitos. Una vez dentro de Windows, conviene suspender y reactivar la protección para que el chip TPM vuelva a sellar la clave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

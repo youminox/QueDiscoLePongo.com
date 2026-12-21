@@ -1,0 +1,191 @@
+{
+  "id": 32,
+  "slug": "funciona-ssd-pcie-4-0-en-ranura-pcie-3-0",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "¿Funciona un SSD PCIe 4.0 en una Ranura PCIe 3.0? Velocidad Real",
+  "metaDescription": "Explicamos la retrocompatibilidad completa entre PCIe 3.0, 4.0 y 5.0, qué velocidad máxima obtendrás y cuándo compensa comprar Gen4.",
+  "primaryKeyword": "ssd pcie 4 0 en placa pcie 3 0",
+  "secondaryKeywords": [
+    "ssd pcie 4 0 en placa pcie 3 0 paso a paso",
+    "ssd pcie 4 0 en placa pcie 3 0 espana latinoamerica",
+    "guia ssd pcie 4 0"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "WD_BLACK SN770"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 Key M (NVMe)",
+    "interfaceBus": "Retrocompatibilidad PCIe 5.0 / 4.0 / 3.0 x4",
+    "compatibleSystems": "PC sobremesa, Laptops Windows, Mac (con adaptador), PS5 (solo Gen4)",
+    "keyAlert": "Una ranura PCIe 3.0 x4 limita la velocidad secuencial máxima a unos 3.500 MB/s"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1529,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, un SSD NVMe PCIe 4.0 funciona perfectamente en una ranura M.2 PCIe 3.0 sin adaptadores ni configuraciones especiales en la BIOS. El protocolo PCI Express es totalmente retrocompatible: el SSD negociará automáticamente la velocidad de la placa base (hasta unos 3.500 MB/s reales en 4 carriles) y trabajará con normalidad, incluso más fresco que en una ranura Gen4.",
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Equilibrio PCIe 3.0 / 4.0",
+      "bestFor": "Equipos PCIe 3.0 que buscan fiabilidad TLC y bajo consumo sin pagar de más",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB)",
+      "speedReadWrite": "4.150 / 4.150 MB/s (tope de ~3.500 MB/s en Gen3)",
+      "priceRange": "65 € – 120 € / USD",
+      "keySpecs": [
+        "Memoria 3D TLC NAND de larga vida útil",
+        "Consumo muy bajo en reposo y temperaturas contenidas",
+        "Diseño de una sola cara compatible con portátiles antiguos"
+      ],
+      "pros": [
+        "Satura al 100 % el ancho de banda de cualquier ranura PCIe 3.0 x4",
+        "Cuesta igual o menos que muchos SSDs PCIe 3.0 antiguos"
+      ],
+      "cons": [
+        "En PCIe 3.0 pierdes unos 650 MB/s de su techo secuencial"
+      ],
+      "analysis": "El WD Blue SN580 es el ejemplo perfecto de por qué ya no tiene sentido buscar SSDs PCIe 3.0 descatalogados. Aunque es una unidad PCIe 4.0 de 4.150 MB/s, su precio en Amazon suele igualar al de unidades Gen3 antiguas, pero incorpora una controladora más moderna, memoria TLC más densa y un consumo eléctrico inferior. Al conectarlo en un portátil o placa base PCIe 3.0 x4, entrega cerca de 3.500 MB/s sostenidos sin calentarse.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Pensado para futura actualización",
+      "bestFor": "Quienes usan ahora un PC PCIe 3.0 pero planean cambiar de placa o equipo pronto",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB)",
+      "speedReadWrite": "5.150 / 4.900 MB/s (tope de ~3.500 MB/s en Gen3)",
+      "priceRange": "72 € – 135 € / USD",
+      "keySpecs": [
+        "Excelente rendimiento aleatorio 4K incluso limitado a Gen3",
+        "600 TBW por terabyte y 5 años de garantía",
+        "Sin disipador grueso, cabe en cualquier placa o portátil"
+      ],
+      "pros": [
+        "Mantiene toda su agilidad en lecturas pequeñas dentro de PCIe 3.0",
+        "Listo para dar 5.150 MB/s cuando migres a un PC Gen4"
+      ],
+      "cons": [
+        "Pagas un pequeño extra por una velocidad pico que tu ranura actual no alcanza"
+      ],
+      "analysis": "Si tu ordenador actual funciona bajo PCIe 3.0 pero sabes que el año que viene cambiarás de placa base o de portátil, el WD_BLACK SN770 te permite aprovechar hoy el tope del bus Gen3 (alrededor de 3.500 MB/s) y desbloquear sus 5.150 MB/s en el futuro equipo. Además, la latencia en accesos aleatorios 4K —clave al arrancar Windows o cargar juegos— apenas depende del techo secuencial de la interfaz.",
+      "queryES": "WD_BLACK SN770 1TB NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-retrocompatibilidad-pcie",
+      "heading": "Cómo negocian la velocidad un SSD PCIe 4.0 y una ranura PCIe 3.0",
+      "level": 2,
+      "paragraphs": [
+        "El estándar PCI Express (PCIe) fue diseñado desde su origen para mantener compatibilidad bidireccional entre generaciones. Esto significa dos cosas muy prácticas: puedes pinchar un SSD PCIe 4.0 (o incluso PCIe 5.0) en una ranura M.2 PCIe 3.0, y también puedes pinchar un SSD PCIe 3.0 antiguo en una ranura PCIe 4.0 o 5.0 moderna.",
+        "Al encender el ordenador, el controlador del SSD y el procesador o chipset de la placa base realizan una negociación automática llamada link training. En milisegundos, ambos acuerdan trabajar bajo el máximo común denominador de la conexión: la generación PCIe más baja presente y el número de carriles (lanes) disponibles en la ranura, que normalmente son cuatro (x4), aunque en algunos portátiles económicos son solo dos (x2).",
+        "No necesitas actualizar drivers especiales ni cambiar opciones escondidas en la BIOS para que ocurra esta negociación. Lo único que debes vigilar es que la ranura M.2 de tu placa base soporte el protocolo NVMe (PCIe) y no sea una ranura exclusivamente SATA, algo que ocurría en portátiles antiguos anteriores a 2018."
+      ],
+      "bullets": [
+        "Mismo conector físico: tanto PCIe 3.0 como 4.0 y 5.0 usan ranura M.2 Key M (una sola muesca en el extremo derecho).",
+        "Mismo voltaje de alimentación: 3,3 V estándar en todas las generaciones M.2 NVMe.",
+        "Cero riesgo eléctrico: un SSD Gen4 no daña una placa base Gen3 ni viceversa.",
+        "Ventaja térmica colateral: al trabajar capado a 3.500 MB/s, el SSD Gen4 consume menos vatios y se calienta bastante menos."
+      ]
+    },
+    {
+      "id": "velocidad-real-maxima-por-generacion",
+      "heading": "Velocidad real que obtendrás según tu ranura (y el truco de los carriles x2)",
+      "level": 2,
+      "paragraphs": [
+        "Cada generación de PCI Express duplica el ancho de banda teórico por carril respecto a la anterior, pero la velocidad real que ves en programas como CrystalDiskMark siempre es algo menor debido a la sobrecarga del protocolo de codificación y cabeceras de datos.",
+        "En una ranura estándar de escritorio o portátil gaming PCIe 3.0 x4 (cuatro carriles), el techo práctico real se sitúa entre 3.400 MB/s y 3.600 MB/s tanto en lectura como en escritura secuencial. Por tanto, si instalas un SSD PCIe 4.0 capaz de alcanzar 7.400 MB/s, su velocidad máxima quedará recortada a la mitad aproximadamente.",
+        "Existe un caso menos conocido en ciertos portátiles ultrafinos o placas base con ranuras secundarias compartidas: las ranuras cableadas a solo dos carriles (PCIe 3.0 x2). En ese escenario, aunque el SSD sea un Gen4 tope de gama, la velocidad secuencial máxima caerá a unos 1.750 MB/s. Aun así, seguirá siendo más del triple de rápido que cualquier SSD SATA de 2,5 pulgadas."
+      ],
+      "table": {
+        "caption": "Límites de velocidad real de un SSD NVMe según la ranura de tu placa base",
+        "headers": [
+          "Ranura de tu PC o Laptop",
+          "Ancho de banda teórico",
+          "Velocidad real máxima (aprox.)",
+          "Comportamiento de un SSD PCIe 4.0"
+        ],
+        "rows": [
+          [
+            "PCIe 3.0 x2 (ranura secundaria/laptop antiguo)",
+            "2 GB/s",
+            "1.700 – 1.800 MB/s",
+            "Funciona, limitado a ~1.750 MB/s"
+          ],
+          [
+            "PCIe 3.0 x4 (estándar 2016–2021)",
+            "4 GB/s",
+            "3.400 – 3.600 MB/s",
+            "Funciona, limitado a ~3.500 MB/s"
+          ],
+          [
+            "PCIe 4.0 x4 (PC moderno / PS5)",
+            "8 GB/s",
+            "7.000 – 7.500 MB/s",
+            "Velocidad completa Gen4"
+          ],
+          [
+            "PCIe 5.0 x4 (AM5 / Intel Z790-Z890)",
+            "16 GB/s",
+            "14.000 – 14.500 MB/s",
+            "Funciona a su tope Gen4 (7.500 MB/s)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Cómo ver a qué velocidad trabaja tu SSD",
+        "text": "Instala la herramienta gratuita CrystalDiskInfo en Windows. En el apartado 'Modo de transferencia' verás dos valores: el actual y el soportado (por ejemplo, PCIe 3.0 x4 | PCIe 4.0 x4). Si el primero marca PCIe 3.0 x4, el disco está funcionando al máximo que permite tu placa base."
+      }
+    },
+    {
+      "id": "se-nota-la-diferencia-en-juegos-y-windows",
+      "heading": "¿Se nota la pérdida de velocidad en Windows, juegos o edición?",
+      "level": 2,
+      "paragraphs": [
+        "En el uso cotidiano, abrir programas, arrancar Windows 11 o cargar partidas en videojuegos modernos depende muchísimo más de las lecturas aleatorias de bloques pequeños (4K QD1) y del tiempo de acceso que de la velocidad secuencial máxima.",
+        "Un buen SSD PCIe 4.0 conectado a una ranura PCIe 3.0 x4 mantiene prácticamente intacta su agilidad en lecturas pequeñas (entre 65 MB/s y 85 MB/s en 4K QD1, que es donde casi ningún SSD satura el bus Gen3). Por eso, pasar de un disco de 3.500 MB/s a uno de 7.400 MB/s apenas recorta 0,3 o 0,5 segundos en la carga de un juego como Cyberpunk 2077 o Baldur's Gate 3.",
+        "¿Dónde sí notarás el techo de los 3.500 MB/s? Únicamente al copiar archivos enormes de decenas de gigabytes entre dos SSDs NVMe rápidos, al descomprimir ficheros gigantes o al trabajar en líneas de tiempo de vídeo 4K/6K/8K con múltiples pistas simultáneas sin compresión."
+      ]
+    },
+    {
+      "id": "cuando-compensa-comprar-pcie-4-para-placa-3",
+      "heading": "Cuándo conviene comprar un SSD PCIe 4.0 para una placa PCIe 3.0",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día casi siempre compensa comprar un SSD PCIe 4.0 de gama media como el WD Blue SN580 o el WD_BLACK SN770 incluso si tu ordenador solo soporta PCIe 3.0. La fabricación en masa de controladoras Gen4 ha hecho que muchos modelos PCIe 3.0 antiguos desaparezcan o se vendan más caros por escasez de inventario.",
+        "Además, un SSD Gen4 moderno utiliza memorias NAND de mayor número de capas (112, 176 o 232 capas) con mejor eficiencia energética y mayor resistencia al desgaste que unidades Gen3 diseñadas hace cinco años. Lo único que no tiene sentido económico en un equipo PCIe 3.0 es pagar un sobreprecio alto por un modelo Gen4 de gama extrema de 7.450 MB/s con caché DRAM si no planeas reutilizarlo en un PC nuevo o en una PS5 a corto plazo. Hablando precisamente de consolas: PlayStation 5 sí exige un SSD PCIe 4.0 x4 con lectura mínima recomendada de 5.500 MB/s; ahí un Gen3 o un Gen4 lento no cumplen el requisito de Sony."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dañar un SSD PCIe 4.0 si lo conecto en una placa base PCIe 3.0?",
+      "answer": "No, es totalmente imposible dañarlo por compatibilidad. Ambas generaciones comparten el mismo voltaje (3,3 V), el mismo conector M.2 Key M y el mismo protocolo NVMe. El único efecto es que la velocidad máxima secuencial se ajustará al límite de la ranura PCIe 3.0."
+    },
+    {
+      "question": "¿Funciona un SSD PCIe 5.0 en una ranura PCIe 3.0 o PCIe 4.0?",
+      "answer": "Sí, también es retrocompatible hacia atrás sin problemas. Sin embargo, los SSD PCIe 5.0 actuales son mucho más caros y suelen venir con disipadores enormes o ventiladores que no caben en portátiles ni debajo de la tarjeta gráfica, por lo que no compensa comprarlos para placas antiguas."
+    },
+    {
+      "question": "¿Qué pasa si mi ranura M.2 es antigua y solo soporta SATA (no NVMe)?",
+      "answer": "En ese caso concreto, un SSD PCIe 4.0 (que es NVMe) NO funcionará ni aparecerá en la BIOS. Eso solo ocurre en portátiles muy antiguos (alrededor de 2014–2017) o en segundas ranuras específicas de algunas placas base. Revisa el manual de tu placa para confirmar que la ranura M.2 admite 'PCIe / NVMe'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

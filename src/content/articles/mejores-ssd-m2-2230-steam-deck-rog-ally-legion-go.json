@@ -1,0 +1,295 @@
+{
+  "id": 6,
+  "slug": "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Mejores SSD M.2 2230 para Steam Deck OLED y ASUS ROG Ally",
+  "metaDescription": "Comparamos los mejores discos ultracompactos M.2 2230 de 1 TB y 2 TB en Amazon: WD_BLACK SN770M, Crucial P310 2230, Sabrent Rocket Q4 y Corsair MP600 Mini.",
+  "primaryKeyword": "mejores ssd m2 2230 steam deck rog ally",
+  "secondaryKeywords": [
+    "mejores ssd m2 2230 steam deck rog ally espana",
+    "mejores ssd m2 2230 steam deck rog ally latinoamerica",
+    "comparativa mejores ssd m2 2230 amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "Crucial P310 2230",
+    "Sabrent Rocket Q4 2230",
+    "Corsair MP600 CORE Mini",
+    "Lexar PLAY 2230"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 (22 x 30 mm) una sola cara",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+    "compatibleSystems": "Steam Deck LCD/OLED, ASUS ROG Ally, MSI Claw, Surface Pro",
+    "keyAlert": "Exige siempre módulos single-sided (chips en una sola cara) y bajo consumo eléctrico para no sobrecargar la batería."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2395,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go.webp",
+  "imageAlt": "Mejores SSD M.2 2230 para Steam Deck OLED y ASUS ROG Ally",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El WD_BLACK SN770M es el mejor SSD M.2 2230 para Steam Deck (LCD/OLED), ASUS ROG Ally y Lenovo Legion Go gracias a sus memorias TLC duraderas, bajo consumo en reposo y 600 TBW por terabyte. Si buscas la máxima velocidad en ROG Ally (PCIe 4.0) con 2 TB al mejor precio en oferta, el Crucial P310 2230 y el Corsair MP600 CORE Mini son alternativas muy competitivas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 2230 para consolas portátiles PC",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "NAND",
+      "TBW (1 TB / 2 TB)",
+      "Cara única",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN770M",
+        "5.150 / 4.900 MB/s",
+        "TLC BiCS5",
+        "600 / 1.200 TBW",
+        "Sí",
+        "Ganador global TLC y durabilidad"
+      ],
+      [
+        "Crucial P310 2230",
+        "7.100 / 6.000 MB/s",
+        "Micron 232L QLC",
+        "220 / 440 TBW",
+        "Sí",
+        "Máxima velocidad en ROG Ally"
+      ],
+      [
+        "Sabrent Rocket Q4 2230",
+        "5.000 / 3.700 MB/s",
+        "Micron QLC",
+        "200 / 400 TBW",
+        "Sí",
+        "Muy fresco en Steam Deck"
+      ],
+      [
+        "Corsair MP600 CORE Mini",
+        "5.000 / 3.800 MB/s",
+        "Micron QLC",
+        "250 / 450 TBW",
+        "Sí",
+        "Mejor precio frecuente en 2 TB"
+      ],
+      [
+        "Lexar PLAY 2230",
+        "5.200 / 4.700 MB/s",
+        "TLC / QLC (según cap.)",
+        "600 TBW (1 TB)",
+        "Sí",
+        "Alternativa compacta 1 TB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "Ganador Global M.2 2230",
+      "bestFor": "Steam Deck OLED/LCD, ASUS ROG Ally y usuarios que instalan juegos pesados constantemente",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe (Single-Sided)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "95 € – 185 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Memoria NAND TLC 3D BiCS5 de Western Digital (sin QLC)",
+        "600 TBW en 1 TB y 1.200 TBW en 2 TB con 5 años de garantía",
+        "Diseño de una sola cara compatible con la funda térmica de Steam Deck"
+      ],
+      "pros": [
+        "Único gran líder en 2230 con celdas TLC garantizadas tanto en 1 TB como en 2 TB",
+        "Escritura sostenida muy superior al resto cuando descargas juegos de 100 GB por Wi-Fi rápido",
+        "Excelente eficiencia energética y temperaturas controladas bajo el escudo metálico"
+      ],
+      "cons": [
+        "Precio habitualmente entre 15 y 25 € / USD superior a los modelos QLC de 2 TB",
+        "En Steam Deck queda limitado a ~3.500 MB/s por el bus PCIe 3.0 de la consola"
+      ],
+      "analysis": "El WD_BLACK SN770M traslada la arquitectura del aclamado SN770 al formato cuadrado de 30 milímetros, y lo hace manteniendo la gran ventaja que lo separa de casi toda la competencia en 2230: utiliza memoria NAND TLC en lugar de QLC. En una consola portátil donde el espacio físico impide añadir disipadores voluminosos y donde los usuarios suelen borrar e instalar juegos con frecuencia, las celdas TLC del SN770M marcan la diferencia en durabilidad (1.200 TBW en 2 TB) y en velocidad al descomprimir parches pesados en SteamOS o Windows 11. Su consumo eléctrico en reposo es mínimo, respetando la autonomía de la batería de la Steam Deck OLED y de la ROG Ally, y su PCB de una sola cara entra sin forzar la lámina EMI original.",
+      "queryES": "WD BLACK SN770M 1TB 2TB 2230",
+      "queryUS": "WD_BLACK SN770M 1TB 2TB 2230 SSD"
+    },
+    {
+      "name": "Crucial P310 2230",
+      "badge": "Más Rápido en ROG Ally",
+      "bestFor": "ASUS ROG Ally, MSI Claw y Surface Pro con bus PCIe 4.0 que buscan picos de 7.100 MB/s",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.100 / 6.000 MB/s",
+      "priceRange": "89 € – 175 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E27T de 4 canales sin DRAM (HMB)",
+        "NAND Micron QLC de 232 capas de alta densidad",
+        "220 TBW en 1 TB (440 TBW en 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "El SSD M.2 2230 más rápido del mercado en lecturas secuenciales y aleatorias",
+        "Apenas consume 4 W en carga y mantiene una eficiencia térmica sobresaliente",
+        "Aprovecha al máximo el puerto PCIe 4.0 de la ASUS ROG Ally"
+      ],
+      "cons": [
+        "Memoria QLC con TBW más bajo que el WD_BLACK SN770M",
+        "La escritura sostenida baja si llenas más de 200 GB de una sola transferencia"
+      ],
+      "analysis": "El Crucial P310 2230 rompió la barrera de los 5.000 MB/s en formato ultracompacto alcanzando unos impresionantes 7.100 MB/s de lectura gracias a la nueva controladora Phison E27T y las memorias Micron de 232 capas. Aunque en una Steam Deck esa velocidad extra queda topada por su ranura PCIe 3.0, en la ASUS ROG Ally o en portátiles ultracompactos Surface con PCIe 4.0 el P310 entrega los arranques de Windows 11 y cargas de juegos más ágiles de la categoría. Al usar celdas QLC tiene un límite de 220 TBW por terabyte, cifra más que suficiente para años de gaming portátil, aunque por debajo del margen profesional del SN770M.",
+      "queryES": "Crucial P310 2230 1TB 2TB",
+      "queryUS": "Crucial P310 2230 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "Sabrent Rocket Q4 2230",
+      "badge": "Especialista en Consolas Portátiles",
+      "bestFor": "Steam Deck LCD y OLED donde la temperatura y el consumo en reposo son prioridad",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.000 / 3.700 MB/s",
+      "priceRange": "88 € – 169 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E21T optimizada para bajo consumo",
+        "NAND QLC de Micron en placa de una sola cara",
+        "Disponible en 500 GB, 1 TB y 2 TB con 5 años de garantía al registrar"
+      ],
+      "pros": [
+        "Comportamiento térmico muy estable dentro del reducido chasis de la Steam Deck",
+        "Incluye licencia de Acronis True Image for Sabrent para clonar Windows en ROG Ally",
+        "Marca pionera con soporte directo y firmware probado en consolas portátiles"
+      ],
+      "cons": [
+        "Menor resistencia declarada (200 TBW en 1 TB) frente al SN770M",
+        "Precio a veces muy cercano al de rivales con celdas TLC"
+      ],
+      "analysis": "Sabrent fue una de las primeras marcas en apostar en serio por el formato M.2 2230 cuando salió la Steam Deck original, y el Rocket Q4 2230 sigue siendo una apuesta muy sólida. Combina la controladora Phison E21T con memoria QLC de una sola cara, logrando un consumo eléctrico contenido que evita que el ventilador de la consola trabaje de más durante descargas largas en modo reposo o partidas exigentes. Además, incluye acceso a Acronis True Image para que los usuarios de ASUS ROG Ally puedan clonar su instalación de Windows 11 con Armory Crate sin empezar desde cero.",
+      "queryES": "Sabrent Rocket Q4 2230 1TB 2TB",
+      "queryUS": "Sabrent Rocket Q4 2230 1TB 2TB SSD"
+    },
+    {
+      "name": "Corsair MP600 CORE Mini",
+      "badge": "Mejor Precio en 2 TB",
+      "bestFor": "Ampliar a 2 TB al menor coste posible para llevar decenas de juegos sin microSD",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.000 / 3.800 MB/s",
+      "priceRange": "82 € – 155 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E21T + NAND 3D QLC",
+        "Formato 2230 de una sola cara (single-sided)",
+        "250 TBW en 1 TB (450 TBW en 2 TB) y 5 años de garantía Corsair"
+      ],
+      "pros": [
+        "Suele ser el modelo de 2 TB más económico de marcas reconocidas en Amazon",
+        "450 TBW en 2 TB ofrecen un margen holgado para bibliotecas grandes",
+        "Totalmente compatible con Steam Deck, ROG Ally y Surface"
+      ],
+      "cons": [
+        "Como todo disco QLC, pierde ritmo si copias archivos gigantes de forma ininterrumpida",
+        "No incluye funda térmica ni destornillador en la caja"
+      ],
+      "analysis": "Si tu objetivo principal es saltar de los 256 GB o 512 GB originales a 2 TB completos gastando lo menos posible sin recurrir a discos OEM reacondicionados de eBay, el Corsair MP600 CORE Mini suele tener el mejor precio por gigabyte en Amazon. Comparte la base Phison E21T con memoria QLC que tan buen resultado térmico da en consolas portátiles, entregando velocidades de hasta 5.000 MB/s y un consumo muy discreto. Para instalar entre 25 y 40 juegos en Steam Deck o ROG Ally y disfrutarlos sin malabares de espacio, cumple de sobra.",
+      "queryES": "Corsair MP600 CORE Mini 1TB 2TB",
+      "queryUS": "Corsair MP600 CORE Mini 1TB 2TB 2230 SSD"
+    },
+    {
+      "name": "Lexar PLAY 2230",
+      "badge": "Alternativa Compacta 1 TB",
+      "bestFor": "Usuarios de Steam Deck y ROG Ally que buscan una opción de 1 TB rápida y fresca",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.200 / 4.700 MB/s",
+      "priceRange": "85 € – 110 € / USD (1 TB)",
+      "keySpecs": [
+        "Diseñado específicamente para consolas portátiles PC",
+        "Hasta 5.200 MB/s en lectura con caché SLC dinámica",
+        "600 TBW en la versión de 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Buena resistencia de 600 TBW en su variante de 1 TB",
+        "Temperaturas bajas y compatibilidad directa con el blindaje EMI de Steam Deck",
+        "Precio competitivo frente al WD_BLACK SN770M cuando está en promoción"
+      ],
+      "cons": [
+        "Disponibilidad centrada sobre todo en 1 TB (más difícil encontrar stock de 2 TB)",
+        "Cifras de escritura aleatoria ligeramente por debajo del Crucial P310"
+      ],
+      "analysis": "El Lexar PLAY 2230 nació directamente enfocado al auge de las consolas portátiles con Windows y SteamOS. Su versión de 1 TB ofrece velocidades de hasta 5.200 MB/s en lectura y 4.700 MB/s en escritura, acompañadas de unos sólidos 600 TBW de durabilidad y un perfil de una sola cara que encaja sin problemas en cualquier Steam Deck o ROG Ally. Cuando el WD_BLACK SN770M sube de precio o se queda sin stock en Amazon, el Lexar PLAY 2230 es una alternativa muy equilibrada en capacidad de 1 TB.",
+      "queryES": "Lexar PLAY 2230 1TB NVMe",
+      "queryUS": "Lexar PLAY 2230 1TB 2230 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-steam-deck-rog-ally-legion-go",
+      "heading": "Compatibilidad exacta: Steam Deck, ASUS ROG Ally, Ally X y Lenovo Legion Go",
+      "level": 2,
+      "paragraphs": [
+        "No todas las consolas portátiles usan el mismo tamaño físico de SSD M.2, y confundir el formato te obligará a devolver el disco. La Steam Deck (tanto el modelo LCD original como la OLED) y la ASUS ROG Ally original (Z1 y Z1 Extreme) utilizan exclusivamente módulos cortos M.2 2230 de 30 milímetros de largo.",
+        "Por el contrario, la nueva ASUS ROG Ally X da el salto al tamaño estándar de PC M.2 2280 (mucho más barato y con opciones de hasta 4 TB), mientras que la Lenovo Legion Go utiliza un formato intermedio poco común llamado M.2 2242 (42 mm de largo). En la Legion Go puedes instalar un M.2 2230 usando un pequeño adaptador extensor de plástico o metal de 2230 a 2242 que cuesta apenas 4 € / USD."
+      ],
+      "bullets": [
+        "Steam Deck LCD y Steam Deck OLED: M.2 2230 (bus PCIe 3.0 x4, acepta SSD PCIe 4.0 sin problemas).",
+        "ASUS ROG Ally (2023): M.2 2230 (bus PCIe 4.0 x4).",
+        "ASUS ROG Ally X (2024): M.2 2280 estándar de PC (bus PCIe 4.0 x4).",
+        "Lenovo Legion Go: M.2 2242 nativo (admite M.2 2230 con extensor sencillo de 2230 a 2242)."
+      ]
+    },
+    {
+      "id": "ssd-2230-vs-tarjeta-microsd",
+      "heading": "Por qué ampliar el SSD M.2 2230 es mucho mejor que usar solo una tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "Añadir una tarjeta microSD A2 es la vía rápida para ganar espacio sin abrir la consola, pero las mejores microSD UHS-I están limitadas físicamente a unos 100 MB/s de lectura y apenas 60-80 MB/s de escritura en la Steam Deck y ROG Ally. Eso se traduce en descargas lentas cuando tienes fibra óptica rápida y en pantallas de carga más largas en juegos pesados.",
+        "Al sustituir el SSD interno por un M.2 2230 NVMe de 1 TB o 2 TB obtienes velocidades entre 35 y 70 veces superiores, además de evitar que la caché de shaders de SteamOS llene el SSD interno de 64 GB o 256 GB hasta bloquear las actualizaciones del sistema. Lo ideal es instalar los juegos AAA en el nuevo SSD NVMe y reservar la microSD para emuladores y juegos indies."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si abres una Steam Deck para cambiar el SSD, extrae SIEMPRE la tarjeta microSD de la ranura inferior antes de separar la carcasa trasera. Si la dejas puesta, la placa trasera partirá la microSD por la mitad al hacer palanca."
+      }
+    },
+    {
+      "id": "cuidado-consumo-y-funda-termica",
+      "heading": "Consumo eléctrico, grosor single-sided y la lámina térmica original",
+      "level": 2,
+      "paragraphs": [
+        "En una consola portátil de mano, un SSD M.2 2230 no solo debe caber físicamente: debe ser de una sola cara (single-sided) para no presionar chips debajo de la placa contra componentes sensibles de la placa base, como el módulo Wi-Fi de la Steam Deck. Los cinco modelos seleccionados en este ranking son estrictamente de una sola cara.",
+        "También es fundamental reutilizar la funda metálica de blindaje EMI/térmico que envuelve el SSD original de fábrica. Al retirarla con cuidado de tu SSD antiguo y deslizarla sobre el nuevo (a veces requiere estirar suavemente el pliegue adhesivo sin romperla), proteges la antena inalámbrica frente a interferencias y ayudas a repartir el calor sin añadir grosor."
+      ]
+    },
+    {
+      "id": "como-reinstalar-steamos-o-clonar-windows",
+      "heading": "¿Clonar o empezar de cero? Cómo preparar tu consola tras el cambio",
+      "level": 2,
+      "paragraphs": [
+        "En Steam Deck, el proceso más limpio y rápido es preparar un pendrive USB-C (o USB-A con adaptador) con la imagen oficial de recuperación de SteamOS descargada desde la web de Valve antes de abrir la consola. Una vez montado el nuevo SSD, arrancas desde el pendrive manteniendo pulsado Volumen Menos + Encendido y en quince minutos tienes el sistema operativo listo.",
+        "En ASUS ROG Ally con Windows 11 tienes dos caminos: usar la función ASUS Cloud Recovery integrada directamente en la BIOS (que descarga e instala Windows 11 y todos los drivers por Wi-Fi automáticamente, aunque tarda unos 45-60 minutos), o bien comprar una carcasa USB externa M.2 NVMe de 15 € / USD para clonar tu SSD actual antes de abrir la consola."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué SSD M.2 2230 comprar según tu consola y presupuesto",
+    "paragraphs": [
+      "Lo primero es elegir la capacidad: evita los modelos de 512 GB si ya partes de 256 GB o 512 GB de serie, porque el esfuerzo de abrir la consola solo compensa al saltar a 1 TB o 2 TB. Si juegas sobre todo títulos independientes y 4 o 5 AAA a la vez, 1 TB te resultará comodísimo; si quieres despreocuparte durante toda la vida de la consola y guardar juegos pesados de más de 100 GB, 2 TB es la inversión definitiva.",
+      "Por calidad constructiva y durabilidad, el WD_BLACK SN770M es nuestra recomendación número uno tanto para Steam Deck como para ASUS ROG Ally gracias a sus memorias TLC. Si prefieres ahorrar unos 20 € / USD en la versión de 2 TB para llenar tu consola de juegos, el Corsair MP600 CORE Mini y el Sabrent Rocket Q4 2230 funcionan de maravilla. Y si tienes una ROG Ally o Surface Pro con PCIe 4.0 y quieres la máxima velocidad punta en Windows, apuesta por el Crucial P310 2230."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 2280 normal en una Steam Deck o ROG Ally original?",
+      "answer": "No. Tanto la Steam Deck como la ASUS ROG Ally (2023) solo tienen espacio físico para módulos cortos M.2 2230 (30 mm). Un SSD M.2 2280 (80 mm) choca con la placa y la batería. Solo la nueva ROG Ally X admite M.2 2280 de serie."
+    },
+    {
+      "question": "¿Se pierde la garantía de Steam Deck o ROG Ally al cambiar el SSD?",
+      "answer": "No pierdes la garantía legal por sustituir el SSD, siempre que no dañes ningún componente interno ni rompas pestañas al abrir la carcasa. Tanto Valve como ASUS facilitan guías o acceso directo al tornillo del M.2, aunque si envías la consola a reparar por otro fallo conviene guardar el SSD original por si te piden restaurarla de fábrica."
+    },
+    {
+      "question": "¿Un SSD M.2 2230 PCIe 4.0 reduce la batería de la Steam Deck?",
+      "answer": "En modelos eficientes de una sola cara como el WD_BLACK SN770M, Crucial P310 o Sabrent Rocket Q4, la diferencia de autonomía jugando es prácticamente nula (inferior a un 2 %). Además, en la Steam Deck el SSD funciona bajo el bus PCIe 3.0 de la consola, consumiendo menos que a su velocidad máxima en PC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro",
+    "como-instalar-ssd-m2-ps5-slim-pro-paso-a-paso"
+  ]
+}

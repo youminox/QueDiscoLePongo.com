@@ -1,0 +1,204 @@
+{
+  "id": 39,
+  "slug": "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Requisitos Oficiales de Sony para el SSD M.2 de PS5, Slim y Pro",
+  "metaDescription": "Tabla exacta de velocidades (≥ 5.500 MB/s), capacidades (250 GB–8 TB) y dimensiones máximas del disipador en milímetros.",
+  "primaryKeyword": "requisitos oficiales ssd m2 ps5 dimensiones",
+  "secondaryKeywords": [
+    "requisitos oficiales ssd m2 ps5 dimensiones paso a paso",
+    "requisitos oficiales ssd m2 ps5 dimensiones espana latinoamerica",
+    "guia requisitos oficiales ssd m2"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X Heatsink",
+    "Samsung 990 PRO Heatsink"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 / 2242 / 2260 / 2280 / 22110 (Key M)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (M.2)",
+    "compatibleSystems": "PS5 Original (Fat), PS5 Slim, PS5 Pro",
+    "keyAlert": "Altura máxima total de 11,25 mm con disipador incluido; el disipador térmico es obligatorio."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1585,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ampliar una PS5, PS5 Slim o PS5 Pro necesitas un SSD M.2 NVMe PCIe Gen4 x4 con conector Key M, capacidad entre 250 GB y 8 TB, velocidad de lectura secuencial recomendada de al menos 5.500 MB/s y un disipador térmico integrado o añadido que no supere los 25 mm de ancho ni los 11,25 mm de grosor total.",
+  "products": [
+    {
+      "name": "WD_BLACK SN850X NVMe SSD con Disipador (1 TB / 2 TB / 4 TB)",
+      "badge": "Referencia Oficial PS5",
+      "bestFor": "Jugadores que buscan compatibilidad garantizada sin montar disipador aparte",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "105 € – 320 € / USD",
+      "keySpecs": [
+        "Controladora propia SanDisk/WD + memoria TLC 3D NAND",
+        "Caché DRAM integrada y disipador de aluminio de perfil bajo",
+        "Resistencia desde 600 TBW (1 TB) hasta 2.400 TBW (4 TB)"
+      ],
+      "pros": [
+        "Cumple al milímetro con las cotas de altura de PS5 Fat, Slim y Pro",
+        "Supera holgadamente los 5.500 MB/s exigidos por Sony",
+        "Estabilidad térmica sostenida en cargas largas de mundo abierto"
+      ],
+      "cons": [
+        "Precio ligeramente superior frente a unidades sin disipador de fábrica",
+        "La iluminación RGB del disipador queda oculta dentro de la consola"
+      ],
+      "analysis": "El WD_BLACK SN850X con disipador encaja en la bahía de expansión de cualquier PlayStation 5 sin forzar la tapa metálica. En las pruebas internas de formato de la consola suele arrojar lecturas reales entre 6.300 y 6.500 MB/s, eliminando cualquier cuello de botella frente al SSD soldado en placa. Es una apuesta segura tanto para PS5 Slim como para PS5 Pro.",
+      "queryES": "WD BLACK SN850X con disipador PS5",
+      "queryUS": "WD BLACK SN850X heatsink PS5"
+    },
+    {
+      "name": "Samsung 990 PRO Heatsink (1 TB / 2 TB / 4 TB)",
+      "badge": "Máxima Eficiencia Térmica",
+      "bestFor": "Usuarios que priorizan bajas temperaturas y máxima velocidad en cargas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "115 € – 340 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm y V-NAND TLC",
+        "Memoria DRAM LPDDR4 integrada y disipador fino de serie",
+        "Hasta 2.400 TBW en la versión de 4 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo eléctrico muy contenido, generando menos calor en la bahía",
+        "Diseño ultradelgado compatible con la ranura estrecha de PS5",
+        "Rendimiento aleatorio sobresaliente en descompresión de texturas"
+      ],
+      "cons": [
+        "Coste elevado en la variante de 4 TB respecto a alternativas sin DRAM",
+        "No requiere firmware especial para PS5, pero conviene verificar que venga actualizado"
+      ],
+      "analysis": "El Samsung 990 PRO con disipador destaca por su controladora de bajo consumo, un detalle importante en consolas con flujo de aire compacto como la PS5 Slim. Su chasis de aluminio mide apenas 8,2 mm de grosor total, muy por debajo del límite de 11,25 mm marcado por Sony, y ofrece velocidades cercanas al techo teórico del bus PCIe 4.0.",
+      "queryES": "Samsung 990 PRO con disipador PS5",
+      "queryUS": "Samsung 990 PRO heatsink PS5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "especificaciones-tecnicas-sony",
+      "heading": "Especificaciones técnicas obligatorias para PS5, PS5 Slim y PS5 Pro",
+      "level": 2,
+      "paragraphs": [
+        "Sony unificó la arquitectura de expansión en las tres generaciones de PlayStation 5. Tanto el modelo original de 2020 como la PS5 Slim (CFI-2000) y la PS5 Pro comparten exactamente la misma ranura M.2 PCIe 4.0 x4 oculta tras la cubierta lateral. Esto significa que un SSD compatible con la consola base funciona de manera idéntica en la versión Slim o Pro.",
+        "El requisito fundamental es la interfaz: debe ser un SSD NVMe M.2 con conector de tipo Key M (una sola muesca en el extremo derecho de los pines) y protocolo PCIe Gen4 x4. Los SSD M.2 SATA no son reconocidos bajo ningún concepto, y los modelos PCIe 3.0 quedan bloqueados automáticamente por el sistema operativo al iniciar la consola.",
+        "En cuanto a la capacidad, el firmware admite unidades desde 250 GB hasta un máximo de 8 TB. La actualización de sistema que habilitó los 8 TB permite instalar bibliotecas masivas sin tener que borrar juegos constantemente, siempre que el presupuesto acompañe."
+      ],
+      "table": {
+        "caption": "Tabla oficial de requisitos técnicos de Sony para SSD M.2 en PS5",
+        "headers": [
+          "Parámetro técnico",
+          "Requisito oficial de Sony",
+          "Nota práctica de compatibilidad"
+        ],
+        "rows": [
+          [
+            "Interfaz y bus",
+            "PCIe Gen4 x4 M.2 NVMe (Key M)",
+            "Rechaza M.2 SATA y PCIe 3.0; PCIe 5.0 funciona limitado a Gen4"
+          ],
+          [
+            "Capacidad admitida",
+            "250 GB a 8 TB",
+            "1 TB o 2 TB ofrecen la mejor relación precio por gigabyte"
+          ],
+          [
+            "Velocidad secuencial",
+            "5.500 MB/s o superior (lectura)",
+            "Unidades de 5.000 MB/s suelen arrancar, pero sin garantía en juegos exigentes"
+          ],
+          [
+            "Factores de forma",
+            "2230, 2242, 2260, 2280, 22110",
+            "El estándar 2280 (22 x 80 mm) es el más común y económico"
+          ],
+          [
+            "Ancho máximo (con disipador)",
+            "Hasta 25 mm",
+            "Cuidado con disipadores anchos pensados para placas base de PC"
+          ],
+          [
+            "Largo máximo",
+            "30 / 42 / 60 / 80 / 110 mm",
+            "Debe coincidir con los agujeros roscados del espaciador"
+          ],
+          [
+            "Grosor máximo total",
+            "Hasta 11,25 mm",
+            "Máximo 8,0 mm por encima de la placa y 2,45 mm por debajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dimensiones-milimetros-disipador",
+      "heading": "Dimensiones exactas en milímetros: el límite crítico del disipador",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un SSD para PS5 no está en la velocidad, sino en las medidas físicas del conjunto con el disipador instalado. Sony diseñó una bahía metálica cerrada que forma parte del túnel de presión negativa de la consola; por eso exige colocar siempre la tapa metálica protectora tras instalar la unidad.",
+        "La altura total máxima permitida es de 11,25 milímetros. Ese margen se divide estrictamente respecto a la placa de circuito impreso (PCB) del propio SSD: hasta 8,0 mm por encima del PCB (donde van los chips principales y el bloque de aluminio) y hasta 2,45 mm por debajo (clave si compras SSD de doble cara de 4 TB u 8 TB, que llevan chips NAND en ambas caras).",
+        "Asimismo, el ancho máximo de todo el conjunto no puede superar los 25 mm. Muchos disipadores de escritorio con tubos de calor (heatpipes) o aletas voluminosas miden 26 mm o superan los 15 mm de alto, impidiendo cerrar la tapa metálica de la PS5."
+      ],
+      "bullets": [
+        "Un SSD M.2 2280 estándar sin disipador mide 22 mm de ancho por 80 mm de largo.",
+        "Los modelos de 4 TB y 8 TB suelen ser de doble cara (double-sided); verifica que la almohadilla térmica inferior no exceda los 2,45 mm.",
+        "Nunca uses la consola sin disipador: la controladora supera los 75 °C y activa estrangulamiento térmico (thermal throttling), provocando tirones en cinemáticas o cierres inesperados."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Si compras un SSD sin disipador para añadir uno aparte (como un Sabrent o be quiet! MC1), asegúrate de que en su ficha técnica indique explícitamente compatibilidad con PS5 o altura inferior a 11 mm."
+      }
+    },
+    {
+      "id": "velocidad-5500-mbs-y-pcie-5",
+      "heading": "Velocidad de 5.500 MB/s, HMB y qué pasa con los SSD PCIe 5.0",
+      "level": 2,
+      "paragraphs": [
+        "Sony recomienda una velocidad de lectura secuencial de al menos 5.500 MB/s porque el sistema de descompresión por hardware Kraken de PS5 trabaja junto al almacenamiento interno a ese ritmo. Si instalas un SSD PCIe 4.0 de gama de entrada que ronda los 3.500 o 4.800 MB/s, la consola te permitirá formatearlo tras mostrar un aviso, pero ciertos juegos con carga continua de escenarios podrían sufrir microcortes.",
+        "Respecto a los SSD sin caché DRAM que utilizan tecnología HMB (Host Memory Buffer), conviene saber que la PS5 no implementa soporte estándar de HMB como Windows. Aunque muchos SSD sin DRAM modernos (como el WD_BLACK SN770 o Lexar NM790) funcionan sorprendentemente bien gracias a su caché SLC dinámica, los modelos con DRAM dedicada mantienen tiempos de acceso más estables cuando la unidad supera el 80 % de ocupación.",
+        "Por otro lado, si tienes a mano un SSD PCIe 5.0, puedes montarlo en la PS5 sin peligro: la interfaz PCIe es retrocompatible. Eso sí, funcionará limitado a velocidades PCIe 4.0 (alrededor de 6.500–7.000 MB/s reales) y normalmente estos discos generan demasiado calor y traen disipadores incompatibles por altura, por lo que no compensa pagar el sobrecoste."
+      ]
+    },
+    {
+      "id": "diferencias-ps5-fat-slim-pro",
+      "heading": "¿Cambian los requisitos entre PS5 Fat, PS5 Slim y PS5 Pro?",
+      "level": 2,
+      "paragraphs": [
+        "A nivel eléctrico y de dimensiones internas de la ranura M.2, no hay diferencias: los tres modelos aceptan exactamente las mismas cotas de 25 x 11,25 mm y el mismo límite de 8 TB. La única variación está en la memoria interna de fábrica: 825 GB en la PS5 original, 1 TB en la PS5 Slim y 2 TB en la PS5 Pro.",
+        "Donde sí debes prestar atención es en la refrigeración pasiva. La PS5 Slim presenta una carcasa más compacta, por lo que elegir un SSD con controladora eficiente (como el Samsung 990 PRO o WD_BLACK SN850X) evita que el aire caliente recircule cerca de la fuente de alimentación. En la PS5 Pro, aunque ya cuentas con 2 TB de base, añadir un M.2 de 2 TB o 4 TB sigue siendo igual de sencillo y conserva intacta la garantía oficial de Sony."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un SSD de 5.000 MB/s en PS5 si es más barato?",
+      "answer": "Técnicamente la consola te dejará formatearlo y ejecutar juegos de PS5, pero mostrará una advertencia indicando que no alcanza la velocidad recomendada. En la mayoría de títulos funciona sin fallos graves, aunque en juegos muy exigentes con streaming rápido de texturas (como Ratchet & Clank o Spider-Man 2) pueden aparecer cargas algo más lentas."
+    },
+    {
+      "question": "¿Es obligatorio que el SSD tenga memoria DRAM para jugar en PS5?",
+      "answer": "No es obligatorio. Existen SSD DRAM-less muy rápidos como el Lexar NM790 que superan los 7.000 MB/s y rinden perfectamente en PS5. No obstante, un SSD con DRAM dedicada mantiene un rendimiento más constante cuando el disco está casi lleno y durante instalaciones simultáneas en segundo plano."
+    },
+    {
+      "question": "¿Se pierde la garantía de PS5, Slim o Pro al instalar un SSD M.2?",
+      "answer": "No. Sony diseñó la bahía de expansión M.2 específicamente para que el usuario final pueda acceder a ella sin retirar precintos de garantía. Mientras utilices un destornillador adecuado y un SSD dentro de las dimensiones oficiales, tu garantía permanece totalmente intacta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

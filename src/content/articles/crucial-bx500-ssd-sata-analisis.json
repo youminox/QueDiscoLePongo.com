@@ -1,0 +1,262 @@
+{
+  "id": 117,
+  "slug": "crucial-bx500-ssd-sata-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Crucial BX500 SATA 2.5\": Análisis para Revivir Laptops Antiguas",
+  "metaDescription": "Probamos el Crucial BX500 (240 GB a 4 TB): velocidad real en portátiles viejos, diferencia de NAND según capacidad y comparativa directa contra Kingston A400.",
+  "primaryKeyword": "crucial bx500 analisis",
+  "secondaryKeywords": [
+    "crucial bx500 analisis espana",
+    "crucial bx500 analisis latinoamerica",
+    "comparativa crucial bx500 analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial BX500",
+    "Kingston A400",
+    "Crucial MX500",
+    "WD Blue SA510"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas (7 mm de grosor)",
+    "interfaceBus": "SATA III 6 Gbps (retrocompatible SATA II)",
+    "compatibleSystems": "Laptops antiguas, PC de escritorio, PS4, iMac SATA",
+    "keyAlert": "Sin caché DRAM dedicada; las versiones de 1 TB, 2 TB y 4 TB suelen usar memoria QLC frente a la TLC de 240/500 GB."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "11 min de lectura",
+  "wordCount": 2121,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial BX500 es uno de los SSD SATA 2.5\" más baratos y fiables para resucitar una laptop o PC antiguo con disco duro mecánico, reduciendo el arranque de Windows de más de un minuto a menos de 18 segundos. Sin embargo, al carecer de memoria DRAM y utilizar chips QLC en capacidades de 1 TB o superiores, su rendimiento cae en copias pesadas; para uso intenso compensa subir al Crucial MX500.",
+  "comparisonTable": {
+    "caption": "Crucial BX500 frente a sus rivales directos SATA 2.5 pulgadas",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "DRAM dedicada",
+      "NAND / Garantía",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Crucial BX500",
+        "540 / 500 MB/s",
+        "No (DRAM-less)",
+        "TLC (240-500 GB) / QLC (1-4 TB) · 3 años",
+        "Revivir laptops de uso básico"
+      ],
+      [
+        "Kingston A400",
+        "500 / 450 MB/s",
+        "No (DRAM-less)",
+        "TLC/QLC variable · 3 años",
+        "Equipos secundarios de bajo coste"
+      ],
+      [
+        "Crucial MX500",
+        "560 / 510 MB/s",
+        "Sí (LPDDR3)",
+        "Micron 3D TLC · 5 años",
+        "PC principal, trabajo y mayor vida útil"
+      ],
+      [
+        "WD Blue SA510",
+        "560 / 520 MB/s",
+        "No (DRAM-less)",
+        "BiCS5 TLC · 5 años",
+        "Alternativa TLC con 5 años de garantía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial BX500",
+      "badge": "Protagonista / Económico",
+      "bestFor": "Revivir portátiles antiguos, ofimática, navegación y estudios",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "24 € – 115 € / USD (240 GB - 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259XT (DRAM-less)",
+        "Micron 3D TLC (240/480/500 GB) o QLC (1 TB/2 TB/4 TB)",
+        "360 TBW (1 TB) / 720 TBW (2 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio muy agresivo para actualizar equipos con HDD mecánico",
+        "Incluye licencia de Acronis True Image for Crucial para clonar Windows",
+        "Carcasa ligera y baja latencia en arranque y apertura de programas"
+      ],
+      "cons": [
+        "Sin DRAM dedicada: se ralentiza al copiar archivos grandes tras llenar la caché SLC",
+        "Las versiones de 1 TB a 4 TB con NAND QLC caen a ~80-120 MB/s en escritura sostenida"
+      ],
+      "analysis": "El Crucial BX500 lleva años siendo el superventas de Amazon para jubilar discos duros mecánicos de 5.400 RPM. Frente a un HDD convencional, el salto de fluidez es inmediato: Windows 10 u 11 arranca en 15–18 segundos, las pestañas del navegador responden al instante y desaparece el clásico cuello de botella del 100 % de uso de disco en el Administrador de Tareas. Por dentro, el BX500 prescinde de memoria caché DRAM física y apuesta por una controladora económica de Silicon Motion con caché pseudo-SLC dinámica. Mientras trabajes con documentos, navegación web o juegos ligeros, alcanza los 540 MB/s de lectura sin despeinarse. Su talón de Aquiles aparece cuando copias decenas de gigabytes seguidos o cuando el disco supera el 75 % de ocupación, momento en que la versión QLC pierde fuelle de forma notable.",
+      "queryES": "Crucial BX500 500GB SSD SATA",
+      "queryUS": "Crucial BX500 500GB SATA SSD"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Mejora Recomendada",
+      "bestFor": "PC de trabajo diario, edición ligera y usuarios que quieren máxima fiabilidad",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm + adaptador 9.5 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "45 € – 145 € / USD (500 GB - 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 con caché DRAM LPDDR3 dedicada",
+        "Memoria Micron 3D TLC en todas las capacidades",
+        "360 TBW (1 TB) / 700 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades altas y estables incluso con el disco casi lleno",
+        "Caché DRAM física + protección ante cortes de energía parciales",
+        "Cinco años de garantía frente a los tres del BX500"
+      ],
+      "cons": [
+        "Cuesta entre 12 y 25 € / USD más que el BX500 en la misma capacidad",
+        "En capacidades de 2 TB/4 TB empieza a escasear frente a modelos NVMe"
+      ],
+      "analysis": "Si el presupuesto te permite estirar unos 15 o 20 euros sobre el BX500, el Crucial MX500 es el salto técnico más inteligente dentro del formato SATA 2.5\". Al incorporar memoria DRAM dedicada y celdas 3D TLC en toda la gama, evita los bajones de rendimiento cuando instalas actualizaciones pesadas de Windows o mueves carpetas de fotos y vídeos. Además, incluye cinco años de garantía y un marco adaptador de 9,5 mm para bahías de portátiles muy antiguos.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB SATA SSD"
+    },
+    {
+      "name": "Kingston A400",
+      "badge": "Rival Directo Low-Cost",
+      "bestFor": "Reemplazos económicos de oficina y equipos secundarios",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "500 / 450 MB/s",
+      "priceRange": "22 € – 65 € / USD (240 GB - 960 GB)",
+      "keySpecs": [
+        "Controladora Phison S11 o SM2259XT sin DRAM",
+        "Memoria NAND variable según lote de fabricación",
+        "160 TBW (480 GB) / 300 TBW (960 GB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Fácil de encontrar en cualquier tienda de España y Latinoamérica",
+        "Carcasa metálica resistente a golpes en portátiles"
+      ],
+      "cons": [
+        "Especificaciones internas cambiantes sin previo aviso",
+        "Menor velocidad pico y menor TBW en 960 GB que el BX500"
+      ],
+      "analysis": "El Kingston A400 es el competidor histórico del Crucial BX500 en la gama de entrada. Aunque cumple su cometido al sustituir un disco mecánico viejo, Kingston ha variado en varias ocasiones su controladora y memoria NAND interna sin cambiar el nombre del modelo. Frente a él, el Crucial BX500 ofrece velocidades secuenciales ligeramente superiores, mayor consistencia de firmware gracias a Micron y el respaldo del software de clonación Acronis gratuito.",
+      "queryES": "Kingston A400 480GB SSD SATA",
+      "queryUS": "Kingston A400 480GB SATA SSD"
+    },
+    {
+      "name": "WD Blue SA510",
+      "badge": "Alternativa TLC",
+      "bestFor": "Laptops antiguas donde se busca memoria TLC y 5 años de garantía",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "42 € – 95 € / USD (500 GB - 1 TB)",
+      "keySpecs": [
+        "Controladora SanDisk sin DRAM",
+        "NAND BiCS5 TLC en toda la gama",
+        "200 TBW (500 GB) / 400 TBW (1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Memoria TLC consistente incluso en la versión de 1 TB",
+        "Cinco años de garantía oficial de Western Digital"
+      ],
+      "cons": [
+        "Tampoco integra caché DRAM física dedicada",
+        "Suele costar casi lo mismo que el Crucial MX500, que sí lleva DRAM"
+      ],
+      "analysis": "El WD Blue SA510 sustituyó al veterano WD Blue 3D eliminando la caché DRAM para reducir costes, pero mantuvo memoria BiCS5 TLC y cinco años de garantía. En la versión de 1 TB supera al BX500 en escritura sostenida gracias a que no recurre a celdas QLC, aunque si su precio se acerca demasiado al Crucial MX500 o al Samsung 870 EVO, estos últimos siguen siendo superiores por contar con DRAM.",
+      "queryES": "WD Blue SA510 500GB SSD SATA",
+      "queryUS": "WD Blue SA510 500GB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-diferencia-tlc-qlc-bx500",
+      "heading": "Arquitectura del Crucial BX500: el detalle clave entre TLC y QLC",
+      "level": 2,
+      "paragraphs": [
+        "El Crucial BX500 es un SSD de formato 2.5 pulgadas y 7 milímetros de grosor que se conecta mediante interfaz SATA III a 6 Gbps. Su diseño interno apuesta por la máxima simplicidad para recortar costes: utiliza una controladora de dos canales sin memoria caché DRAM dedicada y carcasa de plástico de baja densidad que apenas pesa 45 gramos.",
+        "Lo que muchos compradores desconocen es que la familia BX500 no es idéntica en todas sus capacidades. Las variantes de 240 GB, 480 GB y 500 GB emplean históricamente memoria Micron 3D TLC (3 bits por celda), mientras que los modelos de 1 TB, 2 TB y 4 TB pasaron a utilizar memoria Micron 3D QLC (4 bits por celda). Esto explica por qué un BX500 de 500 GB puede sostener mejor las escrituras prolongadas que la versión de 1 TB una vez que se agota la caché SLC."
+      ],
+      "bullets": [
+        "Sin DRAM física: la tabla de localización de archivos reside en la propia memoria flash, aumentando ligeramente la latencia bajo multitarea extrema.",
+        "Caché SLC dinámica: acelera las ráfagas cortas hasta 500 MB/s, pero se reduce conforme llenas el disco por encima del 70 %.",
+        "Compatibilidad SATA II: en laptops fabricadas entre 2008 y 2011 con puerto SATA II (3 Gbps), el BX500 funcionará sin problemas a unos 260–280 MB/s reales."
+      ],
+      "callout": {
+        "label": "Dato Clave de Capacidad",
+        "text": "Para evitar que la caché SLC dinámica se quede diminuta y el SSD se vuelva lento al llenarse, intenta dejar siempre al menos un 20 % de espacio libre en cualquier Crucial BX500."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-temperaturas-en-laptops-viejas",
+      "heading": "Velocidad real en portátiles antiguos y comportamiento térmico",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar el Crucial BX500 en un portátil con procesador Intel Core i3/i5 antiguo o AMD A-Series que antes sufría con un disco duro mecánico, el cambio se siente como estrenar computadora. Las lecturas aleatorias 4K pasan de unos míseros 0,5 MB/s en un HDD a más de 30–35 MB/s, que es precisamente lo que necesita Windows para cargar servicios en segundo plano, abrir Chrome con varias pestañas o lanzar Office sin congelamientos.",
+        "En cuanto a temperaturas, su carcasa plástica actúa como aislante frente a las carcasas de aluminio de modelos más caros. En uso normal ronda los 38–45 °C, pero durante una clonación completa de 400 GB o una descarga continua de juegos grandes puede rozar los 65–70 °C. No es peligroso para la integridad de los datos, aunque sí puede activar una leve reducción de velocidad térmica en laptops muy cerradas."
+      ],
+      "bullets": [
+        "Arranque de Windows 10/11: baja de 65–90 segundos (HDD) a 14–18 segundos.",
+        "Escritura sostenida tras caché: ~180–220 MB/s en variantes TLC y ~80–110 MB/s en variantes QLC de 1 TB/2 TB.",
+        "Consumo eléctrico: reduce el gasto frente a un HDD mecánico, aportando entre 20 y 40 minutos extra de batería."
+      ]
+    },
+    {
+      "id": "crucial-bx500-vs-kingston-a400-y-mx500",
+      "heading": "Crucial BX500 vs Kingston A400 y Crucial MX500: ¿cuál compensa?",
+      "level": 2,
+      "paragraphs": [
+        "Frente al Kingston A400, el Crucial BX500 suele ganar por consistencia de marca y software incluido. Crucial es propiedad directa de Micron, fabricante de los chips NAND, lo que evita la lotería extrema de componentes de marcas ensambladoras. Además, la licencia gratuita de Acronis True Image for Crucial facilita enormemente pasar tu sistema operativo viejo al SSD nuevo con un simple cable adaptador SATA a USB.",
+        "La comparación más seria es con su hermano mayor, el Crucial MX500. Si solo vas a usar el portátil para navegar, ver streaming, hacer trabajos escolares o usar un programa de facturación, el BX500 cumple perfectamente y ahorras dinero. Pero si el equipo es tu herramienta diaria de trabajo, editas fotografía o piensas instalar muchos programas pesados, pagar un poco más por el MX500 te da caché DRAM, memoria TLC garantizada y dos años adicionales de garantía."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí merece la pena el Crucial BX500 (y para quién no)",
+      "level": 2,
+      "paragraphs": [
+        "El Crucial BX500 es una compra excelente cuando el presupuesto es ajustado y el objetivo es darle una segunda vida a un equipo con varios años a sus espaldas, montar un disco secundario económico para guardar juegos en un PC de sobremesa o acelerar una PlayStation 4 estándar. En cualquiera de esos escenarios, su relación coste por gigabyte es difícil de batir.",
+        "Por el contrario, no deberías elegir el BX500 como disco principal de un PC moderno de alto rendimiento, ni para grabación continua de vídeo, máquinas virtuales o servidores NAS pequeños donde se escriben gigabytes todos los días. En esos casos, la ausencia de DRAM y la memoria QLC de sus versiones grandes pasarán factura mucho antes."
+      ],
+      "callout": {
+        "label": "Consejo de Instalación",
+        "text": "Si vas a clonar el disco antiguo de una laptop antes de abrirla, necesitarás un cable adaptador SATA a USB 3.0 económico (~8-10 € / USD) y descargar Crucial Storage Executive junto con Acronis."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la capacidad y el modelo correcto para revivir tu portátil",
+    "paragraphs": [
+      "El primer paso antes de comprar un SSD SATA de 2.5 pulgadas es verificar el espacio real que ocupas hoy en tu equipo. Aunque el Crucial BX500 de 240 GB resulta tentador por su precio mínimo, Windows 11, las actualizaciones acumulativas y un puñado de aplicaciones básicas superan fácilmente los 100 GB, dejando muy poco margen para mantener libre ese 20 % recomendado. Por una diferencia pequeña de dinero, la versión de 480 GB o 500 GB ofrece el punto óptimo de durabilidad TLC y espacio holgado para la mayoría de usuarios.",
+      "Si necesitas 1 TB o 2 TB de capacidad, presta atención al precio del Crucial MX500, del WD Blue SA510 o del Samsung 870 EVO antes de decidirte por el BX500. En capacidades grandes, la diferencia de coste entre un BX500 QLC y un modelo TLC con DRAM suele rondar apenas un 15 % o 20 %, un sobreprecio mínimo a cambio de mantener la velocidad estable durante años y duplicar prácticamente la resistencia de escritura. Recuerda también comprobar si tu laptop moderna tiene ranura M.2 NVMe libre antes de comprar un SATA 2.5\", ya que los NVMe son mucho más rápidos al mismo precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Crucial BX500 sirve para cualquier laptop vieja?",
+      "answer": "Sí, sirve para prácticamente cualquier portátil fabricado desde 2008 en adelante que utilice un disco duro de 2.5 pulgadas con conector SATA. Funciona tanto en puertos SATA III (6 Gbps) como en puertos antiguos SATA II (3 Gbps), aunque en estos últimos la velocidad máxima quedará limitada a unos 270 MB/s."
+    },
+    {
+      "question": "¿Cuál es mejor: Crucial BX500 o Kingston A400?",
+      "answer": "El Crucial BX500 es ligeramente superior en conjunto. Ofrece velocidades máximas algo más altas (540/500 MB/s frente a 500/450 MB/s), respaldo directo de memoria Micron y acceso gratuito al software Acronis True Image para clonar tu Windows actual sin complicaciones."
+    },
+    {
+      "question": "¿Incluye el Crucial BX500 cables o adaptador para clonar?",
+      "answer": "No, la caja incluye únicamente la unidad SSD de 2.5 pulgadas (ni siquiera trae el marco espaciador de 9,5 mm que sí incluye el MX500). Si vas a clonar el disco desde una laptop sin desmontar primero la unidad interna, debes adquirir aparte un cable adaptador SATA a USB 3.0."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

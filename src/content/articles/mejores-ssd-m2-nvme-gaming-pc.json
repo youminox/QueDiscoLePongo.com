@@ -1,0 +1,294 @@
+{
+  "id": 2,
+  "slug": "mejores-ssd-m2-nvme-gaming-pc",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD M.2 NVMe para Gaming en PC y DirectStorage",
+  "metaDescription": "Comparamos los SSD NVMe más rápidos para juegos AAA en PC: cargas instantáneas, IOPS 4K y bajas temperaturas con WD_BLACK SN850X, 990 PRO y KC3000.",
+  "primaryKeyword": "mejores ssd m2 nvme gaming pc",
+  "secondaryKeywords": [
+    "mejores ssd m2 nvme gaming pc espana",
+    "mejores ssd m2 nvme gaming pc latinoamerica",
+    "comparativa mejores ssd m2 nvme amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X",
+    "Samsung 990 PRO",
+    "Kingston KC3000",
+    "WD_BLACK SN770",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (22 x 80 mm)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4 / 2.0",
+    "compatibleSystems": "PC de escritorio, Laptops Gaming, Placas ATX/mATX",
+    "keyAlert": "Para gaming AAA y DirectStorage, las lecturas aleatorias 4K (IOPS) importan más que los picos secuenciales."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "13 min de lectura",
+  "wordCount": 2663,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-ssd-m2-nvme-gaming-pc.webp",
+  "imageAlt": "Mejores SSD M.2 NVMe para Gaming en PC y DirectStorage",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El WD_BLACK SN850X es el mejor SSD M.2 NVMe para gaming en PC por su equilibrio entre rendimiento en DirectStorage, latencia baja en lecturas 4K y precio competitivo frente al Samsung 990 PRO. Si buscas máxima eficiencia térmica en portátiles gaming o un presupuesto más ajustado sin perder fluidez en cargas, el Lexar NM790 y el WD_BLACK SN770 ofrecen un rendimiento prácticamente idéntico dentro del juego.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores SSD M.2 NVMe PCIe 4.0 para gaming en PC",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Caché DRAM",
+      "Controladora y NAND",
+      "TBW (1 TB)",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN850X",
+        "7.300 / 6.300 MB/s",
+        "Sí (1 GB LPDDR4)",
+        "WD Triton + BiCS5 TLC 112L",
+        "600 TBW",
+        "Ganador global Gaming AAA"
+      ],
+      [
+        "Samsung 990 PRO",
+        "7.450 / 6.900 MB/s",
+        "Sí (1 GB LPDDR4)",
+        "Samsung Pascal + V-NAND TLC 176L",
+        "600 TBW",
+        "Máximo IOPS y PC + edición"
+      ],
+      [
+        "Kingston KC3000",
+        "7.000 / 6.000 MB/s",
+        "Sí (1 GB DDR4)",
+        "Phison E18 + Micron TLC 176L",
+        "800 TBW",
+        "Alta resistencia y cargas mixtas"
+      ],
+      [
+        "WD_BLACK SN770",
+        "5.150 / 4.900 MB/s",
+        "No (HMB)",
+        "WD Polaris + BiCS5 TLC 112L",
+        "600 TBW",
+        "Mejor calidad-precio gama media"
+      ],
+      [
+        "Lexar NM790",
+        "7.400 / 6.500 MB/s",
+        "No (HMB)",
+        "Maxio MAP1602 + YMTC TLC 232L",
+        "1.000 TBW",
+        "Eficiencia térmica y laptops gaming"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Ganador Global Gaming",
+      "bestFor": "PC de escritorio y jugadores que buscan máxima fluidez en DirectStorage y cargas AAA",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "7.300 / 6.300 MB/s",
+      "priceRange": "85 € – 105 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora propietaria WD Triton de 8 canales",
+        "NAND TLC 3D BiCS5 de 112 capas + 1 GB DRAM LPDDR4",
+        "600 TBW en 1 TB (1.200 TBW en 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Latencia mínima en texturas bajo DirectStorage y Game Mode 2.0",
+        "Mantiene velocidades de escritura sostenida superiores a 1.500 MB/s tras agotar la caché SLC",
+        "Precio habitualmente inferior al Samsung 990 PRO en capacidad de 2 TB"
+      ],
+      "cons": [
+        "Alcanza 70-75 °C bajo estrés continuo si la placa base no incluye disipador M.2",
+        "La versión con disipador integrado cuesta algo más y choca con placas que ya traen escudo térmico"
+      ],
+      "analysis": "El WD_BLACK SN850X se ha consolidado como la referencia directa para ordenadores gaming porque su firmware prioriza la consistencia en lecturas aleatorias de cola baja (Q1T1), que es exactamente lo que ejecutan los motores gráficos modernos como Unreal Engine 5 al cargar geometría y mallas en tiempo real. Al contar con caché DRAM dedicada de 1 GB por cada terabyte, la tabla de mapeo FTL permanece siempre en memoria ultrarrápida, evitando micro-tirones cuando el disco supera el 75 % de ocupación con bibliotecas pesadas de Steam o Game Pass. A través del software WD_BLACK Dashboard puedes activar Game Mode 2.0, una función de predicción de carga que prepara bloques de lectura antes de que el juego los solicite y mantiene el estado de energía activo sin penalizar los tiempos de respuesta. En placas base ATX modernas con disipador incluido, sus temperaturas se mantienen estables alrededor de 54 °C jugando, evitando cualquier estrangulamiento térmico durante sesiones maratonianas.",
+      "queryES": "WD BLACK SN850X 1TB 2TB NVMe",
+      "queryUS": "WD_BLACK SN850X 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Máximo Rendimiento IOPS",
+      "bestFor": "Equipos entusiastas que combinan gaming competitivo, streaming y edición de vídeo 4K",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "99 € – 120 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm y 8 canales",
+        "V-NAND TLC de 176 capas + 1 GB DRAM LPDDR4",
+        "Hasta 1.400.000 IOPS en lectura aleatoria 4K y 5 años de garantía"
+      ],
+      "pros": [
+        "Líder absoluto en IOPS aleatorios 4K y tiempos de descompresión de texturas",
+        "Controladora fabricada en 8 nm con mejor eficiencia energética por vatio que modelos Phison E18",
+        "Etiqueta trasera de cobre que ayuda a dispersar calor hacia el PCB"
+      ],
+      "cons": [
+        "Sobrecoste de 15 a 25 € / USD frente a rivales directos que apenas se nota en tiempos de carga reales",
+        "Requiere actualizar firmware vía Samsung Magician si encuentras un lote antiguo en stock"
+      ],
+      "analysis": "Si quieres exprimir el techo técnico del bus PCIe 4.0 sin concesiones, el Samsung 990 PRO entrega las cifras más altas en lectura y escritura aleatoria de la categoría. Gracias a su controladora Pascal fabricada en litografía de 8 nanómetros, genera menos calor en cargas sostenidas que generaciones anteriores como el 980 PRO, mientras escala hasta 1,4 millones de IOPS en lectura 4K. En pruebas reales de carga de partidas en títulos como Cyberpunk 2077 o Ratchet & Clank: Rift Apart, la diferencia frente al SN850X oscila entre una y tres décimas de segundo, pero donde brilla de verdad el 990 PRO es cuando grabas clips en OBS en segundo plano, descomprimes parches de 80 GB en Steam o mueves proyectos pesados en DaVinci Resolve al mismo tiempo. La suite Samsung Magician facilita clonar tu unidad antigua y monitorizar la salud de las celdas TLC con total precisión.",
+      "queryES": "Samsung 990 PRO 1TB 2TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "Kingston KC3000",
+      "badge": "Mayor Durabilidad TBW",
+      "bestFor": "Jugadores que instalan y borran juegos pesados constantemente y buscan máxima vida útil",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "7.000 / 6.000 MB/s",
+      "priceRange": "82 € – 100 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5018-E18 de 8 canales",
+        "NAND TLC Micron de 176 capas + caché DRAM DDR4",
+        "800 TBW en versión 1 TB (1.600 TBW en 2 TB)"
+      ],
+      "pros": [
+        "Resistencia certificada un 33 % superior al estándar de la gama alta (800 TBW por TB)",
+        "Rendimiento muy sólido tanto en lectura secuencial como en escritura sostenida con caché SLC amplia",
+        "Incluye un disipador fino de grafeno y aluminio preinstalado compatible con cualquier ranura M.2"
+      ],
+      "cons": [
+        "El modelo de 2 TB utiliza chips en ambas caras (double-sided), atención en laptops ultradelgados",
+        "Consumo eléctrico ligeramente superior bajo carga máxima frente al Lexar NM790"
+      ],
+      "analysis": "El Kingston KC3000 apuesta por la combinación probada de controladora Phison E18 y memorias TLC de 176 capas de Micron, añadiendo un argumento muy claro frente a Samsung y Western Digital: 800 TBW de resistencia garantizada en el modelo de 1 TB y 1.600 TBW en el de 2 TB. Para usuarios que descargan actualizaciones constantes de Call of Duty, prueban decenas de títulos de Game Pass al mes o usan el mismo disco como unidad principal de Windows y juegos, ese margen adicional aporta tranquilidad a largo plazo. Su lámina superior de aluminio y grafeno no sustituye a un bloque disipador grueso bajo cargas de renderizado, pero basta para mantener temperaturas seguras dentro de un chasis ATX bien ventilado durante largas partidas.",
+      "queryES": "Kingston KC3000 1TB 2TB NVMe",
+      "queryUS": "Kingston KC3000 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "PCs gaming de presupuesto equilibrado o segundo slot M.2 dedicado exclusivamente a biblioteca de juegos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "65 € – 80 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora WD Polaris de 4 canales sin DRAM (HMB)",
+        "NAND TLC 3D BiCS5 de 112 capas de una sola cara",
+        "600 TBW en 1 TB y excelente respuesta en lectura aleatoria Q1T1"
+      ],
+      "pros": [
+        "Tiempos de carga en juegos prácticamente idénticos a unidades de 7.400 MB/s",
+        "Diseño single-sided muy fresco, ideal para portátiles gaming y placas base económicas sin disipador",
+        "Excelente relación entre precio por gigabyte y fiabilidad de celdas TLC"
+      ],
+      "cons": [
+        "Sin DRAM dedicada: baja el rendimiento si copias archivos de más de 100 GB de una sola vez",
+        "Velocidad secuencial máxima de 5.150 MB/s, por debajo del tope de PCIe 4.0"
+      ],
+      "analysis": "Muchos compradores asumen que pasar de 5.150 MB/s a 7.400 MB/s recorta los tiempos de carga a la mitad, pero en videojuegos reales la diferencia entre el WD_BLACK SN770 y los modelos tope de gama suele ser inferior a medio segundo. Al prescindir de chip DRAM dedicado y apoyarse en Host Memory Buffer (HMB, usando apenas 64 MB de la RAM del sistema), Western Digital logra abaratar el coste sin sacrificar lo que realmente importa al jugar: la velocidad de lectura aleatoria de archivos pequeños y medianos. Además, su diseño de una sola cara con controladora de 4 canales consume menos energía y se calienta bastante menos, convirtiéndolo en una apuesta redonda tanto para torres económicas como para ampliar la segunda ranura M.2 de una placa base.",
+      "queryES": "WD BLACK SN770 1TB 2TB NVMe",
+      "queryUS": "WD_BLACK SN770 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Rey de la Eficiencia Térmica",
+      "bestFor": "Portátiles gaming delgados y PCs compactos Mini-ITX donde el calor es crítico",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 92 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 de 12 nm sin DRAM (HMB)",
+        "NAND TLC de 232 capas con caché SLC dinámica agresiva",
+        "1.000 TBW en 1 TB (2.000 TBW en 2 TB) y diseño de una sola cara"
+      ],
+      "pros": [
+        "Consumo eléctrico bajísimo (~4 W bajo carga) y temperaturas hasta 10-12 °C menores que rivales con DRAM",
+        "Alcanza 7.400 MB/s reales a precio de gama media",
+        "Disponible en 1 TB, 2 TB y 4 TB en formato de una sola cara (single-sided)"
+      ],
+      "cons": [
+        "Sin DRAM dedicada: menor consistencia en escrituras muy largas cuando el disco está por encima del 80 %",
+        "Software de gestión (Lexar DiskMaster) más básico que Samsung Magician o WD Dashboard"
+      ],
+      "analysis": "El Lexar NM790 rompió el mercado al demostrar que un SSD sin caché DRAM dedicada podía tutear en velocidad bruta a los buques insignia de Samsung y WD. La clave reside en su controladora Maxio MAP1602 combinada con memorias TLC de 232 capas de altísima densidad, que permiten alcanzar 7.400 MB/s en lectura con un consumo energético mínimo. Para portátiles gaming como un Lenovo Legion, ASUS ROG Zephyrus o HP Victus —donde el espacio impide instalar disipadores voluminosos y la batería importa—, el NM790 trabaja varios grados más frío que cualquier unidad Phison E18. Además, sus 1.000 TBW por cada terabyte lo sitúan en lo más alto en resistencia sobre el papel, siendo una de las opciones más inteligentes en capacidades de 2 TB y 4 TB para guardar colecciones enteras de juegos.",
+      "queryES": "Lexar NM790 1TB 2TB NVMe",
+      "queryUS": "Lexar NM790 1TB 2TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "importa-pcie-4-o-5-para-jugar",
+      "heading": "¿Vale la pena un SSD PCIe 5.0 para gaming en PC o basta con PCIe 4.0?",
+      "level": 2,
+      "paragraphs": [
+        "La llegada de unidades PCIe 5.0 capaces de superar los 14.000 MB/s ha generado la duda habitual al montar un ordenador nuevo, pero las pruebas reales en videojuegos muestran que dar el salto desde un buen PCIe 4.0 apenas recorta unas décimas de segundo en pantallas de carga. Los motores gráficos actuales todavía no saturan un bus de 7.000 MB/s durante la descompresión de texturas porque el cuello de botella recae en la CPU o en la GPU.",
+        "Además, los SSD PCIe 5.0 actuales duplican el precio por terabyte de un PCIe 4.0 de gama alta y generan un calor considerable que exige disipadores activos con mini-ventilador o bloques de aluminio muy altos que pueden chocar con disipadores de torre o tarjetas gráficas. Invertir ese presupuesto extra en pasar de 1 TB a 2 TB en PCIe 4.0 —o en mejorar la GPU— ofrece un beneficio tangible mucho mayor."
+      ],
+      "bullets": [
+        "PCIe 3.0 (3.500 MB/s) vs PCIe 4.0 (7.300 MB/s): mejora visible de 1 a 2 segundos en cargas pesadas y mejor respuesta con DirectStorage.",
+        "PCIe 4.0 vs PCIe 5.0 (14.000 MB/s): diferencia práctica inferior a 0,4 segundos en el 95 % de los juegos actuales.",
+        "Si tu placa base solo tiene ranuras M.2 PCIe 3.0, un SSD PCIe 4.0 funcionará sin problemas pero limitado a ~3.500 MB/s."
+      ]
+    },
+    {
+      "id": "directstorage-y-lectura-4k",
+      "heading": "DirectStorage y lecturas aleatorias 4K: qué acelera de verdad tus juegos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves una cifra de 7.450 MB/s en la caja de un SSD, ese número mide la lectura secuencial de un único archivo gigante continuo. Sin embargo, al cargar un mundo abierto o cambiar de zona en un juego AAA, el sistema solicita miles de archivos diminutos dispersos (mallas, shaders, texturas comprimidas, audios). Ahí es donde mandan los IOPS en lectura aleatoria 4K y la latencia a baja profundidad de cola.",
+        "Microsoft DirectStorage permite que la tarjeta gráfica descomprima recursos directamente desde el SSD NVMe sin pasar por la CPU, multiplicando el ancho de banda efectivo en juegos compatibles como Forspoken, Ratchet & Clank: Rift Apart o Horizon Forbidden West. Para aprovecharlo al máximo conviene usar Windows 11, tener un SSD NVMe PCIe 4.0 con buena gestión de caché SLC y evitar unidades económicas con memoria QLC que se desploman cuando superan el 70 % de capacidad."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Deja siempre al menos un 10-15 % de espacio libre en tu SSD de juegos. Todos los NVMe modernos usan una porción del espacio vacío como caché SLC rápida; si llenas el disco al 98 %, tanto las instalaciones de parches en Steam como las lecturas pierden agilidad."
+      }
+    },
+    {
+      "id": "dram-vs-hmb-y-celdas-tlc",
+      "heading": "Caché DRAM vs HMB y por qué exigir memoria NAND TLC",
+      "level": 2,
+      "paragraphs": [
+        "En nuestra selección conviven modelos con chip DRAM dedicado (SN850X, 990 PRO, KC3000) y modelos sin DRAM que utilizan Host Memory Buffer o HMB (SN770, NM790). Si el SSD va a alojar únicamente tu carpeta de juegos de Steam, Epic o Battle.net, un buen modelo HMB con celdas TLC rinde igual de rápido al cargar partidas y cuesta menos.",
+        "En cambio, si ese mismo SSD M.2 va a ser tu disco principal para Windows 11, archivos temporales, descargas de 100 GB y edición ocasional, un modelo con DRAM dedicada soporta mucho mejor la multitarea simultánea sin atascarse. Lo que sí deberías evitar en un PC gaming principal son los SSD con memoria QLC barata, cuya velocidad de escritura puede caer por debajo de un disco duro mecánico tradicional (menos de 100 MB/s) en cuanto se llena la caché al instalar un juego de 120 GB."
+      ]
+    },
+    {
+      "id": "refrigeracion-y-compatibilidad-ranuras-m2",
+      "heading": "Temperaturas, disipadores y cómo revisar tu placa base antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Un SSD NVMe PCIe 4.0 puede superar los 75-80 °C si trabaja sin flujo de aire ni disipador, punto en el que la controladora reduce su frecuencia automáticamente (thermal throttling) para proteger los datos. La mayoría de placas base gaming modernas de ASUS, MSI, Gigabyte o ASRock ya traen una placa metálica con almohadilla térmica sobre la ranura M.2 principal.",
+        "Si tu placa incluye ese disipador integrado, compra siempre la versión estándar del SSD sin disipador de fábrica; de lo contrario no podrás atornillar el escudo de la placa. Si tu placa base es de gama de entrada y deja la ranura M.2 al aire, puedes elegir la versión con disipador del SN850X/990 PRO o añadir un disipador de aluminio de 8-10 € / USD aparte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD NVMe adecuado para tu PC gaming",
+    "paragraphs": [
+      "Empieza comprobando dos datos en el manual de tu placa base o portátil: la versión PCIe de la ranura M.2 disponible (PCIe 3.0, 4.0 o 5.0) y si acepta unidades de una o dos caras (en laptops finos evita discos double-sided de 4 TB salvo que confirmes holgura). Si tienes ranura PCIe 4.0 x4, cualquiera de los cinco modelos de esta comparativa trabajará a pleno rendimiento.",
+      "El segundo factor decisivo es la capacidad. Con juegos actuales que superan fácilmente los 120-180 GB cada uno (Call of Duty, Baldur's Gate 3, Starfield, Flight Simulator), 1 TB es el punto de partida mínimo recomendable, mientras que 2 TB se ha convertido en el estándar dulce por relación precio/gigabyte. Si tu presupuesto alcanza para 2 TB en un Lexar NM790 o WD_BLACK SN770 frente a 1 TB en un Samsung 990 PRO, elige siempre los 2 TB: disfrutarás mucho más teniendo diez juegos listos para abrir al instante que ganando 0,2 segundos en una pantalla de carga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un SSD M.2 NVMe PCIe 4.0 funciona en una placa base PCIe 3.0?",
+      "answer": "Sí, el estándar PCIe es totalmente retrocompatible. Puedes instalar un WD_BLACK SN850X o un Samsung 990 PRO en una ranura M.2 PCIe 3.0 x4 sin problemas, aunque la velocidad máxima secuencial quedará limitada a unos 3.500 MB/s. Sigue siendo una compra inteligente porque aprovecharás toda su velocidad si actualizas de placa base más adelante."
+    },
+    {
+      "question": "¿Aumentan los FPS en los juegos al cambiar de SSD SATA a NVMe?",
+      "answer": "No de forma directa en la tasa de fotogramas promedio, ya que los FPS dependen de la GPU y la CPU. Sin embargo, un buen SSD NVMe PCIe 4.0 reduce drásticamente las pantallas de carga, acelera la descompresión de shaders y elimina micro-tirones (stuttering) provocados por la carga tardía de texturas en mundos abiertos."
+    },
+    {
+      "question": "¿Necesito comprar la versión con disipador para un PC de escritorio?",
+      "answer": "Solo si tu placa base no trae disipador metálico integrado sobre la ranura M.2 donde vas a instalarlo. Si tu placa base ya cuenta con su propio escudo térmico con thermal pad, debes comprar la versión normal del SSD (sin disipador) y retirar el plástico protector azul de la almohadilla de la placa al montarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis",
+    "diferencia-ssd-m2-nvme-y-m2-sata-muescas"
+  ]
+}

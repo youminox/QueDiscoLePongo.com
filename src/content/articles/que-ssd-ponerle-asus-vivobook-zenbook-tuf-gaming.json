@@ -1,0 +1,287 @@
+{
+  "id": 215,
+  "slug": "que-ssd-ponerle-asus-vivobook-zenbook-tuf-gaming",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a un ASUS (VivoBook 15, ZenBook y TUF Gaming)",
+  "metaDescription": "Compatibilidad de ranuras M.2 en portátiles ASUS, aviso vital sobre el controlador Intel VMD y selección de los mejores SSD 1 TB y 2 TB.",
+  "primaryKeyword": "que ssd ponerle asus vivobook tuf gaming",
+  "secondaryKeywords": [
+    "que ssd ponerle asus vivobook tuf gaming espana",
+    "que ssd ponerle asus vivobook tuf gaming latinoamerica",
+    "comparativa que ssd ponerle asus amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Lexar NM790",
+    "Samsung 990 EVO Plus",
+    "Kingston KC3000"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una cara recomendada)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+    "compatibleSystems": "ASUS VivoBook, ZenBook, TUF Gaming F15/A15",
+    "keyAlert": "Desactivar Intel VMD en BIOS o cargar driver IRST al instalar Windows"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "12 min de lectura",
+  "wordCount": 2456,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de portátiles ASUS VivoBook y ZenBook, el WD Blue SN580 de 1 TB o 2 TB es la compra más equilibrada por su diseño de una sola cara y bajo consumo. Si tienes un ASUS TUF Gaming F15 o A15 con doble ranura M.2 2280, el Lexar NM790 o el Samsung 990 EVO Plus ofrecen 7.000+ MB/s sin sobrecalentarse en chasis estrechos.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 NVMe compatibles con portátiles ASUS",
+    "headers": [
+      "Modelo",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Caché / NAND",
+      "Diseño PCB",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4",
+        "4.150 / 4.150 MB/s",
+        "DRAM-less HMB / TLC",
+        "Una cara (Single-sided)",
+        "ASUS VivoBook y ZenBook delgados"
+      ],
+      [
+        "Lexar NM790",
+        "PCIe 4.0 x4",
+        "7.400 / 6.500 MB/s",
+        "DRAM-less HMB / TLC 232L",
+        "Una cara (Single-sided)",
+        "ASUS TUF Gaming F15/A15 y edición"
+      ],
+      [
+        "Samsung 990 EVO Plus",
+        "PCIe 4.0 x4 / 5.0 x2",
+        "7.250 / 6.300 MB/s",
+        "DRAM-less HMB / V-NAND TLC",
+        "Una cara (Single-sided)",
+        "Equilibrio eficiencia y batería en ZenBook"
+      ],
+      [
+        "Kingston KC3000",
+        "PCIe 4.0 x4",
+        "7.000 / 7.000 MB/s",
+        "DRAM DDR4 / TLC",
+        "1 TB una cara / 2 TB doble cara",
+        "TUF Gaming con ranura holgada y cargas pesadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "ASUS VivoBook 15, VivoBook Go y ZenBook con una sola ranura M.2",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 125 € / USD",
+      "keySpecs": [
+        "Controladora Western Digital propietaria de 4 canales",
+        "Memoria BiCS5 TLC sin DRAM (usa Host Memory Buffer)",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo muy bajo en reposo y bajo carga, cuidando la batería del portátil",
+        "PCB de una sola cara que encaja sin forzar el conector en chasis ultradelgados",
+        "Temperaturas contenidas incluso sin disipador dedicado en VivoBook"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s de la gama alta PCIe 4.0",
+        "Al llenar la caché SLC en copias continuas de más de 100 GB baja a ~600 MB/s"
+      ],
+      "analysis": "El WD Blue SN580 es la recomendación directa cuando quieres ampliar un ASUS VivoBook 15 o un ZenBook sin gastar de más ni provocar problemas térmicos. Al carecer de chip DRAM físico y utilizar una controladora de cuatro canales muy eficiente, apenas genera calor dentro de portátiles con flujo de aire limitado. En modelos ASUS más antiguos con ranura PCIe 3.0 x4 (como algunos VivoBook X515 o TUF FX505), el SN580 negocia automáticamente a unos 3.400 MB/s reales y funciona sin fallos. Además, Western Digital incluye acceso a Acronis True Image para clonar el SSD original de fábrica mediante una carcasa USB-C antes de abrir la tapa trasera. Si buscas 1 TB o 2 TB fiables para ofimática, estudios, programación y juegos ligeros, es la opción más sensata.",
+      "queryES": "WD Blue SN580 1TB 2TB NVMe",
+      "queryUS": "WD Blue SN580 1TB 2TB NVMe"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Ganador en Gaming y Eficiencia",
+      "bestFor": "ASUS TUF Gaming F15/A15/A16 y creadores en ZenBook Pro",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Controladora Maxiotech MAP1602A de 12 nm",
+        "NAND TLC de 232 capas con HMB (sin DRAM)",
+        "1.000 TBW (1 TB) / 1.500 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Velocidad de gama alta PCIe 4.0 con un consumo eléctrico sorprendentemente bajo",
+        "Diseño single-sided incluso en la versión de 2 TB y 4 TB",
+        "Resistencia TBW superior a la media del segmento"
+      ],
+      "cons": [
+        "Sin cifrado hardware AES-256 nativo para entornos corporativos estrictos",
+        "Conviene añadir una fina almohadilla térmica si la ranura secundaria del TUF queda cerca del VRM"
+      ],
+      "analysis": "El Lexar NM790 se ha ganado un sitio fijo en portátiles gaming como los ASUS TUF Gaming F15 y A15 porque resuelve el gran problema de los SSD de 7.000 MB/s: el calor. Su controladora Maxiotech fabricada en 12 nanómetros consume alrededor de 4 W bajo carga sostenida frente a los 7 u 8 W de otros discos con DRAM dedicada. Eso significa menos estrangulamiento térmico cuando juegas durante horas y el interior del chasis ya está caliente por la tarjeta gráfica dedicada. Otro punto decisivo es que tanto el modelo de 1 TB como el de 2 TB montan todos los chips por una sola cara, evitando que la unidad choque con componentes de la placa base en la segunda ranura M.2 del portátil. En tiempos de carga de juegos y transferencia de archivos pesados rinde al nivel de unidades mucho más caras.",
+      "queryES": "Lexar NM790 1TB 2TB sin disipador",
+      "queryUS": "Lexar NM790 1TB 2TB without heatsink"
+    },
+    {
+      "name": "Samsung 990 EVO Plus",
+      "badge": "Mejor Eficiencia Térmica",
+      "bestFor": "ASUS ZenBook OLED, VivoBook S y portátiles Intel Core Ultra / Ryzen AI",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe 2.0",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "85 € – 155 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Piccolo de 5 nm",
+        "V-NAND TLC de 8ª generación con HMB y TurboWrite inteligente",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Fabricación en 5 nm que reduce el consumo energético hasta un 70% frente a generaciones previas",
+        "Software Samsung Magician muy completo para clonar y monitorizar salud",
+        "Compatible con ranuras PCIe 4.0 x4 y las nuevas PCIe 5.0 x2"
+      ],
+      "cons": [
+        "Precio ligeramente superior al Lexar NM790 en capacidad de 2 TB",
+        "No incluye caché DRAM física dedicada"
+      ],
+      "analysis": "Samsung diseñó el 990 EVO Plus pensando directamente en portátiles finos y potentes como los ASUS ZenBook 14 OLED o los VivoBook S. Su controladora de 5 nanómetros ofrece una eficiencia energética sobresaliente, logrando superar los 7.200 MB/s en lectura secuencial sin disparar los ventiladores del equipo ni drenar la batería cuando trabajas desenchufado. A diferencia de modelos antiguos que necesitaban disipadores gruesos, su etiqueta térmica trasera de cobre dispersa el calor lo justo para mantener tasas estables en chasis de aluminio compactos. Si vas a sustituir el SSD principal de fábrica, la utilidad Samsung Data Migration integrada en Magician simplifica el paso de Windows 11 y tus particiones ocultas de recuperación ASUS sin complicaciones técnicas.",
+      "queryES": "Samsung 990 EVO Plus 1TB 2TB NVMe",
+      "queryUS": "Samsung 990 EVO Plus 1TB 2TB NVMe"
+    },
+    {
+      "name": "Kingston KC3000",
+      "badge": "Máxima Estabilidad con DRAM",
+      "bestFor": "ASUS TUF Gaming y ROG Zephyrus para edición de vídeo 4K y máquinas virtuales",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.000 / 7.000 MB/s",
+      "priceRange": "80 € – 150 € / USD",
+      "keySpecs": [
+        "Controladora Phison E18 de 8 canales",
+        "Caché DRAM DDR4 dedicada + NAND 3D TLC",
+        "800 TBW (1 TB) / 1.600 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento aleatorio 4K muy constante gracias a su caché DRAM dedicada",
+        "Escritura sostenida superior en proyectos de vídeo, compilación o bases de datos",
+        "Lámina disipadora fina de grafeno y aluminio compatible con portátiles"
+      ],
+      "cons": [
+        "La versión de 2 TB es de doble cara (double-sided); verifica holgura antes de comprar",
+        "Consume más energía en carga que las opciones sin DRAM como el NM790"
+      ],
+      "analysis": "Cuando tu flujo de trabajo en un ASUS TUF Gaming o en un portátil de creación de contenido exige mover decenas de gigabytes de vídeo sin procesar, compilar código o ejecutar varias máquinas virtuales a la vez, la caché DRAM dedicada del Kingston KC3000 marca la diferencia. Su controladora Phison E18 de ocho canales mantiene velocidades de escritura muy elevadas incluso cuando el disco supera el 70% de ocupación. La versión de 1 TB tiene chips en una sola cara y encaja sin problema en prácticamente cualquier portátil ASUS moderno; sin embargo, ten mucha precaución con la variante de 2 TB porque monta memoria por ambas caras del PCB y en algunos ZenBook o VivoBook muy delgados puede quedar demasiado justa contra la placa base.",
+      "queryES": "Kingston KC3000 1TB 2TB NVMe",
+      "queryUS": "Kingston KC3000 1TB 2TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ranuras-m2-segun-gama-asus",
+      "heading": "Qué ranuras M.2 traen los ASUS VivoBook, ZenBook y TUF Gaming",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un SSD en Amazon, conviene identificar exactamente qué gama de ASUS tienes entre manos, porque la arquitectura interna cambia mucho entre un portátil doméstico de 15 pulgadas y un equipo gaming. No todos los modelos permiten ampliar añadiendo un segundo disco; en muchos casos tendrás que sustituir la unidad principal de fábrica y clonar el sistema.",
+        "La serie ASUS VivoBook (como los VivoBook 15 X1504, M1502 o F1500) suele incluir únicamente una ranura M.2 2280 NVMe. Algunos modelos de generaciones anteriores incorporaban un hueco libre para discos SATA de 2,5 pulgadas junto a la batería, pero en muchos equipos actuales ese espacio viene vacío y sin el cable flex SATA ni el soporte metálico en la caja. Por tanto, la vía limpia y segura en un VivoBook reciente es cambiar el SSD M.2 2280 actual de 256 GB o 512 GB por uno de 1 TB o 2 TB.",
+        "En la familia ASUS ZenBook (13, 14 OLED y Flip) el chasis es tan delgado que la memoria RAM suele ir soldada y existe una única ranura M.2 2280 PCIe 4.0 x4. Aquí es fundamental elegir un SSD de una sola cara (single-sided) para que no roce con componentes debajo del conector. Por el contrario, los ASUS TUF Gaming F15, F17, A15 y A16 sí destacan por incluir dos ranuras M.2 2280 completas, permitiéndote conservar el SSD de Windows intacto y sumar un segundo SSD exclusivo para tu biblioteca de juegos."
+      ],
+      "bullets": [
+        "VivoBook 15 / 16 recientes: 1 ranura M.2 2280 PCIe 3.0 o 4.0 (sustitución directa).",
+        "ZenBook 14 OLED / S: 1 ranura M.2 2280 PCIe 4.0 x4 (exige SSD de una cara).",
+        "TUF Gaming F15 / A15 (2021 en adelante): 2 ranuras M.2 2280 PCIe 4.0 x4 independientes.",
+        "Portátiles ASUS ROG Ally (consola portátil): formato corto M.2 2230, incompatible con 2280 sin adaptador."
+      ],
+      "callout": {
+        "label": "Aviso de Compatibilidad",
+        "text": "Si tu ASUS VivoBook tiene un procesador Intel Core de 10ª generación o anterior o un Ryzen 3000, su ranura M.2 funcionará a velocidad PCIe 3.0 (máximo ~3.500 MB/s). Puedes instalar igualmente un SSD PCIe 4.0 como el WD Blue SN580: es retrocompatible y se ajustará automáticamente."
+      }
+    },
+    {
+      "id": "problema-intel-vmd-no-detecta-ssd-asus",
+      "heading": "El aviso vital en portátiles ASUS: Intel VMD y el instalador de Windows",
+      "level": 2,
+      "paragraphs": [
+        "Miles de usuarios que cambian el SSD a un ASUS VivoBook o TUF Gaming con procesador Intel (11ª, 12ª, 13ª y 14ª generación o Core Ultra) se llevan un susto al arrancar el USB de instalación de Windows 11: la pantalla llega al paso de elegir disco y aparece completamente vacía, sin detectar el SSD nuevo recién instalado.",
+        "No significa que el SSD esté defectuoso ni que la ranura esté rota. Los portátiles ASUS con CPU Intel traen activada de fábrica en la BIOS la tecnología Intel VMD (Volume Management Device), un controlador de almacenamiento que el instalador estándar de Windows no incluye por defecto. Tienes dos soluciones rápidas para resolverlo en menos de dos minutos."
+      ],
+      "bullets": [
+        "Opción A (la más rápida): Entra en la BIOS de ASUS pulsando F2 al encender, pulsa F7 para pasar al Modo Avanzado, ve a Advanced > VMD setup menu y cambia Enable VMD controller a Disabled. Guarda con F10 y Windows detectará el SSD al instante.",
+        "Opción B (manteniendo VMD activo): Descarga desde la web de soporte de ASUS el driver Intel Rapid Storage Technology (IRST), descomprímelo en el mismo pendrive de Windows y cárgalo en el botón 'Cargar controlador' durante la instalación.",
+        "Si optas por clonar tu SSD actual con una carcasa USB-C antes de abrir el portátil, el sistema ya llevará el controlador preinstalado y arrancará sin tocar la BIOS."
+      ]
+    },
+    {
+      "id": "capacidad-y-disipacion-en-portatiles-asus",
+      "heading": "¿1 TB o 2 TB? Cómo gestionar el calor sin disipadores gruesos",
+      "level": 2,
+      "paragraphs": [
+        "Jamás compres la versión 'con disipador' (Heatsink) pensada para PlayStation 5 o placas de sobremesa si vas a montar el SSD dentro de un portátil ASUS. La tapa inferior de aluminio o plástico de un VivoBook, ZenBook o TUF Gaming apenas deja un par de milímetros libres sobre la ranura M.2, por lo que un bloque de aluminio grueso impedirá cerrar la carcasa o presionará peligrosamente la placa base.",
+        "En su lugar, muchos ASUS TUF Gaming incluyen de serie una lámina fina de cobre o un pad térmico pegado al chasis, o dejan espacio para añadir una lámina de grafeno/cobre ultrafina de 0,5 mm. Si tu prioridad es el equilibrio entre capacidad y presupuesto, los modelos de 2 TB actuales como el Lexar NM790 o el Samsung 990 EVO Plus ofrecen mejor coste por gigabyte y el doble de durabilidad TBW que las variantes de 1 TB."
+      ],
+      "table": {
+        "caption": "Guía rápida de elección según tu modelo ASUS",
+        "headers": [
+          "Familia ASUS",
+          "Ranuras habituales",
+          "SSD recomendado",
+          "¿Cabe disipador grueso?"
+        ],
+        "rows": [
+          [
+            "VivoBook 14 / 15 / 16",
+            "1x M.2 2280",
+            "WD Blue SN580 (1 TB / 2 TB)",
+            "No, usar SSD desnudo"
+          ],
+          [
+            "ZenBook 14 OLED / S",
+            "1x M.2 2280",
+            "Samsung 990 EVO Plus (1 TB / 2 TB)",
+            "No, solo una cara sin disipador"
+          ],
+          [
+            "TUF Gaming F15 / A15",
+            "2x M.2 2280",
+            "Lexar NM790 / Kingston KC3000",
+            "No; máximo lámina fina de 0,5 mm"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y cambiar el SSD de tu ASUS sin perder la garantía ni tus datos",
+    "paragraphs": [
+      "Antes de pasar por caja, confirma tres detalles técnicos: formato físico M.2 2280 (80 mm de largo), diseño de chips en una sola cara si tu equipo es un ZenBook o VivoBook fino, y ausencia de disipador metálico voluminoso. Si vas a reemplazar el único disco del portátil, añade al carrito una carcasa externa M.2 NVMe USB-C de unos 15-20 euros: te permitirá clonar Windows 11, tus programas y la partición de recuperación de MyASUS directamente al SSD nuevo antes de abrir el equipo, y después podrás reciclar el SSD viejo como pendrive ultrarrápido.",
+      "Al abrir la tapa trasera de tu ASUS, utiliza un destornillador PH0 o PH00 de buena calidad para no pasar de rosca los tornillos (en los TUF Gaming uno de los tornillos de esquina suele ser cautivo y ayuda a levantar la tapa). Una vez abierta, desconecta primero la batería tirando suavemente de su pestaña metálica o conector antes de tocar la ranura M.2. Al instalar el SSD nuevo, insértalo en un ángulo de 25 grados, presiona suavemente hacia abajo y fija el tornillo M.2 sin apretar en exceso. Con la batería reconectada y la tapa cerrada, tu ASUS estará listo para ofrecer mucha más capacidad y fluidez."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierdo la garantía de ASUS si abro el portátil para cambiar o añadir un SSD?",
+      "answer": "En España, la Unión Europea y la mayoría de países de Latinoamérica, ampliar el SSD o la RAM no anula la garantía legal del portátil, siempre que no dañes físicamente ningún componente durante el proceso. Si necesitas tramitar una garantía oficial más adelante, es recomendable conservar el SSD original de fábrica para volver a montarlo antes de enviarlo al servicio técnico."
+    },
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 en un ASUS VivoBook o TUF Gaming que solo soporta PCIe 3.0?",
+      "answer": "Sí, el estándar PCIe es totalmente retrocompatible en ambas direcciones. Un SSD PCIe 4.0 como el WD Blue SN580 o el Lexar NM790 funcionará sin ningún problema en una ranura PCIe 3.0, limitando su velocidad máxima a unos 3.400-3.500 MB/s, pero conservando una respuesta instantánea y sirviéndote para un futuro portátil."
+    },
+    {
+      "question": "¿Qué hago si mi ASUS TUF Gaming tiene la segunda ranura M.2 sin el tornillo incluido?",
+      "answer": "Algunos modelos TUF Gaming dejan el separador metálico puesto en la segunda ranura, pero omiten el diminuto tornillo M2x3 mm si no venía instalado un segundo disco. Puedes comprobar la caja original del portátil por si venía en una bolsita o comprar un kit económico de tornillos M.2 NVMe en Amazon junto con el SSD."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

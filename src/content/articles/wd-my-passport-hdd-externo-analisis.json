@@ -1,0 +1,255 @@
+{
+  "id": 123,
+  "slug": "wd-my-passport-hdd-externo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-y-discos-externos",
+  "title": "WD My Passport: Análisis del Disco Externo con Cifrado AES-256",
+  "metaDescription": "Análisis del WD My Passport (2 TB a 6 TB): cifrado hardware con contraseña, software Acronis WD y cuándo compensa frente al WD Elements.",
+  "primaryKeyword": "wd my passport analisis",
+  "secondaryKeywords": [
+    "wd my passport analisis espana",
+    "wd my passport analisis latinoamerica",
+    "comparativa wd my passport analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD My Passport",
+    "WD Elements Portable",
+    "Seagate One Touch",
+    "Seagate Expansion Portable"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD Externo Portátil 2.5\" (Sin fuente externa)",
+    "interfaceBus": "USB 3.2 Gen 1 (5 Gbps) — Micro-B a USB-A (versión estándar)",
+    "compatibleSystems": "Windows 11/10, macOS (con reformateo o driver), PS4/PS5/Xbox (juegos PS4)",
+    "keyAlert": "Lleva cifrado hardware AES-256 y puerto USB soldado a la placa: si olvidas la contraseña o falla el conector, no puedes sacarlo y pincharlo por SATA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 2024,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD My Passport es la mejor opción entre los discos duros portátiles de 2.5\" si buscas proteger tus copias de seguridad con cifrado hardware AES-256 mediante contraseña y software Acronis incluido. Ofrece entre 115 y 135 MB/s reales y capacidades de hasta 6 TB sin alimentación externa. Si no necesitas contraseña ni software de respaldo, el WD Elements Portable ofrece exactamente la misma mecánica a menor precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos duros portátiles 2.5\" más vendidos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidades",
+      "Cifrado hardware",
+      "Software incluido",
+      "Conector / Garantía"
+    ],
+    "rows": [
+      [
+        "WD My Passport",
+        "1 TB a 6 TB",
+        "Sí (AES-256 por hardware)",
+        "Acronis True Image for WD + WD Security",
+        "USB Micro-B (USB-C en Ultra) / 3 años"
+      ],
+      [
+        "WD Elements Portable",
+        "1 TB a 6 TB",
+        "No",
+        "Ninguno (Plug & Play puro)",
+        "USB Micro-B / 2 años"
+      ],
+      [
+        "Seagate One Touch",
+        "1 TB a 5 TB",
+        "Sí (AES-256 por hardware)",
+        "Seagate Toolkit + Mylio/Dropbox trial",
+        "USB Micro-B / 2 años + Rescue"
+      ],
+      [
+        "Seagate Expansion Portable",
+        "1 TB a 5 TB",
+        "No",
+        "Ninguno (Plug & Play puro)",
+        "USB Micro-B / 2 años + Rescue"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD My Passport",
+      "badge": "Ganador con Cifrado",
+      "bestFor": "Copias de seguridad portátiles con documentos sensibles, fotos y viajes",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps / 2.5\" HDD)",
+      "speedReadWrite": "120 – 135 MB/s",
+      "priceRange": "70 € – 175 € / USD",
+      "keySpecs": [
+        "Cifrado hardware AES de 256 bits activable desde WD Security",
+        "Licencia gratuita de Acronis True Image for Western Digital para backups y clonación",
+        "3 años de garantía limitada del fabricante (1 año más que Elements)"
+      ],
+      "pros": [
+        "El cifrado por hardware no ralentiza el procesador ni la velocidad de copia",
+        "Diseño compacto disponible en varios colores (negro, azul, rojo) muy ligero",
+        "Software Acronis incluido útil para copias incrementales y antimalware"
+      ],
+      "cons": [
+        "Sigue utilizando conector propietario USB 3.0 Micro-B en su edición estándar",
+        "Usa grabación SMR en capacidades altas: lento al sobreescribir cientos de GB seguidos"
+      ],
+      "analysis": "El WD My Passport lleva años liderando las ventas en Amazon porque resuelve dos necesidades claras de quien lleva sus datos encima: privacidad y automatización. Su chip puente integra cifrado AES-256 por hardware, lo que significa que si pierdes el disco en un aeropuerto o cafetería nadie podrá leer tus archivos sin la contraseña, y sin penalizar los 125 MB/s habituales del disco. Además, el salto a 3 años de garantía oficial frente a los 2 años de la gama económica justifica el pequeño sobreprecio para copias de seguridad domésticas o profesionales.",
+      "queryES": "WD My Passport 2TB 4TB disco duro externo",
+      "queryUS": "WD My Passport portable external hard drive"
+    },
+    {
+      "name": "WD Elements Portable",
+      "badge": "Mejor Calidad-Precio Sin Extras",
+      "bestFor": "Almacén puro de películas, archivos grandes, PS4/PS5 o usuarios que usan BitLocker",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps / 2.5\" HDD)",
+      "speedReadWrite": "120 – 135 MB/s",
+      "priceRange": "62 € – 155 € / USD",
+      "keySpecs": [
+        "Misma mecánica interna de 2.5\" y 5.400 RPM que el My Passport",
+        "Cero software preinstalado ni particiones de bloqueo por contraseña",
+        "2 años de garantía oficial Western Digital"
+      ],
+      "pros": [
+        "Suele costar entre 10 € y 25 € menos que el My Passport a igualdad de TB",
+        "Ideal para consolas PS4/PS5, televisores Smart TV o routers sin conflictos",
+        "Totalmente Plug & Play en Windows, Linux y macOS (formateando)"
+      ],
+      "cons": [
+        "Sin cifrado hardware integrado ni software Acronis",
+        "Carcasa de plástico negro mate sencilla y 2 años de garantía"
+      ],
+      "analysis": "Si vas a usar el disco duro para guardar juegos de PS4 en tu PS5, conectar películas al televisor del salón o ya utilizas BitLocker de Windows / FileVault de Mac para cifrar tus unidades, el WD Elements Portable te ofrece exactamente la misma velocidad secuencial y fiabilidad mecánica que el WD My Passport ahorrándote dinero. Es un disco sin artificios: enchufar, formatear si hace falta y copiar.",
+      "queryES": "WD Elements Portable 2TB 4TB",
+      "queryUS": "WD Elements portable external hard drive"
+    },
+    {
+      "name": "Seagate One Touch",
+      "badge": "Rival Directo con Rescue",
+      "bestFor": "Quienes buscan cifrado por contraseña más servicio de recuperación de datos",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps / 2.5\" HDD)",
+      "speedReadWrite": "120 – 130 MB/s",
+      "priceRange": "72 € – 165 € / USD",
+      "keySpecs": [
+        "Cifrado hardware AES-256 gestionado con Seagate Toolkit",
+        "Acabado frontal en aluminio cepillado más elegante",
+        "Incluye servicio Seagate Rescue Data Recovery durante 2 años"
+      ],
+      "pros": [
+        "Recuperación de datos en laboratorio incluida si el disco sufre un golpe o fallo",
+        "Chasis con acabado metálico superior al plástico del WD",
+        "Software Toolkit sencillo para sincronizar carpetas automáticamente"
+      ],
+      "cons": [
+        "Solo 2 años de garantía en Europa frente a los 3 años del My Passport",
+        "No incluye versión de Acronis True Image para clonar sistema operativo"
+      ],
+      "analysis": "El Seagate One Touch es el rival directo del WD My Passport. Sus velocidades en USB 3.0 son idénticas (unos 125 MB/s en archivos grandes) y ambos ofrecen cifrado AES-256 con contraseña. La gran baza de Seagate es su plan Rescue incluido durante la garantía, algo muy tranquilizador si guardas fotos irrepetibles sin copia en la nube. En cambio, WD gana por un año extra de garantía y por incluir Acronis True Image.",
+      "queryES": "Seagate One Touch 2TB 4TB",
+      "queryUS": "Seagate One Touch portable external hard drive"
+    },
+    {
+      "name": "Seagate Expansion Portable",
+      "badge": "Alternativa Económica",
+      "bestFor": "Almacenamiento frío económico con respaldo Rescue incluido",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps / 2.5\" HDD)",
+      "speedReadWrite": "115 – 130 MB/s",
+      "priceRange": "60 € – 150 € / USD",
+      "keySpecs": [
+        "Disco mecánico 2.5\" plug & play sin software ni cifrado",
+        "Compatible directo con Windows, Mac (reformat) y consolas",
+        "Incluye Rescue Data Recovery Services en modelos actuales"
+      ],
+      "pros": [
+        "Uno de los precios por terabyte más bajos del mercado portátil",
+        "Incluye servicio de recuperación de datos Rescue",
+        "Carcasa texturizada que disimula bien los arañazos en mochila"
+      ],
+      "cons": [
+        "Sin cifrado por contraseña ni utilidades de copia programada",
+        "Velocidad de escritura cae a 30–50 MB/s en lotes muy largos por SMR"
+      ],
+      "analysis": "Al igual que el WD Elements frente al My Passport, el Seagate Expansion Portable recorta el cifrado y el software para ofrecer el precio más bajo posible en capacidades de 2 TB, 4 TB y 5 TB. Su ventaja oculta frente al WD Elements es que las revisiones recientes de Seagate mantienen el servicio Rescue incluido incluso en esta gama de entrada.",
+      "queryES": "Seagate Expansion Portable 2TB 4TB",
+      "queryUS": "Seagate Expansion portable external hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cifrado-aes-256-y-software-acronis-wd",
+      "heading": "Cifrado hardware AES-256 y Acronis WD: qué aporta realmente",
+      "level": 2,
+      "paragraphs": [
+        "La razón principal por la que el WD My Passport cuesta algo más que un disco externo básico está en su controlador puente USB-SATA integrado, que ejecuta cifrado AES de 256 bits por hardware. Cuando activas la contraseña mediante la utilidad WD Security, los datos se cifran en tiempo real dentro del propio disco antes de grabarse en los platos magnéticos. Esto evita consumir recursos de la CPU de tu portátil y garantiza que, si alguien roba o encuentra el disco, no pueda acceder al contenido conectándolo a otro ordenador.",
+        "Junto al cifrado, Western Digital incluye acceso gratuito a Acronis True Image for Western Digital. Esta herramienta permite programar copias de seguridad incrementales automáticas cada vez que enchufas el disco al PC o Mac, clonar el disco interno del portátil si vas a cambiarlo por un SSD nuevo y activar una capa básica de protección frente a ransomware que vigila modificaciones masivas en tus archivos respaldados."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica sobre la Contraseña",
+        "text": "Si activas el cifrado hardware de WD My Passport y olvidas la contraseña, ni siquiera el soporte técnico de Western Digital ni un laboratorio de recuperación podrán descifrar tus datos. Guarda siempre una copia de la clave en un gestor de contraseñas o en papel en casa."
+      }
+    },
+    {
+      "id": "rendimiento-real-smr-y-diferencias-de-capacidad",
+      "heading": "Rendimiento real (120–135 MB/s) y comportamiento SMR de 2 TB a 6 TB",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la caja anuncia USB 3.2 Gen 1 de 5 Gbps (equivalente a unos 500 MB/s teóricos de bus), un disco duro mecánico portátil de 2.5 pulgadas a 5.400 RPM está limitado por su propia física rotacional. En lecturas y escrituras secuenciales de archivos grandes (vídeos, imágenes ISO, carpetas de fotos), el WD My Passport se mueve de forma constante entre 120 y 135 MB/s en la zona exterior del plato, bajando hacia los 80 MB/s cuando se acerca al 90 % de llenado.",
+        "Un aspecto técnico que conviene conocer es que todos los HDD portátiles de 2.5\" de 2 TB a 6 TB actuales (tanto de WD como de Seagate) emplean grabación magnética escalonada (SMR) para lograr esa densidad en un chasis tan fino. Cuando copias 50 GB de golpe desde cero, la caché CMR interna absorbe el golpe sin problema; pero si borras cientos de gigabytes y vuelves a escribir inmediatamente sin dejar descansar el disco conectado, la velocidad puede bajar temporalmente a 35–55 MB/s mientras reorganiza las pistas."
+      ],
+      "bullets": [
+        "Modelos de 1 TB y 2 TB: chasis ultrafino de 11,15 mm de grosor, muy cómodo para bolsillo.",
+        "Modelos de 4 TB, 5 TB y 6 TB: chasis más grueso de 20,6 mm por albergar más platos magnéticos internos.",
+        "Tiempo de copia real: transferir 100 GB de fotos y vídeos tarda unos 13 a 15 minutos."
+      ]
+    },
+    {
+      "id": "puerto-usb-soldado-y-durabilidad-fisica",
+      "heading": "El detalle de la placa USB soldada y durabilidad en movilidad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los discos duros externos grandes de 3.5 pulgadas (como el WD My Book o Elements Desktop) que llevan dentro un disco SATA estándar conectado a un adaptador desmontable, el WD My Passport integra el puerto USB 3.0 Micro-B soldado directamente en la placa lógica (PCB) del propio disco duro.",
+        "Esto permite que el dispositivo sea mucho más compacto y ligero, pero tiene una implicación importante: si el conector Micro-B sufre un tirón fuerte y se rompe la soldadura, no podrás abrir la carcasa de plástico y pinchar el disco por SATA dentro de un PC de sobremesa. Por ello, es muy recomendable transportar el My Passport dentro de una funda rígida económica y apoyarlo siempre sobre una superficie plana y estable mientras está girando, evitando moverlo bruscamente durante una transferencia activa."
+      ]
+    },
+    {
+      "id": "cuando-compensa-frente-a-wd-elements-o-un-ssd-externo",
+      "heading": "Cuándo elegir WD My Passport, WD Elements o dar el salto a un SSD externo",
+      "level": 2,
+      "paragraphs": [
+        "El WD My Passport compensa claramente frente al WD Elements Portable cuando la diferencia de precio en oferta es pequeña (10 €–15 €) y valoras tanto el año adicional de garantía (3 años en total) como el cifrado por contraseña para viajar con documentos laborales, contabilidad o archivos personales.",
+        "En cambio, si tu objetivo es ejecutar programas portables, editar vídeo 4K directamente desde el disco o buscas resistencia real frente a caídas accidentales desde la mesa, ningún HDD mecánico de 2.5 pulgadas es recomendable: en ese caso te conviene invertir en un SSD externo sin partes móviles como el Samsung T7 Shield o Crucial X9, que multiplican por ocho la velocidad (1.050 MB/s) y resisten golpes sin riesgo para los cabezales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la capacidad y versión adecuada del WD My Passport",
+    "paragraphs": [
+      "Dentro de la familia My Passport existen tres variantes que suelen confundir en Amazon: el WD My Passport estándar (cable USB-A con conector Micro-B en el disco), el WD My Passport for Mac (idéntico hardware pero pre-formateado en HFS+/APFS y con cable USB-C) y el WD My Passport Ultra (carcasa metálica superior y puerto nativo USB-C en el propio disco).",
+      "Si utilizas un MacBook moderno o un portátil Windows que solo tiene puertos USB-C, te ahorrarás adaptadores comprando la versión Ultra o añadiendo un cable económico Micro-B a USB-C. Respecto a la capacidad, la versión de 2 TB suele ser suficiente para copias de seguridad de un portátil estándar, pero el mejor equilibrio actual por euro o dólar invertido está en el modelo de 4 TB o 5 TB, donde el coste por terabyte cae drásticamente para almacenar grandes bibliotecas de fotos RAW, vídeos familiares o respaldos completos de sistema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD My Passport funciona en Mac y Windows sin perder datos?",
+      "answer": "Viene formateado de fábrica en NTFS para Windows. Si lo conectas a un Mac solo podrás leer archivos, no copiar nuevos, a menos que instales el controlador NTFS incluido por WD o lo reformatees a exFAT (compatible con ambos sistemas) o APFS (solo Mac). Recuerda que reformatear borra el contenido del disco."
+    },
+    {
+      "question": "¿Puedo usar el WD My Passport para ampliar la memoria de PS5 o Xbox Series X?",
+      "answer": "Sirve para almacenar y jugar títulos de PS4 en PS5 (y juegos de Xbox One en Xbox Series), además de archivar juegos de nueva generación en frío para no tener que descargarlos de nuevo. Eso sí, no permite ejecutar juegos nativos de PS5 ni de Xbox Series X|S directamente desde el disco."
+    },
+    {
+      "question": "¿Qué diferencia hay entre WD My Passport y WD Elements Portable?",
+      "answer": "Internamente montan discos duros mecánicos 2.5\" prácticamente idénticos con velocidades de 120–135 MB/s. El WD My Passport añade cifrado hardware AES-256 con contraseña, software de copias Acronis WD y 3 años de garantía; el WD Elements es más barato, no trae software ni cifrado y ofrece 2 años de garantía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

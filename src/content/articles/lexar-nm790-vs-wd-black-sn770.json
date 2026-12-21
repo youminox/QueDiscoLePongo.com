@@ -1,0 +1,259 @@
+{
+  "id": 161,
+  "slug": "lexar-nm790-vs-wd-black-sn770",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-nvme-m2",
+  "title": "Lexar NM790 vs WD_BLACK SN770: Reyes Calidad-Precio PCIe 4.0",
+  "metaDescription": "Duelo entre los dos NVMe sin DRAM más rápidos del mercado: 7.400 MB/s vs 5.150 MB/s, temperaturas en PS5/portátil y relación precio/TB.",
+  "primaryKeyword": "lexar nm790 vs wd black sn770",
+  "secondaryKeywords": [
+    "lexar nm790 vs wd black sn770 espana",
+    "lexar nm790 vs wd black sn770 latinoamerica",
+    "comparativa lexar nm790 vs wd amazon"
+  ],
+  "amazonBrandsModels": [
+    "Lexar NM790",
+    "WD_BLACK SN770",
+    "Kingston NV3",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una cara en versiones 1-2 TB)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 2.0 / 1.4 (DRAM-less con HMB)",
+    "compatibleSystems": "PC Gaming, Laptops PCIe 4.0, PS5 (con disipador)",
+    "keyAlert": "El Lexar NM790 alcanza 7.400 MB/s y sí cumple con los requisitos oficiales de PS5; el SN770 queda en 5.150 MB/s (orientado a PC y portátiles)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "10 min de lectura",
+  "wordCount": 2005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Lexar NM790 gana esta comparativa para la mayoría de compradores en Amazon: ofrece hasta 7.400 MB/s de lectura, menor consumo energético bajo carga sostenida, mayor resistencia (1.000 TBW por cada TB) y compatibilidad plena con PS5 (existe versión con disipador). El WD_BLACK SN770 sigue siendo una alternativa excelente y muy probada para PC y laptop cuando su precio cae claramente por debajo del Lexar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Lexar NM790 vs WD_BLACK SN770 y sus principales rivales PCIe 4.0",
+    "headers": [
+      "Modelo",
+      "Controladora y DRAM",
+      "Memoria NAND",
+      "Lectura / Escritura máx.",
+      "TBW (versión 1 TB)",
+      "Apto para PS5"
+    ],
+    "rows": [
+      [
+        "Lexar NM790",
+        "Maxio MAP1602A (Sin DRAM, HMB)",
+        "YMTC 232 capas TLC",
+        "7.400 / 6.500 MB/s",
+        "1.000 TBW",
+        "Sí (con disipador)"
+      ],
+      [
+        "WD_BLACK SN770",
+        "SanDisk 20-82-10081-A1 (Sin DRAM, HMB)",
+        "Kioxia/WD BiCS5 112c TLC",
+        "5.150 / 4.900 MB/s",
+        "600 TBW",
+        "No recomendado (por debajo de 5.500 MB/s)"
+      ],
+      [
+        "Kingston NV3",
+        "Variable (Silicon Motion/Phison, HMB)",
+        "3D TLC o QLC según lote",
+        "6.000 / 4.000 MB/s",
+        "320 TBW",
+        "No recomendado"
+      ],
+      [
+        "Crucial T500",
+        "Phison E25 (Con DRAM LPDDR4)",
+        "Micron 232 capas TLC",
+        "7.300 / 6.800 MB/s",
+        "600 TBW",
+        "Sí (con disipador)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar NM790 1TB / 2TB / 4TB (con o sin disipador)",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Usuarios que buscan velocidad de gama alta PCIe 4.0, bajas temperaturas en portátil o ampliar una PlayStation 5.",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 145 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora Maxio MAP1602A de 12 nm sin DRAM (HMB)",
+        "NAND 3D TLC de 232 capas de altísima densidad",
+        "1.000 TBW (1 TB) / 1.500 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura prácticamente todo el ancho de banda PCIe 4.0 sin usar chip DRAM",
+        "Consumo eléctrico muy contenido y temperaturas bajas en portátiles finos",
+        "Resistencia TBW superior a la media (1.000 TBW en el modelo de 1 TB)"
+      ],
+      "cons": [
+        "Al llenar la caché pSLC en transferencias de más de 200 GB seguidos, la escritura baja a ~1.500-2.000 MB/s",
+        "El software de gestión Lexar DiskMaster es más básico que WD Dashboard"
+      ],
+      "analysis": "El Lexar NM790 demostró que un SSD sin memoria DRAM dedicada puede competir cara a cara con unidades de gama entusiasta con DRAM como el Samsung 990 PRO o el WD_BLACK SN850X. Gracias a la combinación de la controladora Maxio MAP1602A de 4 canales y memorias TLC de 232 capas a 2400 MT/s, entrega 7.400 MB/s de lectura secuencial y una eficiencia térmica sorprendente. En nuestras pruebas típicas de montaje en laptops delgados y PS5 (usando su versión Heatsink), mantiene temperaturas estables sin caer en estrangulamiento térmico temprano, y sus 1.000 TBW en el modelo de 1 TB ofrecen un margen de durabilidad muy difícil de batir en su rango de precio.",
+      "queryES": "Lexar NM790 SSD NVMe",
+      "queryUS": "Lexar NM790 NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN770 1TB / 2TB",
+      "badge": "Rival Directo en PC y Laptop",
+      "bestFor": "PC de escritorio y portátiles gaming donde se busque un disco fiable de marca tradicional en oferta.",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "70 € – 135 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora propietaria Western Digital / SanDisk sin DRAM (HMB)",
+        "NAND Kioxia BiCS5 3D TLC de 112 capas",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Cargas de juegos muy rápidas gracias a su excelente rendimiento aleatorio 4K",
+        "Software WD Dashboard muy completo con Modo Juego y monitorización SMART",
+        "Diseño de una sola cara en todas las capacidades hasta 2 TB"
+      ],
+      "cons": [
+        "Sus 5.150 MB/s quedan por debajo del umbral recomendado por Sony para PS5",
+        "Alcanza temperaturas algo más altas que el NM790 bajo estrés prolongado sin disipador"
+      ],
+      "analysis": "El WD_BLACK SN770 fue el rey indiscutible de la gama media PCIe 4.0 durante años antes de la llegada de las memorias de 232 capas. Aunque sus velocidades secuenciales se quedan en 5.150 MB/s en lectura y 4.900 MB/s en escritura (en el modelo de 1 TB; el de 2 TB baja ligeramente en escritura sostenida), en la práctica diaria de Windows y tiempos de carga de videojuegos apenas se percibe diferencia frente a un disco de 7.000 MB/s. Su punto fuerte reside en la optimización de la controladora de Western Digital para lecturas aleatorias pequeñas y en un ecosistema de software muy pulido. Solo pierde atractivo si cuesta lo mismo que el NM790.",
+      "queryES": "WD BLACK SN770 NVMe",
+      "queryUS": "WD_BLACK SN770 NVMe SSD"
+    },
+    {
+      "name": "Crucial T500 1TB / 2TB",
+      "badge": "Alternativa con DRAM",
+      "bestFor": "Edición de vídeo 4K, trabajo pesado con archivos grandes y usuarios que exigen caché DRAM física.",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.300 / 6.800 MB/s",
+      "priceRange": "85 € – 160 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E25 con memoria DRAM LPDDR4 integrada",
+        "NAND Micron 232 capas 3D TLC",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Incluye chip DRAM dedicado para mantener latencias bajas con archivos pesados",
+        "Eficiencia energética sobresaliente para portátiles de alto rendimiento",
+        "Totalmente compatible con PlayStation 5 (versión con disipador)"
+      ],
+      "cons": [
+        "Suele costar entre 10 y 25 €/$ más que el NM790",
+        "Su velocidad fuera de caché pSLC cae si se llena casi al máximo de su capacidad"
+      ],
+      "analysis": "Si la ausencia de DRAM en el Lexar NM790 o en el WD_BLACK SN770 te genera dudas porque editas vídeo o manejas bases de datos locales pesadas, el Crucial T500 es el escalón lógico inmediato. Incorpora una controladora Phison E25 acompañada de DRAM LPDDR4 y memoria TLC de Micron de 232 capas. Mantiene una agilidad notable cuando el disco supera el 75% de ocupación y ofrece versiones con disipador optimizadas para PS5, aunque su precio suele situarse ligeramente por encima.",
+      "queryES": "Crucial T500 SSD NVMe",
+      "queryUS": "Crucial T500 NVMe SSD"
+    },
+    {
+      "name": "Kingston NV3 1TB / 2TB",
+      "badge": "Opción Económica Secundaria",
+      "bestFor": "Presupuestos muy ajustados para almacenamiento secundario de juegos en PC.",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "6.000 / 4.000 MB/s",
+      "priceRange": "58 € – 115 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora y NAND variables según lote (puede traer QLC)",
+        "Sin DRAM (soporte HMB)",
+        "320 TBW (1 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio de entrada más bajo que el SN770 y el NM790",
+        "Diseño de una sola cara y bajo consumo en reposo"
+      ],
+      "cons": [
+        "Muchos lotes montan memoria QLC con menor resistencia (320 TBW frente a 1.000 TBW del NM790)",
+        "Solo 3 años de garantía frente a los 5 años de sus rivales"
+      ],
+      "analysis": "El Kingston NV3 suele aparecer en las ofertas más agresivas de Amazon como alternativa barata PCIe 4.0, alcanzando picos de 6.000 MB/s. Sin embargo, al igual que ocurría con su predecesor NV2, Kingston utiliza listas de componentes variables que en numerosas remesas incluyen memoria QLC. Esto reduce drásticamente su resistencia a 320 TBW en la versión de 1 TB y recorta la garantía a 3 años. Es válido como disco secundario para instalar una biblioteca de juegos, pero no compite en solidez con el NM790 ni el SN770.",
+      "queryES": "Kingston NV3 NVMe SSD",
+      "queryUS": "Kingston NV3 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-sin-dram-hmb-y-nand",
+      "heading": "Arquitectura interna: por qué el NM790 es más rápido sin usar DRAM",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Lexar NM790 como el WD_BLACK SN770 prescinden de un chip de memoria DRAM dedicado para abaratar costes, reducir consumo eléctrico y mantener el PCB en una sola cara. Para gestionar la tabla de mapeo de datos, ambos utilizan la tecnología HMB (Host Memory Buffer), reservando apenas entre 32 MB y 64 MB de la memoria RAM principal del ordenador a través del bus PCIe.",
+        "La gran diferencia generacional está en las memorias flash NAND y la controladora. El WD_BLACK SN770 emplea chips BiCS5 TLC de 112 capas, mientras que el Lexar NM790 da el salto a memorias TLC de 232 capas capaces de operar a 2.400 MT/s por canal junto a la controladora Maxio MAP1602A. Ese salto permite que el Lexar sature los 7.400 MB/s de lectura secuencial, superando en más de 2.200 MB/s al SN770."
+      ],
+      "bullets": [
+        "Lexar NM790: arquitectura de 4 canales a 2.400 MT/s, ideal para aprovechar al máximo PCIe 4.0.",
+        "WD_BLACK SN770: arquitectura de 4 canales de generación anterior limitada a ~5.150 MB/s.",
+        "Compatibilidad HMB: funciona de forma nativa en Windows 10, Windows 11 y Linux; en PS5 no se usa HMB, sino una pequeña caché SRAM interna de la controladora."
+      ]
+    },
+    {
+      "id": "rendimiento-real-gaming-y-cargas-pesadas",
+      "heading": "Rendimiento real en juegos, Windows y transferencias grandes",
+      "level": 2,
+      "paragraphs": [
+        "Si el uso principal es arrancar Windows y cargar videojuegos como Cyberpunk 2077, Baldur's Gate 3 o Call of Duty, la diferencia entre 5.150 MB/s y 7.400 MB/s apenas supera medio segundo en pantallas de carga. En ese escenario concreto, ambos ofrecen una experiencia instantánea porque los tiempos de acceso dependen de las lecturas aleatorias 4K (Q1T1), terreno donde el SN770 rinde sorprendentemente bien.",
+        "Donde el Lexar NM790 marca distancia clara es al mover carpetas pesadas de 50 a 150 GB, descomprimir archivos grandes, renderizar proyectos de vídeo o trabajar con máquinas virtuales. Además, su caché pSLC dinámica es más amplia y consistente antes de que la velocidad de escritura caiga al nivel nativo de la memoria TLC."
+      ]
+    },
+    {
+      "id": "temperaturas-y-compatibilidad-ps5-portatiles",
+      "heading": "Temperaturas en portátiles y compatibilidad con PlayStation 5",
+      "level": 2,
+      "paragraphs": [
+        "El consumo energético y la temperatura son factores críticos en laptops finos donde no cabe un disipador alto. La controladora de 12 nm del Lexar NM790 consume menos vatios bajo carga sostenida que el SN770, manteniéndose varios grados más fresco en chasis cerrados sin flujo de aire activo.",
+        "Respecto a PlayStation 5, Sony exige un SSD PCIe 4.0 con lectura secuencial mínima recomendada de 5.500 MB/s y disipador térmico. El Lexar NM790 cumple sobradamente y se vende incluso con disipador preinstalado de perfil exacto para la consola. El WD_BLACK SN770 funciona físicamente si lo instalas en una PS5, pero al quedarse en 5.150 MB/s está por debajo de la cifra oficial recomendada y carece de versión con disipador de fábrica."
+      ],
+      "callout": {
+        "label": "Dato de Durabilidad",
+        "text": "En la versión de 1 TB, el Lexar NM790 certifica 1.000 TBW (terabytes escritos), un 66% más de resistencia garantizada que los 600 TBW del WD_BLACK SN770, manteniendo ambos una garantía limitada de 5 años."
+      }
+    },
+    {
+      "id": "veredicto-cuando-comprar-cada-uno",
+      "heading": "Veredicto final: cuál comprar hoy en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Lexar NM790 si ambos cuestan lo mismo o la diferencia es menor a 10 €/$: te llevas un disco de 7.400 MB/s, menor temperatura en laptop, 1.000 TBW por cada TB y compatibilidad oficial plena con PS5 (eligiendo la variante con disipador si es para la consola).",
+        "Elige el WD_BLACK SN770 únicamente para PC de escritorio o portátil si encuentras una oferta flash en Amazon donde cueste al menos un 15% menos que el NM790, o si valoras especialmente el ecosistema de herramientas WD Dashboard y la trayectoria histórica de Western Digital."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre estos dos SSD PCIe 4.0 según tu equipo",
+    "paragraphs": [
+      "Antes de añadir cualquiera de los dos al carrito, confirma que tu placa base o portátil dispone de una ranura M.2 conectada por PCIe 4.0 x4. Si tu equipo es PCIe 3.0 (por ejemplo, procesadores Intel de 10ª generación o Ryzen 3000/5500), ambos discos funcionarán sin problemas por retrocompatibilidad, pero quedarán limitados a unos 3.500 MB/s reales. En ese caso, cualquiera de los dos te sobrará y deberías elegir simplemente el más barato en el momento de la compra.",
+      "Para equipos modernos PCIe 4.0 de 1 TB o 2 TB, revisa también si necesitas disipador. Los modelos sin disipador (bare drive) son obligatorios para laptops y recomendables para placas base de PC que ya traen su propia placa metálica térmica M.2. Si vas a instalarlo en una PS5 o en una placa base económica sin escudo térmico, busca la versión del Lexar NM790 con disipador integrado o añade un disipador de aluminio de bajo perfil aparte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Lexar NM790 sirve para PlayStation 5 aunque no tenga DRAM?",
+      "answer": "Sí, funciona perfectamente en PS5 y supera ampliamente el requisito de 5.500 MB/s de Sony, marcando más de 6.500 MB/s en el test interno de la consola. Solo asegúrate de comprar la versión con disipador térmico o añadir uno compatible."
+    },
+    {
+      "question": "¿Se nota la falta de memoria DRAM en el uso diario con Windows 11?",
+      "answer": "No en juegos, navegación o tareas cotidianas. La tecnología HMB utiliza una mínima fracción de tu RAM del sistema para lograr latencias casi idénticas a un SSD con DRAM. Solo en edición de vídeo profesional o copias masivas de cientos de gigabytes seguidos se nota una ligera ventaja en modelos con DRAM como el Crucial T500."
+    },
+    {
+      "question": "¿Existen versiones falsas o cambios de componentes en el Lexar NM790?",
+      "answer": "Hasta la fecha, las versiones de 1 TB, 2 TB y 4 TB del Lexar NM790 mantienen consistentemente la controladora Maxio MAP1602A y memoria TLC de 232 capas. Como siempre en Amazon, verifica que el vendedor sea Amazon directamente o la tienda oficial de la marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

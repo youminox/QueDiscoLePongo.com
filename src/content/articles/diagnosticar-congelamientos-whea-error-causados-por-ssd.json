@@ -1,0 +1,188 @@
+{
+  "id": 236,
+  "slug": "diagnosticar-congelamientos-whea-error-causados-por-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Congelamientos y Errores WHEA / KERNEL_DATA_INPAGE Causados por el SSD",
+  "metaDescription": "Cómo distinguir si los microcortes o pantallazos azules vienen de un SSD NVMe sobrecalentado, firmware obsoleto o ranura M.2 defectuosa.",
+  "primaryKeyword": "pantallazo azul whea uncorrectable error ssd",
+  "secondaryKeywords": [
+    "pantallazo azul whea uncorrectable error ssd paso a paso",
+    "pantallazo azul whea uncorrectable error ssd espana latinoamerica",
+    "guia pantallazo azul whea uncorrectable"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe y SSD SATA 2.5\"",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 x4 y SATA III",
+    "compatibleSystems": "PC de escritorio y Laptops Windows 10/11",
+    "keyAlert": "Un SSD NVMe que desaparece del sistema tras un pantallazo azul WHEA suele sufrir corte térmico o fallo de controladora."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un SSD provoca errores WHEA_UNCORRECTABLE_ERROR (0x124) o KERNEL_DATA_INPAGE_ERROR (0x7A), el síntoma más delator es que Windows se congela unos segundos, lanza el pantallazo azul sin llegar al 100% del volcado y, al reiniciar, el disco desaparece de la BIOS hasta que apagas el equipo por completo. Las causas principales son sobrecalentamiento de la controladora NVMe, firmware defectuoso o mal contacto en la ranura M.2.",
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Solución Térmica Recomendada",
+      "bestFor": "Bajar hasta 15-20 °C la controladora de un SSD M.2 NVMe sin disipador de placa",
+      "interfaceSpec": "Disipador pasivo M.2 2280 con heatpipe integrado",
+      "speedReadWrite": "Mantiene velocidades estables evitando throttling térmico",
+      "priceRange": "15 € – 20 € / USD",
+      "keySpecs": [
+        "Heatpipe de cobre integrado sobre bloque de aluminio negro",
+        "Compatible con SSD M.2 2280 de una y doble cara",
+        "Incluye almohadillas térmicas (thermal pads) de alto contacto"
+      ],
+      "pros": [
+        "Elimina reinicios por sobrecalentamiento en SSD PCIe 4.0 rápidos",
+        "Fácil instalación sin obstruir tarjetas gráficas de gran tamaño"
+      ],
+      "cons": [
+        "Demasiado alto para caber dentro de laptops o ultrabooks"
+      ],
+      "analysis": "Muchos errores WHEA aparecen únicamente tras 15 o 20 minutos de juego o renderizado, cuando el calor de la tarjeta gráfica envuelve al SSD M.2 y la controladora supera los 80-85 °C. El be quiet! MC1 Pro soluciona este escenario en PCs de escritorio gracias a su tubo de calor (heatpipe) que reparte la temperatura hacia las aletas superiores, reduciendo picos térmicos entre 15 y 20 °C frente a un SSD desnudo.",
+      "queryES": "be quiet MC1 Pro disipador SSD M2",
+      "queryUS": "be quiet MC1 Pro M.2 SSD cooler"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Referencia en Firmware y Fiabilidad",
+      "bestFor": "Reemplazar un SSD NVMe degradado con garantía y control térmico optimizado",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Pascal de 8 nm con recubrimiento de níquel",
+        "Caché DRAM LPDDR4 y memoria V-NAND TLC",
+        "Actualizaciones de firmware sencillas mediante Samsung Magician"
+      ],
+      "pros": [
+        "Excelente eficiencia energética y estabilidad sostenida tras sus últimos firmwares",
+        "Diagnóstico S.M.A.R.T. detallado y 5 años de garantía"
+      ],
+      "cons": [
+        "Requiere actualizar el firmware si se adquiere una unidad con lote antiguo"
+      ],
+      "analysis": "Si las pruebas confirman que tu SSD actual sufre bloques dañados o desconexiones irreversibles de controladora, dar el salto a una unidad con caché DRAM dedicada y firmware maduro como el Samsung 990 PRO evita microcortes de latencia. Su controladora de 8 nm genera menos calor que diseños anteriores y permite monitorizar errores críticos en tiempo real desde Samsung Magician.",
+      "queryES": "Samsung 990 PRO SSD 1TB 2TB NVMe",
+      "queryUS": "Samsung 990 PRO SSD 1TB 2TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-whea-y-kernel-data-inpage",
+      "heading": "Qué significan WHEA_UNCORRECTABLE_ERROR y KERNEL_DATA_INPAGE_ERROR",
+      "level": 2,
+      "paragraphs": [
+        "No todos los pantallazos azules (BSOD) apuntan al procesador o a la memoria RAM. Cuando Windows muestra el código KERNEL_DATA_INPAGE_ERROR (0x0000007A), está indicando que intentó leer una página de datos desde el archivo de paginación en el disco y la unidad no respondió o devolvió un error de E/S irrecuperable. Es una señal directa de fallo en la ruta de almacenamiento.",
+        "Por su parte, WHEA_UNCORRECTABLE_ERROR (0x00000124) suele asociarse a voltajes inestables de CPU, pero en sistemas modernos con SSD NVMe conectados directamente a los carriles PCIe del procesador, un fallo eléctrico o de enlace PCIe en el SSD dispara exactamente el mismo código WHEA. Si el volcado de memoria en la pantalla azul se queda congelado en 0% y al reiniciar el PC entra directo a la BIOS sin detectar el disco, el culpable es casi con total seguridad el SSD o su ranura."
+      ],
+      "table": {
+        "caption": "Guía rápida para interpretar códigos de error y síntomas de almacenamiento en Windows",
+        "headers": [
+          "Síntoma o Código BSOD",
+          "Causa probable en el SSD",
+          "Evento en Visor de Eventos",
+          "Acción inmediata"
+        ],
+        "rows": [
+          [
+            "WHEA_UNCORRECTABLE_ERROR (0x124) tras jugar",
+            "Sobrecalentamiento de controladora NVMe o caída de enlace PCIe",
+            "WHEA-Logger ID 17 / stornvme ID 11",
+            "Medir temperatura con CrystalDiskInfo y añadir disipador"
+          ],
+          [
+            "KERNEL_DATA_INPAGE_ERROR (0x7A) aleatorio",
+            "Bloques defectuosos en NAND o cable/conector SATA flojo",
+            "disk ID 7 / ntfs ID 55 / stornvme ID 129",
+            "Revisar atributos S.M.A.R.T. y ejecutar chkdsk /f"
+          ],
+          [
+            "Congelamiento de 10-30 s sin BSOD (microcortes)",
+            "SSD sin DRAM saturado, modo ahorro PCIe ASPM o firmware viejo",
+            "stornvme ID 129 (Reinicio de dispositivo)",
+            "Actualizar firmware del SSD y desactivar ASPM en energía"
+          ],
+          [
+            "El SSD desaparece de BIOS tras el fallo",
+            "Fallo de alimentación en ranura M.2 o muerte súbita de controladora",
+            "Volmgr ID 161 (Error al crear volcado)",
+            "Apagar PC de la corriente, limpiar pines y probar otra ranura M.2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-revisar-el-visor-de-eventos-y-smart",
+      "heading": "Cómo confirmar si el fallo viene del SSD paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tramitar una garantía o comprar piezas nuevas, conviene comprobar los registros internos de Windows. Abre el Visor de Eventos (eventvwr.msc), entra en Registros de Windows > Sistema y busca advertencias o errores rojos justo antes del reinicio inesperado.",
+        "La aparición repetida del origen stornvme con el ID 11 ('El controlador detectó un error de controladora') o el ID 129 ('Se emitió un restablecimiento al dispositivo') confirma que el sistema operativo perdió la comunicación con el SSD. Asimismo, los errores WHEA-Logger con ID 17 indicando un dispositivo PCI Express Root Port suelen señalar que el enlace físico entre el SSD M.2 y la placa base perdió paquetes por temperatura o mal contacto."
+      ],
+      "bullets": [
+        "Descarga CrystalDiskInfo y verifica el campo 'Media and Data Integrity Errors' (debe estar en 0).",
+        "Comprueba el valor 'Available Spare' (espacio de reserva); si cae por debajo del umbral (generalmente 10%), la memoria flash está agotada.",
+        "Observa la temperatura máxima bajo carga con HWiNFO64: si la controladora (Sensor 2 en muchos NVMe) supera los 80-85 °C, el throttling térmico puede derivar en desconexión."
+      ],
+      "callout": {
+        "label": "Alerta de Diagnóstico",
+        "text": "En muchos SSD NVMe el primer sensor muestra la temperatura de los chips NAND (más fresca) y el segundo sensor muestra la de la controladora, que puede estar 15 °C más caliente."
+      }
+    },
+    {
+      "id": "soluciones-termicas-firmware-y-energia",
+      "heading": "Cómo solucionar los cortes por temperatura, firmware o ahorro de energía",
+      "level": 2,
+      "paragraphs": [
+        "Si el diagnóstico apunta a temperatura elevada en un PC de sobremesa, instala un disipador pasivo robusto como el be quiet! MC1 Pro asegurándote de retirar el plástico protector de la almohadilla térmica. En portátiles donde no cabe un disipador alto, puedes colocar una lámina delgada de cobre con thermal pad de 0.5 mm si la tapa inferior deja margen.",
+        "También es imprescindible instalar la utilidad oficial del fabricante (Samsung Magician, Western Digital Dashboard, Crucial Storage Executive o Kingston SSD Manager) para buscar actualizaciones de firmware. Varios modelos populares PCIe 4.0 sufrieron errores de gestión de caché o desgaste prematuro que provocaban pantallas azules WHEA y se resolvieron por completo mediante una actualización de firmware sin borrar los datos.",
+        "Por último, en algunos portátiles y placas base AMD AM4/AM5 o Intel, la gestión agresiva de energía PCIe (ASPM / L1.2) desconecta el SSD en reposo y falla al despertarlo. Cambiar el plan de energía de Windows en 'PCI Express > Administración de energía del estado de vínculos' a 'Desactivado' suele eliminar los congelamientos breves en escritorio."
+      ]
+    },
+    {
+      "id": "cuando-es-la-ranura-m2-o-el-ssd-esta-muerto",
+      "heading": "Cómo descartar una ranura M.2 defectuosa frente a un SSD dañado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerto un SSD NVMe, realiza una prueba cruzada sencilla. Apaga el PC, desconecta el cable de corriente y cambia el SSD a la segunda ranura M.2 de la placa base (si dispone de ella), limpiando suavemente los contactos dorados con alcohol isopropílico. En SSD SATA de 2.5 pulgadas, sustituye el cable de datos SATA y cámbialo de puerto en la placa.",
+        "Si el error WHEA o KERNEL_DATA_INPAGE desaparece al cambiar de ranura, el problema reside en las líneas PCIe o el zócalo de la placa base. Si el fallo se traslada exactamente igual a la nueva ranura o a otro ordenador diferente, respalda tus archivos importantes de inmediato y tramita la garantía del SSD."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el SSD desaparece de la BIOS después de un pantallazo azul WHEA?",
+      "answer": "Cuando la controladora de un SSD NVMe sufre un bloqueo crítico por sobrecalentamiento o fallo eléctrico, entra en un estado de protección y deja de responder al bus PCIe. Un reinicio rápido (Reset) no corta la corriente de la ranura M.2, por lo que sigue invisible en BIOS hasta que apagas el PC por completo durante unos segundos."
+    },
+    {
+      "question": "¿Un SSD con salud al 99% en CrystalDiskInfo puede causar pantallazos azules?",
+      "answer": "Sí. El porcentaje de salud solo mide el desgaste estimado de los ciclos de escritura de la memoria flash. Un SSD al 99% puede provocar errores WHEA o KERNEL_DATA_INPAGE si su controladora se sobrecalienta, si tiene un fallo de firmware o si ha sufrido corrupción en su tabla de traducción interna."
+    },
+    {
+      "question": "¿Actualizar el firmware del SSD borra mis archivos o Windows?",
+      "answer": "En la inmensa mayoría de SSD modernos de marcas como Samsung, Crucial, WD o Kingston, la actualización de firmware mediante su software oficial conserva intactos los datos y el sistema operativo. Aun así, es muy recomendable hacer copia de seguridad de los archivos críticos antes de iniciar el proceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

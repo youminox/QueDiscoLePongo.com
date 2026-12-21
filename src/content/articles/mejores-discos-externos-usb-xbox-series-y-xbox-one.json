@@ -1,0 +1,246 @@
+{
+  "id": 213,
+  "slug": "mejores-discos-externos-usb-xbox-series-y-xbox-one",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Mejores Discos Externos USB para Xbox Series X|S y Xbox One",
+  "metaDescription": "Amplía hasta 5 TB económicos para jugar títulos retrocompatibles y guardar copias frías de Xbox Series X|S: WD_BLACK P10, P40 y Seagate Game Drive.",
+  "primaryKeyword": "mejores discos externos xbox series x s",
+  "secondaryKeywords": [
+    "mejores discos externos xbox series x s espana",
+    "mejores discos externos xbox series x s latinoamerica",
+    "comparativa mejores discos externos xbox amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK P10 Game Drive",
+    "Seagate Game Drive Xbox",
+    "WD_BLACK P40 SSD",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 2.5\" / 3.5\" Externo | SSD Externo USB",
+    "interfaceBus": "USB 3.2 Gen 1 (5 Gbps) / Gen 2 (10 Gbps)",
+    "compatibleSystems": "Xbox Series X, Xbox Series S, Xbox One S/X",
+    "keyAlert": "En Xbox Series X|S los discos USB ejecutan juegos de Xbox One/360/Original y archivan juegos Series X|S sin volver a descargarlos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "11 min de lectura",
+  "wordCount": 2106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ampliar una Xbox Series X|S o Xbox One por USB sin pagar el sobrecoste de las tarjetas de expansión propietarias, el WD_BLACK P10 Game Drive (hasta 5 TB) es la mejor opción económica en capacidad bruta para retrocompatibles y copias en frío. Si buscas transferir juegos de 100 GB entre el disco USB y el SSD interno en menos de dos minutos y reducir cargas en títulos de Xbox One, el Samsung T7 Shield o el WD_BLACK P40 SSD marcan la diferencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos duros y SSD externos USB compatibles con Xbox",
+    "headers": [
+      "Modelo",
+      "Tipo y Capacidad",
+      "Velocidad Real USB",
+      "Tiempo copia 100 GB",
+      "Perfil Recomendado"
+    ],
+    "rows": [
+      [
+        "WD_BLACK P10 Game Drive",
+        "HDD 2.5\" (2 TB – 5 TB)",
+        "125 – 140 MB/s",
+        "~13 a 15 minutos",
+        "Máxima capacidad por euro/dólar"
+      ],
+      [
+        "Seagate Game Drive Xbox",
+        "HDD 2.5\" (2 TB – 4 TB)",
+        "115 – 130 MB/s",
+        "~15 a 17 minutos",
+        "Licencia oficial Xbox e iluminación LED"
+      ],
+      [
+        "WD_BLACK P40 SSD",
+        "SSD NVMe (500 GB – 2 TB)",
+        "950 – 1.000 MB/s (en Xbox)",
+        "~1 min 50 seg",
+        "Transferencias ultrarrápidas y RGB"
+      ],
+      [
+        "Samsung T7 Shield",
+        "SSD NVMe (1 TB – 4 TB)",
+        "920 – 980 MB/s (en Xbox)",
+        "~2 minutos",
+        "Durabilidad IP65 y estabilidad térmica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK P10 Game Drive",
+      "badge": "Mejor Capacidad-Precio",
+      "bestFor": "Guardar decenas de juegos de Game Pass y retrocompatibles de Xbox One/360",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A, 5 Gbps)",
+      "speedReadWrite": "130 – 140 MB/s",
+      "priceRange": "85 € – 155 € / USD",
+      "keySpecs": [
+        "Capacidades de 2 TB, 4 TB y 5 TB en formato portátil de 2,5 pulgadas",
+        "Carcasa superior metálica con diseño industrial para disipar calor",
+        "No requiere enchufe de pared: se alimenta directo del puerto USB de Xbox"
+      ],
+      "pros": [
+        "El coste por terabyte más bajo para almacenar bibliotecas enormes de Xbox",
+        "Ligeramente más rápido y fresco que otros HDD portátiles de 2,5 pulgadas",
+        "Totalmente Plug & Play: Xbox lo detecta y formatea en 10 segundos"
+      ],
+      "cons": [
+        "Usa conector propietario Micro-B 3.0 en el disco en lugar de USB-C",
+        "Mover un juego de 120 GB al SSD interno de Series X|S lleva unos 15 minutos"
+      ],
+      "analysis": "El WD_BLACK P10 Game Drive es el rey indiscutible si tu prioridad es el espacio bruto sin gastar una fortuna. Con su versión de 5 TB puedes almacenar más de cien juegos sin preocuparte por desinstalar títulos de Xbox Game Pass cada semana. Aunque es un disco duro mecánico y tarda alrededor de un cuarto de hora en mover un título pesado de Series X|S hacia el almacenamiento interno, para jugar directamente a todo el catálogo retrocompatible de Xbox One, Xbox 360 y Xbox original funciona de maravilla y mantiene temperaturas muy controladas gracias a su cubierta metálica.",
+      "queryES": "WD BLACK P10 Game Drive 4TB 5TB",
+      "queryUS": "WD_BLACK P10 Game Drive 4TB 5TB"
+    },
+    {
+      "name": "Seagate Game Drive Xbox",
+      "badge": "Licencia Oficial Xbox",
+      "bestFor": "Usuarios que buscan estética a juego con la consola y Plug & Play inmediato",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps)",
+      "speedReadWrite": "120 – 130 MB/s",
+      "priceRange": "80 € – 145 € / USD",
+      "keySpecs": [
+        "Licencia oficial Designed for Xbox con barra LED verde integrada",
+        "Disponible en 2 TB y 4 TB (y versiones de escritorio de 8 TB con alimentador)",
+        "Incluye servicios Rescue de recuperación de datos según versión"
+      ],
+      "pros": [
+        "Estética integrada con Xbox Series X|S y Xbox One",
+        "Funcionamiento muy silencioso incluso junto al televisor",
+        "Fácil disponibilidad en tiendas de España y Latinoamérica"
+      ],
+      "cons": [
+        "Suele costar algo más que un HDD externo estándar sin logotipo Xbox",
+        "En 4 TB y 5 TB utiliza grabación SMR, más lenta si sobrescribes archivos constantemente"
+      ],
+      "analysis": "El Seagate Game Drive para Xbox ofrece una experiencia idéntica en compatibilidad al WD_BLACK P10, pero añade el sello oficial de Microsoft y una sutil iluminación LED verde que combina con el chasis de la consola. Es una unidad mecánica pensada para conectar y olvidar: ideal si tienes una Xbox One S/X o si quieres mantener tu colección de juegos antiguos siempre lista en una Series S de 512 GB. Si buscas capacidades aún mayores para no borrar nada nunca, Seagate también comercializa su variante Game Drive Hub de 8 TB con puertos USB frontales.",
+      "queryES": "Seagate Game Drive Xbox 2TB 4TB",
+      "queryUS": "Seagate Game Drive for Xbox 2TB 4TB"
+    },
+    {
+      "name": "WD_BLACK P40 SSD",
+      "badge": "Más Rápido en Transferencias",
+      "bestFor": "Mover juegos pesados de Xbox Series X|S en menos de 2 minutos y jugar Xbox One al máximo",
+      "interfaceSpec": "USB 3.2 Gen 2x2 (20 Gbps) USB-C (retrocompatible 5 Gbps en Xbox)",
+      "speedReadWrite": "2.000 MB/s en PC / ~950 MB/s en Xbox",
+      "priceRange": "110 € – 195 € / USD",
+      "keySpecs": [
+        "SSD NVMe interno de alto rendimiento con resistencia a caídas de hasta 2 metros",
+        "Iluminación RGB personalizable mediante software en PC",
+        "Incluye cable USB-C y adaptador USB-A para enchufar directo a Xbox"
+      ],
+      "pros": [
+        "Multiplica por 6 la velocidad de transferencia respecto a un HDD mecánico",
+        "Reduce drásticamente las pantallas de carga en juegos de Xbox One y Xbox 360",
+        "Chasis resistente a golpes si llevas tu biblioteca de juegos a casa de amigos"
+      ],
+      "cons": [
+        "Xbox Series X|S limita sus puertos USB a 5 Gbps (unos 450–550 MB/s reales según puerto/controlador), desaprovechando los 2.000 MB/s del P40",
+        "Precio por terabyte mucho más alto que un HDD P10"
+      ],
+      "analysis": "Si te desespera esperar quince minutos cada vez que mueves Call of Duty o Forza Motorsport desde tu disco externo al SSD interno de Xbox Series X|S, pasar a un SSD externo como el WD_BLACK P40 cambia por completo la rutina. Aunque los puertos USB 3.2 Gen 1 de Xbox no llegan a exprimir los 2.000 MB/s que este SSD alcanza en un PC moderno, sí saturan por completo el techo del puerto USB de la consola, reduciendo los traslados de 100 GB a un par de minutos. Además, si juegas títulos de Xbox One exigentes en una Series S, notarás cargas de texturas y viajes rápidos casi instantáneos.",
+      "queryES": "WD BLACK P40 Game Drive SSD 1TB 2TB",
+      "queryUS": "WD_BLACK P40 Game Drive SSD 1TB 2TB"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Mejor SSD Todo Terreno",
+      "bestFor": "Quienes quieren un SSD USB fiable, frío y reutilizable en PC o Mac",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) USB-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "95 € – 260 € / USD",
+      "keySpecs": [
+        "Recubrimiento de goma resistente a caídas de 3 metros y certificación IP65",
+        "Disponible en 1 TB, 2 TB y 4 TB sin estrangulamiento térmico",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A en la caja"
+      ],
+      "pros": [
+        "No se sobrecalienta nunca aunque transfieras 500 GB seguidos en Xbox",
+        "Excelente relación calidad-precio en versiones de 2 TB y 4 TB",
+        "Muy versátil si en el futuro lo reutilizas en Mac, Windows o PS5"
+      ],
+      "cons": [
+        "No tiene estética gaming ni luces LED",
+        "Su acabado de goma atrae algo de polvo si está sobre el mueble"
+      ],
+      "analysis": "El Samsung T7 Shield no lleva la palabra 'Xbox' en la caja, pero técnicamente es una de las compras más inteligentes que puedes hacer para la consola de Microsoft. Al tratarse de un SSD USB 3.2 Gen 2 nativo con carcasa disipadora recubierta de elastómero, mantiene velocidades sostenidas constantes sin sufrir caídas por temperatura incluso cuando mueves varios juegos seguidos en una Xbox Series S. A diferencia de unidades más caras con interfaz 20 Gbps que Xbox no aprovecha, aquí pagas por capacidad real, durabilidad IP65 y una fiabilidad sobresaliente.",
+      "queryES": "Samsung T7 Shield 1TB 2TB 4TB",
+      "queryUS": "Samsung T7 Shield 1TB 2TB 4TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-usb-vs-tarjeta-expansion-xbox",
+      "heading": "Disco externo USB vs tarjeta de expansión oficial (WD_BLACK C50 / Seagate)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un disco duro externo USB para Xbox Series X o Xbox Series S, es fundamental comprender la limitación arquitectónica de Microsoft. Todos los juegos marcados con el icono 'X|S' (Optimizado para Xbox Series X|S) requieren obligatoriamente la velocidad de la arquitectura Xbox Velocity para ejecutarse. Eso significa que solo pueden arrancar desde el SSD interno o desde una tarjeta de expansión oficial conectada a la ranura trasera (Seagate o WD_BLACK C50).",
+        "¿Significa esto que un disco USB no sirve en Series X|S? Al contrario: sirve para dos tareas clave que ahorran muchísimo dinero. Primero, ejecuta directamente y sin restricciones miles de juegos de Xbox One, Xbox 360 y Xbox original. Segundo, actúa como almacén en frío para guardar tus juegos de Series X|S cuando no los estás jugando, permitiéndote moverlos de vuelta al SSD interno en minutos sin volver a descargar 150 GB."
+      ],
+      "callout": {
+        "label": "Ahorro Real en Xbox Series S",
+        "text": "Si tienes una Xbox Series S de 512 GB (364 GB libres reales), combinarla con un SSD externo como el Samsung T7 Shield o un HDD WD_BLACK P10 te permite mantener 10 veces más juegos listos sin pagar 150 euros por una tarjeta de expansión."
+      }
+    },
+    {
+      "id": "hdd-mecanico-vs-ssd-externo-xbox",
+      "heading": "¿Conviene más un HDD de 4–5 TB o un SSD externo de 1–2 TB en Xbox?",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre un disco duro mecánico (WD_BLACK P10 / Seagate Game Drive) y un SSD USB (Samsung T7 Shield / WD_BLACK P40) depende de cómo gestionas tu tiempo y tu conexión a internet. Un HDD de 4 TB o 5 TB cuesta lo mismo que un SSD de 1 TB, por lo que te da cuatro veces más espacio por el mismo dinero.",
+        "Sin embargo, esa diferencia de precio se paga en tiempo de espera. Si sueles jugar títulos de Xbox One con cargas largas (como Red Dead Redemption 2 o The Witcher 3) o mueves a menudo juegos de Series X|S entre el almacenamiento externo y el interno, el SSD externo reduce esos tiempos de carga a la mitad y las transferencias de archivos de 15 minutos a apenas 2 minutos."
+      ],
+      "bullets": [
+        "Elige HDD (WD_BLACK P10 4–5 TB) si tienes internet lento y quieres guardar tu biblioteca entera para no volver a descargar nada.",
+        "Elige SSD (Samsung T7 Shield 2 TB) si cambias de juego cada pocos días y quieres mover títulos al almacenamiento interno en un par de minutos.",
+        "En Xbox One S y Xbox One X antiguas, conectar un SSD USB como almacenamiento principal de juegos acelera las pantallas de carga incluso más que el disco interno de fábrica."
+      ]
+    },
+    {
+      "id": "requisitos-formateo-xbox-usb",
+      "heading": "Requisitos oficiales de Microsoft y cómo configurar tu disco en Xbox",
+      "level": 2,
+      "paragraphs": [
+        "Para que Xbox reconozca un disco externo como unidad válida para almacenar juegos, la unidad debe cumplir dos requisitos mínimos oficiales: utilizar interfaz USB 3.0 o superior (USB 3.1 / 3.2) y tener una capacidad mínima de 128 GB. Los pendrives USB 2.0 o discos antiguos de menos de 128 GB solo servirán para guardar capturas de pantalla, vídeos o reproducir archivos multimedia, pero no aplicaciones ni juegos.",
+        "Al conectar cualquiera de los cuatro modelos recomendados a uno de los puertos USB traseros o delantero de la consola, aparecerá una notificación automática preguntando si deseas formatear el disco para 'Juegos y aplicaciones' o usarlo solo para multimedia. Elige formatear para juegos, asígnale un nombre reconocible y, si quieres ahorrar espacio en el SSD interno desde el primer día, configura en Ajustes que todos los juegos retrocompatibles se instalen por defecto en el disco USB."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: qué disco externo Xbox comprar según tu consola",
+    "paragraphs": [
+      "Si tienes una Xbox One original, One S o One X, tu prioridad debería ser la velocidad de carga o el volumen de almacenamiento según tu presupuesto: un SSD de 1 TB como el Samsung T7 Shield rejuvenece los tiempos de carga de la consola, mientras que un WD_BLACK P10 de 4 TB multiplica la capacidad para colecciones masivas. En esta generación todos los juegos arrancan directamente desde el USB.",
+      "Si utilizas una Xbox Series X o Series S, piensa en el disco USB como tu 'despensa' rápida. Para quienes juegan sobre todo a dos o tres títulos de nueva generación rotando con frecuencia desde Game Pass, un SSD externo de 1 TB o 2 TB (Samsung T7 Shield o WD_BLACK P40) hace que mover juegos al SSD interno sea tan ágil que apenas notarás la limitación de espacio. En cambio, si compartes consola en familia con decenas de títulos de Xbox 360, Xbox One y copias de respaldo para no gastar datos de internet, el WD_BLACK P10 de 5 TB sigue siendo imbatible en euros por gigabyte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo jugar juegos de Xbox Series X|S directamente desde un disco duro o SSD externo USB?",
+      "answer": "Por norma general, no. Los juegos optimizados para Xbox Series X|S requieren la velocidad del SSD interno o de una tarjeta de expansión oficial (WD_BLACK C50 o Seagate). En un disco USB solo podrás archivarlos para no volver a descargarlos, además de ejecutar directamente juegos de Xbox One, Xbox 360 y Xbox original."
+    },
+    {
+      "question": "¿Afecta usar un disco externo USB a la calidad gráfica o los FPS de los juegos?",
+      "answer": "No. En los juegos retrocompatibles que sí se ejecutan desde USB (Xbox One, 360 y Xbox original), la tasa de fotogramas y la resolución son idénticas a las del almacenamiento interno. Un SSD USB simplemente acorta las pantallas de carga iniciales y las transiciones entre zonas."
+    },
+    {
+      "question": "¿Necesita alimentación eléctrica externa un disco de 4 TB o 5 TB en Xbox?",
+      "answer": "No si es un modelo portátil de 2,5 pulgadas como el WD_BLACK P10 o el Seagate Game Drive de 2 TB a 5 TB. Todos ellos reciben suficiente energía directamente desde el puerto USB 3.0 de la Xbox. Solo los discos de sobremesa de 3,5 pulgadas (de 8 TB o más) requieren enchufe de pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro"
+  ]
+}

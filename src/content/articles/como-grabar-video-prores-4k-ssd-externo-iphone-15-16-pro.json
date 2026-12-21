@@ -1,0 +1,190 @@
+{
+  "id": 102,
+  "slug": "como-grabar-video-prores-4k-ssd-externo-iphone-15-16-pro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Grabar Vídeo ProRes 4K en SSD Externo con iPhone 15 y 16 Pro",
+  "metaDescription": "Ajustes exactos en Cámara, formato exFAT obligatorio, límite de energía 4.5 W y qué cables cortos USB 10 Gbps evitan cortes de grabación.",
+  "primaryKeyword": "grabar prores 4k ssd externo iphone 15 16 pro",
+  "secondaryKeywords": [
+    "grabar prores 4k ssd externo iphone 15 16 pro paso a paso",
+    "grabar prores 4k ssd externo iphone 15 16 pro espana latinoamerica",
+    "guia grabar prores 4k ssd"
+  ],
+  "amazonBrandsModels": [
+    "Crucial X9 Pro",
+    "Sharge Disk M.2 2230"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C / Carcasa Magnética M.2 2230",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps, mín. 220 MB/s en 4K60 y 440 MB/s en 4K120)",
+    "compatibleSystems": "iPhone 15 Pro / 15 Pro Max y iPhone 16 Pro / 16 Pro Max",
+    "keyAlert": "El iPhone entrega un máximo de 4,5 W por su puerto USB-C y exige formato exFAT o APFS; NTFS no funciona ni para lectura."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1585,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar Apple ProRes 4K a 60 fps (iPhone 15/16 Pro) o 120 fps (iPhone 16 Pro) directo a un SSD externo, formatea la unidad en exFAT o APFS, activa «Apple ProRes» en Ajustes > Cámara > Formatos, conéctala con un cable corto USB 3.2 de 10 Gbps (no el cable USB 2.0 de carga de la caja) y verifica que tu SSD consuma menos de 4,5 W y mantenga escritura sostenida por encima de 450 MB/s.",
+  "products": [
+    {
+      "name": "Crucial X9 Pro 1 TB / 2 TB",
+      "badge": "Estabilidad Sostenida",
+      "bestFor": "Creadores que graban tomas largas en ProRes 4K60/4K120 sin caídas de caché",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "95 € – 170 € / USD",
+      "keySpecs": [
+        "Memoria Micron TLC nativa sin caídas agresivas de QLC",
+        "Consumo contenido por debajo del límite de 4,5 W del iPhone",
+        "Resistencia IP55 contra agua y polvo con cuerpo metálico compacto"
+      ],
+      "pros": [
+        "Mantiene más de 800 MB/s de escritura sostenida incluso tras llenar cientos de gigas",
+        "No requiere alimentación externa en iPhone 15 Pro ni 16 Pro",
+        "Tamaño minúsculo fácil de sujetar con pinza MagSafe o jaula de vídeo"
+      ],
+      "cons": [
+        "El cable incluido es algo rígido para montajes en gimbal",
+        "No incluye imán MagSafe integrado de serie"
+      ],
+      "analysis": "El Crucial X9 Pro resuelve el mayor problema al grabar ProRes en iPhone: la caída de velocidad cuando se llena la caché pseudo-SLC. Al montar memoria TLC directa y una controladora Phison eficiente, sostiene velocidades muy por encima de los 440 MB/s que exige el iPhone 16 Pro en 4K a 120 fps sin disparar el consumo eléctrico ni provocar cortes repentinos en la grabación.",
+      "queryES": "Crucial X9 Pro 1TB SSD externo",
+      "queryUS": "Crucial X9 Pro 1TB Portable SSD"
+    },
+    {
+      "name": "SHARGE Disk M.2 NVMe 2230 (Carcasa con ventilador)",
+      "badge": "Formato Ultracompacto",
+      "bestFor": "Rodajes ligeros sin cables largos colgando del iPhone",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "Hasta 1.000 MB/s (según SSD 2230)",
+      "priceRange": "45 € – 60 € / USD (solo carcasa)",
+      "keySpecs": [
+        "Admite SSD M.2 NVMe formato corto 2230 (como WD Black SN770M)",
+        "Microventilador activo integrado para evitar estrangulamiento térmico",
+        "Peso de apenas 24 gramos con conector USB-C directo o cable corto"
+      ],
+      "pros": [
+        "Ocupa lo mismo que una memoria USB gruesa y no estorba en estabilizadores",
+        "Permite cambiar el SSD interno 2230 cuando llenas una tarjeta de rodaje",
+        "Refrigeración activa que evita sobrecalentamiento bajo sol directo"
+      ],
+      "cons": [
+        "El ventilador añade un leve zumbido si usas el micrófono interno del iPhone",
+        "Debes comprar un SSD M.2 2230 de bajo consumo por separado"
+      ],
+      "analysis": "Si grabas a mano alzada o sobre un gimbal ligero, la carcasa SHARGE Disk para unidades M.2 2230 reduce al mínimo el volumen y el peso. Combinada con un SSD 2230 TLC eficiente como el Corsair MP600 Mini o WD Black SN770M, evita el estrangulamiento térmico en exteriores cálidos. Solo recuerda usar micrófonos externos inalámbricos si activas el ventilador.",
+      "queryES": "SHARGE Disk carcasa SSD M.2 2230",
+      "queryUS": "SHARGE Disk M.2 NVMe 2230 Enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-bitrates-prores-iphone",
+      "heading": "Bitrates reales de ProRes en iPhone 15 Pro y 16 Pro: por qué falla un SSD barato",
+      "level": 2,
+      "paragraphs": [
+        "Apple bloquea la grabación en ProRes 4K a 60 fps en la memoria interna del iPhone 15 Pro y 16 Pro (y también a 120 fps en el iPhone 16 Pro) por dos motivos físicos: el tamaño desmesurado de los archivos y la necesidad de un flujo de escritura constante que no sature el almacenamiento del teléfono. Un solo minuto de ProRes 4K60 HDR consume alrededor de 13 GB de espacio; en 4K120 en el iPhone 16 Pro, el consumo sube hasta unos 26 GB por minuto.",
+        "Muchos usuarios conectan un SSD externo económico con memoria QLC y se sorprenden cuando la grabación se detiene a los tres minutos con un aviso de velocidad insuficiente. Esto ocurre porque los SSD QLC baratos anuncian «1.050 MB/s» usando una caché temporal rápida, pero en cuanto llenan esa caché su escritura sostenida real cae a 80 o 120 MB/s, muy por debajo de lo que exige el códec ProRes."
+      ],
+      "table": {
+        "caption": "Requisitos de velocidad sostenida, consumo de espacio y compatibilidad ProRes por modelo",
+        "headers": [
+          "Resolución y tasa de fotogramas",
+          "iPhone compatible",
+          "Tasa de bits aprox. (10-bit HDR/Log)",
+          "Escritura sostenida mínima recomendada",
+          "Espacio por minuto"
+        ],
+        "rows": [
+          [
+            "ProRes 4K a 24 / 30 fps",
+            "iPhone 15 Pro / 16 Pro (interno o SSD)",
+            "~110 MB/s (880 Mbps)",
+            "150 MB/s sostenidos",
+            "~6,5 GB/min"
+          ],
+          [
+            "ProRes 4K a 60 fps",
+            "iPhone 15 Pro / 16 Pro (solo SSD externo)",
+            "~220 MB/s (1.760 Mbps)",
+            "260 MB/s sostenidos",
+            "~13,2 GB/min"
+          ],
+          [
+            "ProRes 4K a 120 fps",
+            "Solo iPhone 16 Pro / Pro Max (solo SSD externo)",
+            "~440 MB/s (3.520 Mbps)",
+            "500 MB/s sostenidos",
+            "~26,4 GB/min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formato-exfat-y-limite-energia",
+      "heading": "Formato de archivos obligatorio y el muro invisible de los 4,5 W",
+      "level": 2,
+      "paragraphs": [
+        "Antes de salir a grabar, el sistema de archivos del SSD es determinante. iOS solo monta unidades formateadas en exFAT, APFS o HFS+ (Mac OS Plus). Si tu SSD viene en NTFS (habitual en discos usados en Windows), el iPhone lo ignorará por completo. La opción universal recomendada es exFAT con tabla de particiones GUID o MBR, ya que permite leer y editar los clips tanto en macOS y Final Cut como en Windows con DaVinci Resolve o Premiere sin software adicional.",
+        "El segundo filtro silencioso es la entrega de potencia. El puerto USB-C de los iPhone 15 Pro y 16 Pro entrega un máximo estricto de 4,5 vatios (5 V / 0,9 A) hacia periféricos externos. Los SSD portátiles modernos con controladora USB nativa (como el Crucial X9 Pro o el Samsung T7 Shield) operan entre 2,5 W y 3,8 W bajo carga, funcionando sin problemas. En cambio, muchas carcasas externas DIY con SSD NVMe PCIe 4.0 de alto rendimiento (como un WD Black SN850X o Samsung 990 Pro) superan picos de 5,5 W a 7 W: en cuanto empiezas a grabar ProRes, el iPhone corta la alimentación del puerto USB-C por seguridad y la unidad se desmonta en plena toma."
+      ],
+      "callout": {
+        "label": "Solución para carcasas NVMe de alto consumo",
+        "text": "Si ya tienes un SSD NVMe que supera los 4,5 W, no podrás alimentarlo directamente desde el iPhone. Necesitarás intercalar un hub USB-C compacto con entrada Power Delivery (PD) de 10 Gbps y conectarle una batería externa (power bank) para que la energía del SSD salga de la batería y no del teléfono."
+      }
+    },
+    {
+      "id": "cable-usb-y-configuracion-camara",
+      "heading": "El cable correcto y ajustes exactos en la app Cámara de iOS",
+      "level": 2,
+      "paragraphs": [
+        "El cable blanco trenzado USB-C a USB-C que Apple incluye en la caja del iPhone 15 Pro y 16 Pro es únicamente un cable de carga USB 2.0 limitado a 480 Mbps (60 MB/s). Si conectas tu SSD con ese cable, el botón de ProRes aparecerá bloqueado o indicará que el almacenamiento externo es demasiado lento. Necesitas un cable corto certificado USB 3.2 Gen 2 (10 Gbps) o USB4/Thunderbolt 3/4 de entre 15 cm y 30 cm con conectores firmes.",
+        "Con el SSD en exFAT conectado mediante un cable de 10 Gbps, configura el iPhone una sola vez siguiendo estos pasos:"
+      ],
+      "bullets": [
+        "Abre Ajustes > Cámara > Formatos y activa «Apple ProRes» en la parte inferior.",
+        "En «Codificación ProRes», elige entre HDR (10 bits listo para entregar) o «Log» (perfil plano ideal para etalonaje profesional en DaVinci Resolve o Final Cut).",
+        "Abre la app Cámara en modo Vídeo, toca el icono «ProRes» en la esquina superior izquierda hasta que deje de estar tachado y selecciona «4K» y «60» (o «120» en el 16 Pro) arriba a la derecha.",
+        "Verifica que en la parte inferior de la pantalla aparezca el indicador «USB-C» junto al tiempo restante de grabación calculado según el espacio libre de tu SSD."
+      ]
+    },
+    {
+      "id": "flujo-trabajo-y-seguridad-clips",
+      "heading": "Cómo evitar archivos corruptos y montar el SSD de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas directamente en un SSD externo, iOS escribe el flujo de vídeo en tiempo real dentro de la carpeta raíz `DCIM` de la unidad. Si el cable se desconecta accidentalmente mientras el botón rojo de grabación sigue activo, el contenedor `.mov` puede quedar sin cerrar su cabecera y volverse ilegible en el ordenador. Por eso es fundamental sujetar el SSD con un soporte MagSafe o una abrazadera de zapata fría y usar cables en ángulo recto de 90 grados que no hagan palanca sobre el puerto USB-C del teléfono.",
+        "Al terminar una jornada de grabación, pulsa siempre el botón de detener y espera un par de segundos antes de desenchufar el cable. A diferencia de macOS o Windows, iOS no tiene un botón tradicional de «Expulsar disco», pero cerrar la app Cámara garantiza que el sistema vacíe el búfer de escritura sobre el SSD exFAT sin riesgo de corrupción."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar vídeo ProRes en un SSD externo con un iPhone 15 o iPhone 16 estándar (no Pro)?",
+      "answer": "No. La grabación nativa en formato Apple ProRes y el puerto USB-C de alta velocidad a 10 Gbps son exclusivos de la gama Pro (iPhone 15 Pro, 15 Pro Max, 16 Pro y 16 Pro Max). Los modelos estándar están limitados a puertos USB 2.0 (480 Mbps) y grabación H.264/HEVC."
+    },
+    {
+      "question": "¿Qué capacidad de SSD necesito para grabar ProRes 4K con tranquilidad?",
+      "answer": "Para grabaciones de 4K a 60 fps (unos 13 GB por minuto), un SSD de 500 GB se llena en unos 35 minutos de metraje bruto. La capacidad mínima recomendable para proyectos reales es 1 TB (alrededor de 72 minutos en 4K60), y 2 TB si planeas grabar en ProRes 4K a 120 fps con un iPhone 16 Pro."
+    },
+    {
+      "question": "¿Puedo usar una tarjeta SD con lector USB-C en lugar de un SSD externo?",
+      "answer": "Solo para ProRes 4K a 24 o 30 fps con tarjetas UHS-II V90 muy rápidas (que rondan los 250–260 MB/s). Para ProRes 4K60 o 4K120, casi todas las tarjetas SD quedan cortas en escritura sostenida o resultan mucho más caras por gigabyte que un SSD externo USB-C de 1 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

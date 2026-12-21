@@ -1,0 +1,245 @@
+{
+  "id": 83,
+  "slug": "crucial-x9-pro-ssd-portatil-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-y-discos-externos",
+  "title": "Crucial X9 Pro: Análisis del SSD de Aluminio Más Compacto",
+  "metaDescription": "Probamos el Crucial X9 Pro (1 TB a 4 TB): 38 gramos, aluminio anodizado IP55, escritura sostenida para ProRes/Mac y comparativa con Samsung T7 Shield.",
+  "primaryKeyword": "crucial x9 pro analisis",
+  "secondaryKeywords": [
+    "crucial x9 pro analisis espana",
+    "crucial x9 pro analisis latinoamerica",
+    "comparativa crucial x9 pro analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial X9 Pro",
+    "Crucial X10 Pro",
+    "Samsung T7 Shield",
+    "Kingston XS1000"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo Ultracompacto (65 x 50 x 10 mm)",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps / USB-C)",
+    "compatibleSystems": "Mac (M1–M4), Windows, iPhone 15/16 Pro, iPad, PS5",
+    "keyAlert": "Mantiene escritura sostenida real sin desplomes de caché QLC; ideal para ProRes 4K."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1762,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial X9 Pro es el SSD externo de 10 Gbps más equilibrado para fotógrafos, editores de vídeo y usuarios de Mac o iPhone 15/16 Pro. Pesa solo 38 gramos, resiste agua y polvo IP55 en un chasis de aluminio anodizado y, a diferencia de modelos económicos QLC, sostiene velocidades reales cercanas a 950 MB/s durante cientos de gigabytes seguidos.",
+  "comparisonTable": {
+    "caption": "Comparativa del Crucial X9 Pro frente a los mejores SSD portátiles actuales",
+    "headers": [
+      "Modelo",
+      "Interfaz USB",
+      "Lectura / Escritura máx.",
+      "Resistencia / Peso",
+      "Memoria NAND y punto fuerte"
+    ],
+    "rows": [
+      [
+        "Crucial X9 Pro (2 TB)",
+        "USB 3.2 Gen 2 (10 Gbps)",
+        "1.050 / 1.050 MB/s",
+        "IP55 / 38 gramos",
+        "Micron TLC; escritura sostenida estable sin caídas"
+      ],
+      [
+        "Crucial X10 Pro (2 TB)",
+        "USB 3.2 Gen 2x2 (20 Gbps)",
+        "2.100 / 2.000 MB/s",
+        "IP55 / 42 gramos",
+        "Micron TLC; el doble de rápido en PC (capado a 10 Gbps en Mac)"
+      ],
+      [
+        "Samsung T7 Shield (2 TB)",
+        "USB 3.2 Gen 2 (10 Gbps)",
+        "1.050 / 1.000 MB/s",
+        "IP65 / 98 gramos",
+        "Samsung TLC; carcasa engomada ultra resistente a caídas de 3 m"
+      ],
+      [
+        "Kingston XS1000 (2 TB)",
+        "USB 3.2 Gen 2 (10 Gbps)",
+        "1.050 / 1.000 MB/s",
+        "Sin IP / 28,7 gramos",
+        "Más barato y ligero, pero menor resistencia térmica/agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Ganador Calidad-Precio y Tamaño",
+      "bestFor": "Usuarios de MacBook, iPhone 15/16 Pro (ProRes) y fotógrafos en movilidad",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "105 € – 295 € / USD",
+      "keySpecs": [
+        "Memoria Micron 176-layer TLC NAND (arquitectura sin puente SATA)",
+        "Cuerpo unibody de aluminio anodizado con base engomada (IP55)",
+        "Cifrado hardware AES-256 y garantía limitada de 5 años"
+      ],
+      "pros": [
+        "Tamaño minúsculo (65 x 50 mm) y apenas 38 gramos de peso",
+        "Escritura sostenida constante en torno a 900–980 MB/s en archivos pesados",
+        "Compatibilidad nativa plug-and-play con macOS, Windows, iPadOS y iOS"
+      ],
+      "cons": [
+        "Solo incluye cable USB-C a USB-C corto (sin adaptador USB-A en la caja)",
+        "No alcanza los 20 Gbps en PC con puertos Gen 2x2 (para eso existe el X10 Pro)"
+      ],
+      "analysis": "El Crucial X9 Pro destaca porque evita la trampa más común de los SSD portátiles baratos: usar memoria QLC lenta que se hunde a 80 MB/s en cuanto llenas la caché temporal. Gracias a su memoria Micron TLC de 176 capas y a la controladora Phison U17 integrada directamente en un único PCB nativo USB-C, mantiene tasas de escritura cercanas a 950 MB/s de principio a fin. Esto lo convierte en una herramienta fiable para grabar vídeo Apple ProRes 4K a 60 fps directamente desde un iPhone 15 Pro o 16 Pro sin perder fotogramas, o para editar bibliotecas de Lightroom desde un MacBook Air o Mac mini con la máxima compacidad.",
+      "queryES": "Crucial X9 Pro SSD portatil",
+      "queryUS": "Crucial X9 Pro Portable SSD"
+    },
+    {
+      "name": "Crucial X10 Pro",
+      "badge": "Hermano Mayor 20 Gbps",
+      "bestFor": "PC de escritorio y laptops Windows con puerto USB 3.2 Gen 2x2",
+      "interfaceSpec": "USB 3.2 Gen 2x2 (20 Gbps)",
+      "speedReadWrite": "2.100 / 2.000 MB/s",
+      "priceRange": "135 € – 360 € / USD",
+      "keySpecs": [
+        "Mismo chasis compacto de aluminio con certificación IP55",
+        "Controladora Phison U18 nativa de 20 Gbps + Micron TLC",
+        "Hasta 4 TB de capacidad y cifrado AES-256"
+      ],
+      "pros": [
+        "Duplica el ancho de banda del X9 Pro en placas Windows compatibles",
+        "Excelente consistencia de escritura sostenida (~1.700 MB/s)",
+        "Mantiene el mismo formato ultraligero de bolsillo"
+      ],
+      "cons": [
+        "Los Mac (M1–M4) no soportan USB 3.2 Gen 2x2 y lo limitan a 10 Gbps (~950 MB/s)",
+        "Precio más alto que no aprovecharás si tu ordenador no tiene puerto de 20 Gbps"
+      ],
+      "analysis": "El Crucial X10 Pro comparte exactamente el diseño exterior del X9 Pro (con un acabado ligeramente más oscuro) pero duplica la velocidad teórica hasta 2.100 MB/s mediante USB 3.2 Gen 2x2. Es la compra lógica si trabajas con un PC de escritorio moderno o un portátil gaming Windows que sí incluya puertos de 20 Gbps. En cambio, si eres usuario de Mac, pagarás un sobrecoste por un ancho de banda que macOS no utiliza.",
+      "queryES": "Crucial X10 Pro SSD portatil",
+      "queryUS": "Crucial X10 Pro Portable SSD"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Más Resistente a Golpes",
+      "bestFor": "Grabación en exteriores, montaña o entornos hostiles",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "115 € – 299 € / USD",
+      "keySpecs": [
+        "Certificación IP65 contra chorros de agua y polvo fino",
+        "Cubierta exterior de elastómero resistente a caídas de 3 metros",
+        "Memoria Samsung V-NAND TLC con gestión térmica estable"
+      ],
+      "pros": [
+        "Protección física claramente superior contra golpes y lluvia",
+        "Incluye dos cables en la caja: USB-C a USB-C y USB-C a USB-A",
+        "Rendimiento sostenido muy sólido tras largos periodos de copia"
+      ],
+      "cons": [
+        "Más grande y más del doble de pesado (98 g frente a 38 g)",
+        "La goma exterior tiende a atrapar pelusas en el bolsillo"
+      ],
+      "analysis": "El Samsung T7 Shield es el rival directo más sólido del Crucial X9 Pro en la categoría de 10 Gbps. Ambos ofrecen velocidades casi idénticas y una escritura sostenida impecable sin caídas bruscas. La elección entre uno y otro es puramente física: el T7 Shield gana en protección bruta (IP65 y goma gruesa anti-impactos) e incluye cable USB-A, mientras que el X9 Pro resulta mucho más pequeño, ligero y elegante para llevar en un bolsillo o pegado a un teléfono.",
+      "queryES": "Samsung T7 Shield 2TB",
+      "queryUS": "Samsung T7 Shield 2TB"
+    },
+    {
+      "name": "Kingston XS1000",
+      "badge": "Opción Económica Ultraligera",
+      "bestFor": "Copias de seguridad cotidianas y usuarios con presupuesto ajustado",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "79 € – 145 € / USD",
+      "keySpecs": [
+        "Peso pluma de solo 28,7 gramos y formato tipo pendrive ancho",
+        "Incluye cable USB-C a USB-A y adaptador a USB-C",
+        "Garantía de 5 años"
+      ],
+      "pros": [
+        "Uno de los SSD de 10 Gbps más baratos de marca reconocida",
+        "Apenas ocupa espacio en el estuche del portátil"
+      ],
+      "cons": [
+        "No cuenta con certificación IP frente a agua o polvo",
+        "Se calienta más rápido bajo escrituras continuas de gran tamaño"
+      ],
+      "analysis": "El Kingston XS1000 reduce al mínimo el tamaño y el precio dentro de los SSD externos de 10 Gbps. Para mover documentos, fotos de vacaciones o usar como biblioteca portátil de juegos en PS5/PC cumple perfectamente. No obstante, frente al Crucial X9 Pro cede terreno en resistencia ambiental (carece de sellado IP55) y en disipación térmica durante sesiones largas de grabación de vídeo.",
+      "queryES": "Kingston XS1000 2TB",
+      "queryUS": "Kingston XS1000 2TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-aluminio-y-proteccion-ip55",
+      "heading": "Diseño en aluminio anodizado, 38 gramos y resistencia IP55",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener el Crucial X9 Pro por primera vez sorprende su densidad: mide apenas 65 x 50 x 10 milímetros —más pequeño que una tarjeta de crédito— y pesa 38 gramos. Crucial ha optado por una carcasa superior de aluminio anodizado en tono gris mate con una base engomada suave al tacto que evita que el disco resbale sobre el escritorio o raye la tapa de un MacBook.",
+        "La certificación IP55 garantiza protección contra entrada de polvo limitada y chorros de agua ligeros desde cualquier ángulo, además de soportar caídas de hasta 2 metros sobre suelo enmoquetado o madera. Un detalle práctico muy bien resuelto es el orificio pasante en la esquina superior izquierda, que integra un discreto LED blanco de actividad y permite engancharlo a un mosquetón o correa de mochila fotográfica."
+      ]
+    },
+    {
+      "id": "rendimiento-sostenido-y-prores-iphone",
+      "heading": "Rendimiento sostenido real y compatibilidad con iPhone 15/16 Pro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fabricantes anuncian 'hasta 1.050 MB/s' en sus cajas, pero esa cifra solo se cumple durante los primeros 20 o 30 GB antes de que la memoria QLC interna se sature y la escritura caiga por debajo de 100 MB/s. En el Crucial X9 Pro, al emplear memoria Micron TLC y una controladora nativa USB-C sin chip puente SATA/NVMe adicional, el rendimiento sostenido ronda los 900–980 MB/s incluso al copiar carpetas de 300 GB.",
+        "Esta estabilidad lo convierte en uno de los discos favoritos para grabar vídeo Apple ProRes 4K HDR a 60 fps directamente desde un iPhone 15 Pro o iPhone 16 Pro (que exige escritura continua mínima de ~220–440 MB/s según el formato). Al consumir poca energía a través del puerto USB-C del teléfono, funciona sin necesidad de alimentación externa y con temperaturas exteriores templadas (~42–45 °C tras 15 minutos de transferencia)."
+      ],
+      "bullets": [
+        "Lectura secuencial real (CrystalDiskMark / Blackmagic): 1.010 – 1.050 MB/s.",
+        "Escritura secuencial sostenida (archivos >100 GB): 880 – 960 MB/s.",
+        "Formateado de fábrica en exFAT para funcionar de inmediato en Windows y macOS."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si usas el Crucial X9 Pro exclusivamente con ordenadores Mac para editar vídeo o copias de Time Machine, formatéalo en APFS desde Utilidad de Discos para ganar velocidad de indexación y copias instantáneas."
+      }
+    },
+    {
+      "id": "crucial-x9-pro-vs-x9-normal",
+      "heading": "Cuidado con no confundirlo: Crucial X9 Pro frente al Crucial X9 estándar",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven dos modelos con nombres casi idénticos: el Crucial X9 (a secas) y el Crucial X9 Pro. Aunque por fuera comparten dimensiones parecidas, por dentro son productos distintos. El Crucial X9 estándar utiliza una carcasa plástica sin certificación IP, carece de cifrado hardware AES-256 y monta memoria QLC pensada para uso ligero, con una garantía de 3 años.",
+        "El Crucial X9 Pro justifica plenamente su pequeña diferencia de precio al ofrecer chasis de aluminio IP55, memoria TLC mucho más resistente al desgaste, velocidades sostenidas muy superiores y 5 años de garantía oficial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la capacidad y el modelo adecuado de Crucial X9 Pro",
+    "paragraphs": [
+      "El Crucial X9 Pro se vende en capacidades de 1 TB, 2 TB y 4 TB. El punto óptimo por coste por terabyte y longevidad suele ser el modelo de 2 TB: ofrece espacio suficiente para proyectos de vídeo 4K, bibliotecas fotográficas RAW y copias de seguridad completas de un portátil de 512 GB o 1 TB sin disparar el presupuesto. La variante de 4 TB resulta ideal para editores profesionales que viajan con todo su archivo activo en un solo disco de bolsillo.",
+      "Antes de comprar, comprueba qué cables necesitas en tu día a día. En la caja del X9 Pro viene únicamente un cable corto USB-C a USB-C certificado a 10 Gbps. Si vas a conectarlo a un PC de sobremesa antiguo o a un puerto USB-A de consola, añade un adaptador USB-C hembra a USB-A 3.2 de buena calidad para no limitar la velocidad a los 40 MB/s del viejo USB 2.0."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Crucial X9 Pro funciona en PS5 o Xbox Series X|S?",
+      "answer": "Sí. En PS5 y Xbox Series X|S puedes usarlo para almacenar y ejecutar directamente juegos de PS4 o Xbox One, así como para archivar juegos de nueva generación y moverlos mucho más rápido que volviendo a descargarlos de internet."
+    },
+    {
+      "question": "¿Puedo usar el Crucial X9 Pro en un Mac M1, M2, M3 o M4?",
+      "answer": "Totalmente. Es más, como los Mac con Apple Silicon no soportan USB 3.2 Gen 2x2 (20 Gbps), el Crucial X9 Pro de 10 Gbps aprovecha el 100 % de la velocidad disponible en esos puertos USB-C sin hacerte pagar de más por el Crucial X10 Pro."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Crucial X9 Pro y el X10 Pro?",
+      "answer": "El diseño y la resistencia IP55 son prácticamente iguales, pero el X9 Pro trabaja a 10 Gbps (~1.050 MB/s) y el X10 Pro a 20 Gbps (~2.100 MB/s). Solo notarás esa diferencia en ordenadores Windows con puertos USB 3.2 Gen 2x2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

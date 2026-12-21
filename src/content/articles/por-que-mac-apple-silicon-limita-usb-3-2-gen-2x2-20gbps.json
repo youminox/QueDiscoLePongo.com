@@ -1,0 +1,179 @@
+{
+  "id": 84,
+  "slug": "por-que-mac-apple-silicon-limita-usb-3-2-gen-2x2-20gbps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Por Qué los Mac M1–M4 Limitan SSDs de 20 Gbps a 10 Gbps (y Solución)",
+  "metaDescription": "Explicación técnica de la ausencia de soporte USB 3.2 Gen 2x2 en macOS y por qué una carcasa USB4 de 40 Gbps supera los 3.400 MB/s.",
+  "primaryKeyword": "por que mac limita ssd 20gbps a 10gbps",
+  "secondaryKeywords": [
+    "por que mac limita ssd 20gbps a 10gbps paso a paso",
+    "por que mac limita ssd 20gbps a 10gbps espana latinoamerica",
+    "guia por que mac limita"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa USB4 40Gbps",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externos USB-C / Carcasas NVMe",
+    "interfaceBus": "Thunderbolt 3/4 / USB4 (40 Gbps) vs USB 3.2 Gen 2 (10 Gbps)",
+    "compatibleSystems": "MacBook Air/Pro, Mac mini, Mac Studio, iMac (M1, M2, M3, M4)",
+    "keyAlert": "Apple NO implementa USB 3.2 Gen 2x2 (20 Gbps); negocia automáticamente a 10 Gbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Mac con procesadores Apple Silicon (M1, M2, M3 y M4) no incluyen soporte de hardware ni de controladores en macOS para el modo USB 3.2 Gen 2x2 (20 Gbps). Al conectar un SSD de 20 Gbps como un SanDisk Extreme PRO o Crucial X10 Pro, el puerto negocia automáticamente el escalón inferior compatible: USB 3.2 Gen 2 a 10 Gbps (~950 MB/s reales). Para superar ese límite necesitas un SSD o carcasa USB4 / Thunderbolt de 40 Gbps.",
+  "products": [
+    {
+      "name": "UGREEN Carcasa USB4 40Gbps",
+      "badge": "Solución para Superar 3.400 MB/s",
+      "bestFor": "Conseguir velocidades cercanas al SSD interno en Mac M1–M4",
+      "interfaceSpec": "USB4 / Thunderbolt 4 (40 Gbps, chip ASM2464PD)",
+      "speedReadWrite": "3.500 / 3.200 MB/s",
+      "priceRange": "85 € – 115 € / USD",
+      "keySpecs": [
+        "Controladora ASMedia ASM2464PD compatible con USB4, TB3/TB4 y USB 3.2",
+        "Admite SSD M.2 2280 NVMe PCIe 4.0 hasta 4 TB u 8 TB",
+        "Cuerpo de aluminio mecanizado con ventilador silencioso o disipación pasiva"
+      ],
+      "pros": [
+        "Triplica la velocidad real frente a cualquier SSD USB de 20 Gbps en Mac",
+        "Permite elegir exactamente el SSD NVMe interno (ej. WD SN850X o Samsung 990 PRO)",
+        "Retrocompatible con puertos USB-C normales de Windows o iPad"
+      ],
+      "cons": [
+        "Más grande y pesada que un SSD portátil sellado de bolsillo",
+        "Requiere comprar el SSD M.2 2280 por separado"
+      ],
+      "analysis": "La forma más rentable de romper la barrera de los 10 Gbps en un Mac Apple Silicon es montar un buen SSD NVMe PCIe 4.0 dentro de una carcasa basada en el chip ASMedia ASM2464PD, como la UGREEN USB4 de 40 Gbps. Al negociar directamente por túnel PCIe sobre USB4/Thunderbolt, alcanza lecturas reales de 3.400 a 3.800 MB/s en macOS, ideal para trabajar con librerías de Final Cut Pro o ejecutar macOS desde una unidad externa.",
+      "queryES": "UGREEN carcasa SSD M2 USB4 40Gbps",
+      "queryUS": "UGREEN 40Gbps M.2 NVMe Enclosure USB4"
+    },
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Compra Lógica a 10 Gbps",
+      "bestFor": "Usuarios de Mac que buscan portabilidad sin pagar el sobreprecio de 20 Gbps",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "105 € – 295 € / USD",
+      "keySpecs": [
+        "Memoria Micron TLC de escritura sostenida estable",
+        "Aluminio anodizado IP55 de 38 gramos",
+        "Compatible directo con USB-C de cualquier Mac"
+      ],
+      "pros": [
+        "No desperdicias dinero en un modo de 20 Gbps que el Mac ignora",
+        "Misma velocidad real en macOS (~950 MB/s) que discos mucho más caros de 20 Gbps"
+      ],
+      "cons": [
+        "Limitado a ~1 GB/s en transferencias de archivos gigantescos"
+      ],
+      "analysis": "Si no necesitas los 3.500 MB/s de una unidad USB4/Thunderbolt y buscas un SSD ligero para copias Time Machine, fotos o edición 4K estándar, el Crucial X9 Pro de 10 Gbps rinde exactamente igual en un Mac M1–M4 que modelos de 20 Gbps más caros, ahorrándote dinero y tamaño.",
+      "queryES": "Crucial X9 Pro SSD portatil",
+      "queryUS": "Crucial X9 Pro Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-razon-tecnica-de-los-dos-carriles",
+      "heading": "La razón técnica: qué es USB 3.2 Gen 2x2 y por qué Apple lo ignoró",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas un SSD externo anunciado a '2.000 MB/s' —como el Samsung T9, el Crucial X10 Pro o el Kingston XS2000— a un MacBook Pro M3 o a un Mac mini M4, y al pasar Blackmagic Disk Speed Test ves que no pasa de 900 o 950 MB/s, no significa que tu cable esté roto ni que el disco venga defectuoso. El culpable es una decisión de arquitectura en los chips de Apple.",
+        "El estándar USB 3.2 Gen 2x2 consigue 20 Gbps utilizando dos carriles simultáneos de 10 Gbps cada uno dentro del conector USB-C. Sin embargo, cuando se aprobó esa especificación, Apple ya había apostado todo a Thunderbolt 3/4 y posteriormente a USB4 (ambos de 40 Gbps sobre un único protocolo de túnel mucho más limpio). Por ello, los controladores USB integrados en los SoC M1, M2, M3 y M4 omiten deliberadamente la operación de doble carril 2x2."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Puedes comprobarlo en tu Mac entrando en el menú Apple > Acerca de este Mac > Más información > Informe del sistema > USB: verás que el SSD de 20 Gbps aparece negociado a 'Hasta 10 Gb/s'."
+      }
+    },
+    {
+      "id": "tabla-velocidades-reales-en-mac",
+      "heading": "Velocidades reales en Mac según el tipo de SSD externo",
+      "level": 2,
+      "paragraphs": [
+        "Esta incompatibilidad provoca una paradoja curiosa al comprar almacenamiento para Mac: un disco de 20 Gbps rinde exactamente igual en macOS que un disco de 10 Gbps, pero cuesta más caro. Para dar el salto por encima de la barrera de 1 GB/s en ordenadores Apple, es obligatorio saltar directamente a controladoras Thunderbolt o USB4 de 40 Gbps."
+      ],
+      "table": {
+        "caption": "Velocidad anunciada frente a velocidad real en puertos USB-C de Mac M1–M4",
+        "headers": [
+          "Protocolo del SSD",
+          "Velocidad anunciada en caja",
+          "Negociación en Mac Apple Silicon",
+          "Velocidad real en macOS"
+        ],
+        "rows": [
+          [
+            "USB 3.2 Gen 1 (5 Gbps)",
+            "Hasta 500 MB/s",
+            "5 Gbps",
+            "~400 – 450 MB/s"
+          ],
+          [
+            "USB 3.2 Gen 2 (10 Gbps)",
+            "Hasta 1.050 MB/s",
+            "10 Gbps",
+            "~900 – 980 MB/s"
+          ],
+          [
+            "USB 3.2 Gen 2x2 (20 Gbps)",
+            "Hasta 2.100 MB/s",
+            "Cae a 10 Gbps (sin soporte 2x2)",
+            "~900 – 980 MB/s"
+          ],
+          [
+            "USB4 / Thunderbolt 3 o 4 (40 Gbps)",
+            "Hasta 3.800 MB/s",
+            "40 Gbps (túnel PCIe)",
+            "~3.100 – 3.700 MB/s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-practica-segun-tu-presupuesto",
+      "heading": "Dos soluciones prácticas para no perder dinero en tu Mac",
+      "level": 2,
+      "paragraphs": [
+        "Si ya compraste un SSD de 20 Gbps y necesitas velocidad real de más de 3.000 MB/s en tu Mac para editar vídeo multicámara 6K/8K o trabajar con grandes librerías de audio, no hay ningún parche de software ni adaptador que active los 20 Gbps en macOS. La única vía para superar los 1.000 MB/s consiste en cambiar a una unidad USB4 o Thunderbolt de 40 Gbps, ya sea un modelo ensamblado o montando un SSD M.2 NVMe PCIe 4.0 dentro de una carcasa con chip ASMedia ASM2464PD.",
+        "Por el contrario, si todavía estás eligiendo qué comprar y unos 950 MB/s reales te bastan (velocidad más que sobrada para copias de Time Machine, fotografía RAW y edición 4K en ProRes), evita pagar el sobrecoste de los modelos USB 3.2 Gen 2x2 y opta directamente por un SSD nativo de 10 Gbps como el Crucial X9 Pro o el Samsung T7 Shield."
+      ],
+      "bullets": [
+        "Para máxima velocidad (>3.200 MB/s): carcasa USB4 40 Gbps + SSD M.2 NVMe PCIe 4.0 TLC (como WD_BLACK SN850X o Samsung 990 PRO).",
+        "Para portabilidad y ahorro (~950 MB/s): SSD externo de 10 Gbps con memoria TLC.",
+        "Revisa siempre el cable: usa cables USB4/Thunderbolt certificados de 40 Gbps si buscas velocidades superiores a 1 GB/s."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los nuevos Mac con chip M4 o Thunderbolt 5 ya soportan USB 3.2 Gen 2x2?",
+      "answer": "No. Incluso en los MacBook Pro y Mac mini con chip M4 y puertos Thunderbolt 5 (que alcanzan hasta 80/120 Gbps en modo Thunderbolt/USB4), Apple mantiene la ausencia de soporte para USB 3.2 Gen 2x2 de 20 Gbps, por lo que esos discos siguen limitados a 10 Gbps."
+    },
+    {
+      "question": "¿Sirve un cable Thunderbolt 4 para desbloquear los 20 Gbps de un SSD Gen 2x2 en Mac?",
+      "answer": "No. Aunque un cable Thunderbolt 4 es excelente y soporta 40 Gbps, la limitación está dentro del controlador USB del propio procesador del Mac, que no implementa el modo de doble carril 2x2 sin importar qué cable utilices."
+    },
+    {
+      "question": "¿Un SSD USB4 de 40 Gbps funciona también en un puerto USB-C normal de un PC Windows?",
+      "answer": "Sí, las carcasas modernas basadas en el chip ASM2464PD son retrocompatibles con puertos USB 3.2 estándar (10 Gbps o 5 Gbps), adaptando su velocidad automáticamente al puerto del ordenador donde las conectes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

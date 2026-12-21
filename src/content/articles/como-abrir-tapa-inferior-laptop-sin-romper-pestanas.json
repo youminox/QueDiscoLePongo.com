@@ -1,0 +1,201 @@
+{
+  "id": 292,
+  "slug": "como-abrir-tapa-inferior-laptop-sin-romper-pestanas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Abrir la Tapa Inferior de tu Laptop sin Romper Pestañas ni Rayarla",
+  "metaDescription": "Técnica correcta con púas de apertura, localización de tornillos ocultos bajo gomas y orden magnético de tornillos de distinto largo.",
+  "primaryKeyword": "como abrir tapa laptop sin romper clips",
+  "secondaryKeywords": [
+    "como abrir tapa laptop sin romper clips paso a paso",
+    "como abrir tapa laptop sin romper clips espana latinoamerica",
+    "guia como abrir tapa laptop"
+  ],
+  "amazonBrandsModels": [
+    "iFixit Essential Electronics Toolkit",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Chasis Laptop / Bahía M.2 2280 y SATA 2.5\"",
+    "interfaceBus": "Herramientas de apertura no metálicas (PH0, PH00, Torx T5)",
+    "compatibleSystems": "Laptops Windows (HP, Lenovo, Dell, ASUS, Acer) y MacBook",
+    "keyAlert": "Desconecta siempre el cable interno de la batería antes de tocar la ranura M.2 o la RAM"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1625,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para abrir la tapa inferior de una laptop sin romper las pestañas de plástico ni rayar el chasis, retira primero todos los tornillos visibles y los ocultos bajo las patas de goma, ordénalos según su longitud en un tapete magnético e introduce una púa de plástico fina por la esquina trasera de las bisagras. Desliza la púa en ángulo de 30° liberando los clips uno a uno, sin usar jamás destornilladores metálicos para hacer palanca.",
+  "products": [
+    {
+      "name": "iFixit Essential Electronics Toolkit",
+      "badge": "Kit Recomendado de Apertura",
+      "bestFor": "Abrir cualquier laptop, MacBook o consola sin marcar el chasis ni pasar de rosca los tornillos",
+      "interfaceSpec": "16 puntas de precisión (PH000, PH0, Torx T5) + púas y palancas de plástico",
+      "speedReadWrite": "N/A (Herramienta de mantenimiento y actualización)",
+      "priceRange": "29 € – 35 € / USD",
+      "keySpecs": [
+        "Puntas magnetizadas de acero S2 que evitan dañar tornillos blandos de portátil",
+        "Incluye púas triangulares finas y spudgers de nailon antiestático",
+        "Tapa de la caja dividida en compartimentos para ordenar tornillos por tamaño"
+      ],
+      "pros": [
+        "Contiene las puntas exactas (PH0, PH00 y Torx T5) que usan HP, Lenovo, Dell, ASUS y Apple",
+        "Las púas de plástico ceden antes de romper las pestañas internas del portátil",
+        "Tapa organizadora práctica si no tienes un tapete magnético separado"
+      ],
+      "cons": [
+        "Precio superior al de juegos genéricos de ferretería",
+        "No incluye pulsera antiestática (viene en el kit Pro Tech)"
+      ],
+      "analysis": "Intentar abrir una laptop moderna con un destornillador grande de ferretería y una tarjeta vieja es la causa número uno de tornillos barridos y bordes astillados. El iFixit Essential Electronics Toolkit reúne exactamente lo que necesitas para ampliar un SSD o la RAM: puntas PH00 y T5 con ajuste milimétrico, pinzas finas para desconectar la batería y púas de apertura diseñadas para deslizarse entre la tapa y el reposamuñecas sin dejar marcas.",
+      "queryES": "iFixit Essential Electronics Toolkit",
+      "queryUS": "iFixit Essential Electronics Toolkit"
+    },
+    {
+      "name": "WD Blue SN580 1 TB",
+      "badge": "SSD Ideal para Ampliar Laptop",
+      "bestFor": "Actualizar el almacenamiento de portátiles Windows con ranura M.2 NVMe tras abrir la tapa",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 de una sola cara)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD",
+      "keySpecs": [
+        "Diseño single-sided (chips en una sola cara) compatible con portátiles ultrafinos",
+        "Bajo consumo energético y temperaturas contenidas sin necesidad de disipador grueso",
+        "600 TBW de resistencia en 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Cabe sin rozar en chasis delgados donde los SSD de doble cara no encajan",
+        "Excelente eficiencia térmica que evita estrangulamientos dentro de la laptop",
+        "Software Acronis True Image gratuito para clonar tu Windows actual"
+      ],
+      "cons": [
+        "Sin caché DRAM física (usa HMB de la RAM del sistema)",
+        "No incluye el tornillo M.2 de fijación si tu segunda ranura viene vacía"
+      ],
+      "analysis": "Una vez abierta la tapa inferior, el WD Blue SN580 es uno de los SSD más seguros para instalar en una laptop. Al tener todos sus componentes en una sola cara y trabajar con un consumo moderado, encaja en portátiles finos sin presionar la placa base ni generar exceso de calor bajo la carcasa.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "herramientas-antes-de-empezar",
+      "heading": "Herramientas indispensables y preparación de la mesa",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los daños estéticos al abrir un portátil ocurren por improvisar con cuchillos, navajas o destornilladores demasiado grandes. Los tornillos de chasis en laptops actuales suelen ser de acero blando o aluminio con cabeza Phillips PH0, PH00 o Torx T5 (muy habitual en Dell XPS y MacBook). Usar una punta equivocada redondea la cabeza en dos giros y convierte una ampliación de diez minutos en un problema serio.",
+        "Antes de tocar un solo tornillo, apaga el equipo por completo desde Windows o macOS (no lo dejes en suspensión), desconecta el cargador y retira cualquier dongle USB o tarjeta SD que sobresalga. Trabaja sobre una superficie limpia y coloca un paño suave o tapete debajo de la pantalla para no rayar la tapa superior al darle la vuelta."
+      ],
+      "bullets": [
+        "Púas de apertura de plástico o nailon (de 0,5 mm a 1 mm de grosor): se deslizan en la ranura sin morder el aluminio ni el plástico ABS.",
+        "Destornillador de precisión imantado con puntas PH0, PH00 y Torx T5 en buen estado.",
+        "Tapete magnético o bandeja compartimentada para dibujar el contorno de la tapa y dejar cada tornillo en su posición exacta."
+      ]
+    },
+    {
+      "id": "tornillos-ocultos-y-distinto-largo",
+      "heading": "Cómo localizar tornillos ocultos y evitar el error del distinto largo",
+      "level": 2,
+      "paragraphs": [
+        "Si al intentar pasar la púa notas que una zona de la tapa está completamente soldada y no cede ni un milímetro, detente de inmediato: hay un tornillo escondido. Muchos fabricantes ocultan entre uno y cuatro tornillos debajo de las patas de goma antideslizantes o bajo tiras de goma largas pegadas cerca de las bisagras (muy común en HP Pavilion, HP 15s y algunos ASUS VivoBook).",
+        "Para levantar una goma sin deformarla, caliéntala ligeramente con un secador de pelo durante diez segundos a temperatura media y desliza una palanca plana de plástico por un extremo, cuidando de no arrastrar el adhesivo de doble cara. Además, ten en cuenta que en casi todas las laptops los tornillos traseros son más largos que los del borde frontal donde apoyas las muñecas. Si atornillas un tornillo largo en un orificio delantero, atravesarás el plástico superior generando un bulto permanente en el reposamuñecas (el temido 'screw bulge') o dañarás una pista de la placa base."
+      ],
+      "callout": {
+        "label": "Atención a los tornillos cautivos",
+        "text": "En Lenovo ThinkPad, Dell Latitude y varios modelos gaming, algunos tornillos hacen un 'clic' al aflojarse y giran libres pero no salen de la tapa. Son tornillos cautivos diseñados para no perderse; no intentes forzarlos con pinzas hacia arriba."
+      }
+    },
+    {
+      "id": "tecnica-pua-y-pestanas-por-marca",
+      "heading": "Técnica paso a paso con la púa y diferencias según fabricante",
+      "level": 2,
+      "paragraphs": [
+        "El punto de inicio marca la diferencia. Casi nunca conviene empezar por el borde frontal, porque es la zona más visible si queda una marca y donde las pestañas suelen estar más apretadas. La mejor entrada suele estar junto a las esquinas traseras de las bisagras o alrededor de la rejilla de ventilación, donde la carcasa tiene una ligera holgura natural.",
+        "Introduce la punta de la púa entre la tapa inferior y el chasis superior en un ángulo de unos 30° a 45°. En lugar de hacer palanca brusca hacia arriba, desliza la púa lateralmente como si abrieras una cremallera y aplica pequeños giros de muñeca de un cuarto de vuelta. Escucharás un chasquido seco cada vez que se suelta una pestaña. Si una esquina se resiste, deja una púa puesta como cuña para que no vuelva a encajar y sigue avanzando por el otro lateral."
+      ],
+      "table": {
+        "caption": "Guía rápida de tornillos y apertura según la familia de laptop",
+        "headers": [
+          "Marca / Serie",
+          "Punta habitual",
+          "Tornillos ocultos / Cautivos",
+          "Zona recomendada para empezar"
+        ],
+        "rows": [
+          [
+            "HP Pavilion / HP 15s / Envy",
+            "PH0 / PH00",
+            "Sí, bajo tiras de goma trasera o delantera",
+            "Esquina trasera junto a la bisagra tras retirar la goma"
+          ],
+          [
+            "Lenovo IdeaPad / LOQ / Legion",
+            "PH0 / PH00",
+            "Tornillos visibles de distinto largo (traseros más largos)",
+            "Laterales traseros o hueco del puerto Ethernet/ventilación"
+          ],
+          [
+            "Lenovo ThinkPad / Dell Latitude",
+            "PH0 / PH1",
+            "Tornillos cautivos (giran pero no se extraen)",
+            "Al aflojar los cautivos la propia tapa se eleva ligeramente"
+          ],
+          [
+            "ASUS VivoBook / TUF / ROG",
+            "PH0 / PH00",
+            "Algunos modelos llevan un tornillo pop-up en esquina delantera",
+            "Esquina donde el tornillo cautivo levanta el borde"
+          ],
+          [
+            "Dell XPS / MacBook",
+            "Torx T5 / Pentalobe P5",
+            "Sin pestañas de plástico complejas (solo clips de presión traseros)",
+            "Borde trasero tras retirar todos los tornillos perimetrales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-interna-y-cierre-tapa",
+      "heading": "Primer paso obligatorio al abrir: desconectar la batería y cerrar sin forzar",
+      "level": 2,
+      "paragraphs": [
+        "Con la tapa ya fuera, resiste la tentación de instalar el SSD nuevo de inmediato. Localiza el conector de la batería en la placa base y deslízalo suavemente hacia fuera usando una uña o una palanca de plástico (nunca metal). Después, pulsa el botón de encendido del portátil durante cinco segundos para descargar cualquier condensador residual. Este hábito de diez segundos elimina el riesgo de provocar un cortocircuito si se te cae un tornillo M.2 sobre la placa.",
+        "Cuando termines de montar el SSD o la memoria RAM y vuelvas a conectar la batería, coloca la tapa inferior centrada y presiona primero por la zona de las bisagras, avanzando luego por los laterales hasta el borde frontal. Todos los clips deben encajar con una presión firme de los dedos. Antes de apretar ningún tornillo, comprueba que no queda ninguna separación abierta en los puertos USB o HDMI."
+      ],
+      "bullets": [
+        "Si un tornillo ofrece resistencia al enroscar al final, no lo fuerces: sácalo, alinea bien la tapa y vuelve a probar recto.",
+        "Aprovecha que la tapa está abierta para limpiar con aire comprimido (sujetando las aspas del ventilador) el polvo acumulado en el disipador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde la garantía de la laptop por abrir la tapa inferior para poner un SSD?",
+      "answer": "En España, la Unión Europea y la mayoría de países de Latinoamérica, abrir la tapa inferior para ampliar RAM o SSD no anula la garantía legal del equipo siempre que no rompas componentes ni provoques daños físicos durante la manipulación. Algunas marcas ponen una pegatina sobre un tornillo en ciertos mercados, pero no invalida el derecho de garantía ante defectos de fábrica."
+    },
+    {
+      "question": "¿Qué hago si se ha roto una pestaña de plástico de la tapa?",
+      "answer": "Si se rompe una sola pestaña intermedia, la tapa seguirá cerrando perfectamente gracias a los tornillos cercanos y al resto de clips. Evita usar pegamento instantáneo (cianocrilato), ya que sellaría la carcasa para futuras limpiezas; si queda una pequeña holgura en una esquina, asegúrate de que el tornillo más cercano esté bien ajustado."
+    },
+    {
+      "question": "¿Puedo usar una tarjeta de crédito o DNI en lugar de una púa de apertura?",
+      "answer": "Sirve en portátiles antiguos con holgura generosa, pero en laptops modernas de bordes muy ajustados una tarjeta bancaria suele ser demasiado gruesa (0,76 mm) y blanda, por lo que se dobla o marca las pestañas. Una púa de apertura de guitarra o de kit técnico (0,5 mm rígida) entra mucho mejor y cuesta apenas un par de euros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

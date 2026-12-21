@@ -1,0 +1,195 @@
+{
+  "id": 182,
+  "slug": "sectores-reasignados-pendientes-errores-crc-crystaldiskinfo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Sectores Reasignados, Pendientes y Errores CRC en CrystalDiskInfo",
+  "metaDescription": "Qué significan los códigos S.M.A.R.T. 05, C5, C6 y C7 en amarillo o rojo, cuándo es culpa de un cable SATA flojo y cuándo salvar datos ya.",
+  "primaryKeyword": "sectores reasignados pendientes crystaldiskinfo riesgo",
+  "secondaryKeywords": [
+    "sectores reasignados pendientes crystaldiskinfo riesgo paso a paso",
+    "sectores reasignados pendientes crystaldiskinfo riesgo espana latinoamerica",
+    "guia sectores reasignados pendientes crystaldiskinfo"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Seagate IronWolf"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" / 2.5\" y SSD SATA / NVMe",
+    "interfaceBus": "Diagnóstico S.M.A.R.T. (SATA / USB / NVMe)",
+    "compatibleSystems": "Windows (CrystalDiskInfo), NAS Synology/QNAP",
+    "keyAlert": "Los códigos 05, C5 y C6 son daño físico; el código C7 suele ser un cable SATA defectuoso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando CrystalDiskInfo marca estado 'Riesgo' en amarillo por los códigos 05 (sectores reasignados), C5 (pendientes) o C6 (no corregibles), el disco duro presenta desgaste físico real y debes copiar tus archivos de inmediato. En cambio, si el aviso corresponde al código C7 (errores CRC UltraDMA), el problema casi nunca está en los platos del disco, sino en un cable SATA flojo, doblado o una carcasa USB inestable.",
+  "products": [
+    {
+      "name": "WD Red Plus",
+      "badge": "Reemplazo CMR Fiable para NAS y PC",
+      "bestFor": "Sustituir discos con sectores defectuosos en NAS domésticos o PCs de almacenamiento 24/7",
+      "interfaceSpec": "SATA III 6 Gbps · 3.5\" CMR",
+      "speedReadWrite": "175 – 215 MB/s",
+      "priceRange": "115 € – 240 € / USD (4 TB – 8 TB)",
+      "keySpecs": [
+        "Grabación magnética convencional CMR (sin ralentizaciones SMR)",
+        "Firmware NASware 3.0 con recuperación de errores TLER",
+        "180 TB/año de carga de trabajo y 3 años de garantía"
+      ],
+      "pros": [
+        "Reconstrucción rápida y estable en arreglos RAID sin expulsiones falsas",
+        "Sensores de vibración rotacional para bahías múltiples",
+        "Funcionamiento fresco y silencioso en versiones de 5.400/5.640 rpm"
+      ],
+      "cons": [
+        "Menor velocidad secuencial que un SSD para edición directa",
+        "Precio por terabyte algo mayor que gamas domésticas SMR"
+      ],
+      "analysis": "Si CrystalDiskInfo ha condenado tu disco principal de copias o de tu servidor doméstico, el WD Red Plus es el reemplazo más equilibrado por su tecnología CMR. A diferencia de los discos SMR económicos que sufren cuellos de botella en escrituras largas, el Red Plus mantiene tasas sostenidas estables, tolera vibraciones en torres con varios discos y soporta funcionamiento continuo sin disparar errores de lectura ni temperaturas.",
+      "queryES": "wd red plus 4tb cmr",
+      "queryUS": "wd red plus 4tb cmr"
+    },
+    {
+      "name": "Seagate IronWolf",
+      "badge": "Diagnóstico Avanzado y 7.200 RPM en Altas Capacidades",
+      "bestFor": "Usuarios de NAS Synology/QNAP y estaciones de trabajo que buscan monitoreo extra",
+      "interfaceSpec": "SATA III 6 Gbps · 3.5\" CMR",
+      "speedReadWrite": "180 – 250 MB/s",
+      "priceRange": "120 € – 260 € / USD (4 TB – 12 TB)",
+      "keySpecs": [
+        "100 % tecnología CMR en toda la gama",
+        "Compatible con IronWolf Health Management (IHM) en NAS",
+        "Incluye 3 años de servicio Rescue Data Recovery"
+      ],
+      "pros": [
+        "Plan de recuperación de datos en laboratorio incluido durante 3 años",
+        "Sensores RV integrados desde capacidades medias",
+        "Mayor velocidad en modelos de 8 TB o más (7.200 rpm)"
+      ],
+      "cons": [
+        "Las versiones de 7.200 rpm generan más ruido acústico al buscar sectores",
+        "En CrystalDiskInfo sus valores en bruto de tasa de error de lectura asustan si no se interpretan bien"
+      ],
+      "analysis": "La familia Seagate IronWolf destaca por incluir tres años de servicio oficial de recuperación de datos Rescue, un seguro muy valioso si ya has sufrido la pérdida de un disco por sectores defectuosos. Toda la línea utiliza grabación CMR y añade telemetría avanzada en NAS compatibles para detectar anomalías antes de que el atributo 05 empiece a escalar de forma crítica.",
+      "queryES": "seagate ironwolf 4tb nas",
+      "queryUS": "seagate ironwolf 4tb nas"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-valores-raw-crystaldiskinfo",
+      "heading": "Antes de alarmarte: cambia el Valor en Bruto de hexadecimal a decimal",
+      "level": 2,
+      "paragraphs": [
+        "Por defecto, CrystalDiskInfo muestra la columna 'Valor en bruto' (Raw Values) en formato hexadecimal, lo que confunde a muchos usuarios al ver cadenas como 00000000001A o cifras enormes en discos Seagate. Para leer exactamente cuántos sectores fallidos tienes, abre el menú Función > Opciones avanzadas > Valor en bruto y selecciona '10 [DEC]'.",
+        "Con el modo decimal activado, los atributos 05, C5, C6 y C7 deben marcar exactamente 0 en un disco sano. También debes fijarte en una particularidad de fábrica: los discos Seagate codifican varios contadores en 48 bits dentro del atributo '01 Tasa de errores de lectura' y '07 Tasa de errores de búsqueda'. Que esos dos campos muestren millones en un Seagate es completamente normal y no indica avería; los que realmente importan para diagnosticar daño en la superficie magnética son 05, C5 y C6."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si ves el estado 'Riesgo' (amarillo) o 'Malo' (rojo), nunca ejecutes herramientas de desfragmentación ni pruebas de estrés largas antes de copiar tus archivos importantes a otro disco."
+      }
+    },
+    {
+      "id": "significado-codigos-05-c5-c6-c7",
+      "heading": "Qué significa cada código S.M.A.R.T.: tabla de gravedad y acción inmediata",
+      "level": 2,
+      "paragraphs": [
+        "No todos los avisos amarillos significan lo mismo. Algunos indican que el cabezal del disco ha encontrado zonas magnéticas ilegibles y otros simplemente delatan una mala conexión física en la placa base o en la fuente de alimentación.",
+        "Entender la diferencia entre un sector ya reasignado, uno pendiente y un error de transmisión CRC te ahorrará tirar a la basura un disco duro perfectamente sano o, al contrario, evitará que confíes tus fotos a una unidad a punto de morir."
+      ],
+      "table": {
+        "caption": "Interpretación práctica de los códigos críticos S.M.A.R.T. en CrystalDiskInfo",
+        "headers": [
+          "Código Hex",
+          "Nombre en CrystalDiskInfo",
+          "Qué está pasando realmente",
+          "Nivel de Riesgo",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "05",
+            "N.º de sectores reasignados",
+            "Sectores dañados que el disco ya aisló y sustituyó por sectores de reserva.",
+            "Alto si sigue subiendo",
+            "Respalda datos ya. Si el número crece semana a semana, sustituye el disco."
+          ],
+          [
+            "C5",
+            "N.º de sectores pendientes",
+            "Sectores inestables que fallaron al leerse; el disco espera sobrescribirlos para decidir si los reasigna.",
+            "Medio-Alto (Amarillo)",
+            "Copia archivos críticos. Si tras un formateo lento vuelve a 0 sin subir 05, era fallo lógico."
+          ],
+          [
+            "C6",
+            "N.º de sectores no corregibles",
+            "Sectores con daño físico severo que ni la corrección de errores ECC pudo leer ni recuperar.",
+            "Crítico (Riesgo inminente)",
+            "Clona o copia todo de inmediato y retira el disco del servicio."
+          ],
+          [
+            "C7",
+            "Errores CRC UltraDMA",
+            "Corrupción de paquetes de datos viajando por el cable entre el disco y la placa base.",
+            "Bajo (Problema externo)",
+            "Cambia el cable SATA o prueba otro puerto USB. El contador no bajará a 0, solo dejará de subir."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-05-y-c5-sectores-fisicos-vs-logicos",
+      "heading": "Sectores reasignados (05) frente a sectores pendientes (C5): cuándo puede recuperarse",
+      "level": 2,
+      "paragraphs": [
+        "Todo disco duro mecánico moderno sale de fábrica con un pequeño banco de sectores de repuesto ocultos. Cuando el controlador detecta un sector defectuoso en la superficie del plato, mueve los datos recuperables a uno de esos repuestos y anota la dirección original en una lista negra: eso es un sector reasignado (código 05). Un disco con 1 o 4 sectores reasignados fijos durante años puede seguir usándose para datos no críticos, pero si el valor empieza a crecer cada pocos días significa que el recubrimiento magnético se está degradando o el cabezal está rayando el plato.",
+        "El código C5 (sectores pendientes) aparece cuando el disco intenta leer un bloque y falla, pero todavía no ha recibido una orden de escritura en ese punto para probar si el sector está muerto físicamente o solo sufrió un corte eléctrico mientras se escribía. Una vez que hayas puesto a salvo toda tu información en otro disco, puedes realizar un formateo completo (desmarcando 'Formato rápido' en Windows) o llenar la unidad de ceros. Si tras esa escritura completa el contador C5 vuelve a 0 y el 05 no ha subido, se trataba de un error lógico y el disco puede reutilizarse como unidad secundaria."
+      ],
+      "bullets": [
+        "Nunca intentes 'reparar' sectores C5 con programas milagro mientras tus archivos únicos sigan dentro.",
+        "Si escuchas chasquidos repetitivos (clics metálicos) junto con errores C5/C6, apaga el disco y acude a un laboratorio si los datos son irremplazables."
+      ]
+    },
+    {
+      "id": "errores-crc-c7-cable-sata-y-usb",
+      "heading": "Errores CRC UltraDMA (C7): por qué cambiar el cable resuelve el problema",
+      "level": 2,
+      "paragraphs": [
+        "El atributo C7 registra cuántas veces los datos que llegaron a la controladora del disco no coincidieron con su suma de verificación (checksum). En el 90 % de los casos, el disco duro está impecable: el culpable es un cable de datos SATA de mala calidad, un conector flojo sin pestillo metálico, un cable doblado en ángulo de 90 grados dentro de la caja del PC o una carcasa USB externa con falso contacto.",
+        "Un detalle importante que genera mucha confusión es que el contador C7 es acumulativo e histórico. Aunque pongas un cable SATA nuevo de primera calidad, CrystalDiskInfo seguirá mostrando los errores antiguos (por ejemplo, 14 o 250) para siempre. La forma de confirmar que la avería quedó resuelta es anotar el número actual, cambiar el cable o puerto, copiar varios gigabytes de archivos y verificar que la cifra no aumenta ni en una unidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un disco en estado 'Riesgo' amarillo puede seguir funcionando años?",
+      "answer": "Depende del código. Si es por pocos sectores reasignados (05) que se mantienen congelados durante meses, puede usarse para descargas o juegos sin valor. Si los valores 05, C5 o C6 siguen subiendo cada semana, el fallo total puede ocurrir en cualquier momento."
+    },
+    {
+      "question": "¿Por qué mi SSD también muestra 'Riesgo' si no tiene platos ni cabezales?",
+      "answer": "En un SSD, los atributos equivalentes miden bloques de memoria NAND retirados por desgaste, errores de programación/borrado o el porcentaje de vida útil restante (TBW). Si un SSD marca riesgo en amarillo por bloques defectuosos o bajada de salud al 0 %, resguarda tus datos cuanto antes."
+    },
+    {
+      "question": "¿Sirve el comando chkdsk /f /r de Windows para arreglar sectores dañados?",
+      "answer": "El comando chkdsk marca los clústeres malos en el sistema de archivos NTFS para que Windows no los use, pero somete a un disco moribundo a lecturas intensivas que pueden terminar de matarlo. Úsalo solo después de haber hecho copia de seguridad en otro disco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

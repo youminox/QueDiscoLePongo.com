@@ -1,0 +1,194 @@
+{
+  "id": 90,
+  "slug": "como-configurar-time-machine-mac-ssd-o-hdd-externo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Configurar Time Machine en macOS (APFS Cifrado y Cuotas)",
+  "metaDescription": "Qué capacidad elegir (2× a 3× tu Mac), cómo cifrar la copia con contraseña y cómo compartir el mismo disco entre Time Machine y archivos normales.",
+  "primaryKeyword": "como configurar time machine mac disco externo",
+  "secondaryKeywords": [
+    "como configurar time machine mac disco externo paso a paso",
+    "como configurar time machine mac disco externo espana latinoamerica",
+    "guia como configurar time machine"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD externo USB-C / HDD 2.5\" o 3.5\"",
+    "interfaceBus": "USB 3.2 Gen 1 / Gen 2 / Thunderbolt",
+    "compatibleSystems": "Mac (macOS Big Sur, Monterey, Ventura, Sonoma, Sequoia)",
+    "keyAlert": "Desde macOS Big Sur, Time Machine usa APFS por defecto; en APFS puedes limitar el espacio con cuotas sin reparticionar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar Time Machine correctamente, conecta un disco externo con al menos el doble de capacidad que el almacenamiento interno de tu Mac, formatéalo en APFS desde Utilidad de Discos y actívalo en Ajustes del Sistema > General > Time Machine marcando el cifrado con contraseña. Si quieres guardar otros archivos en la misma unidad, crea un volumen APFS adicional y asígnale una cuota de tamaño máximo a la copia de seguridad.",
+  "products": [
+    {
+      "name": "WD Elements Portable (2 TB - 5 TB)",
+      "badge": "Mejor Económico para Backup",
+      "bestFor": "Usuarios de MacBook o iMac que buscan muchos terabytes a bajo precio para copias automáticas",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A/C)",
+      "speedReadWrite": "120 / 115 MB/s",
+      "priceRange": "75 € – 135 € / USD",
+      "keySpecs": [
+        "Disco mecánico HDD 2.5 pulgadas de 5.400 RPM",
+        "Capacidades de 1 TB, 2 TB, 4 TB y 5 TB",
+        "Compatible con formateo APFS en macOS"
+      ],
+      "pros": [
+        "Excelente coste por gigabyte para cumplir la regla de 2× a 3× capacidad",
+        "No requiere fuente de alimentación externa",
+        "Suficiente para copias incrementales nocturnas en segundo plano"
+      ],
+      "cons": [
+        "La primera copia completa de 500 GB puede tardar varias horas",
+        "Sensible a golpes si se mueve mientras gira"
+      ],
+      "analysis": "El WD Elements Portable sigue siendo la opción más sensata si tu prioridad es el historial a largo plazo sin gastar de más. Aunque su velocidad secuencial ronda los 120 MB/s, Time Machine realiza copias incrementales cada hora en segundo plano que apenas mueven unos cientos de megabytes, por lo que no notarás cuellos de botella en el uso diario. Su gran ventaja frente a un SSD es poder comprar 4 TB o 5 TB por el precio de un SSD de 1 TB, asegurando meses de instantáneas antiguas antes de que macOS empiece a purgar versiones.",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable external hard drive"
+    },
+    {
+      "name": "Samsung T7 Shield (1 TB - 4 TB)",
+      "badge": "Mejor SSD Rápido y Resistente",
+      "bestFor": "Profesionales en movilidad que restauran archivos pesados con frecuencia",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps, USB-C)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "110 € – 320 € / USD",
+      "keySpecs": [
+        "Memoria NAND flash sin partes móviles, certificación IP65",
+        "Cable USB-C a USB-C incluido de serie",
+        "Rendimiento sostenido estable sin caídas térmicas severas"
+      ],
+      "pros": [
+        "Primera copia inicial y restauraciones completas hasta 8 veces más rápidas que un HDD",
+        "Resistencia a caídas de hasta 3 metros, agua y polvo",
+        "Compacto y silencioso, ideal para llevar en la mochila del MacBook"
+      ],
+      "cons": [
+        "Coste por terabyte claramente superior al de un disco duro mecánico",
+        "La versión de 4 TB tiene un precio elevado para uso exclusivo de backup"
+      ],
+      "analysis": "Si trabajas con proyectos de vídeo, fotografía RAW o máquinas virtuales en un MacBook Pro, esperar cuatro horas por una restauración desde un HDD puede frenar tu jornada. El Samsung T7 Shield aprovecha el bus USB 3.2 Gen 2 a 10 Gbps para mantener transferencias reales cercanas a 950 MB/s en APFS cifrado. Al carecer de platos mecánicos y contar con carcasa de goma IP65, soporta viajes diarios sin riesgo de sectores dañados por vibraciones.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-ideal-ssd-o-hdd",
+      "heading": "Qué capacidad y tipo de disco elegir para Time Machine",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica para que Time Machine funcione con holgura es elegir un disco externo con una capacidad de entre 2× y 3× el almacenamiento ocupado o total de tu Mac. Si tienes un MacBook con SSD de 512 GB, lo recomendable es partir de 1 TB o 2 TB; si tu equipo monta 1 TB interno, apunta directamente a 2 TB o 4 TB.",
+        "¿Por qué hace falta tanto margen? Time Machine no hace una única foto fija de tu sistema, sino que guarda versiones horarias de las últimas 24 horas, copias diarias del último mes y copias semanales hasta llenar la unidad. Cuando el disco se llena, macOS borra las instantáneas más antiguas automáticamente, pero si el espacio es muy justo perderás el historial de semanas anteriores justo cuando necesites recuperar un documento borrado por error."
+      ],
+      "bullets": [
+        "HDD externo (2.5\" o 3.5\"): mejor relación capacidad/precio (2 TB a 5 TB), perfecto si dejas el disco conectado en el escritorio o lo enchufas por las noches.",
+        "SSD externo NVMe USB-C: hasta 8-10 veces más rápido en la copia inicial y al restaurar el sistema completo en un Mac nuevo.",
+        "Evita pendrives USB convencionales: su memoria flash económica se degrada rápido con miles de escrituras pequeñas y suelen desconectarse por sobrecalentamiento."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si tu Mac tiene 1 TB interno pero solo usas 350 GB, un disco de 1 TB funcionará al principio, aunque a medio plazo un modelo de 2 TB te dará mucha más tranquilidad."
+      }
+    },
+    {
+      "id": "formateo-apfs-y-cuotas-compartidas",
+      "heading": "APFS vs Mac OS Plus y cómo compartir el disco con otros archivos",
+      "level": 2,
+      "paragraphs": [
+        "Desde macOS Big Sur, Apple utiliza APFS (Apple File System) como formato predeterminado para Time Machine, dejando atrás el antiguo Mac OS Plus con registro (HFS+). APFS es mucho más rápido calculando diferencias entre copias, soporta instantáneas nativas y permite compartir el mismo disco físico con otras carpetas sin tener que crear particiones rígidas de tamaño fijo.",
+        "En lugar de dividir el disco con particiones tradicionales que luego son difíciles de redimensionar, APFS trabaja con contenedores y volúmenes que comparten el espacio libre dinámicamente. Lo más limpio es crear dos volúmenes dentro del mismo contenedor: uno exclusivo para Time Machine (con una cuota máxima opcional) y otro volumen llamado, por ejemplo, Archivos, para guardar películas, fotos o documentos sueltos."
+      ],
+      "table": {
+        "caption": "Comparativa rápida de formatos para Time Machine en macOS",
+        "headers": [
+          "Sistema de archivos",
+          "Compatibilidad Time Machine",
+          "Permite compartir volumen con cuotas",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "APFS (Normal o Cifrado)",
+            "Nativo desde macOS 11 Big Sur",
+            "Sí, mediante volúmenes en el mismo contenedor",
+            "Cualquier SSD o HDD moderno en macOS actual"
+          ],
+          [
+            "Mac OS Plus con registro (HFS+)",
+            "Legacy (macOS 10.15 Catalina o anterior)",
+            "No (requiere partición física separada)",
+            "Macs antiguos sin soporte APFS para backup"
+          ],
+          [
+            "exFAT / NTFS",
+            "No compatible con Time Machine",
+            "No aplicable",
+            "Solo intercambio de archivos entre Windows y Mac"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-utilidad-de-discos",
+      "heading": "Paso a paso: preparar el disco, aplicar cuota y activar el cifrado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir los ajustes de Time Machine, conviene dejar la unidad limpia y bien estructurada desde Utilidad de Discos (Aplicaciones > Utilidades). Este proceso borra cualquier dato previo del disco externo, así que asegúrate de vaciarlo antes si contenía archivos importantes."
+      ],
+      "bullets": [
+        "1. Borra el disco raíz: en Utilidad de Discos haz clic en Visualización > Mostrar todos los dispositivos. Selecciona el disco físico superior (no el volumen inferior) y pulsa Borrar eligiendo formato APFS y esquema Mapa de particiones GUID.",
+        "2. Crea un segundo volumen (opcional): si quieres usar el disco también para archivos personales, pulsa el botón '+' en la barra superior para añadir un volumen llamado 'Datos'. Para evitar que Time Machine devore todo el espacio, selecciona el volumen de copias y en 'Opciones de tamaño' define una cuota (por ejemplo, 1,2 TB en un disco de 2 TB).",
+        "3. Configura Time Machine: abre Ajustes del Sistema > General > Time Machine, pulsa 'Añadir disco de copia de seguridad', selecciona tu volumen y marca la casilla 'Cifrar copia de seguridad'.",
+        "4. Guarda la contraseña: el cifrado APFS protege tus documentos frente a robos físicos del disco. Anota la clave en tu gestor de contraseñas, porque sin ella ni Apple ni ningún software podrá recuperar tus backups."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En Time Machine > Opciones puedes excluir carpetas pesadas e irreemplazables por descarga (como máquinas virtuales de Parallels, cachés de Xcode o descargas temporales) para ahorrar decenas de gigabytes en cada copia."
+      }
+    },
+    {
+      "id": "primer-backup-y-mantenimiento",
+      "heading": "Qué esperar en la primera copia y errores frecuentes al expulsar",
+      "level": 2,
+      "paragraphs": [
+        "La primera copia de seguridad siempre es la más lenta porque macOS indexa y transfiere todo el contenido del sistema. Si usas un disco mecánico HDD de 2.5 pulgadas y tienes 400 GB ocupados, es completamente normal que tarde entre 2 y 4 horas. Conecta el MacBook al cargador durante este proceso para evitar que entre en reposo profundo.",
+        "Una vez completada la copia inicial, las siguientes actualizaciones se ejecutan automáticamente cada hora (si el disco está conectado) o cuando vuelvas a enchufarlo, tardando apenas unos segundos o minutos. Recuerda siempre expulsar el disco desde el Finder (icono de flecha junto al nombre del disco) antes de desconectar el cable USB-C; desenchufarlo en caliente mientras escribe una instantánea puede corromper el índice APFS y obligarte a empezar una copia nueva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el mismo disco externo para Time Machine y guardar archivos en Windows y Mac?",
+      "answer": "No directamente en una sola unidad lógica, porque Time Machine exige APFS o HFS+, formatos que Windows no lee de forma nativa. Si necesitas compatibilidad con Windows, tendrías que crear dos particiones físicas separadas en Utilidad de Discos: una en APFS para Time Machine y otra en exFAT para Windows, aunque perderás la flexibilidad de las cuotas dinámicas de APFS."
+    },
+    {
+      "question": "¿Es mejor elegir APFS o APFS (cifrado) al configurar Time Machine?",
+      "answer": "Siempre conviene elegir el cifrado desde el asistente de Time Machine. En Macs con Apple Silicon (M1, M2, M3, M4) o chip T2, el cifrado por hardware apenas tiene impacto perceptible en el rendimiento y garantiza que nadie pueda leer tus documentos, correos o fotos si pierdes o te roban el disco duro externo."
+    },
+    {
+      "question": "¿Por qué Time Machine dice que no tiene espacio suficiente si el disco está vacío?",
+      "answer": "Esto suele ocurrir cuando el disco viene formateado de fábrica en exFAT o NTFS y no se borró correctamente en Mapa de particiones GUID con APFS, o bien cuando el sistema detecta instantáneas locales temporales en el Mac que superan la cuota asignada. Borra el dispositivo completo desde Utilidad de Discos mostrando todos los dispositivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

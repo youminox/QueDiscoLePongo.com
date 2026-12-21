@@ -1,0 +1,200 @@
+{
+  "id": 80,
+  "slug": "que-significan-tamanos-m2-2230-2242-2260-2280",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Tamaños M.2 2230, 2242, 2260 y 2280: Cómo Medir tu Ranura",
+  "metaDescription": "Guía rápida para entender el código numérico de ancho y largo en milímetros de los discos M.2 y saber exactamente cuál entra en tu equipo.",
+  "primaryKeyword": "tamanos ssd m2 2230 2242 2280",
+  "secondaryKeywords": [
+    "tamanos ssd m2 2230 2242 2280 paso a paso",
+    "tamanos ssd m2 2230 2242 2280 espana latinoamerica",
+    "guia tamanos ssd m2 2230"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 / 2242 / 2260 / 2280",
+    "interfaceBus": "NVMe PCIe o SATA III (según muesca)",
+    "compatibleSystems": "PC de escritorio, Laptops, Steam Deck, ROG Ally",
+    "keyAlert": "El código indica ancho y largo en mm; el formato no define si es NVMe o SATA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los números de cuatro dígitos en un SSD M.2 representan sus dimensiones físicas en milímetros: los dos primeros dígitos indican el ancho (22 mm en equipos de consumo) y los dos últimos el largo (30, 42, 60 u 80 mm). Para saber cuál entra en tu PC o portátil, mide la distancia desde el conector M.2 hasta el poste del tornillo de fijación.",
+  "products": [
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "Referencia en Formato 2230",
+      "bestFor": "Steam Deck, ASUS ROG Ally, Microsoft Surface y ultrabooks compactos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2230)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk / WD in-house sin DRAM (HMB)",
+        "Memoria NAND TLC BiCS5 de una sola cara",
+        "Hasta 600 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento PCIe 4.0 completo en apenas 30 mm de largo",
+        "Diseño single-sided que cabe sin forzar en ranuras estrechas",
+        "Consumo contenido ideal para consolas portátiles"
+      ],
+      "cons": [
+        "Precio por gigabyte superior al formato estándar 2280",
+        "Capacidad máxima limitada frente a unidades de 80 mm"
+      ],
+      "analysis": "El WD_BLACK SN770M es el ejemplo perfecto de cómo la densidad de la memoria NAND TLC actual permite empaquetar hasta 2 TB en un PCB de solo 22 x 30 milímetros. Al prescindir de caché DRAM dedicada y apoyarse en HMB, mantiene un consumo eléctrico moderado y temperaturas controladas dentro de chasis muy apretados como el de la Steam Deck o la ROG Ally.",
+      "queryES": "WD BLACK SN770M 2230",
+      "queryUS": "WD_BLACK SN770M 2230"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Estándar 2280 Calidad-Precio",
+      "bestFor": "PC de sobremesa, laptops convencionales y ampliaciones económicas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 120 € / USD",
+      "keySpecs": [
+        "Controladora Western Digital con nCache 4.0 y HMB",
+        "NAND TLC Kioxia/WD de una sola cara",
+        "Hasta 900 TBW en la versión de 2 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Formato universal 2280 compatible con el 95 % de placas base",
+        "Baja emisión térmica que no exige disipador voluminoso",
+        "Excelente relación coste por terabyte"
+      ],
+      "cons": [
+        "No entra en ranuras 2230 o 2242 sin adaptador físico imposible en portátiles",
+        "Sin caché DRAM dedicada para cargas profesionales continuas"
+      ],
+      "analysis": "El WD Blue SN580 representa el formato M.2 2280 más extendido en computadoras de escritorio y portátiles de 14 a 17 pulgadas. Sus 80 milímetros de longitud permiten espaciar la controladora y los chips NAND para disipar mejor el calor y ofrecer capacidades de hasta 2 TB o 4 TB a un precio mucho más competitivo que las variantes recortadas.",
+      "queryES": "WD Blue SN580 NVMe 2280",
+      "queryUS": "WD Blue SN580 NVMe 2280"
+    }
+  ],
+  "sections": [
+    {
+      "id": "decodificando-los-cuatro-digitos-m2",
+      "heading": "Cómo leer el código numérico de los SSD M.2",
+      "level": 2,
+      "paragraphs": [
+        "El estándar M.2 nació para sustituir al antiguo mSATA y unificar en una sola ranura compacta múltiples tamaños físicos. Aunque a simple vista todas las tarjetas parecen similares, las cuatro cifras que acompañan al nombre —como 2230, 2242, 2260 o 2280— describen exactamente el rectángulo de la placa de circuito impreso (PCB) en milímetros.",
+        "Los dos primeros dígitos señalan el ancho. En equipos de consumo (PC de escritorio, laptops, Mac antiguos modificados y consolas portátiles) el ancho estándar es siempre de 22 milímetros. Existen formatos de 16 mm o 30 mm para tarjetas Wi-Fi o servidores, pero en almacenamiento doméstico verás casi exclusivamente el prefijo 22. Los dos últimos dígitos indican el largo total desde los pines dorados hasta el semicírculo donde apoya el tornillo: 30 mm, 42 mm, 60 mm u 80 mm."
+      ],
+      "bullets": [
+        "M.2 2230: 22 mm de ancho por 30 mm de largo. Estándar en Steam Deck, ASUS ROG Ally, Surface Pro y mini PC ultracompactos.",
+        "M.2 2242: 22 mm de ancho por 42 mm de largo. Frecuente en portátiles Lenovo ThinkPad, IdeaPad Slim y ranuras secundarias WWAN.",
+        "M.2 2260: 22 mm de ancho por 60 mm de largo. Muy raro en tiendas actuales; aparece en equipos corporativos antiguos o placas base específicas.",
+        "M.2 2280: 22 mm de ancho por 80 mm de largo. El rey absoluto de PC gaming, PS5, laptops estándar y carcasas USB externas."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Un SSD 22110 mide 110 mm de largo y está pensado para servidores empresariales con protección contra pérdida de energía (PLP). No cabe en la mayoría de portátiles ni en la bahía de PS5."
+      }
+    },
+    {
+      "id": "tabla-comparativa-tamanos-m2",
+      "heading": "Tabla comparativa de medidas, usos y compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un reemplazo, conviene cruzar las medidas físicas con el tipo de dispositivo donde planeas instalarlo. Aunque en una placa base ATX de sobremesa suelen venir varios agujeros roscados para adaptar el poste separador (standoff) a 42, 60 u 80 mm, en un portátil o consola portátil el espacio está milimetrado."
+      ],
+      "table": {
+        "caption": "Dimensiones físicas y equipos compatibles por formato M.2",
+        "headers": [
+          "Formato",
+          "Medidas (Ancho x Largo)",
+          "Equipos habituales",
+          "Disponibilidad y precio/TB"
+        ],
+        "rows": [
+          [
+            "M.2 2230",
+            "22 x 30 mm",
+            "Steam Deck, ROG Ally, Surface, Dell XPS compactos",
+            "Media; más caro por GB"
+          ],
+          [
+            "M.2 2242",
+            "22 x 42 mm",
+            "Lenovo IdeaPad/ThinkPad, Legion Go, portátiles finos",
+            "Limitada; pocos modelos Gen4 rápidos"
+          ],
+          [
+            "M.2 2260",
+            "22 x 60 mm",
+            "Equipos industriales y laptops antiguas (2015-2018)",
+            "Muy escasa en retail"
+          ],
+          [
+            "M.2 2280",
+            "22 x 80 mm",
+            "PC de escritorio, PS5, laptops gaming y carcasas USB",
+            "Máxima variedad y mejor precio/TB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-tu-ranura-paso-a-paso",
+      "heading": "Cómo medir tu ranura M.2 paso a paso sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "Si el manual de tu laptop o placa base no especifica el tamaño admitido, la comprobación visual toma menos de dos minutos. Apaga el equipo por completo, desconecta el cargador y retira la tapa inferior o el panel lateral. Localiza el zócalo M.2: verás una ranura horizontal de unos 22 mm con contactos dorados en un extremo y un pequeño poste metálico con tornillo en el lado opuesto.",
+        "Con una regla escolar en milímetros o un pie de rey, mide desde el borde interno donde encajan los pines del disco hasta el centro exacto del agujero donde enrosca el tornillo de sujeción. Si marca 30 mm (3 cm), necesitas un 2230; si marca 42 mm (4,2 cm), un 2242; y si alcanza los 80 mm (8 cm), puedes instalar un 2280 estándar."
+      ],
+      "bullets": [
+        "Revisa si existen múltiples agujeros intermedios: muchas placas base de escritorio permiten mover la tuerca hexagonal de 80 mm a 60 mm o 42 mm.",
+        "Comprueba la altura libre (single-sided vs double-sided): en portátiles ultradelgados solo entran SSDs con chips en una sola cara; los de doble cara pueden doblar el PCB al atornillar.",
+        "Usa extensores metálicos únicamente en PC de escritorio o placas con holgura: existen adaptadores de 2230 a 2280 para aprovechar discos pequeños en ranuras largas, pero nunca al revés."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-grosor-y-las-muescas",
+      "heading": "El tamaño no lo es todo: muescas B, M y protocolo NVMe frente a SATA",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al ampliar un portátil o un mini PC consiste en fijarse únicamente en que sea M.2 2280 o 2242 y olvidar el protocolo de comunicación. Físicamente, un SSD M.2 SATA y un SSD M.2 NVMe PCIe pueden medir exactamente lo mismo (22 x 80 mm), pero no siempre son intercambiables.",
+        "Observa los conectores dorados del disco: los SSD NVMe modernos utilizan una sola muesca en el lado derecho (Key M). En cambio, los antiguos SSD M.2 SATA suelen tener dos muescas (Key B+M). Si tu laptop solo acepta PCIe NVMe y compras un M.2 SATA —o viceversa en equipos de hace ocho años— el sistema operativo no detectará la unidad aunque encaje físicamente."
+      ],
+      "callout": {
+        "label": "Advertencia de Compatibilidad",
+        "text": "Antes de comprar, verifica en la web del fabricante de tu equipo o con herramientas como Crucial System Scanner si la ranura M.2 soporta PCIe NVMe, SATA III o ambos modos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 2230 en una ranura 2280?",
+      "answer": "Sí, siempre que utilices un extensor o adaptador pasivo de plástico o metal que alargue la placa de 30 mm hasta los 80 mm para poder atornillarlo en el poste de tu placa base. Nunca dejes un SSD M.2 suelto sin fijar, ya que las vibraciones pueden provocar desconexiones o cortocircuitos."
+    },
+    {
+      "question": "¿Cabe un SSD M.2 2280 en una ranura 2242 o 2230?",
+      "answer": "No. Un SSD de 80 mm sobresaldrá casi cuatro o cinco centímetros por encima de otros componentes como la batería, el disipador o la carcasa trasera, impidiendo cerrar el portátil o la consola portátil. Jamás intentes recortar un SSD M.2, pues dañarás las pistas internas o los chips de memoria."
+    },
+    {
+      "question": "¿Qué diferencia hay entre M.2 2280 de una cara y de doble cara?",
+      "answer": "Un SSD de una sola cara (single-sided) monta la controladora y la memoria NAND únicamente en el anverso, logrando un grosor cercano a 2,3 mm. Uno de doble cara (double-sided), habitual en modelos de 4 TB u 8 TB, lleva chips en ambos lados (~3,8 mm) y puede no caber en portátiles muy finos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

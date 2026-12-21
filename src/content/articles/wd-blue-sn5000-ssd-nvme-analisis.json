@@ -1,0 +1,252 @@
+{
+  "id": 69,
+  "slug": "wd-blue-sn5000-ssd-nvme-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-nvme-m2",
+  "title": "WD Blue SN5000 NVMe: Análisis de la Nueva Generación WD Blue",
+  "metaDescription": "Repasamos a fondo el WD Blue SN5000 (hasta 5.500 MB/s y versiones hasta 4 TB): diferencias de NAND entre 1TB/2TB TLC y 4TB QLC frente al SN580.",
+  "primaryKeyword": "wd blue sn5000 analisis",
+  "secondaryKeywords": [
+    "wd blue sn5000 analisis espana",
+    "wd blue sn5000 analisis latinoamerica",
+    "comparativa wd blue sn5000 analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN5000",
+    "WD Blue SN580",
+    "Crucial P3 Plus",
+    "Kingston NV3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una sola cara)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4",
+    "compatibleSystems": "PC de sobremesa, Portátiles, Creadores de contenido",
+    "keyAlert": "Los modelos de 500 GB, 1 TB y 2 TB montan memoria 3D TLC, mientras que la versión de 4 TB cambia a memoria 3D QLC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "10 min de lectura",
+  "wordCount": 1943,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD Blue SN5000 actualiza la gama media-económica de Western Digital alcanzando hasta 5.150 MB/s en 1 TB/2 TB (5.500 MB/s en el de 4 TB) con un consumo eléctrico mínimo. Sus versiones de 1 TB y 2 TB destacan por mantener memoria 3D TLC duradera y hasta 900 TBW, aunque debes tener presente que la variante de 4 TB emplea memoria QLC.",
+  "comparisonTable": {
+    "caption": "Comparativa del WD Blue SN5000 frente a sus rivales directos de gama media-económica",
+    "headers": [
+      "Modelo",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Tipo de NAND (1 TB)",
+      "Resistencia (1 TB)"
+    ],
+    "rows": [
+      [
+        "WD Blue SN5000 (1 TB)",
+        "PCIe 4.0 x4 NVMe",
+        "5.150 / 4.900 MB/s",
+        "3D TLC (BiCS6)",
+        "600 TBW"
+      ],
+      [
+        "WD Blue SN580 (1 TB)",
+        "PCIe 4.0 x4 NVMe",
+        "4.150 / 4.150 MB/s",
+        "3D TLC (BiCS5)",
+        "600 TBW"
+      ],
+      [
+        "Crucial P3 Plus (1 TB)",
+        "PCIe 4.0 x4 NVMe",
+        "5.000 / 3.600 MB/s",
+        "3D QLC",
+        "220 TBW"
+      ],
+      [
+        "Kingston NV3 (1 TB)",
+        "PCIe 4.0 x4 NVMe",
+        "6.000 / 4.000 MB/s",
+        "Variable (TLC / QLC)",
+        "320 TBW"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN5000",
+      "badge": "Nueva Generación Blue",
+      "bestFor": "Creadores de contenido ligeros, portátiles modernos y PC polivalentes",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "5.150 / 4.900 MB/s (1 TB – 2 TB) | 5.500 / 5.000 MB/s (4 TB)",
+      "priceRange": "70 € – 245 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Controladora SanDisk optimizada con HMB (sin DRAM)",
+        "NAND 3D TLC en 500 GB / 1 TB / 2 TB (NAND QLC en 4 TB)",
+        "600 TBW (1 TB) / 900 TBW (2 TB) / 1.200 TBW (4 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Sube un 24 % en lectura secuencial frente al SN580 sin disparar el consumo",
+        "Versiones de 1 TB y 2 TB con memoria TLC sólida y tecnología nCache 4.0",
+        "Formato de una sola cara apto para prácticamente cualquier portátil"
+      ],
+      "cons": [
+        "El modelo de 4 TB cambia a memoria QLC, con menor velocidad tras saturar la caché",
+        "Sin disipador incluido ni caché DRAM dedicada"
+      ],
+      "analysis": "El WD Blue SN5000 llega para cerrar la brecha que existía entre la serie Blue y la serie Black. Con sus 5.150 MB/s de lectura y 4.900 MB/s de escritura en las versiones de 1 TB y 2 TB, iguala sobre el papel las cifras máximas del popular WD_BLACK SN770, pero manteniendo el perfil térmico dócil y el bajo consumo característico de la familia Blue. Al utilizar memorias BiCS de nueva generación junto a nCache 4.0 y HMB, ofrece una fluidez sobresaliente tanto para mover bibliotecas de Adobe Lightroom como para jugar en Windows 11. Eso sí, el comprador informado debe distinguir bien entre capacidades: mientras 500 GB, 1 TB y 2 TB conservan celdas TLC de alto aguante, el nuevo modelo de 4 TB recurre a memoria QLC para contener el precio.",
+      "queryES": "WD Blue SN5000 1TB NVMe",
+      "queryUS": "WD Blue SN5000 1TB NVMe"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Hermano Más Barato",
+      "bestFor": "Presupuestos ajustados y portátiles de oficina o estudio",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 125 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora SanDisk de 4 canales sin DRAM (HMB)",
+        "NAND 3D TLC BiCS5 en todas las capacidades",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Suele encontrarse con descuentos atractivos en Amazon frente al SN5000",
+        "Misma resistencia en TBW y garantía de 5 años en 1 TB y 2 TB"
+      ],
+      "cons": [
+        "1.000 MB/s menos de lectura secuencial y sin opción de 4 TB"
+      ],
+      "analysis": "El WD Blue SN580 sigue conviviendo en tiendas junto al SN5000 y representa su rival más directo. En tareas cotidianas de Windows la diferencia de 4.150 a 5.150 MB/s es difícil de percibir a simple vista, por lo que si el SN580 está al menos 10 o 15 euros más barato en 1 TB o 2 TB, sigue siendo una compra muy inteligente.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Crucial P3 Plus",
+      "badge": "Alternativa QLC Económica",
+      "bestFor": "Almacenamiento secundario de archivos y bibliotecas de juegos con poco movimiento de escritura",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "5.000 / 4.200 MB/s (según capacidad)",
+      "priceRange": "65 € – 225 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Controladora Phison E21T sin DRAM (HMB)",
+        "NAND 3D QLC Micron de 176 capas",
+        "220 TBW (1 TB) / 440 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Buena velocidad de lectura para cargar juegos o archivos ya guardados",
+        "Disponible en 4 TB a precios habitualmente competitivos"
+      ],
+      "cons": [
+        "Resistencia TBW casi tres veces inferior al SN5000 (220 TBW vs 600 TBW en 1 TB)",
+        "Escritura sostenida lenta cuando se agota la caché pSLC"
+      ],
+      "analysis": "El Crucial P3 Plus fue durante mucho tiempo un superventas en Amazon por ofrecer 5.000 MB/s a bajo coste. Frente al WD Blue SN5000 de 1 TB o 2 TB pierde claramente en durabilidad y estabilidad de escritura debido a su memoria QLC (220 TBW frente a 600 TBW). Solo compensa si lo encuentras mucho más barato o en 4 TB para archivo pasivo.",
+      "queryES": "Crucial P3 Plus 1TB NVMe",
+      "queryUS": "Crucial P3 Plus 1TB NVMe"
+    },
+    {
+      "name": "Kingston NV3",
+      "badge": "Rival Velocidad Pico",
+      "bestFor": "Equipos de presupuesto ajustado que buscan lectura rápida en ráfagas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "6.000 / 4.000 MB/s",
+      "priceRange": "60 € – 115 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora y NAND variables según lote de fabricación",
+        "Sin caché DRAM (HMB)",
+        "320 TBW (1 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Picos de lectura secuencial de hasta 6.000 MB/s en benchmarks cortos",
+        "Precio habitualmente agresivo en promociones"
+      ],
+      "cons": [
+        "Menor garantía (3 años frente a 5) y casi la mitad de TBW en 1 TB",
+        "Incertidumbre de usar memoria QLC según el lote recibido"
+      ],
+      "analysis": "El Kingston NV3 supera al SN5000 en lectura secuencial máxima (6.000 vs 5.150 MB/s), pero recorta en aspectos clave de fiabilidad: 3 años de garantía en vez de 5, 320 TBW en 1 TB frente a 600 TBW, y el riesgo habitual de recibir memoria QLC. Para un disco principal de trabajo, el WD Blue SN5000 transmite mucha más confianza.",
+      "queryES": "Kingston NV3 1TB NVMe",
+      "queryUS": "Kingston NV3 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-clave-tlc-vs-qlc-por-capacidad",
+      "heading": "El detalle crítico del WD Blue SN5000: 1 TB y 2 TB son TLC, pero 4 TB es QLC",
+      "level": 2,
+      "paragraphs": [
+        "Una de las decisiones de diseño más importantes que debes conocer antes de comprar el WD Blue SN5000 está en su hoja técnica por capacidades. Western Digital ha optado por una arquitectura mixta dentro de la misma gama: los modelos de 500 GB, 1 TB y 2 TB montan memoria flash 3D TLC de alta densidad, mientras que la versión tope de capacidad de 4 TB utiliza memoria 3D QLC.",
+        "¿Qué implica esto en la práctica? En las variantes de 1 TB y 2 TB obtienes una unidad muy resistente (600 TBW y 900 TBW respectivamente) que mantiene velocidades de escritura decentes incluso tras llenar su caché nCache 4.0. En la versión de 4 TB, aunque alcanza unos llamativos 5.500 MB/s de pico inicial y ofrece 1.200 TBW totales por su gran tamaño, cuando transfieres varios cientos de gigabytes seguidos sin pausa la escritura directa en celdas QLC cae de forma notable. Para uso como biblioteca multimedia o juegos en 4 TB funciona bien, pero si buscas edición de vídeo intensiva en 4 TB es mejor mirar opciones TLC dedicadas."
+      ],
+      "bullets": [
+        "500 GB: 5.000 / 4.000 MB/s, memoria 3D TLC, 300 TBW.",
+        "1 TB: 5.150 / 4.900 MB/s, memoria 3D TLC, 600 TBW (mejor equilibrio).",
+        "2 TB: 5.150 / 4.850 MB/s, memoria 3D TLC, 900 TBW.",
+        "4 TB: 5.500 / 5.000 MB/s, memoria 3D QLC, 1.200 TBW."
+      ],
+      "callout": {
+        "label": "Nota de Compra",
+        "text": "Si buscas un disco principal para sistema operativo y trabajo diario en 1 TB o 2 TB, el WD Blue SN5000 mantiene la fiabilidad TLC frente a rivales como Crucial P3 Plus (QLC) o Kingston NV3 (variable)."
+      }
+    },
+    {
+      "id": "evolucion-frente-al-sn580-y-sn770",
+      "heading": "WD Blue SN5000 vs WD Blue SN580 vs WD_BLACK SN770: ¿dónde encaja?",
+      "level": 2,
+      "paragraphs": [
+        "Con la llegada del SN5000, la línea de Western Digital se ha vuelto más rápida en su gama de entrada. El SN5000 de 1 TB mejora en 1.000 MB/s la lectura secuencial del WD Blue SN580 y añade 750 MB/s extra en escritura secuencial, situándose prácticamente a la par de las cifras secuenciales del WD_BLACK SN770.",
+        "No obstante, la serie Black mantiene ligeras ventajas en escenarios específicos: el SN770 de 2 TB ofrece 1.200 TBW frente a los 900 TBW del SN5000 de 2 TB, y su firmware está afinado para exprimir al máximo las operaciones aleatorias IOPS en juegos y cargas mixtas. Por su parte, el SN5000 prioriza la eficiencia energética para portátiles y ofrece esa nueva variante de 4 TB que el SN580 nunca tuvo."
+      ]
+    },
+    {
+      "id": "consumo-temperaturas-y-uso-en-portatiles",
+      "heading": "Consumo eléctrico, temperaturas en laptop y compatibilidad real",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que el resto de la familia Blue reciente, el SN5000 prescinde de chip DRAM físico y se apoya en Host Memory Buffer (HMB) y una controladora SanDisk de 4 canales muy eficiente. Al estar todos los componentes integrados en una sola cara del PCB M.2 2280, encaja sin problemas en ranuras ajustadas de portátiles ultraligeros, mini PCs y placas base modernas.",
+        "En pruebas térmicas dentro de un portátil sin disipador dedicado, el SN5000 suele moverse entre 38 °C en reposo y 62-68 °C bajo transferencias sostenidas, evitando el estrangulamiento térmico prematuro. También incluye acceso gratuito a WD Dashboard para revisar el desgaste SMART y actualizar firmware, además de Acronis True Image for Western Digital para migrar tu sistema actual."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Conclusión práctica: cuándo elegir el WD Blue SN5000",
+      "level": 2,
+      "paragraphs": [
+        "El WD Blue SN5000 en capacidades de 1 TB o 2 TB es una apuesta segura si buscas un SSD PCIe 4.0 moderno, fresco y con memoria TLC real para actualizar un portátil o montar un PC equilibrado sin gastar de más. Supera en durabilidad y estabilidad sostenida a alternativas populares de precio similar como el Crucial P3 Plus o el Kingston NV3.",
+        "Solo te recomendaría mirar hacia otro lado en dos casos concretos: si encuentras el WD Blue SN580 bastante más barato en oferta (pues en uso diario rinden casi igual), o si necesitas un SSD para PlayStation 5 o edición pesada 4K con caché DRAM dedicada, donde el WD_BLACK SN850X sigue siendo el estándar adecuado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el WD Blue SN5000 en Amazon",
+    "paragraphs": [
+      "Verifica primero el tamaño físico que admite tu equipo: el WD Blue SN5000 solo se fabrica en formato M.2 2280 (80 mm de largo). Es compatible tanto con ranuras PCIe 4.0 x4 como con ranuras PCIe 3.0 x4 más antiguas (limitado a ~3.500 MB/s), pero no cabe en consolas portátiles como Steam Deck o Asus ROG Ally sin adaptadores, ni sustituye a discos SATA de 2.5 pulgadas.",
+      "A la hora de elegir capacidad, la versión de 1 TB es el estándar mínimo recomendable hoy en día por coste por gigabyte y rendimiento completo de 5.150 MB/s. Si necesitas 4 TB porque trabajas con enormes archivos de vídeo o quieres una biblioteca gigantesca de juegos, ten presente que ese modelo concreto usa memoria QLC: funciona perfectamente para lectura rápida y almacenamiento masivo, pero conviene dejar siempre al menos un 15-20 % de espacio libre para que su caché nCache 4.0 trabaje con soltura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD Blue SN5000 es mejor que el WD Blue SN580?",
+      "answer": "Sí en velocidad secuencial (5.150 MB/s frente a 4.150 MB/s en 1 TB y 2 TB) y por ofrecer una versión de 4 TB. Ambos comparten la misma resistencia TBW (600 TBW en 1 TB) y 5 años de garantía, por lo que conviene elegir el SN5000 salvo que el SN580 esté mucho más barato."
+    },
+    {
+      "question": "¿Es compatible el WD Blue SN5000 con PlayStation 5?",
+      "answer": "Físicamente cabe en la ranura M.2 de PS5 y funcionará tras añadirle un disipador compatible, pero sus 5.150 MB/s (1 TB y 2 TB) quedan ligeramente por debajo de los 5.500 MB/s recomendados por Sony y la consola no usa HMB. Para PS5 es preferible un WD_BLACK SN850X o Lexar NM790."
+    },
+    {
+      "question": "¿Por qué el WD Blue SN5000 de 4 TB tiene memoria QLC y los demás TLC?",
+      "answer": "Western Digital empleó celdas 3D QLC en la versión de 4 TB para poder ofrecer esa alta capacidad en un PCB de una sola cara a un precio competitivo. Los modelos de 500 GB, 1 TB y 2 TB mantienen memoria 3D TLC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

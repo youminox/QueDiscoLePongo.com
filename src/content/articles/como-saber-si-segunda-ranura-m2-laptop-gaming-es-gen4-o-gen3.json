@@ -1,0 +1,213 @@
+{
+  "id": 130,
+  "slug": "como-saber-si-segunda-ranura-m2-laptop-gaming-es-gen4-o-gen3",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Segunda Ranura M.2 en Laptops Gaming: ¿PCIe 4.0 o PCIe 3.0?",
+  "metaDescription": "Cómo comprobar con HWiNFO las líneas activas de tu segunda bahía en ASUS TUF, Lenovo LOQ/Legion, Acer Nitro y HP Victus.",
+  "primaryKeyword": "segunda ranura m2 laptop gaming pcie 4 o 3",
+  "secondaryKeywords": [
+    "segunda ranura m2 laptop gaming pcie 4 o 3 paso a paso",
+    "segunda ranura m2 laptop gaming pcie 4 o 3 espana latinoamerica",
+    "guia segunda ranura m2 laptop"
+  ],
+  "amazonBrandsModels": [
+    "Lexar NM790",
+    "WD_BLACK SN770"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (Key M)",
+    "interfaceBus": "PCIe 3.0 x4 / PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "ASUS TUF, Lenovo LOQ/Legion, Acer Nitro, HP Victus",
+    "keyAlert": "Una ranura libre puede estar cableada solo a PCIe 3.0 x4 o incluso PCIe 4.0 x2 aunque el procesador soporte Gen4."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1567,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si la segunda ranura M.2 de tu laptop gaming es PCIe 4.0 o 3.0 sin abrir la tapa, revisa el apartado Bus > PCIe en HWiNFO64 o consulta la hoja de especificaciones PSREF/Maintenance Manual del modelo exacto. Aunque la ranura principal vaya a PCIe 4.0 x4, muchos portátiles limitan la bahía secundaria a PCIe 3.0 x4 o a dos líneas (x2) por reparto del chipset.",
+  "products": [
+    {
+      "name": "Lexar NM790 2 TB PCIe 4.0 NVMe",
+      "badge": "Más Eficiente en Laptops",
+      "bestFor": "Segunda bahía Gen4 o Gen3 donde importan las bajas temperaturas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (retrocompatible Gen3)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "125 € – 155 € / USD",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 DRAM-less con HMB",
+        "NAND TLC 232 capas de YMTC",
+        "Consumo máximo bajo (~4,5 W), sin disipador grueso"
+      ],
+      "pros": [
+        "Diseño de una sola cara (single-sided), entra sin forzar en chasis finos",
+        "Temperaturas muy contenidas sin necesitar disipador voluminoso",
+        "Rinde al máximo tanto en bahía Gen4 como al tope del bus en Gen3 (~3.500 MB/s)"
+      ],
+      "cons": [
+        "Sin caché DRAM física (usa memoria del sistema vía HMB)",
+        "Cae algo en escrituras sostenidas masivas tras agotar la caché SLC"
+      ],
+      "analysis": "El Lexar NM790 es una apuesta segura para la segunda ranura de cualquier portátil gaming actual. Al ser de una sola cara y trabajar con una controladora de 12 nm sin DRAM dedicada, genera menos calor que los modelos PCIe 4.0 de primera hornada. Si tu segunda bahía resulta ser PCIe 4.0 x4, aprovecharás sus 7.400 MB/s; si es PCIe 3.0 x4, funcionará fresco y al límite de ese bus sin desperdiciar presupuesto.",
+      "queryES": "Lexar NM790 2TB SSD NVMe",
+      "queryUS": "Lexar NM790 2TB NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN770 1 TB PCIe 4.0 NVMe",
+      "badge": "Equilibrio Precio-Rendimiento",
+      "bestFor": "Biblioteca de juegos secundaria en ASUS TUF, Lenovo LOQ o HP Victus",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (retrocompatible Gen3)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "75 € – 95 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk/WD propietaria DRAM-less",
+        "NAND BiCS5 TLC de 112 capas",
+        "600 TBW y 5 años de garantía limitada"
+      ],
+      "pros": [
+        "Excelente latencia aleatoria en carga de texturas y juegos",
+        "Formato M.2 2280 single-sided compatible con casi cualquier laptop",
+        "Precio ajustado frente a modelos con DRAM como el SN850X"
+      ],
+      "cons": [
+        "Velocidad secuencial por debajo de los 7.000 MB/s en bahías Gen4",
+        "Alcanza temperaturas algo mayores bajo carga continua si falta flujo de aire"
+      ],
+      "analysis": "El WD_BLACK SN770 encaja muy bien cuando buscas ampliar espacio para juegos sin pagar de más por cifras secuenciales de 7.400 MB/s que en juegos apenas marcan diferencia. En una ranura PCIe 4.0 ofrece tiempos de carga rápidos y estables, y si finalmente la segunda bahía de tu equipo está limitada a PCIe 3.0 x4, mantiene una respuesta ágil y fiable gracias a su buena gestión de caché SLC.",
+      "queryES": "WD BLACK SN770 1TB SSD NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-saber-si-es-gen4-o-gen3",
+      "heading": "Por qué las dos ranuras M.2 de una laptop rara vez son idénticas",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir la ficha comercial de un portátil gaming con procesador Intel Core de 12.ª, 13.ª o 14.ª generación, o AMD Ryzen serie 7000 y 8000, es habitual dar por hecho que sus dos ranuras M.2 comparten la misma velocidad. En la práctica, el diseño de la placa base reparte las líneas PCIe de forma desigual: la ranura principal suele conectarse directo al procesador en modo PCIe 4.0 x4, mientras que la secundaria depende del chipset (PCH) o de un bloque de líneas compartidas.",
+        "Ese reparto provoca tres escenarios frecuentes. En gamas medias y altas encontramos dos ranuras PCIe 4.0 x4 completas; en modelos de entrada o generaciones anteriores, la segunda bahía queda cableada a PCIe 3.0 x4; y en ciertos chasis compactos, la segunda ranura opera en PCIe 4.0 x2, lo que equivale en ancho de banda teórico a un PCIe 3.0 x4 (~3.500 MB/s reales)."
+      ],
+      "bullets": [
+        "PCIe 4.0 x4 entrega hasta ~7.500 MB/s teóricos (~7.000-7.400 MB/s reales en SSD rápidos).",
+        "PCIe 3.0 x4 y PCIe 4.0 x2 comparten un techo práctico cercano a ~3.500 MB/s.",
+        "Todos los SSD NVMe PCIe 4.0 funcionan sin problema en ranuras PCIe 3.0, pero el bus recorta su velocidad máxima."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Instalar un SSD PCIe 4.0 en una ranura PCIe 3.0 no daña el equipo ni genera incompatibilidades: simplemente trabajará al tope del bus Gen3, alrededor de 3.500 MB/s, a menudo con temperaturas más bajas."
+      }
+    },
+    {
+      "id": "comprobar-con-hwinfo-sin-abrir-laptop",
+      "heading": "Cómo comprobar la versión PCIe de tu segunda ranura con HWiNFO64",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía no has comprado el segundo SSD, puedes inspeccionar los puertos PCIe libres desde Windows usando HWiNFO64 (versión portátil gratuita). Al iniciar el programa en modo 'Summary-only' o completo, despliega en el árbol izquierdo la sección 'Bus' y abre 'PCI Express Root Ports'. Allí verás listados cada uno de los puertos raíz del sistema, incluidos los que están vacíos esperando una unidad.",
+        "Selecciona cada 'PCI Express Root Port' que no muestre dispositivo conectado y revisa dos líneas en el panel derecho: 'Maximum Link Width' (indica si tiene 4 líneas x4 o solo 2 líneas x2) y 'Maximum Link Speed' (8.0 GT/s corresponde a PCIe 3.0, mientras que 16.0 GT/s equivale a PCIe 4.0). Ten en cuenta que algunas placas muestran también ranuras dedicadas a la tarjeta Wi-Fi (normalmente 5.0 GT/s o 8.0 GT/s en formato x1), así que busca específicamente puertos configurados en ancho x4 o x2."
+      ],
+      "bullets": [
+        "16.0 GT/s + Link Width 4x = Ranura PCIe 4.0 x4 (~7.500 MB/s máximos).",
+        "16.0 GT/s + Link Width 2x = Ranura PCIe 4.0 x2 (~3.500 MB/s reales).",
+        "8.0 GT/s + Link Width 4x = Ranura PCIe 3.0 x4 (~3.500 MB/s reales).",
+        "2.5 GT/s o 5.0 GT/s en 1x = Habitualmente puerto de red Wi-Fi M.2 2230 o lector SD, no almacenamiento."
+      ]
+    },
+    {
+      "id": "comparativa-por-familias-tuf-loq-nitro-victus",
+      "heading": "Qué trae la segunda ranura en ASUS TUF, Lenovo LOQ/Legion, Acer Nitro y HP Victus",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dentro de una misma familia, el año de fabricación y la plataforma Intel o AMD cambian por completo la configuración interna. Por ejemplo, muchos HP Victus 15 incluyen únicamente una ranura M.2, mientras que los Victus 16 modernos sí añaden una segunda bahía, aunque en ciertos modelos AMD queda limitada a PCIe 3.0 o comparte formato físico.",
+        "La siguiente tabla resume el comportamiento habitual de las gamas gaming más vendidas en España y Latinoamérica, aunque siempre conviene validar el código exacto de producto (por ejemplo, 'FA507NV' o '15IRH8') en la web técnica oficial del fabricante."
+      ],
+      "table": {
+        "caption": "Configuración habitual de la segunda ranura M.2 según familia y plataforma",
+        "headers": [
+          "Familia de Laptop Gaming",
+          "Generación / Plataforma",
+          "Bus Segunda Ranura M.2",
+          "Formato y Notas Físicas"
+        ],
+        "rows": [
+          [
+            "ASUS TUF Gaming A15 / F15",
+            "2022–2024 (Ryzen 7000 / Intel 12ª–14ª)",
+            "PCIe 4.0 x4",
+            "M.2 2280; admite SSD single-sided sin problema"
+          ],
+          [
+            "ASUS TUF Gaming A15 / F15",
+            "2021 (Ryzen 5000 / Intel 11ª)",
+            "PCIe 3.0 x4",
+            "M.2 2280; la principal en Intel 11ª era Gen4, la 2ª Gen3"
+          ],
+          [
+            "Lenovo LOQ 15 / 16",
+            "2023–2024 (Intel 12ª–14ª / Ryzen 7000)",
+            "PCIe 4.0 x4",
+            "Ojo: muchos LOQ 15 traen una bahía 2242 y otra 2280"
+          ],
+          [
+            "Lenovo Legion 5 / Slim 5",
+            "2022–2024 (Gen 7, 8 y 9)",
+            "PCIe 4.0 x4",
+            "Ambas M.2 2280; espacio ajustado para doble cara (double-sided)"
+          ],
+          [
+            "Acer Nitro 5 / Nitro V 15",
+            "AN515-58 / ANV15-51 (Intel 12ª–13ª)",
+            "PCIe 4.0 x4 o PCIe 3.0 x4",
+            "Nitro V 15 suele dejar la 2ª ranura en PCIe 3.0 x4"
+          ],
+          [
+            "HP Victus 16",
+            "2023–2024 (s0xxx / r0xxx)",
+            "PCIe 4.0 x4 (según SKU)",
+            "Verifica manual: algunos Victus 15 solo tienen 1 ranura M.2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-fisicos-y-termicos-al-instalar",
+      "heading": "Cuidado con el grosor del SSD y las ranuras M.2 2242",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la velocidad PCIe, hay dos trampas físicas que arruinan muchas ampliaciones. La primera es el largo: aunque el estándar de consumo es M.2 2280 (80 mm), ciertos Lenovo LOQ e IdeaPad Gaming montan de fábrica el SSD principal en formato corto 2242 y dejan libre una bahía 2280, o viceversa. Antes de comprar, abre la tapa trasera o revisa el manual de mantenimiento para confirmar dónde está el poste del tornillo.",
+        "La segunda trampa es el montaje a doble cara (double-sided) y los disipadores integrados. En la mayoría de laptops gaming, el espacio entre la placa base y la cubierta inferior apenas supera los 3 milímetros. Un SSD con chips NAND en ambas caras o con un disipador de aluminio pensado para sobremesa o PS5 chocará contra componentes soldados o impedirá cerrar la carcasa. Opta siempre por unidades single-sided desnudas y, si el portátil trae una lámina térmica de cobre o almohadilla en la tapa, colócala encima."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En modelos Lenovo puedes consultar el documento oficial PSREF buscando el código MTM de la pegatina inferior; allí aparece listado tanto el largo máximo (2242 o 2280) como si cada ranura es PCIe 3.0 x4 o 4.0 x4."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo rendimiento en juegos si pongo un SSD PCIe 4.0 en una ranura PCIe 3.0?",
+      "answer": "En tiempos de carga de videojuegos la diferencia real entre 3.500 MB/s (Gen3) y 7.000 MB/s (Gen4) suele ser inferior a medio segundo. Donde sí notarás el recorte de bus es al copiar carpetas enormes de decenas de gigabytes entre discos o al editar vídeo 4K sin compresión."
+    },
+    {
+      "question": "¿Qué ocurre si mi segunda ranura M.2 solo admite PCIe 4.0 x2?",
+      "answer": "PCIe 4.0 x2 duplica la velocidad por línea frente a Gen3, pero al usar la mitad de líneas entrega unos 3.500 MB/s reales, prácticamente idéntico a un puerto PCIe 3.0 x4. Cualquier SSD NVMe estándar funcionará sin problemas a esa velocidad."
+    },
+    {
+      "question": "¿Puedo poner un SSD M.2 SATA en la segunda ranura de un portátil gaming moderno?",
+      "answer": "En la inmensa mayoría de laptops gaming fabricados desde 2021, las ranuras M.2 solo aceptan protocolo NVMe (PCIe) y no cuentan con líneas SATA conectadas. Si insertas un M.2 SATA antiguo, la BIOS directamente no detectará la unidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 164,
+  "slug": "diferencia-ranuras-m2-key-m-key-b-key-e-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Ranuras M.2 Key M, Key B, Key B+M y Key E (Wi-Fi): Guía Visual",
+  "metaDescription": "Por qué un SSD M.2 nunca entra en el zócalo Wi-Fi Key E y cómo reconocer las muescas exactas de almacenamiento en cualquier placa.",
+  "primaryKeyword": "diferencia ranuras m2 key m key b key e",
+  "secondaryKeywords": [
+    "diferencia ranuras m2 key m key b key e paso a paso",
+    "diferencia ranuras m2 key m key b key e espana latinoamerica",
+    "guia diferencia ranuras m2 key"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "WD Blue SA510 M.2 SATA"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / 2242 / 2230 (Muescas Key M, B, B+M, E)",
+    "interfaceBus": "PCIe NVMe (Key M) / SATA (Key B+M) / Wi-Fi (Key E)",
+    "compatibleSystems": "Placas base PC, Laptops Windows, Mini PC",
+    "keyAlert": "Una sola muesca en el lado derecho (Key M) indica SSD NVMe rápido; la ranura Key E es exclusiva para tarjetas Wi-Fi/Bluetooth y jamás acepta un SSD."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1289,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las muescas (keys) de una ranura M.2 impiden conectar un componente incompatible por error físico. Key M (una muesca a la derecha) es para SSD NVMe PCIe x4; Key B (una muesca a la izquierda) se usa en módems WWAN o SSD SATA; Key B+M (dos muescas en el SSD) identifica discos M.2 SATA o NVMe x2 antiguos; y Key E es exclusiva para tarjetas Wi-Fi/Bluetooth.",
+  "products": [
+    {
+      "name": "WD Blue SN580 1TB (M.2 NVMe Key M)",
+      "badge": "Estándar NVMe Actual",
+      "bestFor": "Cualquier PC o laptop moderno con ranura M.2 Key M compatible con PCIe NVMe.",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (Muesca única Key M)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 120 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Conector M.2 2280 con una sola muesca Key M",
+        "Retrocompatible con placas PCIe 3.0 Key M",
+        "600 TBW (1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Muy bajo consumo energético en laptops",
+        "Rendimiento sólido en cualquier ranura Key M PCIe 3.0 o 4.0",
+        "Diseño de una sola cara compatible con portátiles finos"
+      ],
+      "cons": [
+        "No funcionará si la ranura M.2 de tu portátil antiguo solo soporta protocolo SATA"
+      ],
+      "analysis": "El WD Blue SN580 representa el estándar actual de almacenamiento M.2 Key M: tiene una única muesca en el lado derecho de sus pines dorados (mirando la etiqueta hacia arriba) y utiliza cuatro líneas PCIe para alcanzar hasta 4.150 MB/s. Es la opción segura para casi cualquier placa base moderna y portátil fabricado desde 2018 en adelante que especifique soporte NVMe en su zócalo M.2.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "WD Blue SA510 M.2 SATA 500GB / 1TB (Key B+M)",
+      "badge": "Para Laptops Antiguos SATA",
+      "bestFor": "Portátiles de 2014 a 2018 cuya ranura M.2 solo admite protocolo SATA y no NVMe.",
+      "interfaceSpec": "SATA III 6 Gbps M.2 (Dos muescas Key B+M)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "48 € – 85 € / USD (500 GB - 1 TB)",
+      "keySpecs": [
+        "Conector M.2 2280 con dos muescas (Key B+M)",
+        "Compatible con zócalos M.2 Key B y Key M configurados en modo SATA",
+        "Velocidad limitada a SATA III (600 MB/s)"
+      ],
+      "pros": [
+        "Rescata portátiles veteranos incompatibles con discos NVMe",
+        "Entra físicamente tanto en zócalos Key M (si soportan SATA) como Key B"
+      ],
+      "cons": [
+        "Cuesta casi lo mismo que un NVMe siendo seis veces más lento",
+        "No funciona en ranuras modernas que sean exclusivamente PCIe NVMe"
+      ],
+      "analysis": "A simple vista parece idéntico a un NVMe, pero si miras los contactos dorados del WD Blue SA510 M.2 verás dos muescas separadas: Key B y Key M. Ese diseño permite insertarlo en ranuras M.2 de portátiles antiguos que solo hablan protocolo SATA III. Antes de comprarlo, asegúrate en el manual de tu equipo de que la ranura no sea 'NVMe only', ya que en placas modernas muchas ranuras Key M ya no incluyen líneas SATA.",
+      "queryES": "WD Blue SA510 M.2 SATA",
+      "queryUS": "WD Blue SA510 M.2 SATA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-las-muescas-m2-de-un-vistazo",
+      "heading": "Cómo leer las muescas (Keys) de una ranura M.2 de un vistazo",
+      "level": 2,
+      "paragraphs": [
+        "El formato M.2 sustituyó al antiguo mSATA unificando tamaños compactos (como 2230, 2242 y 2280) para múltiples funciones dentro de un ordenador: almacenamiento, tarjetas Wi-Fi, módems 4G/5G e incluso aceleradores de IA. Para evitar que un usuario conecte una tarjeta de red en un puerto de almacenamiento y queme los contactos, el estándar M.2 define muescas físicas en distintas posiciones de los pines llamadas 'Keys'.",
+        "Cuando miras el zócalo M.2 soldado en la placa base de frente (con la apertura hacia ti), verás un pequeño puente de plástico que interrumpe la fila de contactos. La posición de ese puente determina qué tipo de tarjeta puede entrar."
+      ],
+      "bullets": [
+        "Key M: el puente de plástico está en el lado derecho (pines 59-66). Es el zócalo estándar de los SSD NVMe modernos.",
+        "Key B: el puente de plástico está en el lado izquierdo (pines 12-19). Se usa en módems LTE/5G y algunos SSD M.2 SATA.",
+        "Key E (y A+E): la muesca está desplazada hacia la izquierda en una posición distinta (pines 24-31). Reservada para módulos Wi-Fi + Bluetooth.",
+        "Regla de oro: nunca fuerces un disco si el hueco no coincide exactamente; los pines M.2 son muy finos y se doblan con facilidad."
+      ],
+      "table": {
+        "caption": "Guía rápida de muescas M.2: compatibilidad física y protocolo",
+        "headers": [
+          "Tipo de Key",
+          "Muescas en el SSD/Tarjeta",
+          "Protocolo eléctrico",
+          "Dispositivo habitual",
+          "¿Acepta SSD NVMe rápido?"
+        ],
+        "rows": [
+          [
+            "Key M",
+            "1 muesca a la derecha",
+            "PCIe x4 (NVMe) y a veces SATA",
+            "SSD NVMe PCIe 3.0 / 4.0 / 5.0",
+            "Sí (hasta máximo ancho de banda)"
+          ],
+          [
+            "Key B+M (en el SSD)",
+            "2 muescas (izquierda y derecha)",
+            "SATA III o PCIe x2 (antiguo)",
+            "SSD M.2 SATA o NVMe de gama baja antiguo",
+            "No (limitado a SATA ~550 MB/s o PCIe x2)"
+          ],
+          [
+            "Key B",
+            "1 muesca a la izquierda",
+            "SATA o PCIe x2 / USB",
+            "Módems WWAN 4G/5G, algunos SSD industriales",
+            "No (como mucho PCIe x2 lento o SATA)"
+          ],
+          [
+            "Key E / Key A+E",
+            "1 o 2 muescas específicas Wi-Fi",
+            "PCIe x1 + USB 2.0 + CNVi",
+            "Tarjetas Wi-Fi 6/6E/7 + Bluetooth (2230)",
+            "No (físicamente incompatible)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-un-ssd-no-entra-en-ranura-wifi-key-e",
+      "heading": "Por qué un SSD M.2 nunca funciona en la ranura Wi-Fi (Key E)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios abren su portátil esperando encontrar una segunda ranura M.2 libre para añadir otro disco y descubren un zócalo corto (2230) ocupado por una pequeña tarjeta con dos cables de antena blancos y negros, o bien un zócalo similar vacío junto a la tarjeta de red. Ese conector casi siempre es Key E o Key A+E.",
+        "Aunque existen SSD de tamaño corto 2230 (como los usados en Steam Deck o ROG Ally), esos discos siguen teniendo conector Key M para almacenamiento. La ranura Key E de la placa base solo transporta una línea PCIe x1, señales USB 2.0 para el Bluetooth y buses propietarios como Intel CNVi; carece de la muesca compatible y de la alimentación/líneas necesarias para un SSD convencional."
+      ],
+      "callout": {
+        "label": "Cuidado con el puerto WWAN",
+        "text": "Algunos portátiles empresariales (ThinkPad, Latitude, EliteBook) tienen una ranura M.2 2242 Key B pensada para módem 4G/5G. En ciertos modelos concretos admite un SSD corto NVMe de formato Key B+M, pero en otros viene bloqueada por lista blanca (whitelist) en la BIOS. Consulta siempre el manual de servicio antes de comprar."
+      }
+    },
+    {
+      "id": "trampa-key-bm-sata-vs-nvme-en-ranura-key-m",
+      "heading": "La gran trampa: un SSD M.2 SATA entra en Key M, pero puede no funcionar",
+      "level": 2,
+      "paragraphs": [
+        "El caso que más devoluciones provoca en Amazon es el de los SSD M.2 con doble muesca (Key B+M). Como tienen dos cortes, caben físicamente tanto en una ranura Key B como en una ranura Key M. Sin embargo, que entre físicamente no garantiza que funcione.",
+        "Si compras un SSD M.2 SATA (como el WD Blue SA510) y lo pinchas en un portátil moderno cuya ranura Key M solo tiene líneas PCIe NVMe activas, la BIOS no detectará absolutamente nada. Y viceversa: si compras un SSD NVMe (una sola muesca Key M) para un portátil antiguo de 2015 cuya ranura M.2 solo habla SATA, tampoco será reconocido, aunque encaje perfectamente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si la ranura M.2 Key M de mi placa admite SATA o solo NVMe?",
+      "answer": "Revisa la serigrafía impresa en la placa base junto al conector o consulta la tabla de especificaciones del fabricante. Si indica 'M.2 PCIe / NVMe only', solo acepta discos de una muesca NVMe. Si indica 'SATA & PCIe mode', acepta tanto discos NVMe como M.2 SATA Key B+M."
+    },
+    {
+      "question": "¿Existen adaptadores para convertir una ranura Wi-Fi Key E en un puerto para SSD NVMe?",
+      "answer": "Técnicamente existen cables extensores pasivos de Key A+E a Key M pensados para pruebas industriales o Mini PC muy específicos, pero quedan limitados a velocidad PCIe x1 (unos 800 MB/s), no caben dentro de un portátil cerrado y muchas BIOS bloquean el arranque desde ese puerto."
+    },
+    {
+      "question": "¿Qué diferencia hay entre M.2 2280 y Key M?",
+      "answer": "2280 se refiere únicamente al tamaño físico del disco (22 mm de ancho por 80 mm de largo). Key M se refiere al diseño de la muesca en los contactos dorados. Puedes tener un SSD 2230 Key M (corto) o un SSD 2280 Key B+M (largo)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

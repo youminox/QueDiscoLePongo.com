@@ -1,0 +1,202 @@
+{
+  "id": 110,
+  "slug": "que-son-tbw-dwpd-mtbf-cuanto-dura-un-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Qué Son los TBW y Cuántos Años Dura Realmente un SSD Moderno",
+  "metaDescription": "Calculamos en años de uso diario cuánto resisten 300, 600 y 1.200 TBW y desmontamos mitos sobre el desgaste prematuro de los SSD.",
+  "primaryKeyword": "que son tbw cuanto dura un ssd",
+  "secondaryKeywords": [
+    "que son tbw cuanto dura un ssd paso a paso",
+    "que son tbw cuanto dura un ssd espana latinoamerica",
+    "guia que son tbw cuanto"
+  ],
+  "amazonBrandsModels": [
+    "Kingston FURY Renegade",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / SATA 2.5\"",
+    "interfaceBus": "PCIe NVMe / SATA III",
+    "compatibleSystems": "PC, Laptops, Mac, Consolas",
+    "keyAlert": "Un usuario doméstico escribe entre 10 y 35 GB diarios; 600 TBW equivalen a más de 45 años a ese ritmo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los TBW (Terabytes Written) indican cuántos terabytes de datos puede escribir un SSD antes de que expire su garantía de resistencia, no el momento en que deja de funcionar. Para un usuario de PC o laptop que escribe entre 15 y 40 GB diarios, una unidad estándar de 600 TBW tardaría más de 40 años en agotar su límite oficial.",
+  "products": [
+    {
+      "name": "Kingston FURY Renegade 1TB / 2TB",
+      "badge": "Alta Resistencia TBW",
+      "bestFor": "Creadores de contenido, edición de vídeo 4K y usuarios intensivos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.300 / 7.000 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Phison E18 con caché DRAM DDR4",
+        "Memoria NAND 3D TLC de 176 capas",
+        "1.000 TBW (1 TB) / 2.000 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Cifra de TBW un 66 % superior a la media de su categoría",
+        "Disipador de aluminio y grafeno de perfil bajo incluido",
+        "Rendimiento sostenido muy estable en escrituras largas"
+      ],
+      "cons": [
+        "Consumo energético algo elevado para portátiles ultrafinos",
+        "Precio ligeramente superior al de modelos sin DRAM"
+      ],
+      "analysis": "El Kingston FURY Renegade destaca precisamente por ofrecer 1.000 TBW en su versión de 1 TB y 2.000 TBW en la de 2 TB, muy por encima de los 600 TBW habituales. Esta holgura lo convierte en una apuesta segura si mueves archivos RAW pesados, renderizas vídeo o compilas código a diario sin querer preocuparte por el desgaste de las celdas TLC.",
+      "queryES": "Kingston FURY Renegade SSD NVMe",
+      "queryUS": "Kingston FURY Renegade PCIe 4.0 NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO 1TB / 2TB",
+      "badge": "Equilibrio y Eficiencia",
+      "bestFor": "PC de escritorio, portátiles gaming y PS5 con uso mixto exigente",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 185 € / USD",
+      "keySpecs": [
+        "Controladora propia Samsung Pascal de 8 nm",
+        "Memoria V-NAND 3D TLC de 176 capas con DRAM LPDDR4",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Eficiencia térmica sobresaliente frente a otras unidades Gen4",
+        "Software Samsung Magician muy completo para vigilar la salud SMART",
+        "Latencias mínimas en carga de sistemas y juegos"
+      ],
+      "cons": [
+        "Su cifra de TBW es estándar (600 TBW por TB), inferior a la de Kingston",
+        "Requiere actualizar el firmware recién comprado para evitar bugs antiguos"
+      ],
+      "analysis": "Aunque el Samsung 990 PRO declara 600 TBW por cada terabyte de capacidad, su algoritmo de nivelación de desgaste y la calidad de su memoria V-NAND garantizan una vida útil que supera ampliamente el periodo de garantía de cinco años. Es una unidad pensada para quienes priorizan velocidad aleatoria, bajas temperaturas y herramientas de diagnóstico precisas.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO PCIe 4.0 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-tbw-dwpd-mtbf",
+      "heading": "Diferencias reales entre TBW, DWPD y MTBF en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando revisas las especificaciones de un SSD para PC, laptop o consola, tres siglas suelen generar confusión: TBW, DWPD y MTBF. Aunque todas intentan medir la fiabilidad de la unidad, cada una evalúa un aspecto distinto de su arquitectura y está dirigida a perfiles de uso diferentes.",
+        "Los TBW (Terabytes Written) representan el volumen acumulado de datos que puedes escribir en la unidad antes de que el fabricante considere agotado su ciclo garantizado de borrado y escritura. Ten en cuenta que leer archivos, cargar juegos o reproducir películas no consume TBW; únicamente las operaciones de escritura y sobreescritura desgastan las celdas de memoria NAND flash.",
+        "Por su parte, el índice DWPD (Drive Writes Per Day) traduce esos TBW a un escenario diario durante el periodo de garantía, normalmente cinco años. Si un SSD de 1 TB tiene 600 TBW y cinco años de garantía, su DWPD es aproximadamente 0,33: podrías escribir un tercio de su capacidad total cada día sin salirte de la cobertura oficial. Finalmente, el MTBF (Mean Time Between Failures) es una estimación estadística del tiempo medio entre fallos electrónicos o de controladora, habitualmente entre 1,5 y 2 millones de horas, que no predice cuándo morirá tu unidad concreta."
+      ],
+      "bullets": [
+        "TBW (Terabytes Written): límite total de escritura garantizado (ej. 600 TBW en 1 TB).",
+        "DWPD (Drive Writes Per Day): escrituras completas del disco permitidas al día durante la garantía.",
+        "MTBF (Mean Time Between Failures): fiabilidad estadística de la electrónica, no del desgaste NAND.",
+        "Las lecturas de archivos y partidas guardadas en caché no reducen la vida útil de las celdas."
+      ],
+      "callout": {
+        "label": "Dato Clave de Garantía",
+        "text": "La garantía de cualquier SSD termina cuando ocurre lo primero de dos condiciones: se cumplen los años estipulados (3 o 5 años) o se supera la cifra de TBW escrita en los registros SMART internos."
+      }
+    },
+    {
+      "id": "calculo-real-anos-uso-300-600-1200-tbw",
+      "heading": "Cálculo en años: cuánto resisten 300, 600 y 1.200 TBW en uso diario",
+      "level": 2,
+      "paragraphs": [
+        "El miedo a que un SSD se quede sin vida útil en dos o tres años suele nacer de no traducir los terabytes a nuestro ritmo real frente al ordenador. Un usuario promedio de ofimática, navegación web, correo y juegos instalados escribe entre 15 GB y 30 GB al día contando archivos temporales de Windows o macOS y actualizaciones.",
+        "Incluso un jugador entusiasta que descarga e instala títulos de 100 GB varias veces al mes rara vez supera los 50 GB diarios de media anual. Solo quienes editan vídeo 4K/8K sin comprimir, ejecutan bases de datos intensivas o descargan cientos de gigabytes diarios por P2P alcanzan cifras de 150 GB o más cada jornada."
+      ],
+      "table": {
+        "caption": "Estimación de duración real según carga diaria de escritura y límite TBW",
+        "headers": [
+          "Perfil de usuario (escritura diaria)",
+          "SSD de 300 TBW (ej. 500 GB TLC)",
+          "SSD de 600 TBW (ej. 1 TB TLC)",
+          "SSD de 1.200 TBW (ej. 2 TB TLC)"
+        ],
+        "rows": [
+          [
+            "Uso básico / oficina (15 GB/día)",
+            "54 años",
+            "109 años",
+            "219 años"
+          ],
+          [
+            "Gaming y uso mixto (40 GB/día)",
+            "20,5 años",
+            "41 años",
+            "82 años"
+          ],
+          [
+            "Edición de vídeo / diseño (120 GB/día)",
+            "6,8 años",
+            "13,7 años",
+            "27,4 años"
+          ],
+          [
+            "Scratch disk / servidor intenso (300 GB/día)",
+            "2,7 años",
+            "5,5 años",
+            "11 años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tlc-vs-qlc-factor-amplificacion-escritura",
+      "heading": "Memoria TLC frente a QLC y la amplificación de escritura",
+      "level": 2,
+      "paragraphs": [
+        "No todas las memorias NAND envejecen igual. Las unidades con celdas TLC (Triple-Level Cell) almacenan 3 bits por celda y ofrecen habitualmente alrededor de 600 TBW por cada terabyte de capacidad. En cambio, las unidades económicas QLC (Quad-Level Cell) guardan 4 bits por celda, lo que reduce su tolerancia a ciclos de borrado y suele situarlas entre 200 y 360 TBW por terabyte.",
+        "Además del tipo de celda, existe un fenómeno interno llamado amplificación de escritura (WAF). Como los SSD no pueden sobreescribir un bloque pequeño directamente sin borrar primero una página completa, el controlador mueve datos en segundo plano. Mantener al menos un 15 % o 20 % de espacio libre ayuda a que la controladora distribuya el desgaste de forma uniforme (wear leveling) y reduce drásticamente esa amplificación."
+      ],
+      "bullets": [
+        "Evita llenar el SSD por encima del 85-90 % de forma permanente para no disparar la amplificación de escritura.",
+        "Las unidades con memoria TLC duplican o triplican la resistencia oficial de las QLC equivalentes.",
+        "En pruebas extremas de laboratorio, muchos SSD TLC han superado entre 2 y 4 veces su límite oficial de TBW antes de mostrar sectores erróneos."
+      ]
+    },
+    {
+      "id": "como-comprobar-salud-ssd-smart",
+      "heading": "Cómo comprobar cuántos TBW lleva escritos tu SSD hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta adivinar cuánto desgaste ha sufrido tu disco. Todos los SSD modernos registran en su telemetría SMART el total de datos escritos por el anfitrión (Host Writes) y un porcentaje de vida útil restante calculado por el propio fabricante.",
+        "En Windows puedes descargar herramientas gratuitas como CrystalDiskInfo o la utilidad oficial de la marca (Samsung Magician, Western Digital Dashboard, Kingston SSD Manager). En macOS, utilidades como DriveDx o smartmontools mediante Terminal muestran exactamente el porcentaje usado y los terabytes acumulados. Si ves que tras dos años de uso apenas llevas 25 TB escritos en un disco de 600 TBW, tienes almacenamiento para varias generaciones de ordenadores."
+      ],
+      "callout": {
+        "label": "Mitos que Debes Olvidar",
+        "text": "No necesitas desactivar la memoria virtual de Windows ni mover la caché del navegador a un disco mecánico. Los sistemas operativos actuales gestionan el comando TRIM automáticamente para preservar el SSD."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El SSD deja de funcionar de golpe al llegar a su límite de TBW?",
+      "answer": "No. Al alcanzar la cifra de TBW simplemente concluye la garantía de resistencia del fabricante. En pruebas de estrés prolongadas, la inmensa mayoría de los SSD TLC siguen funcionando correctamente durante cientos de terabytes adicionales antes de entrar en modo de solo lectura para proteger tus archivos."
+    },
+    {
+      "question": "¿Por qué los SSD de mayor capacidad tienen más TBW?",
+      "answer": "Porque la resistencia se multiplica proporcionalmente por la cantidad de chips y celdas disponibles. Un modelo de 2 TB tiene el doble de celdas que el de 1 TB para repartir las escrituras mediante el algoritmo de nivelación de desgaste, por lo que pasa de 600 TBW a 1.200 TBW."
+    },
+    {
+      "question": "¿Qué mata antes a un SSD: los TBW o el calor y los apagones?",
+      "answer": "En ordenadores domésticos, casi ningún SSD muere por agotar sus TBW. Los fallos reales suelen deberse a picos eléctricos sin protección, temperaturas sostenidas superiores a 75-80 °C en la controladora por falta de disipador o errores puntuales de firmware."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

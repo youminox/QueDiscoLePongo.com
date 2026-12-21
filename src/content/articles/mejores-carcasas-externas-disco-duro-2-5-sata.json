@@ -1,0 +1,281 @@
+{
+  "id": 249,
+  "slug": "mejores-carcasas-externas-disco-duro-2-5-sata",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Mejores Carcasas Externas para Discos Duros y SSD 2.5\" SATA",
+  "metaDescription": "Recicla el disco duro viejo de tu laptop o PS4 en una caja USB 3.0 / USB-C con protocolo UASP: UGREEN, Sabrent, ORICO transparente e Inateck.",
+  "primaryKeyword": "mejores carcasas externas disco duro 2 5",
+  "secondaryKeywords": [
+    "mejores carcasas externas disco duro 2 5 espana",
+    "mejores carcasas externas disco duro 2 5 latinoamerica",
+    "comparativa mejores carcasas externas disco amazon"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa 2.5 USB 3.0",
+    "Sabrent Carcasa 2.5 Sin Herramientas",
+    "ORICO Carcasa 2.5 Transparente",
+    "Inateck Carcasa 2.5 USB-C"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Carcasa 2.5\" SATA (7 mm / 9,5 mm)",
+    "interfaceBus": "USB 3.0 / USB-C 5 Gbps con UASP",
+    "compatibleSystems": "PC, Mac, PS4, PS5, Xbox, Smart TV",
+    "keyAlert": "Exige protocolo UASP y soporte TRIM para aprovechar hasta ~450 MB/s reales en SSD SATA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "11 min de lectura",
+  "wordCount": 2185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La UGREEN Carcasa 2.5 USB 3.0 (en su versión con puerto USB-C integrado o Micro-B) y la Sabrent Sin Herramientas lideran la categoría por estabilidad de puente SATA, compatibilidad UASP y montaje sin tornillos en segundos. Si buscas conexión directa USB-C para MacBook modernos, elige la Inateck 2.5 USB-C; si prefieres identificar discos de un vistazo, la ORICO Transparente es imbatible en precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de carcasas externas para discos duros y SSD 2.5\" SATA",
+    "headers": [
+      "Modelo",
+      "Puerto en carcasa",
+      "Protocolo UASP / TRIM",
+      "Altura disco compatible",
+      "Montaje"
+    ],
+    "rows": [
+      [
+        "UGREEN Carcasa 2.5 USB 3.0",
+        "USB-C o Micro-B 3.0",
+        "Sí (ASMedia / JMS578)",
+        "7 mm y 9,5 mm",
+        "Deslizante sin tornillos"
+      ],
+      [
+        "Sabrent Carcasa 2.5 Sin Herramientas",
+        "USB 3.0 Micro-B",
+        "Sí (UASP + TRIM)",
+        "7 mm y 9,5 mm",
+        "Deslizante sin tornillos"
+      ],
+      [
+        "ORICO Carcasa 2.5 Transparente",
+        "USB 3.0 Micro-B / USB-C",
+        "Sí (JMS578 / UASP)",
+        "7 mm y 9,5 mm",
+        "Tapa transparente deslizante"
+      ],
+      [
+        "Inateck Carcasa 2.5 USB-C",
+        "USB-C nativo (5/10 Gbps)",
+        "Sí (UASP + TRIM)",
+        "7 mm y 9,5 mm",
+        "Sin herramientas + funda EVA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Carcasa 2.5 USB 3.0",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Reciclar HDD de portátil/PS4 o montar un SSD SATA externo diario fiable",
+      "interfaceSpec": "USB 3.0 / USB-C 5 Gbps con UASP y TRIM",
+      "speedReadWrite": "Hasta 430 – 460 MB/s (con SSD)",
+      "priceRange": "11 € – 18 € / USD",
+      "keySpecs": [
+        "Controladora puente SATA estable con UASP y modo reposo automático",
+        "Almohadilla interior de espuma EVA antivibración para unidades de 7 mm",
+        "Disponible con cable USB-A o USB-C desmontable de 50 cm"
+      ],
+      "pros": [
+        "Ajuste firme sin holguras gracias a la espuma amortiguadora incluida",
+        "Controladora fiable sin desconexiones aleatorias en Windows, macOS o Linux",
+        "Excelente relación calidad de plásticos y acabado mate resistente a rayones"
+      ],
+      "cons": [
+        "Las versiones económicas siguen usando conector Micro-B 3.0 en el lado de la caja",
+        "No admite discos antiguos de servidor o portátiles gruesos de 12,5 mm o 15 mm"
+      ],
+      "analysis": "La UGREEN Carcasa 2.5 USB 3.0 (disponible en variante clásica Micro-B a USB-A y en variante moderna con puerto USB-C en el chasis) es la opción más redonda para convertir cualquier SSD SATA o disco duro mecánico de portátil en una unidad externa portátil. Su mayor acierto frente a cajas genéricas muy baratas está en dos detalles de construcción: incorpora una tira de espuma EVA adhesiva que elimina el molesto traqueteo cuando montas un SSD ultrafino de 7 mm, y utiliza chips puente verificados (como ASMedia ASM225CM o JMicron JMS578 en revisiones recientes) con soporte completo de UASP y comandos S.M.A.R.T. Esto permite leer la salud real del disco desde CrystalDiskInfo y alcanzar velocidades cercanas a los 450 MB/s reales con un SSD SATA.",
+      "queryES": "UGREEN carcasa disco duro 2.5",
+      "queryUS": "UGREEN 2.5 Hard Drive Enclosure"
+    },
+    {
+      "name": "Sabrent Carcasa 2.5 Sin Herramientas",
+      "badge": "Más Popular y Sencilla",
+      "bestFor": "Cambiar discos rápidamente o clonar sistemas operativos en PC y consolas",
+      "interfaceSpec": "USB 3.0 Micro-B (5 Gbps) con UASP",
+      "speedReadWrite": "Hasta 430 – 450 MB/s (con SSD)",
+      "priceRange": "10 € – 15 € / USD",
+      "keySpecs": [
+        "Apertura por presión sin tornillos en menos de 5 segundos",
+        "LED indicador de alimentación y actividad de lectura/escritura",
+        "Compatible con Windows, macOS, Linux, PS4, PS5 y Xbox"
+      ],
+      "pros": [
+        "Montaje rapidísimo ideal para técnicos que alternan varios discos 2.5\"",
+        "Muy ligera y compacta, pensada para llevar en cualquier bolsillo",
+        "Compatible con discos SATA I, II y III de hasta 4 TB o más"
+      ],
+      "cons": [
+        "El conector Micro-B 3.0 es más delicado frente a tirones que un puerto USB-C",
+        "El cable incluido es algo rígido y corto"
+      ],
+      "analysis": "La Sabrent Carcasa 2.5 Sin Herramientas (modelo EC-UASP) lleva años encabezando las listas de ventas por una razón práctica: funciona a la primera en prácticamente cualquier puerto USB y te permite intercambiar discos en segundos sin buscar un destornillador. Es la compañera favorita para clonar el SSD nuevo de un portátil antes de abrir el equipo o para reutilizar el disco duro de 500 GB o 1 TB tras ampliar una PS4. Al contar con protocolo UASP, reduce la carga sobre el procesador y mejora notablemente la transferencia de miles de archivos pequeños frente a las carcasas USB 3.0 antiguas basadas solo en protocolo BOT. Si solo la vas a usar ocasionalmente sobre el escritorio, es una compra casi imbatible por unos 10 euros.",
+      "queryES": "Sabrent carcasa disco duro 2.5",
+      "queryUS": "Sabrent 2.5 Inch SATA to USB 3.0 Tool Free Enclosure"
+    },
+    {
+      "name": "ORICO Carcasa 2.5 Transparente",
+      "badge": "Ideal Multidisco",
+      "bestFor": "Quienes guardan varios discos sueltos y quieren ver la etiqueta sin conectarlos",
+      "interfaceSpec": "USB 3.0 / USB-C 5 Gbps con UASP y TRIM",
+      "speedReadWrite": "Hasta 440 MB/s (con SSD)",
+      "priceRange": "9 € – 16 € / USD",
+      "keySpecs": [
+        "Chasis de policarbonato transparente de alta resistencia",
+        "Chip puente JMS578 con soporte UASP, TRIM y reposo tras 10 minutos",
+        "Disponible en versión clásica Micro-B y versión USB-C 3.1 Gen 1/2"
+      ],
+      "pros": [
+        "Permite leer al instante el modelo y capacidad del disco montado en su interior",
+        "Precio muy económico si compras varias unidades para archivar proyectos",
+        "Soporta TRIM en SSD para evitar degradación de escritura a largo plazo"
+      ],
+      "cons": [
+        "El policarbonato transparente muestra huellas y microarañazos con el tiempo",
+        "Los LED azules internos pueden resultar demasiado brillantes en habitaciones oscuras"
+      ],
+      "analysis": "Cuando tienes tres o cuatro discos duros reciclados de antiguos portátiles sobre la mesa, recordar qué archivo está en cada carcasa negra idéntica se vuelve un dolor de cabeza. La ORICO Carcasa 2.5 Transparente (serie 2139U3 / 2139C3) resuelve ese problema dejando completamente visible la pegatina del disco duro o SSD montado en su interior. Más allá de su estética llamativa, monta una electrónica competente basada habitualmente en el controlador JMicron JMS578, ofreciendo protocolo UASP, soporte TRIM para mantener en forma los SSD y suspensión automática a los 10 minutos de inactividad para no desgastar innecesariamente los HDD mecánicos. Si eliges la variante 2139C3 con puerto USB-C en la caja, evitas además la fragilidad del conector Micro-B.",
+      "queryES": "ORICO carcasa 2.5 transparente",
+      "queryUS": "ORICO 2.5 Transparent Hard Drive Enclosure"
+    },
+    {
+      "name": "Inateck Carcasa 2.5 USB-C",
+      "badge": "Mejor Conector USB-C",
+      "bestFor": "Usuarios de MacBook, iPad Pro y portátiles modernos solo con puertos USB-C",
+      "interfaceSpec": "USB-C 3.2 Gen 1 / Gen 2 (5/10 Gbps) con UASP",
+      "speedReadWrite": "Hasta 460 – 520 MB/s (con SSD)",
+      "priceRange": "15 € – 22 € / USD",
+      "keySpecs": [
+        "Puerto USB-C reversible directamente en la carcasa (mucho más robusto)",
+        "Incluye cable USB-C a USB-C o adaptador híbrido según versión",
+        "Diseño con protección externa antigolpes y soporte S.M.A.R.T. / TRIM"
+      ],
+      "pros": [
+        "El puerto USB-C en la caja aguanta muchas más conexiones sin holguras que Micro-B",
+        "Alcanza el tope práctico del bus SATA III (~500 MB/s en versiones Gen 2)",
+        "Ideal para conectar sin adaptadores a MacBook, tabletas Android y portátiles actuales"
+      ],
+      "cons": [
+        "Ligeramente más cara que las opciones básicas de Sabrent u ORICO",
+        "Conviene revisar si el paquete incluye cable USB-C a USB-A si también la usarás en PC antiguos"
+      ],
+      "analysis": "El punto débil histórico de casi todas las carcasas baratas de 2.5 pulgadas es el conector USB 3.0 Micro-B (ese puerto ancho dividido en dos partes que coge holgura tras unos meses de uso). La Inateck Carcasa 2.5 USB-C (como los modelos FE2025 o FE2028) sustituye ese conector anticuado por un puerto USB-C sólido y reversible directamente en la caja. En combinación con un SSD SATA moderno como un Crucial MX500 o Samsung 870 EVO, sus versiones compatibles con 10 Gbps rozan los 500 MB/s reales de lectura secuencial, aprovechando prácticamente hasta el último megabyte del bus SATA III de 6 Gbps. Es la alternativa más cómoda para usuarios de MacBook o portátiles Windows ultrabooks que no quieren depender de adaptadores colgando.",
+      "queryES": "Inateck carcasa disco duro 2.5 USB-C",
+      "queryUS": "Inateck 2.5 Hard Drive Enclosure USB C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-altura-7mm-95mm-y-discos-35",
+      "heading": "Comprueba antes de comprar: discos de 7 mm / 9,5 mm y por qué NO sirve para 3.5\"",
+      "level": 2,
+      "paragraphs": [
+        "Todas las carcasas de esta guía están diseñadas exclusivamente para unidades SATA de 2.5 pulgadas (las que llevan portátiles, PlayStation 3, PlayStation 4 y los SSD SATA estándar). Además, se alimentan íntegramente con los 5 voltios que entrega el puerto USB del ordenador, sin necesitar enchufe de pared.",
+        "Antes de pedir la tuya, verifica dos medidas críticas. Primero, la altura del disco: la mayoría de SSD actuales miden 7 mm y los discos duros de portátil modernos miden 7 mm o 9,5 mm, medidas que caben en todas estas cajas. Sin embargo, algunos discos duros externos desmontados de 4 TB o 5 TB miden 15 mm de grosor y no cerrarán. Segundo, si tienes un disco duro grande de PC de sobremesa (3.5 pulgadas), no cabrá aquí y necesitará una carcasa de 3.5\" con adaptador de corriente externo de 12 V."
+      ],
+      "callout": {
+        "label": "Regla Rápida",
+        "text": "Si tu disco duro mide unos 10 cm de largo y no necesita cable de corriente adicional dentro del PC, es de 2.5 pulgadas. Si mide casi 15 cm de largo y es muy pesado, es de 3.5 pulgadas y no entra en estas carcasas."
+      }
+    },
+    {
+      "id": "importancia-uasp-trim-y-smart-en-carcasas",
+      "heading": "Por qué debes exigir UASP, TRIM y S.M.A.R.T. al elegir carcasa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera dos cajas de plástico parezcan idénticas, la placa electrónica puente (SATA-to-USB) marca una diferencia enorme en rendimiento y salud del disco. El protocolo USB antiguo (BOT, Bulk-Only Transport) procesa las peticiones de datos en fila de una en una, limitando incluso a un buen SSD a unos 250-300 MB/s y disparando el uso de CPU.",
+        "En cambio, el protocolo UASP (USB Attached SCSI Protocol) permite colas de comandos simultáneas, elevando las transferencias reales hasta 440–520 MB/s en un SSD SATA y acelerando muchísimo la copia de carpetas con miles de fotos pequeñas. Si además vas a instalar un SSD dentro de la carcasa, asegúrate de que la controladora soporte TRIM (para mantener la velocidad de escritura con el paso de los meses) y paso de comandos S.M.A.R.T. para vigilar su temperatura y desgaste."
+      ]
+    },
+    {
+      "id": "velocidades-reales-hdd-vs-ssd-en-carcasa",
+      "heading": "Qué velocidad real obtendrás según metas un HDD antiguo o un SSD SATA",
+      "level": 2,
+      "paragraphs": [
+        "Es importante ajustar expectativas: una carcasa USB 3.0 o USB-C no acelera un disco duro mecánico por encima de sus límites físicos. Si reciclas el HDD de 5.400 RPM de un portátil viejo, la velocidad máxima seguirá rondando entre 90 y 125 MB/s, aunque gracias al protocolo UASP notarás una respuesta algo más ágil al abrir carpetas.",
+        "Donde realmente se nota la calidad de la carcasa es al montar un SSD SATA de 2.5 pulgadas (como un Kingston A400, Crucial MX500 o Samsung 870 EVO): pasarás de 100 MB/s a más de 440 MB/s constantes, reduciendo a una cuarta parte el tiempo de copia de backups o máquinas virtuales."
+      ],
+      "table": {
+        "caption": "Velocidad real aproximada según el disco montado dentro de la carcasa 2.5\"",
+        "headers": [
+          "Tipo de disco reciclado",
+          "Carcasa USB 3.0 sin UASP (BOT)",
+          "Carcasa USB 3.0 / USB-C con UASP"
+        ],
+        "rows": [
+          [
+            "HDD portátil 2.5\" (5.400 RPM)",
+            "85 – 110 MB/s",
+            "100 – 130 MB/s"
+          ],
+          [
+            "HDD portátil 2.5\" (7.200 RPM)",
+            "110 – 130 MB/s",
+            "130 – 150 MB/s"
+          ],
+          [
+            "SSD SATA 2.5\" (USB 5 Gbps)",
+            "260 – 310 MB/s",
+            "420 – 460 MB/s"
+          ],
+          [
+            "SSD SATA 2.5\" (USB 10 Gbps)",
+            "N/A",
+            "480 – 530 MB/s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cable-micro-b-vs-usb-c-en-la-propia-caja",
+      "heading": "Conector Micro-B 3.0 vs. USB-C nativo en la carcasa: durabilidad a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas carcasas económicas anuncian compatibilidad USB-C simplemente incluyendo un cable de Micro-B 3.0 a USB-C, manteniendo en la caja el antiguo conector Micro-B plano de dos cuerpos. Ese puerto suele aflojarse con el uso portátil y genera microcortes al mover el cable.",
+        "Si vas a llevar la carcasa en la mochila cada semana, merece mucho la pena invertir unos euros extra en un modelo con puerto USB-C hembra directamente soldado en la placa de la carcasa (como la Inateck USB-C o las versiones USB-C de UGREEN y ORICO). Ganarás resistencia mecánica y podrás usar cualquier cable USB-C de datos que ya lleves para tu móvil o portátil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la mejor carcasa externa 2.5\" según tu caso de uso",
+    "paragraphs": [
+      "Si vas a reciclar un único disco duro viejo de portátil o PS4 para dejarlo en casa haciendo copias de seguridad semanales, tanto la Sabrent Sin Herramientas como la UGREEN USB 3.0 te ofrecerán un rendimiento impecable por menos de 15 euros, con montaje en segundos y soporte UASP completo.",
+      "Si buscas llevar la unidad en la mochila conectada a un MacBook, iPad o portátil moderno sin adaptadores y quieres máxima durabilidad física en el puerto, apuesta por la Inateck Carcasa 2.5 USB-C (o la variante USB-C nativa de UGREEN). El conector USB-C reversible evita holguras y exprime hasta 500 MB/s si montas un SSD SATA.",
+      "Por último, si eres técnico informático, creador de contenido o acumulas varios discos duros antiguos para archivo frío, comprar un par de unidades de la ORICO Carcasa 2.5 Transparente te ahorrará tiempo al poder leer directamente la etiqueta del disco sin tener que conectarlo al ordenador para saber qué contiene."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven estas carcasas de 2.5\" para un disco SSD M.2 NVMe o M.2 SATA?",
+      "answer": "No. Estas carcasas solo tienen conector SATA de 22 pines estándar para discos rectangulares de 2.5 pulgadas. Si tienes un SSD con formato tarjeta fina M.2 (como los de portátiles modernos o PC), necesitas una carcasa externa específica para M.2 NVMe o M.2 SATA."
+    },
+    {
+      "question": "¿Puedo conectar una carcasa 2.5\" con un disco duro reciclado a mi televisor o consola PS5?",
+      "answer": "Sí. Tanto Smart TV como consolas PS4, PS5 y Xbox reconocen estas carcasas sin drivers adicionales. Solo recuerda que si el disco contenía Windows o macOS instalado, conviene formatearlo antes (en exFAT/NTFS para TV o desde el menú de la propia consola para juegos)."
+    },
+    {
+      "question": "¿Qué pasa si el disco duro reciclado suena a clics repetidos y no arranca por USB?",
+      "answer": "En ocasiones un puerto USB antiguo (USB 2.0 o puertos frontales mal alimentados) no entrega suficiente amperaje inicial para arrancar el motor de un HDD mecánico de 7.200 RPM. Prueba a conectarlo en un puerto USB 3.0 trasero directo de la placa base antes de dar el disco por averiado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol",
+    "chips-controladores-carcasas-m2-rtl9210b-jms583-asm2464pd"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 152,
+  "slug": "proteger-con-contrasena-ssd-externo-bitlocker-filevault",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Poner Contraseña a un SSD o HDD Externo sin Programas Raros",
+  "metaDescription": "Guía de cifrado nativo con BitLocker To Go en Windows y APFS Cifrado en macOS (más la alternativa multiplataforma VeraCrypt).",
+  "primaryKeyword": "proteger con contrasena disco externo bitlocker apfs",
+  "secondaryKeywords": [
+    "proteger con contrasena disco externo bitlocker apfs paso a paso",
+    "proteger con contrasena disco externo bitlocker apfs espana latinoamerica",
+    "guia proteger con contrasena disco"
+  ],
+  "amazonBrandsModels": [
+    "WD My Passport",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C / HDD Portátil 2.5\"",
+    "interfaceBus": "USB 3.2 Gen 1/2 (Cifrado AES-128 / AES-256)",
+    "compatibleSystems": "Windows 10/11 Pro, macOS (APFS), Linux (VeraCrypt)",
+    "keyAlert": "Guarda siempre la clave de recuperación de 48 dígitos; si la pierdes, los datos son irrecuperables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si solo usas Windows, activa BitLocker To Go haciendo clic derecho en la unidad; si solo usas Mac, formatea o convierte el disco a APFS (Cifrado) desde Utilidad de Discos o Finder. Si necesitas abrir el disco con contraseña tanto en Windows como en macOS, la opción fiable es VeraCrypt o un SSD con cifrado por hardware como el Samsung T7 Shield.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield (1 TB / 2 TB / 4 TB)",
+      "badge": "Cifrado por Hardware",
+      "bestFor": "Usuarios que alternan entre Windows, Mac y Android sin perder velocidad",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) con AES-256 por hardware",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "105 € – 290 € / USD",
+      "keySpecs": [
+        "Cifrado hardware AES de 256 bits sin penalizar el procesador",
+        "Certificación IP65 frente a polvo/agua y caídas de hasta 3 metros",
+        "Desbloqueo multiplataforma mediante Samsung Portable SSD Software"
+      ],
+      "pros": [
+        "Mantiene los 1.000 MB/s reales incluso con la contraseña activada",
+        "Funciona en formato exFAT cifrado entre Windows, macOS y móviles Android",
+        "Carcasa engomada muy resistente para llevar en mochila"
+      ],
+      "cons": [
+        "Requiere instalar la app ligera de Samsung para desbloquearlo en equipos nuevos",
+        "No compatible de forma nativa con cifrado directo en consolas"
+      ],
+      "analysis": "El Samsung T7 Shield resuelve el gran dolor de cabeza del cifrado nativo: la incompatibilidad entre sistemas operativos. Al ejecutar el cifrado AES-256 directamente en su controladora interna y no en la CPU del ordenador, puedes mantener el disco formateado en exFAT y desbloquearlo con la misma contraseña tanto en un PC con Windows Home como en un MacBook o un teléfono Android.",
+      "queryES": "Samsung T7 Shield 1TB SSD externo",
+      "queryUS": "Samsung T7 Shield 1TB portable SSD"
+    },
+    {
+      "name": "WD My Passport (2 TB / 4 TB / 5 TB)",
+      "badge": "HDD Cifrado Económico",
+      "bestFor": "Copias de seguridad masivas protegidas por contraseña a bajo coste por TB",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) con AES-256 por hardware",
+      "speedReadWrite": "120 – 130 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Cifrado hardware AES de 256 bits gestionado con WD Security",
+        "Capacidades de hasta 5 TB en formato compacto de 2.5 pulgadas",
+        "Compatible con Windows y macOS (mediante controlador WD)"
+      ],
+      "pros": [
+        "Coste por terabyte muy inferior al de cualquier SSD externo",
+        "Configuración guiada de contraseña en dos minutos",
+        "Protección por hardware que bloquea el disco tras varios intentos fallidos"
+      ],
+      "cons": [
+        "Velocidad mecánica limitada frente a un SSD USB-C",
+        "El software WD Discovery/Security requiere actualizaciones en versiones nuevas de macOS"
+      ],
+      "analysis": "Para guardar copias de seguridad históricas, documentos fiscales o archivos multimedia voluminosos sin gastar el presupuesto de un SSD, el WD My Passport ofrece cifrado por hardware AES-256 integrado de fábrica. Es una alternativa práctica cuando tu PC utiliza Windows 11 Home y no dispone de BitLocker To Go.",
+      "queryES": "WD My Passport 2TB disco duro externo",
+      "queryUS": "WD My Passport 2TB external hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bitlocker-to-go-windows",
+      "heading": "Cómo activar BitLocker To Go en Windows 10 y Windows 11",
+      "level": 2,
+      "paragraphs": [
+        "BitLocker To Go es la herramienta nativa de Microsoft para proteger unidades USB, discos duros y SSD externos sin instalar software de terceros. Tiene un requisito importante que debes conocer antes de empezar: para cifrar un disco nuevo necesitas una edición Windows 10/11 Pro, Enterprise o Education. Si tienes Windows Home, no podrás activar el cifrado en el disco, aunque sí podrás desbloquear y leer unidades que ya hayan sido cifradas previamente en un equipo Pro.",
+        "Para proteger tu unidad, conéctala al PC, abre el Explorador de archivos, haz clic derecho sobre el disco externo y selecciona 'Activar BitLocker'. Tras unos segundos de análisis, marca la casilla 'Usar una contraseña para desbloquear la unidad', introduce una clave robusta y pulsa Siguiente. En el paso siguiente, Windows te obligará a guardar la clave de recuperación de 48 dígitos en tu cuenta Microsoft, en un archivo o impresa; no te saltes este paso porque es tu único salvavidas si olvidas la contraseña.",
+        "Por último, elige 'Cifrar todo el disco' si la unidad ya tenía archivos sensibles antes, o 'Cifrar solo el espacio en disco utilizado' si el SSD es nuevo y está vacío (tarda apenas unos minutos frente a varias horas en un HDD de 4 TB). En cuanto al modo de cifrado, selecciona 'Modo de compatibilidad' si vas a conectar el disco en PCs con versiones antiguas de Windows 10 o Windows 7, o 'Nuevo modo de cifrado' (XTS-AES) para equipos modernos con Windows 10/11."
+      ],
+      "callout": {
+        "label": "Advertencia sobre Windows Home",
+        "text": "Si tu portátil trae Windows 11 Home de fábrica, la opción 'Activar BitLocker' no aparecerá en el menú contextual de discos externos. En ese caso deberás usar VeraCrypt o un SSD con cifrado hardware como el Samsung T7 Shield."
+      }
+    },
+    {
+      "id": "apfs-cifrado-macos",
+      "heading": "Cómo poner contraseña en Mac con APFS (Cifrado) sin borrar tus datos",
+      "level": 2,
+      "paragraphs": [
+        "En macOS, Apple sustituyó el antiguo sistema HFS+ cifrado por APFS (Cifrado), un formato moderno pensado especialmente para unidades SSD con cifrado nativo integrado en el sistema operativo. Tienes dos formas de aplicarlo: formateando desde cero o cifrando un disco que ya contiene archivos en formato APFS.",
+        "Si el disco ya está en formato APFS (puedes comprobarlo seleccionando la unidad y pulsando Cmd + I), basta con hacer clic derecho sobre el icono del disco en el escritorio o en la barra lateral del Finder y pulsar 'Encriptar...'. Introduce la contraseña y una pista opcional; macOS cifrará el contenido en segundo plano mientras sigues trabajando sin borrar nada. Si el disco viene de fábrica en exFAT o NTFS, abre 'Utilidad de Discos', pulsa en 'Visualización > Mostrar todos los dispositivos', selecciona la unidad física raíz, haz clic en 'Borrar', elige Mapa de particiones GUID y formato 'APFS (Cifrado)'."
+      ],
+      "bullets": [
+        "Ventaja clave: no requiere instalar absolutamente nada y se integra con el Llavero de macOS si así lo deseas.",
+        "Limitación crítica: un disco en APFS (Cifrado) es completamente ilegible en Windows de forma nativa."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-metodos-cifrado",
+      "heading": "Comparativa de métodos de cifrado para discos externos",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el método incorrecto puede dejarte sin acceso a tus archivos cuando conectes el SSD en el ordenador de otra persona o en un sistema operativo distinto. Esta tabla resume qué sistema te conviene según tu flujo de trabajo."
+      ],
+      "table": {
+        "caption": "BitLocker To Go vs APFS Cifrado vs VeraCrypt vs Hardware AES",
+        "headers": [
+          "Método",
+          "Windows",
+          "macOS",
+          "Borra datos al activar",
+          "Impacto en velocidad"
+        ],
+        "rows": [
+          [
+            "BitLocker To Go",
+            "Sí (Crear: Pro / Leer: Todos)",
+            "No nativo",
+            "No",
+            "Bajo (5–15 % en CPU moderna)"
+          ],
+          [
+            "APFS (Cifrado)",
+            "No nativo",
+            "Sí (Nativo)",
+            "Solo si viene en exFAT/NTFS",
+            "Mínimo (<5 % en Apple Silicon)"
+          ],
+          [
+            "VeraCrypt (Contenedor/Partición)",
+            "Sí (Cualquier edición)",
+            "Sí (Con macFUSE)",
+            "No (si creas archivo contenedor)",
+            "Bajo–Medio (AES por CPU)"
+          ],
+          [
+            "Hardware (Samsung T7 Shield)",
+            "Sí (Con app Samsung)",
+            "Sí (Con app Samsung)",
+            "No",
+            "Nulo (0 % pérdida)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativa-multiplataforma-veracrypt",
+      "heading": "La solución multiplataforma real: VeraCrypt para Windows, Mac y Linux",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con un PC Windows en la oficina y un MacBook en casa, ni BitLocker ni APFS te sirven porque ninguno lee el cifrado del otro sin software de pago poco fiable. La alternativa gratuita, auditada y de código abierto es VeraCrypt. En lugar de cifrar toda la unidad física y pelear con tablas de particiones entre sistemas, el truco más práctico con VeraCrypt es crear un 'archivo contenedor cifrado' dentro de un disco externo formateado en exFAT.",
+        "De ese modo, el disco sigue siendo legible en cualquier ordenador, pero tus carpetas confidenciales viven dentro de un único archivo gigante (por ejemplo, de 200 GB) protegido con cifrado AES-256. Cuando conectas el SSD en Windows, Mac o Linux, abres VeraCrypt, seleccionas ese contenedor, introduces tu contraseña y aparece montado como una unidad virtual independiente. Al terminar, lo desmontas y vuelve a quedar sellado."
+      ],
+      "bullets": [
+        "Evita perder rendimiento: en procesadores modernos con instrucciones AES-NI o Apple Silicon, VeraCrypt supera fácilmente los 800–1.000 MB/s.",
+        "Precaución en Mac: para montar volúmenes VeraCrypt en macOS necesitas instalar previamente el controlador gratuito macFUSE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner contraseña a un SSD externo en Windows 11 Home sin instalar programas?",
+      "answer": "No de forma nativa. Microsoft restringe la creación de unidades cifradas con BitLocker To Go a las ediciones Pro, Enterprise y Education de Windows. En Windows Home debes recurrir a una herramienta gratuita de código abierto como VeraCrypt o utilizar un disco con cifrado por hardware integrado como el Samsung T7 Shield o el WD My Passport."
+    },
+    {
+      "question": "¿El cifrado con BitLocker o APFS reduce la velocidad de mi SSD externo?",
+      "answer": "En ordenadores fabricados en los últimos ocho años (con soporte de aceleración AES-NI en Intel/AMD o chips Apple Silicon M1/M2/M3/M4), la pérdida de velocidad apenas ronda entre el 5 % y el 10 %. Solo notarás una caída apreciable en portátiles antiguos con procesadores de gama básica o al mover miles de archivos pequeños."
+    },
+    {
+      "question": "¿Qué ocurre si olvido la contraseña y pierdo la clave de recuperación?",
+      "answer": "Tanto BitLocker To Go como APFS (Cifrado) y VeraCrypt utilizan algoritmos criptográficos AES que no tienen puerta trasera ni botón de restablecimiento. Si olvidas la contraseña y tampoco conservas la clave de recuperación de 48 dígitos (en BitLocker), los datos serán irrecuperables y solo podrás formatear el disco para reutilizarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

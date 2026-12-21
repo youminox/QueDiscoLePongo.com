@@ -1,0 +1,210 @@
+{
+  "id": 52,
+  "slug": "exfat-vs-ntfs-vs-apfs-formato-ssd-externo-windows-mac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "exFAT vs NTFS vs APFS: Qué Formato Elegir para Windows y Mac",
+  "metaDescription": "Tabla comparativa de compatibilidad entre Windows, macOS, iPadOS, Linux y Smart TV, límites de archivo de 4 GB y seguridad ante desconexiones.",
+  "primaryKeyword": "exfat vs ntfs vs apfs disco externo windows mac",
+  "secondaryKeywords": [
+    "exfat vs ntfs vs apfs disco externo windows mac paso a paso",
+    "exfat vs ntfs vs apfs disco externo windows mac espana latinoamerica",
+    "guia exfat vs ntfs vs"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7 Shield",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externos, Pendrives y HDD Portátiles",
+    "interfaceBus": "Sistemas de archivos: exFAT / NTFS / APFS / FAT32",
+    "compatibleSystems": "Windows, macOS, iPadOS, Linux, Smart TV, Consolas",
+    "keyAlert": "exFAT carece de registro (journaling): expulsa siempre el disco de forma segura antes de desconectar para evitar pérdida de datos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige exFAT si vas a conectar tu SSD o disco externo indistintamente en Windows, Mac, iPad o Android sin instalar software adicional. Elige NTFS si solo usas Windows (especialmente para juegos o copias del sistema), y APFS si trabajas únicamente en ordenadores Mac o realizas copias de Time Machine. Evita FAT32 salvo en televisores o equipos muy antiguos, ya que impide guardar archivos de más de 4 GB.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield 1 TB / 2 TB",
+      "badge": "Listo en exFAT de Fábrica",
+      "bestFor": "Flujos mixtos entre Windows, macOS, iPhone 15/16 Pro y Android",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "99 € – 179 € / USD",
+      "keySpecs": [
+        "Preformateado de fábrica en exFAT compatible con PC y Mac",
+        "Cifrado por hardware AES-256 independiente del sistema de archivos",
+        "Resistencia IP65 y caídas de hasta 3 metros"
+      ],
+      "pros": [
+        "Funciona nada más sacarlo de la caja tanto en Windows como en macOS",
+        "Su cifrado por hardware funciona incluso sobre exFAT mediante la app oficial",
+        "Soporta grabación directa de vídeo ProRes desde iPhone Pro en exFAT"
+      ],
+      "cons": [
+        "Si lo formateas en APFS con FileVault pierdes compatibilidad en Windows",
+        "El software Samsung Magician tiene funciones más limitadas en macOS que en Windows"
+      ],
+      "analysis": "El Samsung T7 Shield viene formateado de serie en exFAT precisamente para evitar fricciones al usuario híbrido. Además, ofrece una ventaja poco conocida: como el cifrado AES-256 se realiza en la controladora del propio SSD, puedes proteger tus datos con contraseña manteniendo el formato exFAT legible en Windows y Mac, algo imposible con BitLocker o FileVault.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    },
+    {
+      "name": "Crucial X9 Pro 1 TB / 2 TB",
+      "badge": "Ideal para Trabajo Mixto y Edición",
+      "bestFor": "Fotógrafos y editores que mueven proyectos pesados entre MacBook y PC de escritorio",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Preformateado en exFAT con esquema compatible Windows/Mac",
+        "Memoria Micron TLC de alta resistencia para escrituras frecuentes",
+        "Cuerpo sellado IP55 ultracompacto de 38 gramos"
+      ],
+      "pros": [
+        "Excelente rendimiento sostenido incluso con el overhead propio de exFAT",
+        "Compatible directo con iPadOS, macOS, Windows y Linux",
+        "5 años de garantía limitada del fabricante"
+      ],
+      "cons": [
+        "Sin software propio de cifrado multiplataforma tan pulido como el de Samsung",
+        "No incluye cable USB-A en el paquete estándar"
+      ],
+      "analysis": "Cuando trabajas con librerías de Lightroom, DaVinci Resolve o archivos RAW entre un portátil Mac y una estación Windows, exFAT es el estándar obligado, aunque penaliza ligeramente las operaciones con miles de archivos pequeños. El Crucial X9 Pro compensa esa sobrecarga gracias a su memoria TLC sin caídas de caché, manteniendo tiempos de importación muy ágiles.",
+      "queryES": "Crucial X9 Pro SSD externo",
+      "queryUS": "Crucial X9 Pro portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-exfat-ntfs-apfs",
+      "heading": "Tabla comparativa: exFAT vs NTFS vs APFS vs FAT32",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de archivos define cómo se organizan, indexan y protegen los datos dentro de tu SSD o disco duro externo. Elegir el formato equivocado puede impedirte copiar una película de 5 GB, bloquear la escritura en Mac o provocar que un televisor no reconozca la unidad.",
+        "Esta tabla resume la compatibilidad nativa (sin programas de terceros) y las capacidades técnicas de cada sistema:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica de sistemas de archivos para discos y SSD externos",
+        "headers": [
+          "Característica",
+          "exFAT",
+          "NTFS",
+          "APFS",
+          "FAT32"
+        ],
+        "rows": [
+          [
+            "Windows 10 / 11",
+            "Lectura y escritura",
+            "Nativo (Lectura/Escritura)",
+            "No compatible",
+            "Lectura y escritura"
+          ],
+          [
+            "macOS (Mac)",
+            "Lectura y escritura",
+            "Solo lectura nativa",
+            "Nativo (Lectura/Escritura)",
+            "Lectura y escritura"
+          ],
+          [
+            "iPadOS / Android",
+            "Sí (nativo moderno)",
+            "Limitado / Apps",
+            "Sí en iPadOS / No en Android",
+            "Sí"
+          ],
+          [
+            "Smart TV / Consolas",
+            "Mayoría de TVs modernas",
+            "Muchos TVs, no consolas Mac",
+            "No",
+            "Universal (el más compatible)"
+          ],
+          [
+            "Tamaño máx. de archivo",
+            "Prácticamente ilimitado (16 EB)",
+            "Prácticamente ilimitado (16 TB+)",
+            "Prácticamente ilimitado (8 EB)",
+            "4 GB máximo por archivo"
+          ],
+          [
+            "Journaling (seguridad)",
+            "No (mayor riesgo ante cortes)",
+            "Sí (muy robusto)",
+            "Sí (Copy-on-Write)",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-exfat-y-sus-riesgos",
+      "heading": "exFAT: el puente universal entre Windows y Mac (y su punto débil)",
+      "level": 2,
+      "paragraphs": [
+        "exFAT (Extended File Allocation Table) fue diseñado específicamente para memorias flash y unidades externas que necesitan mover archivos grandes entre distintos sistemas operativos. Elimina el antiguo límite de 4 GB de FAT32 y funciona de forma nativa tanto en Windows como en macOS, Linux moderno, iPadOS y versiones recientes de Android.",
+        "Sin embargo, exFAT tiene una debilidad técnica importante: carece de journaling (registro de transacciones). En sistemas como NTFS o APFS, antes de modificar un archivo el sistema anota la operación en un diario interno; si se va la luz o tiras del cable por accidente, el sistema recupera la coherencia al volver a conectarse. En exFAT, una desconexión brusca mientras copias datos puede corromper la tabla de asignación y dejar archivos ilegibles o la partición en formato RAW."
+      ],
+      "callout": {
+        "label": "Consejo de Formateo",
+        "text": "Si vas a formatear un disco en exFAT para usarlo tanto en Windows como en Mac, hazlo preferiblemente desde la Utilidad de Discos de macOS eligiendo esquema 'Mapa de particiones GUID' (o en Windows dejando el tamaño de unidad de asignación en 'Predeterminado', nunca en valores gigantes como 2048 KB que algunos Mac antiguos rechazan)."
+      }
+    },
+    {
+      "id": "ntfs-solo-windows-y-soluciones-en-mac",
+      "heading": "NTFS: la mejor opción si solo usas Windows",
+      "level": 2,
+      "paragraphs": [
+        "Si tu SSD externo va a vivir conectado a ordenadores con Windows (o a una consola Xbox para almacenamiento multimedia), NTFS es técnicamente superior a exFAT. Incluye journaling para proteger tus datos ante desconexiones accidentales, gestiona mejor miles de archivos pequeños, permite comprimir carpetas, asignar permisos de usuario y cifrar la unidad completa con BitLocker.",
+        "Además, plataformas como Steam, Xbox App para PC o copias de seguridad del sistema de Windows funcionan de forma mucho más fiable sobre NTFS; de hecho, la tienda de Xbox en PC directamente rechaza instalar juegos en unidades exFAT. En Mac, macOS puede leer discos NTFS sin problemas para copiar archivos hacia el ordenador, pero bloquea la escritura a menos que instales controladores de pago como Paragon NTFS for Mac o Tuxera NTFS."
+      ]
+    },
+    {
+      "id": "apfs-en-mac-y-time-machine",
+      "heading": "APFS: imprescindible para ecosistemas Apple y SSD externos en Mac",
+      "level": 2,
+      "paragraphs": [
+        "APFS (Apple File System) es el sistema de archivos moderno diseñado por Apple específicamente para almacenamiento flash y SSD. Utiliza arquitectura Copy-on-Write, lo que significa que duplicar archivos gigantes dentro del mismo SSD es casi instantáneo y no duplica el espacio ocupado hasta que modificas uno de ellos.",
+        "También es el formato obligatorio si quieres usar el disco externo para copias de seguridad con Time Machine en versiones recientes de macOS, o si deseas cifrar el disco de forma nativa con APFS (Encriptado) mediante contraseña. Si utilizas un disco duro mecánico (HDD) antiguo exclusivamente en Mac, Apple sigue permitiendo HFS+ (Mac OS Plus), aunque APFS ya es válido tanto para SSD como para HDD en Time Machine. Su única pega es evidente: un PC con Windows no reconocerá la unidad APFS sin software especializado de terceros."
+      ],
+      "bullets": [
+        "Usa APFS (con o sin cifrado) para: Time Machine, librerías de Final Cut Pro, fotos de Apple y clones del sistema en Mac.",
+        "Usa NTFS para: juegos de PC en SSD externo, copias de seguridad de Windows y almacenamiento exclusivo en PC.",
+        "Usa exFAT para: intercambio diario entre Windows, Mac, iPad y móviles, siempre usando 'Expulsar con seguridad'."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar el formato de mi SSD externo de exFAT a NTFS o APFS sin borrar los datos?",
+      "answer": "Pasar de FAT32 a NTFS en Windows se puede hacer mediante el comando 'convert', pero cambiar entre exFAT, NTFS y APFS requiere formatear la unidad, lo que borra todo su contenido. Haz siempre una copia de seguridad temporal de tus archivos en otro disco antes de formatear."
+    },
+    {
+      "question": "¿Por qué mi televisor Smart TV o la radio del coche no reconoce mi disco en exFAT?",
+      "answer": "Muchos televisores antiguos, consolas clásicas y reproductores multimedia solo tienen licencia o soporte de firmware para FAT32 (limitado a archivos de 4 GB) o NTFS. Si tu Smart TV no lee exFAT, prueba formatear el disco en NTFS si vas a ver películas de más de 4 GB, o en FAT32 si son archivos pequeños."
+    },
+    {
+      "question": "¿Existe alguna forma de dividir un SSD externo para tener una parte APFS y otra exFAT?",
+      "answer": "Sí. Puedes crear dos particiones en el mismo disco (con esquema de partición GPT/GUID): por ejemplo, una partición APFS dedicada a copias de Time Machine en tu Mac y una segunda partición exFAT para intercambiar archivos con ordenadores Windows."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

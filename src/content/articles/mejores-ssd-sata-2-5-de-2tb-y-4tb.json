@@ -1,0 +1,251 @@
+{
+  "id": 239,
+  "slug": "mejores-ssd-sata-2-5-de-2tb-y-4tb",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Mejores SSD SATA 2.5\" de 2 TB y 4 TB para Sustituir HDD Grandes",
+  "metaDescription": "Guía de discos SATA de gran capacidad para guardar bibliotecas enormes sin ruido mecánico: Samsung 870 EVO, 870 QVO, Crucial MX500 y BX500.",
+  "primaryKeyword": "mejores ssd sata 2tb 4tb",
+  "secondaryKeywords": [
+    "mejores ssd sata 2tb 4tb espana",
+    "mejores ssd sata 2tb 4tb latinoamerica",
+    "comparativa mejores ssd sata 2tb amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO 4TB",
+    "Samsung 870 QVO 4TB",
+    "Crucial MX500 2TB",
+    "Crucial BX500 2TB"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SATA 2.5\" (7 mm)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "PC de escritorio, Laptops con bahía 2.5\", PS4, NAS SATA",
+    "keyAlert": "En capacidades de 2 TB y 4 TB, los modelos QLC caen a ~100-160 MB/s en copias muy largas; elige TLC con DRAM si mueves archivos grandes a diario."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2353,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung 870 EVO de 4 TB (y su versión de 2 TB) es el mejor SSD SATA de gran capacidad del mercado gracias a su memoria TLC, 4 GB de caché DRAM y 2.400 TBW de durabilidad sin caídas de velocidad. Si buscas almacenar juegos o bibliotecas multimedia gastando menos, el Samsung 870 QVO de 4 TB ofrece un gran ahorro sacrificando velocidad de escritura sostenida tras llenar su caché.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD SATA 2.5\" de 2 TB y 4 TB para reemplazar discos duros grandes",
+    "headers": [
+      "Modelo",
+      "Tipo de NAND",
+      "Caché DRAM",
+      "Lectura / Escritura máx.",
+      "Durabilidad (TBW)",
+      "Garantía y Perfil"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO 4TB",
+        "3D TLC V-NAND",
+        "Sí (4 GB LPDDR4)",
+        "560 / 530 MB/s",
+        "2.400 TBW (4 TB)",
+        "5 años · Uso mixto, SO y edición"
+      ],
+      [
+        "Samsung 870 QVO 4TB",
+        "4-bit QLC V-NAND",
+        "Sí (4 GB LPDDR4)",
+        "560 / 530 MB/s",
+        "1.440 TBW (4 TB)",
+        "3 años · Almacén masivo y juegos"
+      ],
+      [
+        "Crucial MX500 2TB",
+        "Micron 3D TLC",
+        "Sí (DDR3L)",
+        "560 / 510 MB/s",
+        "700 TBW (2 TB)",
+        "5 años · Mejor calidad-precio en 2 TB"
+      ],
+      [
+        "Crucial BX500 2TB",
+        "3D QLC (lotes recientes)",
+        "No (DRAM-less)",
+        "540 / 500 MB/s",
+        "720 TBW (2 TB)",
+        "3 años · Disco secundario económico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO 4TB",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Sustituir un HDD de 4 TB para sistema operativo, edición de vídeo, máquinas virtuales o NAS silencioso",
+      "interfaceSpec": "SATA III 6 Gbps · Formato 2.5\" (7 mm)",
+      "speedReadWrite": "560 / 530 MB/s sostenidos",
+      "priceRange": "280 € – 360 € / USD (4 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con memoria 3D V-NAND TLC de 128 capas",
+        "4 GB de caché DRAM LPDDR4 dedicada en la versión de 4 TB",
+        "2.400 TBW de resistencia garantizada y 5 años de garantía oficial"
+      ],
+      "pros": [
+        "Mantiene velocidades de escritura cercanas a 500 MB/s incluso en copias continuas de varios cientos de gigabytes",
+        "Resistencia líder en su categoría (2.400 TBW) y soporte de cifrado hardware AES-256",
+        "Silencio total, consumo mínimo y compatibilidad impecable con placas antiguas y Mac"
+      ],
+      "cons": [
+        "Precio notablemente más alto que un disco duro mecánico de 4 TB o que el 870 QVO",
+        "Las versiones de 4 TB a veces sufren escasez puntual de stock en tiendas"
+      ],
+      "analysis": "El Samsung 870 EVO en su variante de 4 TB (también disponible en 2 TB) representa el techo técnico de la interfaz SATA III. Mientras la mayoría de fabricantes ha migrado sus unidades de 2 TB y 4 TB hacia memorias QLC más lentas para abaratar costes, Samsung mantiene en el 870 EVO memoria TLC V-NAND acompañada de 4 GB completos de caché DRAM LPDDR4. ¿En qué se traduce esto en la práctica? Si copias una carpeta de 400 GB de proyectos de vídeo o máquinas virtuales, el disco sostiene más de 480-500 MB/s desde el primer gigabyte hasta el último sin desplomarse jamás. Sus 2.400 TBW de resistencia y sus 5 años de garantía lo convierten en un sustituto definitivo para jubilar discos mecánicos ruidosos tanto en PCs de trabajo como en consolas PS4 Pro o servidores domésticos.",
+      "queryES": "Samsung 870 EVO 4TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 4TB 2.5 Inch SATA III SSD"
+    },
+    {
+      "name": "Samsung 870 QVO 4TB",
+      "badge": "Mejor Capacidad por Euro/Dólar",
+      "bestFor": "Bibliotecas enormes de juegos, archivos multimedia, fotografía ya editada y copias de seguridad",
+      "interfaceSpec": "SATA III 6 Gbps · Formato 2.5\" (7 mm)",
+      "speedReadWrite": "560 / 530 MB/s (160 MB/s tras caché SLC)",
+      "priceRange": "215 € – 275 € / USD (4 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con memoria 4-bit MLC (QLC) V-NAND",
+        "4 GB de caché DRAM LPDDR4 + caché SLC inteligente (hasta 78 GB)",
+        "1.440 TBW en 4 TB (360 TBW por TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Ofrece 4 TB (y existe versión de 8 TB) a un precio mucho más atractivo que los modelos TLC",
+        "Excelente velocidad de lectura (~550 MB/s) para cargar juegos de Steam o librerías de Lightroom",
+        "Incluye 4 GB de DRAM dedicada, evitando los bloqueos típicos de los discos QLC baratos"
+      ],
+      "cons": [
+        "Al escribir más de 78 GB seguidos de golpe, la velocidad baja a ~160 MB/s hasta que vacía la caché",
+        "Garantía reducida a 3 años frente a los 5 años del 870 EVO"
+      ],
+      "analysis": "El Samsung 870 QVO de 4 TB es la prueba de que la memoria QLC bien implementada tiene muchísimo sentido cuando se busca almacenar terabytes de datos de lectura frecuente. Al heredar la controladora MKX y los 4 GB de DRAM del EVO, su respuesta en escritorio, apertura de programas y tiempos de carga en videojuegos es prácticamente idéntica a la de un SSD TLC. Su único compromiso aparece al escribir grandes volúmenes de datos de una sola sentada: cuando superas los ~78 GB de su búfer SLC dinámico, la escritura nativa en celdas QLC desciende a unos 160 MB/s. Incluso en ese escenario sigue siendo más rápido o igual que un HDD tradicional, pero sin vibraciones ni zumbidos. Es ideal como unidad secundaria de 4 TB para guardar tu biblioteca de Steam, música y archivos históricos.",
+      "queryES": "Samsung 870 QVO 4TB SSD SATA",
+      "queryUS": "Samsung 870 QVO 4TB SATA III 2.5 SSD"
+    },
+    {
+      "name": "Crucial MX500 2TB",
+      "badge": "Mejor Calidad-Precio en 2 TB",
+      "bestFor": "Quienes buscan un SSD SATA de 2 TB con memoria TLC y DRAM sin pagar el sobreprecio de Samsung",
+      "interfaceSpec": "SATA III 6 Gbps · Formato 2.5\" (7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "125 € – 165 € / USD (2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion (SM2258/SM2259) con memoria Micron 3D TLC",
+        "Caché DRAM DDR3L dedicada y protección integrada contra cortes de energía parciales",
+        "700 TBW de resistencia y 5 años de garantía limitada"
+      ],
+      "pros": [
+        "Rendimiento muy sólido y consistente en tareas mixtas gracias a su DRAM + TLC",
+        "Suele costar entre un 15% y un 25% menos que el Samsung 870 EVO de 2 TB",
+        "Incluye licencia de Acronis True Image for Crucial para clonar tu HDD antiguo"
+      ],
+      "cons": [
+        "Su límite máximo en esta familia es 4 TB (muy escaso hoy) siendo 2 TB el punto dulce",
+        "En copias continuas muy largas puede calentarse algo más que el 870 EVO"
+      ],
+      "analysis": "Durante años, el Crucial MX500 ha sido el rival más honesto frente a la gama EVO de Samsung, y en su capacidad de 2 TB sigue siendo una compra redonda. Combina memoria TLC de Micron con caché DRAM física y un firmware muy maduro que incluye protección frente a pérdidas súbitas de alimentación para datos en tránsito. Aunque en pruebas sintéticas extremas queda un par de puntos porcentuales por debajo del 870 EVO, en el uso real de una PC de escritorio, una laptop con bahía secundaria o una PlayStation 4 es imposible notar diferencia alguna. Donde sí se nota es en el bolsillo: permite duplicar la capacidad frente a discos de 1 TB manteniendo 5 años de garantía y un comportamiento estable cuando el disco supera el 70% de ocupación.",
+      "queryES": "Crucial MX500 2TB SSD SATA",
+      "queryUS": "Crucial MX500 2TB 3D NAND SATA 2.5 SSD"
+    },
+    {
+      "name": "Crucial BX500 2TB",
+      "badge": "Opción Económica 2 TB",
+      "bestFor": "Almacenamiento secundario barato para fotos, documentos y juegos ocasionales",
+      "interfaceSpec": "SATA III 6 Gbps · Formato 2.5\" (7 mm)",
+      "speedReadWrite": "540 / 500 MB/s (baja tras llenar caché SLC)",
+      "priceRange": "100 € – 130 € / USD (2 TB)",
+      "keySpecs": [
+        "Controladora DRAM-less con memoria Micron 3D QLC (en capacidades de 2 TB y 4 TB)",
+        "720 TBW de resistencia declarada en la variante de 2 TB",
+        "Chasis ligero de plástico/composite y 3 años de garantía"
+      ],
+      "pros": [
+        "Uno de los SSD de 2 TB de marca reconocida más baratos del mercado",
+        "Silencioso, fresco en reposo y suficiente para leer juegos o archivos multimedia",
+        "Fácil migración mediante Acronis for Crucial"
+      ],
+      "cons": [
+        "Al carecer de DRAM y usar QLC en 2 TB, la escritura sostenida cae por debajo de 100 MB/s tras saturar la caché",
+        "No es recomendable como disco principal si trabajas con edición o bases de datos pesadas"
+      ],
+      "analysis": "El Crucial BX500 de 2 TB ocupa el escalón de entrada para quienes quieren jubilar un disco mecánico de 2 TB gastando lo mínimo posible. Es importante conocer sus recortes técnicos frente a su hermano mayor el MX500: el BX500 prescinde de chip de memoria DRAM dedicado y, en sus capacidades altas de 2 TB y 4 TB, emplea celdas QLC. En lecturas normales (abrir carpetas de fotos, reproducir vídeo o cargar niveles de un juego), entrega alrededor de 520 MB/s sin problemas. Sin embargo, si intentas copiar 150 GB seguidos de golpe o si instalas en él un sistema operativo con mucha actividad en segundo plano cuando el disco ya está al 80% de capacidad, notarás bajones severos de escritura por debajo de los 90 MB/s. Úsalo como almacén silencioso de lectura frecuente y cumplirá perfectamente.",
+      "queryES": "Crucial BX500 2TB SSD SATA",
+      "queryUS": "Crucial BX500 2TB 3D NAND SATA 2.5 SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tlc-vs-qlc-y-dram-en-discos-grandes",
+      "heading": "Por qué importa tanto elegir TLC o QLC en SSD SATA de 2 TB y 4 TB",
+      "level": 2,
+      "paragraphs": [
+        "En un SSD pequeño de 250 GB o 500 GB casi nunca copias 100 GB de una sola vez, pero en un SSD de 2 TB o 4 TB destinado a sustituir un disco duro grande es habitual mover bibliotecas enteras de fotografía, vídeos o copias de seguridad. Aquí es donde la arquitectura interna marca una diferencia enorme entre modelos que en la caja anuncian los mismos '560 MB/s'.",
+        "Los SSD con memoria TLC y caché DRAM (como el Samsung 870 EVO y el Crucial MX500) almacenan 3 bits por celda y mantienen un mapa rápido de direcciones en memoria RAM dedicada. Eso les permite sostener velocidades altas durante copias gigantes y responder con agilidad incluso cuando quedan llenos al 85%. En cambio, los discos QLC (4 bits por celda) como el 870 QVO o el BX500 de 2 TB dependen de una caché SLC temporal; una vez se llena esa caché durante una copia larga, su velocidad de escritura cae bruscamente hasta que el controlador reorganiza las celdas."
+      ],
+      "bullets": [
+        "TLC + DRAM (870 EVO, MX500): recomendados si el disco llevará el sistema operativo, edición de vídeo o descargas constantes.",
+        "QLC + DRAM (870 QVO): excelente equilibrio para guardar juegos de Steam, películas y archivos que escribes una vez y lees cientos de veces.",
+        "QLC sin DRAM (BX500 2TB): válido solo como almacén secundario económico con transferencias moderadas."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si la diferencia de precio entre un 870 QVO y un 870 EVO es menor de 40 €/$ en 4 TB, o entre un BX500 y un MX500 es menor de 20 €/$ en 2 TB, elige siempre el modelo TLC con DRAM."
+      }
+    },
+    {
+      "id": "sustituir-hdd-grande-en-pc-laptop-o-ps4",
+      "heading": "Dónde instalar un SSD SATA de 2 TB o 4 TB: PC, laptop, NAS o consola",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las placas base modernas priorizan las ranuras M.2 NVMe, casi todas las torres de escritorio siguen incluyendo entre cuatro y seis puertos SATA III sin usar, y muchos portátiles gaming o de trabajo conservan una bahía vacía de 2.5 pulgadas. Instalar un SSD SATA de 2 TB o 4 TB en esa bahía te permite tener todo tu catálogo de juegos o archivos de trabajo con tiempos de acceso instantáneos y cero ruido mecánico.",
+        "También son la mejor actualización posible para una PlayStation 4 o PS4 Pro (donde el límite es SATA II/III de 2.5\" hasta 8 TB) y para pequeños servidores NAS domésticos orientados al silencio absoluto en el salón. Eso sí, si vas a montar varios SSD SATA en un NAS con RAID de escritura continua 24/7, evita los modelos QLC económicos y apuesta por unidades TLC con alto TBW como el 870 EVO o SSD específicos para NAS."
+      ]
+    },
+    {
+      "id": "espacio-libre-y-mantenimiento-en-2tb-4tb",
+      "heading": "Cuánto espacio libre debes dejar para no frenar un SSD grande",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro magnético, cuya velocidad depende de la pista física del plato donde se escriba, un SSD necesita bloques vacíos para ejecutar sus algoritmos de nivelación de desgaste (wear leveling) y caché SLC dinámica. En discos de 2 TB y 4 TB basados en memoria QLC, llenar la unidad por encima del 85% encoge drásticamente el tamaño disponible de caché SLC.",
+        "Para mantener el rendimiento óptimo durante años, procura dejar al menos un 10% a 15% de espacio libre (unos 200 GB en un disco de 2 TB o 400 GB en uno de 4 TB) y asegúrate de que el comando TRIM esté activo en Windows o macOS. Nunca desfragmentes un SSD: Windows lo sustituye automáticamente por la optimización TRIM."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre 2 TB y 4 TB en formato SATA 2.5\"",
+    "paragraphs": [
+      "Antes de decidir el modelo concreto, calcula cuánto espacio necesitas realmente para los próximos tres años. Si vienes de un HDD de 1 TB casi lleno y quieres margen para juegos modernos de 100-150 GB cada uno, un SSD de 2 TB como el Crucial MX500 ofrece el mejor coste por gigabyte dentro de la gama TLC con DRAM. Si en cambio estás jubilando un disco duro de 3 TB o 4 TB lleno de fotografías RAW, vídeos familiares o una colección masiva de juegos, dar el salto directo a 4 TB evita tener que gestionar dos unidades distintas.",
+      "Una vez definida la capacidad, elige según tu patrón de escritura. Para uso mixto exigente, sistema operativo principal, máquinas virtuales o edición multimedia, el Samsung 870 EVO de 4 TB (o 2 TB) no tiene rival en consistencia y durabilidad (2.400 TBW y 5 años de garantía). Si tu objetivo es simplemente guardar una biblioteca gigante que rara vez reescribes entera y quieres ahorrar una suma importante sin perder velocidad de lectura, el Samsung 870 QVO de 4 TB cumple con nota. Reserva el Crucial BX500 de 2 TB exclusivamente para presupuestos muy ajustados donde el disco funcione como almacén secundario pasivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Merece la pena comprar un SSD SATA de 2 TB o 4 TB frente a un M.2 NVMe?",
+      "answer": "Si tienes ranuras M.2 NVMe libres en tu PC o laptop, un NVMe suele ofrecer el doble o el triple de velocidad a un precio similar o incluso inferior en 2 TB. El SSD SATA 2.5\" sigue siendo la mejor opción cuando ya ocupaste tus ranuras M.2, cuando tu portátil antiguo solo tiene bahía SATA o cuando buscas capacidades de 4 TB y 8 TB a buen precio."
+    },
+    {
+      "question": "¿Un SSD SATA de 4 TB funciona en cualquier laptop o PC antiguo?",
+      "answer": "Sí, siempre que utilices el sistema de particiones GPT (estándar en Windows 10, Windows 11 y macOS) en lugar del antiguo MBR, que estaba limitado a 2 TB por partición. Todos los modelos de esta guía tienen el grosor estándar de 7 mm para caber en bahías de 2.5 pulgadas."
+    },
+    {
+      "question": "¿Cuánto dura realmente un SSD como el Samsung 870 QVO con 1.440 TBW?",
+      "answer": "Muchísimo más de lo que la mayoría de usuarios cree. Escribir 1.440 terabytes equivale a grabar casi 800 GB de datos nuevos cada día durante 5 años seguidos. Para un usuario doméstico que guarda juegos, fotos y documentos, las celdas durarán fácilmente más de una década."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

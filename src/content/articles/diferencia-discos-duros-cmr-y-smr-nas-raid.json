@@ -1,0 +1,182 @@
+{
+  "id": 47,
+  "slug": "diferencia-discos-duros-cmr-y-smr-nas-raid",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Discos Duros CMR vs SMR: Por Qué Jamás Usar SMR en un NAS o RAID",
+  "metaDescription": "Explicación visual de la grabación magnética solapada SMR frente a CMR convencional y por qué un disco SMR arruina las reconstrucciones ZFS/RAID.",
+  "primaryKeyword": "diferencia cmr y smr discos duros nas",
+  "secondaryKeywords": [
+    "diferencia cmr y smr discos duros nas paso a paso",
+    "diferencia cmr y smr discos duros nas espana latinoamerica",
+    "guia diferencia cmr y smr"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Seagate IronWolf"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" NAS (7200 / 5400 RPM)",
+    "interfaceBus": "SATA III 6 Gbps con grabación CMR",
+    "compatibleSystems": "NAS Synology, QNAP, TrueNAS (ZFS), Unraid, RAID hardware",
+    "keyAlert": "Los discos SMR pueden ser expulsados de un RAID durante la reconstrucción por tiempos de espera excesivos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave entre CMR (Grabación Magnética Convencional) y SMR (Grabación Magnética Solapada) está en cómo se escriben las pistas del plato: CMR deja pistas paralelas independientes, mientras que SMR las superpone como tejas de un tejado. Al modificar datos en un disco SMR, el cabezal debe reescribir bloques enteros de pistas adyacentes, desplomando la escritura sostenida y provocando fallos graves o expulsiones del array durante reconstrucciones RAID y ZFS.",
+  "products": [
+    {
+      "name": "WD Red Plus 4 TB / 8 TB CMR (NAS)",
+      "badge": "Estándar CMR para NAS",
+      "bestFor": "NAS domésticos y profesionales (Synology, QNAP, TrueNAS) de 1 a 8 bahías en RAID 1, 5, 6 o ZFS",
+      "interfaceSpec": "HDD 3.5\" SATA III 6 Gbps (CMR)",
+      "speedReadWrite": "175 – 215 MB/s (según capacidad)",
+      "priceRange": "115 € – 210 € / USD",
+      "keySpecs": [
+        "Tecnología 100% CMR con firmware NASware 3.0",
+        "180 TB/año de carga de trabajo nominal",
+        "Sensores de vibración rotacional (RV) y 3 años de garantía"
+      ],
+      "pros": [
+        "Escritura sostenida predecible sin caídas drásticas en reconstrucciones RAID",
+        "Funcionamiento silencioso y fresco en modelos de 5.400/5.640 RPM",
+        "Validado en prácticamente todas las listas QVL de Synology y QNAP"
+      ],
+      "cons": [
+        "Precio ligeramente superior por terabyte frente a discos SMR de escritorio",
+        "Solo 3 años de garantía frente a los 5 años de la gama Red Pro"
+      ],
+      "analysis": "El WD Red Plus nació precisamente para diferenciar las unidades CMR auténticas de los antiguos WD Red básicos que integraban SMR. En pruebas reales de reconstrucción de un volumen RAID 5 o RAID-Z1 en TrueNAS, mantiene velocidades estables de principio a fin sin disparar los tiempos de respuesta ni provocar que la controladora marque el disco como defectuoso.",
+      "queryES": "WD Red Plus 4TB NAS CMR",
+      "queryUS": "WD Red Plus 4TB NAS Internal Hard Drive"
+    },
+    {
+      "name": "Seagate IronWolf 4 TB / 8 TB CMR",
+      "badge": "Alternativa CMR Rápida",
+      "bestFor": "Usuarios de NAS que buscan mayor tasa de transferencia y recuperación de datos incluida",
+      "interfaceSpec": "HDD 3.5\" SATA III 6 Gbps (CMR)",
+      "speedReadWrite": "202 – 210 MB/s",
+      "priceRange": "115 € – 215 € / USD",
+      "keySpecs": [
+        "Toda la gama IronWolf es 100% CMR con firmware AgileArray",
+        "Incluye 3 años de servicio Rescue Data Recovery",
+        "180 TB/año de carga y sensores RV en toda la serie"
+      ],
+      "pros": [
+        "Velocidades sostenidas muy sólidas tanto en lecturas como en escrituras aleatorias",
+        "Monitorización avanzada IronWolf Health Management en Synology y QNAP",
+        "Plan de recuperación de datos en laboratorio incluido por 3 años"
+      ],
+      "cons": [
+        "Los modelos de 7.200 RPM (8 TB o más) son algo más ruidosos que sus equivalentes de 5.400 RPM",
+        "Consumo eléctrico ligeramente mayor en reposo"
+      ],
+      "analysis": "Seagate mantiene toda su familia IronWolf estrictamente bajo grabación CMR, evitando cualquier confusión al comprador. Su firmware AgileArray optimiza la corrección de errores con tiempos de espera acotados (TLER/ERC), una característica indispensable para que un NAS Synology o QNAP no expulse una unidad sana durante un chequeo de paridad.",
+      "queryES": "Seagate IronWolf 4TB NAS CMR",
+      "queryUS": "Seagate IronWolf 4TB NAS Internal Hard Drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-cmr-y-smr",
+      "heading": "Cómo funciona CMR frente a SMR dentro de un disco duro",
+      "level": 2,
+      "paragraphs": [
+        "En un disco duro mecánico, el cabezal de escritura es físicamente más ancho que el cabezal de lectura. En la tecnología tradicional CMR (Conventional Magnetic Recording), cada pista magnética se graba una al lado de la otra dejando un pequeño margen de seguridad para que escribir en una pista no borre la vecina.",
+        "La tecnología SMR (Shingled Magnetic Recording) nació para meter más terabytes por plato sin añadir más discos físicos. Para lograrlo, el fabricante escribe las pistas superponiéndolas parcialmente como las tejas de un tejado. Como el cabezal de lectura es estrecho, puede leer sin problemas la parte visible de cada pista. El problema surge al escribir o sobrescribir un archivo en medio del plato: como el cabezal de escritura es ancho, al grabar la pista A también pisa parte de la pista B, obligando al disco a leer primero toda una zona (banda) completa en caché, modificar el dato y reescribir decenas de pistas contiguas."
+      ],
+      "table": {
+        "caption": "Comparativa técnica directa: Grabación CMR vs Grabación SMR",
+        "headers": [
+          "Criterio técnico",
+          "CMR (Convencional)",
+          "SMR (Solapada / Shingled)"
+        ],
+        "rows": [
+          [
+            "Disposición de pistas",
+            "Paralelas e independientes",
+            "Superpuestas parcialmente en bandas"
+          ],
+          [
+            "Escritura aleatoria sostenida",
+            "Constante (150 – 250 MB/s según modelo)",
+            "Se desploma a 10 – 35 MB/s al llenarse la caché"
+          ],
+          [
+            "Uso en NAS / RAID / ZFS",
+            "Totalmente recomendado y estable",
+            "Desaconsejado: riesgo de expulsión y reconstrucciones eternas"
+          ],
+          [
+            "Caché habitual (ej. 4 TB)",
+            "64 MB o 128 MB (en NAS hasta 256 MB)",
+            "256 MB (usada para disimular la lentitud en ráfagas)"
+          ],
+          [
+            "Escenario ideal",
+            "NAS, servidores, PC principal, edición de vídeo, RAID",
+            "Almacenamiento frío (WORM), copias secuenciales puntuales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-smr-arruina-raid-y-zfs",
+      "heading": "Por qué un disco SMR es peligroso en un NAS, RAID o ZFS",
+      "level": 2,
+      "paragraphs": [
+        "Si montas un sistema de archivos como ZFS (TrueNAS), Btrfs o un RAID 5 en Synology o QNAP y reemplazas un disco averiado por una unidad SMR, el sistema inicia una reconstrucción (resilvering o rebuild) que escribe terabytes de datos de forma continua durante horas.",
+        "Al principio el disco SMR escribe rápido gracias a su zona de caché CMR temporal (Media Cache). Pero en cuanto esa zona se llena, el disco tiene que reorganizar y reescribir sus pistas solapadas en segundo plano. Su velocidad cae por debajo de los 20 MB/s y la latencia se dispara varios segundos."
+      ],
+      "bullets": [
+        "Expulsión del array (Drop-out): la controladora RAID o el kernel Linux esperan una respuesta en pocos segundos (TLER). Si el disco SMR se queda bloqueado reorganizando pistas, el NAS asume que ha muerto y lo expulsa del RAID, dejándote sin redundancia.",
+        "Tiempos de reconstrucción de días: un resilver en ZFS que con discos CMR tarda 8 horas puede alargarse entre 4 y 7 días con discos SMR, periodo crítico donde si falla otro disco pierdes todos los datos.",
+        "Mezcla peligrosa: colocar un solo disco SMR dentro de un RAID compuesto por discos CMR ralentiza todo el conjunto al ritmo del eslabón más lento."
+      ],
+      "callout": {
+        "label": "Alerta de Integridad",
+        "text": "En sistemas TrueNAS / ZFS, mezclar discos SMR en un pool RAID-Z puede provocar errores de suma de comprobación (checksum errors) y fallos durante los scrubs mensuales."
+      }
+    },
+    {
+      "id": "cuando-si-tiene-sentido-un-hdd-smr",
+      "heading": "Cuándo sí puedes usar un disco SMR sin problemas",
+      "level": 2,
+      "paragraphs": [
+        "Los discos SMR no son intrínsecamente malos para todo; simplemente están diseñados para un patrón de uso muy concreto llamado WORM (Write Once, Read Many). Si vas a usar un disco duro externo USB o un segundo disco interno en tu PC únicamente para guardar una biblioteca de películas, fotografías o copias de seguridad secuenciales que casi nunca se modifican, el SMR cumple perfectamente y suele ser más barato por terabyte.",
+        "Donde debes evitarlo siempre es en sistemas operativos instalados en HDD, carpetas con descargas torrent constantes, bases de datos, máquinas virtuales y cualquier configuración con más de un disco en RAID o NAS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si un disco SMR se está quedando sin caché al copiar archivos?",
+      "answer": "Notarás un comportamiento en forma de dientes de sierra: la transferencia empieza a 150-180 MB/s durante los primeros gigabytes, cae de golpe a 0-20 MB/s durante varios segundos mientras el disco vacía su caché interna y vuelve a subir brevemente."
+    },
+    {
+      "question": "¿Un disco duro CMR dura más años que un disco SMR?",
+      "answer": "La vida útil mecánica (motor, rodamientos) es similar en gamas equivalentes, pero en cargas de escritura intensiva o NAS un disco SMR realiza muchas más operaciones internas de lectura-modificación-escritura (amplificación de escritura), lo que genera más desgaste del actuador y mayor temperatura."
+    },
+    {
+      "question": "¿Puedo usar un disco SMR en un NAS de 1 sola bahía sin RAID?",
+      "answer": "Técnicamente funcionará sin riesgo de expulsión de RAID porque no hay arreglo redundante, pero seguirás sufriendo caídas de velocidad severas si descargas archivos grandes o haces copias simultáneas desde varios dispositivos en red."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

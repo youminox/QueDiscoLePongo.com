@@ -1,0 +1,246 @@
+{
+  "id": 241,
+  "slug": "mejores-ssd-internos-sata-ps4-slim-y-ps4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Mejores SSD Internos SATA 2.5\" para Acelerar PS4 Slim y Pro",
+  "metaDescription": "Reduce a la mitad las pantallas de carga y mejora las texturas en PS4 Pro con estos SSD SATA de 1 TB y 2 TB de 7 mm: 870 EVO, MX500 y BX500.",
+  "primaryKeyword": "mejores ssd internos ps4 slim pro",
+  "secondaryKeywords": [
+    "mejores ssd internos ps4 slim pro espana",
+    "mejores ssd internos ps4 slim pro latinoamerica",
+    "comparativa mejores ssd internos ps4 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500",
+    "Crucial BX500",
+    "Kingston A400"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5\" SATA (7 mm de grosor, compatible con bahía de hasta 9,5 mm)",
+    "interfaceBus": "SATA III 6 Gbps (PS4 Pro) / SATA II 3 Gbps (PS4 Slim y Fat)",
+    "compatibleSystems": "PS4 Fat, PS4 Slim, PS4 Pro",
+    "keyAlert": "Evita SSD sin DRAM con memoria QLC si instalas juegos pesados: al llenarse el caché, las descargas y parches se vuelven más lentos que un HDD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 1905,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor SSD interno para PS4 Pro y PS4 Slim es el Samsung 870 EVO de 1 TB o 2 TB por su caché DRAM, memoria TLC de alta resistencia y consistencia en instalaciones largas. Como alternativa más económica con DRAM destaca el Crucial MX500, mientras que Crucial BX500 y Kingston A400 sirven solo como opciones de bajo presupuesto en 1 TB.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD SATA 2.5\" compatibles con la bahía interna de PS4",
+    "headers": [
+      "Modelo",
+      "Memoria / DRAM",
+      "Lectura / Escritura",
+      "Resistencia (1 TB)",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO",
+        "3D TLC / Sí (LPDDR4)",
+        "560 / 530 MB/s",
+        "600 TBW",
+        "PS4 Pro y uso intensivo sin caídas de velocidad"
+      ],
+      [
+        "Crucial MX500",
+        "3D TLC / Sí (DDR3L)",
+        "560 / 510 MB/s",
+        "360 TBW",
+        "Mejor relación calidad-precio con caché DRAM"
+      ],
+      [
+        "Crucial BX500",
+        "TLC o QLC / Sin DRAM",
+        "540 / 500 MB/s",
+        "360 TBW",
+        "Presupuesto ajustado en PS4 Slim"
+      ],
+      [
+        "Kingston A400",
+        "TLC o QLC / Sin DRAM",
+        "500 / 450 MB/s",
+        "300 TBW",
+        "Opción básica económica para 480 GB o 960 GB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Usuarios de PS4 Pro y PS4 Slim que buscan máxima fiabilidad y cargas rápidas constantes",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" / 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4",
+        "Memoria V-NAND 3-bit MLC (TLC) de alta durabilidad",
+        "600 TBW en 1 TB (1.200 TBW en 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades de escritura estables durante instalaciones de juegos de 100 GB",
+        "Menor latencia en menús de PS4 y carga de texturas en mundo abierto",
+        "Resistencia TBW líder en su categoría SATA"
+      ],
+      "cons": [
+        "Precio superior frente a unidades SATA económicas sin DRAM",
+        "En PS4 Slim el bus SATA II limita la velocidad secuencial a ~280 MB/s"
+      ],
+      "analysis": "El Samsung 870 EVO es el estándar de oro para exprimir la bahía interna de PS4 Pro. Al contar con controladora propia y caché DRAM dedicada de 1 GB (en versión de 1 TB), la consola no sufre tirones al descomprimir parches gigantes de Call of Duty, Red Dead Redemption 2 o Elden Ring. Aunque PS4 Slim trabaja sobre SATA II, la mejora en tiempo de acceso aleatorio frente al disco mecánico de 5.400 RPM reduce las pantallas de carga entre un 35 % y un 50 %, además de eliminar el ruido mecánico y reducir el calor dentro de la carcasa.",
+      "queryES": "Samsung 870 EVO 1TB 2TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB 2TB SATA SSD"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Jugadores que quieren caché DRAM y memoria TLC a mejor precio que Samsung",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" / 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "75 € – 155 € / USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259/SM2258 con caché DRAM",
+        "Memoria Micron 3D TLC NAND",
+        "360 TBW en 1 TB (700 TBW en 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Incluye DRAM física a un precio habitualmente más bajo que el 870 EVO",
+        "Incluye espaciador de 7 mm a 9,5 mm por si se reutiliza en otros equipos",
+        "Excelente comportamiento en PS4 Pro al saturar el bus SATA III"
+      ],
+      "cons": [
+        "Su TBW declarado es inferior al de Samsung (aunque sobrado para una consola)",
+        "Algunos lotes recientes montan menos capacidad de caché DRAM en versiones pequeñas"
+      ],
+      "analysis": "El Crucial MX500 ha sido durante años el favorito de la comunidad PlayStation por ofrecer una arquitectura seria con DRAM dedicada sin inflar el presupuesto. En PS4 Pro ofrece prácticamente los mismos tiempos de carga que el 870 EVO en títulos exigentes como Bloodborne, Horizon Forbidden West o Cyberpunk 2077, evitando el pop-in tardío de texturas. Su chasis metálico ayuda a disipar el calor dentro de la bahía cerrada de la consola.",
+      "queryES": "Crucial MX500 1TB 2TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB 2TB SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Alternativa Económica",
+      "bestFor": "PS4 Slim o usuarios con presupuesto ajustado que buscan ampliar a 1 TB",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" / 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "55 € – 115 € / USD",
+      "keySpecs": [
+        "Controladora DRAM-less (SM2259XT o equivalente)",
+        "Memoria 3D NAND (TLC en capacidades bajas, QLC en lotes de 1 TB/2 TB)",
+        "360 TBW en 1 TB y 3 años de garantía"
+      ],
+      "pros": [
+        "Muy económico en ofertas de Amazon para dar el salto desde un HDD",
+        "Bajo consumo eléctrico y carcasa ligera de 7 mm",
+        "Suficiente para acelerar cargas de lectura en PS4 Slim"
+      ],
+      "cons": [
+        "Sin DRAM y con posible NAND QLC: se vuelve muy lento copiando juegos pesados",
+        "Tiende a calentarse más que el MX500 bajo escritura continua"
+      ],
+      "analysis": "El Crucial BX500 es la puerta de entrada más popular cuando el presupuesto manda. En lectura de partidas guardadas y carga de niveles cumple con creces frente al HDD original de 5.400 RPM. Sin embargo, al carecer de DRAM y utilizar memoria QLC en muchas unidades actuales de 1 TB y 2 TB, cuando la PS4 descarga e instala actualizaciones de 50 GB o más y se agota su caché SLC dinámica, la velocidad de escritura puede caer por debajo de los 100 MB/s.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SATA SSD"
+    },
+    {
+      "name": "Kingston A400",
+      "badge": "Básico de Entrada",
+      "bestFor": "Consolas secundarias o presupuestos muy ajustados en capacidades de 480 GB / 960 GB",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" / 7 mm)",
+      "speedReadWrite": "500 / 450 MB/s",
+      "priceRange": "45 € – 95 € / USD",
+      "keySpecs": [
+        "Controladora Phison S11 o equivalente DRAM-less",
+        "Memoria 3D TLC o QLC según lote de fabricación",
+        "300 TBW (960 GB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio muy bajo y disponibilidad constante en España y Latinoamérica",
+        "Chasis de aluminio resistente compatible sin adaptadores con el caddy de PS4",
+        "Mejora inmediata en fluidez de la interfaz de PS4"
+      ],
+      "cons": [
+        "Sin caché DRAM ni soporte avanzado frente a escrituras sostenidas",
+        "Capacidad ligeramente menor (480 GB / 960 GB frente a 500 GB / 1 TB)"
+      ],
+      "analysis": "El Kingston A400 sigue apareciendo entre los más vendidos por su precio agresivo. Para revivir una PS4 Slim cuyo disco duro mecánico ha empezado a fallar o hacer clics, supone una solución funcional y mucho más silenciosa. No obstante, por una diferencia de precio pequeña frente al Crucial MX500 o el Samsung 870 EVO, compensa invertir en un modelo con DRAM si piensas mantener la consola llena de juegos.",
+      "queryES": "Kingston A400 960GB SSD SATA",
+      "queryUS": "Kingston A400 960GB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ps4-slim-vs-ps4-pro-diferencia-sata",
+      "heading": "Diferencia real entre poner un SSD en PS4 Slim frente a PS4 Pro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, conviene saber qué bus interno monta tu consola. La PS4 original (Fat) y la PS4 Slim utilizan una controladora SATA II (3 Gbps) conectada a través de un puente USB interno, lo que limita las transferencias secuenciales reales a unos 260-290 MB/s. La PS4 Pro, en cambio, incorpora una interfaz SATA III nativa (6 Gbps) capaz de aprovechar hasta los 530-550 MB/s que entregan los mejores SSD SATA.",
+        "¿Significa esto que no vale la pena instalar un SSD en PS4 Slim? Al contrario. La mayor ventaja del SSD frente al disco duro mecánico de 5.400 RPM no es la velocidad secuencial máxima, sino el tiempo de acceso aleatorio (0,1 ms frente a 12-15 ms) y las IOPS en lectura de miles de archivos pequeños. En PS4 Slim notarás cargas entre un 30 % y un 45 % más rápidas y un sistema operativo mucho más ágil, mientras que en PS4 Pro el recorte llega al 50-60 % en juegos pesados."
+      ],
+      "bullets": [
+        "PS4 Pro (SATA III): exprime al 100 % discos rápidos como Samsung 870 EVO y Crucial MX500.",
+        "PS4 Slim y Fat (SATA II): mejoran drásticamente los tiempos de carga y el streaming de texturas pese al límite del bus.",
+        "En ambos modelos desaparece el ruido de cabezales y baja ligeramente el consumo de la consola."
+      ]
+    },
+    {
+      "id": "por-que-importa-dram-y-tlc-en-ps4",
+      "heading": "Por qué la consola sufre con SSD sin DRAM y memoria QLC",
+      "level": 2,
+      "paragraphs": [
+        "En un ordenador con Windows, los SSD NVMe modernos sin DRAM compensan la ausencia de memoria caché utilizando parte de la RAM del sistema mediante HMB (Host Memory Buffer). Sin embargo, la interfaz SATA de PS4 no soporta HMB, y el sistema operativo Orbis OS de Sony tampoco ejecuta rutinas TRIM tan agresivas como un PC moderno.",
+        "Por ese motivo, cuando instalas un SSD barato DRAM-less con celdas QLC (como algunos lotes del BX500 o el A400) y llenas la consola por encima del 70 %, cada vez que descargas una actualización grande o reconstruyes la base de datos de PS4, la unidad se queda sin caché rápida y su escritura puede desplomarse por debajo de un disco duro tradicional."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Deja siempre al menos un 15 % de espacio libre en tu SSD de PS4 (unos 120 GB libres en un disco de 1 TB) para que la controladora realice la recolección de basura interna sin ralentizar la consola."
+      }
+    },
+    {
+      "id": "pasos-clave-instalacion-reinstalacion-sistema",
+      "heading": "Qué necesitas para cambiar el disco interno sin perder tus partidas",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar el almacenamiento interno en PS4 Slim o PS4 Pro no anula la garantía ni requiere abrir toda la consola: basta con retirar la tapa plástica trasera o lateral de la bahía, soltar un único tornillo de estrella que sujeta el soporte metálico (caddy) y atornillar el nuevo SSD de 2,5 pulgadas y 7 mm de grosor.",
+        "Recuerda que el sistema operativo de PS4 reside en el disco interno. Antes de desmontar el HDD viejo, sube tus partidas guardadas a PlayStation Plus o cópialas a un pendrive USB. Para arrancar el SSD nuevo necesitarás una memoria USB formateada en exFAT o FAT32 con la carpeta `PS4/UPDATE/PS4UPDATE.PUP` usando el archivo completo de reinstalación (de unos 1 GB, no el archivo de actualización estándar) descargado desde la web oficial de PlayStation."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la capacidad y modelo ideal para tu PS4",
+    "paragraphs": [
+      "El primer paso es calcular cuántos juegos mantienes instalados a la vez. El sistema operativo de PS4 reserva alrededor de 90 a 100 GB, por lo que un SSD de 480 GB o 500 GB se llena con apenas cuatro o cinco títulos actuales de gran tamaño. Hoy en día, 1 TB es el punto dulce indiscutible por precio por gigabyte, mientras que 2 TB compensa si coleccionas juegos de más de 100 GB como Red Dead Redemption 2, Gran Turismo 7 o Call of Duty.",
+      "En cuanto a gama, prioriza siempre unidades SATA con memoria 3D TLC y caché DRAM física si tu presupuesto lo permite. La diferencia de precio entre un Crucial BX500 y un Crucial MX500 o Samsung 870 EVO suele ser de apenas 15 a 25 euros/dólares en 1 TB, pero garantiza que la consola mantenga su agilidad durante años sin degradarse al instalar parches pesados. Verifica también que el grosor sea de 7 mm (estándar en todos los modelos recomendados), ya que encajan perfectamente en el caddy metálico de cualquier PS4."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor poner un SSD interno en PS4 o usar un SSD externo por USB 3.0?",
+      "answer": "En PS4 Pro el SSD interno aprovecha SATA III al completo y además acelera el propio menú del sistema y la captura de clips. En PS4 Slim, un SSD externo por USB 3.0 puede alcanzar velocidades secuenciales algo más altas que el bus interno SATA II, pero el SSD interno sigue acelerando el sistema operativo y evita ocupar puertos USB frontales."
+    },
+    {
+      "question": "¿Puedo poner un SSD de 4 TB en una PS4 Slim o PS4 Pro?",
+      "answer": "Sí, PS4 admite unidades internas SATA de hasta 8 TB siempre que su formato sea de 2,5 pulgadas y su altura no supere los 9,5 mm. Tanto el Samsung 870 EVO de 4 TB como el Crucial MX500 de 4 TB tienen 7 mm de grosor y funcionan sin problemas."
+    },
+    {
+      "question": "¿Cabe un SSD de 7 mm en el soporte original de PS4 diseñado para 9,5 mm?",
+      "answer": "Sí, perfectamente. Los cuatro tornillos laterales del caddy metálico de PS4 fijan el SSD en la posición exacta frente al conector SATA, sin importar que la carcasa del SSD mida 7 mm en lugar de 9,5 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro"
+  ]
+}

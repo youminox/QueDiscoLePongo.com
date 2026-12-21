@@ -1,0 +1,196 @@
+{
+  "id": 206,
+  "slug": "como-afecta-llenar-un-ssd-al-90-por-ciento-over-provisioning",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Por Qué No Debes Llenar un SSD al 100% (Over-Provisioning)",
+  "metaDescription": "Cuánto espacio libre dejar en un SSD NVMe o SATA para que la caché SLC dinámica y la nivelación de desgaste mantengan la velocidad intacta.",
+  "primaryKeyword": "como afecta llenar un ssd over provisioning",
+  "secondaryKeywords": [
+    "como afecta llenar un ssd over provisioning paso a paso",
+    "como afecta llenar un ssd over provisioning espana latinoamerica",
+    "guia como afecta llenar un"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 EVO Plus",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 NVMe / SATA 2.5\"",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 y SATA III",
+    "compatibleSystems": "PC Windows, Mac, Laptops, PS5",
+    "keyAlert": "Mantén entre 10 % y 20 % libre para evitar colapso de caché SLC dinámica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1512,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Llenar un SSD por encima del 85 % o 90 % reduce drásticamente su caché SLC dinámica y multiplica la amplificación de escritura. Cuando el sistema operativo marca la unidad en rojo, la controladora apenas encuentra bloques vacíos para escribir rápido y las transferencias pueden caer de 5.000 MB/s a menos de 150 MB/s, además de acelerar el desgaste de las celdas NAND.",
+  "products": [
+    {
+      "name": "Samsung 990 EVO Plus",
+      "badge": "Excelente Gestión Térmica y Caché",
+      "bestFor": "Usuarios de PC y portátiles que buscan consistencia incluso con alta ocupación",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "79 € – 155 € / USD",
+      "keySpecs": [
+        "Memoria V-NAND TLC de 8ª generación",
+        "Controladora Samsung Piccolo con Intelligent TurboWrite 2.0",
+        "Software Samsung Magician con ajuste directo de Over-Provisioning"
+      ],
+      "pros": [
+        "Buffer TurboWrite amplio que amortigua copias pesadas en 1 TB y 2 TB",
+        "Over-Provisioning configurable en un clic desde Magician",
+        "Consumo muy contenido ideal para laptops"
+      ],
+      "cons": [
+        "Sin DRAM dedicada (usa HMB del sistema)",
+        "Si superas el 90 % de llenado, la escritura sostenida también decae"
+      ],
+      "analysis": "El Samsung 990 EVO Plus es un ejemplo claro de cómo una controladora moderna y una caché SLC dinámica bien calibrada marcan la diferencia cuando el disco empieza a llenarse. En sus versiones de 1 TB y 2 TB, la tecnología Intelligent TurboWrite combina un pequeño bloque SLC fijo con una reserva dinámica amplia mientras quede espacio libre. Además, la suite Samsung Magician permite reservar manualmente un 10 % adicional de Over-Provisioning para proteger la velocidad sostenida y prolongar la vida útil en TBW.",
+      "queryES": "Samsung 990 EVO Plus SSD NVMe",
+      "queryUS": "Samsung 990 EVO Plus NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Referencia Económica con nCache 4.0",
+      "bestFor": "Ampliar almacenamiento sin gastar de más y mantener buen margen libre",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "62 € – 118 € / USD",
+      "keySpecs": [
+        "Memoria Kioxia BiCS5 TLC",
+        "Caché híbrida nCache 4.0",
+        "Garantía de 5 años y hasta 900 TBW en 2 TB"
+      ],
+      "pros": [
+        "Excelente relación capacidad-precio para evitar trabajar al límite de espacio",
+        "Muy buena retención de velocidad con nCache 4.0 hasta el 75-80 % de ocupación",
+        "Temperaturas bajas sin disipador voluminoso"
+      ],
+      "cons": [
+        "Velocidad tras agotar la caché en unidades casi llenas ronda los 450-550 MB/s",
+        "No incluye DRAM dedicada"
+      ],
+      "analysis": "El WD Blue SN580 demuestra por qué comprar un SSD de 1 TB o 2 TB frente a uno de 500 GB compensa en rendimiento real. Su tecnología nCache 4.0 aprovecha el espacio libre para escribir a gran velocidad en modo pseudo-SLC antes de consolidar los datos en celdas TLC. Cuando el disco conserva al menos un 20 % libre, ofrece una respuesta ágil en Windows, cargas de juegos y edición ligera sin saturar la controladora.",
+      "queryES": "WD Blue SN580 1TB 2TB NVMe",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-cuando-ssd-se-llena",
+      "heading": "Qué ocurre físicamente dentro de un SSD cuando pasa del 85 % o 90 %",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro mecánico, un SSD no puede sobrescribir un bit suelto encima de un archivo borrado. La memoria flash NAND escribe por páginas (habitualmente de 16 KB) pero solo puede borrar por bloques completos mucho más grandes (de varios megabytes). Cuando un SSD está medio vacío, la controladora tiene miles de bloques limpios listos para recibir datos nuevos de forma inmediata.",
+        "Al superar el 85 % o 90 % de capacidad ocupada, esos bloques limpios desaparecen. Cada vez que guardas un documento, instalas una actualización de Windows o descargas un parche de juego, la controladora debe ejecutar en tiempo real el ciclo de lectura-borrado-modificación-escritura (Garbage Collection). El resultado práctico es un aumento brusco de la latencia: el sistema operativo sufre microcortes, las descargas de Steam se pausan y las copias de archivos caen a una fracción de su velocidad nominal."
+      ],
+      "bullets": [
+        "Colapso de la caché SLC dinámica: el espacio libre que el SSD usaba como búfer rápido de 1 bit por celda se reduce al mínimo.",
+        "Mayor amplificación de escritura (WAF): para escribir 10 MB reales, el SSD acaba moviendo 30 o 40 MB internos para reorganizar bloques.",
+        "Desgaste desigual: las pocas celdas libres soportan muchos más ciclos de borrado que las ocupadas con archivos estáticos."
+      ]
+    },
+    {
+      "id": "que-es-el-over-provisioning",
+      "heading": "Qué es el Over-Provisioning y por qué ya viene parte oculta de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "El Over-Provisioning (sobreaprovisionamiento) es una reserva de capacidad NAND que no aparece disponible para el usuario en el Explorador de archivos. Todos los fabricantes incluyen un margen base oculto de fábrica: un SSD comercializado como 1 TB (1.000 GB decimales) contiene en realidad 1.024 GiB físicos de memoria NAND. Ese 7,37 % de diferencia —o alrededor del 7 % al 10 % en modelos de consumo— queda reservado para la controladora.",
+        "Esa zona invisible sirve para tres tareas vitales: reemplazar bloques defectuosos que aparezcan con los años, dar margen al algoritmo de nivelación de desgaste (Wear Leveling) y garantizar que el comando TRIM tenga espacio de trabajo aunque el usuario llene la partición visible al 99 %. Sin embargo, en unidades sin DRAM o con memoria QLC, ese margen de fábrica se queda corto cuando se mueven archivos pesados."
+      ],
+      "table": {
+        "caption": "Impacto orientativo del nivel de llenado en un SSD NVMe TLC moderno",
+        "headers": [
+          "Ocupación visible",
+          "Estado de caché SLC",
+          "Velocidad sostenida",
+          "Impacto en desgaste"
+        ],
+        "rows": [
+          [
+            "0 % – 65 %",
+            "Máxima capacidad dinámica",
+            "95 % – 100 % nominal",
+            "Mínimo (nivelación óptima)"
+          ],
+          [
+            "66 % – 80 %",
+            "Caché reducida moderadamente",
+            "70 % – 90 % nominal",
+            "Normal"
+          ],
+          [
+            "81 % – 90 %",
+            "Caché muy limitada",
+            "30 % – 55 % nominal",
+            "Elevado (más amplificación)"
+          ],
+          [
+            "91 % – 100 %",
+            "Prácticamente agotada",
+            "5 % – 20 % nominal + tirones",
+            "Crítico a largo plazo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuanto-espacio-libre-dejar-pc-mac-ps5",
+      "heading": "Cuánto espacio libre dejar según tu equipo: PC, Mac y PS5",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica más fiable para cualquier SSD doméstico es mantener libre entre un 15 % y un 20 % de la capacidad total. En una unidad de 1 TB (unos 931 GiB útiles en Windows), eso equivale a dejar siempre entre 140 GB y 185 GB disponibles. En un SSD de 2 TB, conviene no bajar de 280-350 GB libres si trabajas con edición de vídeo, máquinas virtuales o juegos que reciben parches pesados.",
+        "En ordenadores Mac con Apple Silicon, el espacio libre cobra doble importancia porque macOS utiliza el SSD interno de forma intensiva como memoria de intercambio (Swap) cuando la RAM unificada se llena. Dejar menos de 40-50 GB libres en un MacBook puede provocar bloqueos del sistema o alertas de disco de arranque lleno. En PS5, en cambio, los datos escritos son casi todos lecturas secuenciales de juegos; aun así, dejar al menos un 10 % libre evita que las instalaciones y parches tarden el doble."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "No hace falta crear una partición vacía sin formato en Windows si ya tienes disciplina para no superar el 80-85 % de uso: el espacio libre dentro de la partición NTFS o APFS con TRIM activo cumple exactamente la misma función dinámica."
+      }
+    },
+    {
+      "id": "como-recuperar-rendimiento-ssd-lleno",
+      "heading": "Cómo recuperar la velocidad de un SSD que ya estuvo al límite",
+      "level": 2,
+      "paragraphs": [
+        "Si tu SSD ya ha superado el 90 % y notas lentitud extrema al abrir programas o copiar carpetas, el primer paso es liberar espacio real eliminando juegos que no uses, archivos temporales de actualizaciones antiguas de Windows (Liberador de espacio en disco) o copias de seguridad duplicadas.",
+        "Una vez recuperado al menos un 20 % de margen libre, ejecuta manualmente la optimización de unidad para forzar el envío de comandos TRIM a la controladora. En Windows 11 basta con buscar 'Desfragmentar y optimizar unidades', seleccionar el SSD y pulsar 'Optimizar'. Después, deja el equipo encendido en reposo durante 20 o 30 minutos para que el firmware complete la limpieza de bloques en segundo plano."
+      ],
+      "bullets": [
+        "Verifica que TRIM esté activo en Windows ejecutando en CMD: fsutil behavior query DisableDeleteNotify (debe devolver 0).",
+        "En SSD Samsung, Crucial o WD, usa su software oficial para revisar la salud SMART y el estado de desgaste.",
+        "Si tu disco de 500 GB vive permanentemente por encima del 85 %, la solución más rentable es añadir o clonar a un modelo de 1 TB o 2 TB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio configurar Over-Provisioning manual en Samsung Magician o Crucial Storage Executive?",
+      "answer": "No es obligatorio para usuarios domésticos. Si ya mantienes entre un 15 % y un 20 % de espacio libre en tu partición principal y tienes TRIM activado, la controladora usa ese espacio libre automáticamente. El Over-Provisioning manual solo resulta útil si quieres impedir físicamente que el sistema operativo o algún programa llene el disco por completo."
+    },
+    {
+      "question": "¿Los SSD con memoria QLC sufren más al llenarse al 90 % que los TLC?",
+      "answer": "Sí, de forma muy notable. Los SSD QLC dependen todavía más de su caché SLC dinámica porque la escritura nativa en celdas de 4 bits es muy lenta (a menudo entre 80 y 150 MB/s). Cuando un SSD QLC supera el 80-85 % de ocupación, esa caché se encoge y las transferencias sostenidas pueden caer por debajo de la velocidad de un disco duro mecánico."
+    },
+    {
+      "question": "¿Dejar espacio sin asignar al formatear ayuda al rendimiento del SSD?",
+      "answer": "Sí. Si al instalar Windows o particionar un SSD nuevo de 1 TB dejas unos 90 GB como 'Espacio no asignado' al final de la unidad, creas un Over-Provisioning permanente a nivel de partición. La controladora lo aprovechará como reserva limpia aunque llenes la unidad C: al 100 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 186,
+  "slug": "convertir-ssd-m2-sata-en-sata-2-5-por-que-no-sirve-nvme",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Convertir M.2 SATA en SATA 2.5\" (y Por Qué NO Sirve para NVMe)",
+  "metaDescription": "Explicación eléctrica de por qué un simple adaptador pasivo solo funciona con discos M.2 SATA B+M Key y jamás con unidades M.2 NVMe PCIe.",
+  "primaryKeyword": "adaptador m2 sata a sata 2 5 nvme funciona",
+  "secondaryKeywords": [
+    "adaptador m2 sata a sata 2 5 nvme funciona paso a paso",
+    "adaptador m2 sata a sata 2 5 nvme funciona espana latinoamerica",
+    "guia adaptador m2 sata a"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SA510 M.2 SATA",
+    "UGREEN CM559 10Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (B+M Key) hacia SATA 2.5\" / USB-C",
+    "interfaceBus": "SATA III 6 Gbps vs PCIe NVMe",
+    "compatibleSystems": "PC de escritorio, Laptops, Carcasas USB",
+    "keyAlert": "Un adaptador pasivo M.2 a SATA 2.5\" NO convierte señales PCIe: si insertas un SSD NVMe, la BIOS nunca lo detectará."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes convertir un SSD M.2 SATA (con dos muescas B+M Key) en un disco SATA de 2.5 pulgadas usando un adaptador pasivo de menos de 10 euros o dólares, porque ambos hablan exactamente el mismo protocolo eléctrico SATA III. En cambio, un adaptador a SATA jamás funcionará con un SSD M.2 NVMe (con una sola muesca M Key), ya que el bus PCIe es incompatible eléctricamente con un puerto SATA convencional.",
+  "products": [
+    {
+      "name": "UGREEN CM559 Carcasa M.2 Dual NVMe y SATA 10 Gbps",
+      "badge": "Solución Externa Universal",
+      "bestFor": "Leer o clonar tanto discos M.2 SATA como M.2 NVMe por USB-C sin equivocarse",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) con chip puente RTL9210B",
+      "speedReadWrite": "1.000 / 950 MB/s (NVMe) | 550 / 500 MB/s (SATA)",
+      "priceRange": "22 € – 30 € / $24 – $32 USD",
+      "keySpecs": [
+        "Controladora dual Realtek RTL9210B compatible con NVMe y SATA",
+        "Instalación sin herramientas con almohadilla térmica incluida",
+        "Soporta formatos M.2 2230, 2242, 2260 y 2280"
+      ],
+      "pros": [
+        "Evita devolver el adaptador si al abrir tu laptop descubres que el SSD era NVMe",
+        "Sirve para clonar o recuperar datos desde Windows, macOS y Linux"
+      ],
+      "cons": [
+        "Funciona por puerto USB externo, no se instala dentro de una bahía interna SATA 2.5\""
+      ],
+      "analysis": "Si tu objetivo es rescatar archivos de un ordenador averiado o clonar un disco M.2 antes de cambiarlo, la UGREEN CM559 elimina por completo el riesgo de comprar el adaptador equivocado. Gracias a su chip puente dual Realtek RTL9210B, detecta automáticamente si la unidad insertada opera bajo protocolo SATA o PCIe NVMe y traduce la señal a USB-C de 10 Gbps. Aunque no convierte el disco en una unidad interna de 2.5 pulgadas, resuelve el 90 % de los escenarios de migración y reutilización de SSD sobrantes.",
+      "queryES": "UGREEN CM559 carcasa M.2 NVMe SATA",
+      "queryUS": "UGREEN M.2 NVMe SATA Enclosure CM559"
+    },
+    {
+      "name": "WD Blue SA510 M.2 SATA 2280",
+      "badge": "Ejemplo M.2 SATA Real",
+      "bestFor": "Portátiles antiguos con ranura M.2 exclusiva para protocolo SATA B+M Key",
+      "interfaceSpec": "M.2 2280 SATA III 6 Gbps (B+M Key)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "45 € – 95 € / $49 – $99 USD",
+      "keySpecs": [
+        "Conector de doble muesca B+M Key compatible con adaptadores pasivos a 2.5\"",
+        "Consumo reducido ideal para laptops clásicas y mini PC",
+        "5 años de garantía limitada Western Digital"
+      ],
+      "pros": [
+        "Totalmente compatible con carcasas adaptadoras pasivas a SATA 2.5\" de 7 mm",
+        "Funciona en ranuras M.2 antiguas que no soportan arranque NVMe"
+      ],
+      "cons": [
+        "Velocidad tope de 560 MB/s, muy por debajo de un SN580 o SN770 NVMe"
+      ],
+      "analysis": "El WD Blue SA510 en formato M.2 es uno de los pocos SSD M.2 SATA vigentes en Amazon y ejemplifica perfectamente qué unidades sí pueden transformarse en un disco de 2.5 pulgadas. Sus dos muescas laterales (B+M Key) conectan directamente las líneas de datos SATA hacia los pines del adaptador pasivo, logrando exactamente los mismos 550 MB/s que un SSD de caja tradicional de 2.5 pulgadas sin necesidad de chips conversores activos ni pérdida de rendimiento.",
+      "queryES": "WD Blue SA510 M.2 SATA",
+      "queryUS": "WD Blue SA510 M.2 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-electrica-sata-vs-nvme",
+      "heading": "Por qué el adaptador pasivo funciona con M.2 SATA pero falla con NVMe",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un adaptador barato de M.2 a SATA de 2.5 pulgadas nace de confundir el formato físico con el protocolo de comunicación. M.2 es únicamente el nombre del conector rectangular pequeño (normalmente de 22 mm de ancho por 80 mm de largo), pero por esos mismos contactos pueden viajar dos idiomas eléctricos completamente distintos: SATA III o PCI Express (NVMe).",
+        "Un adaptador interno de M.2 a SATA 2.5 pulgadas es una placa pasiva de circuito impreso muy sencilla: apenas lleva un conector M.2 soldado, unas pistas de cobre y un conector SATA estándar de datos y alimentación (más un pequeño regulador de 5 V a 3,3 V). No tiene ningún procesador que traduzca protocolos. Como un SSD M.2 SATA ya habla el idioma SATA nativo, el adaptador solo reordena físicamente los cables para que encajen en una bahía de 2.5 pulgadas.",
+        "En cambio, un SSD M.2 NVMe habla directamente con el procesador mediante cuatro carriles PCIe de alta velocidad. Un puerto SATA de placa base o de portátil no tiene líneas PCIe ni conoce el protocolo NVMe, por lo que ningún adaptador pasivo podrá hacer que se comuniquen."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre SSD M.2 SATA y M.2 NVMe al usar adaptadores",
+        "headers": [
+          "Característica",
+          "SSD M.2 SATA",
+          "SSD M.2 NVMe (PCIe)"
+        ],
+        "rows": [
+          [
+            "Muescas del conector",
+            "2 muescas (B+M Key)",
+            "1 muesca a la derecha (M Key)"
+          ],
+          [
+            "Protocolo eléctrico",
+            "SATA III (6 Gbps / AHCI)",
+            "PCIe 3.0 / 4.0 / 5.0 (NVMe)"
+          ],
+          [
+            "¿Sirve adaptador pasivo a SATA 2.5\"?",
+            "Sí, al 100 % sin pérdida de velocidad",
+            "No, imposible eléctricamente"
+          ],
+          [
+            "¿Qué necesita para ir en un PC viejo?",
+            "Adaptador M.2 SATA a 2.5\" (~8 €/$)",
+            "Tarjeta adaptadora PCIe x4 a M.2 (en ranura PCIe)"
+          ],
+          [
+            "¿Cómo usarlo por USB externo?",
+            "Carcasa M.2 SATA o Dual USB-C",
+            "Carcasa M.2 NVMe o Dual USB-C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-identificar-tu-ssd-m2-antes-de-comprar",
+      "heading": "Cómo saber en 10 segundos si tu disco M.2 es SATA o NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un adaptador o una caja conversora por Amazon, basta con mirar físicamente los contactos dorados del SSD o leer su etiqueta frontal. No necesitas conectarlo a ningún ordenador para salir de dudas."
+      ],
+      "bullets": [
+        "Cuenta las muescas en el borde dorado: si tiene dos cortes separados (B+M Key), casi con total seguridad es M.2 SATA (salvo contados modelos antiguos PCIe x2). Si tiene un único corte en el lado derecho (M Key), es NVMe PCIe.",
+        "Lee la etiqueta del fabricante: busca explícitamente las siglas 'SATA 6Gb/s' (como en Crucial MX500 M.2, WD Blue SA510 o Kingston A400 M.2) frente a 'NVMe', 'PCIe Gen3' o 'Gen4'.",
+        "Comprueba la velocidad anunciada: cualquier unidad M.2 que anuncie entre 500 y 560 MB/s es SATA; si supera los 1.500 MB/s (habitualmente 3.500 a 7.400 MB/s), es NVMe."
+      ],
+      "callout": {
+        "label": "Precaución al insertar",
+        "text": "Algunos adaptadores de M.2 SATA a 2.5\" tienen el conector físico con muesca B Key, lo que impide que entre un NVMe M Key. Sin embargo, otros llevan conectores abiertos donde un NVMe sí entra físicamente: nunca fuerces ni conectes un NVMe ahí porque no funcionará y podrías dañar los pines de alimentación."
+      }
+    },
+    {
+      "id": "alternativas-si-tu-disco-es-nvme",
+      "heading": "Qué comprar si tu SSD sobrante es NVMe y quieres aprovecharlo",
+      "level": 2,
+      "paragraphs": [
+        "Si ya comprobaste que tu unidad M.2 es NVMe y te sobra tras ampliar tu laptop o PS5, olvidarte de los puertos SATA 2.5 pulgadas es el primer paso. Tienes dos caminos muy económicos y eficaces para seguir usándola sin pérdida de datos ni bloqueos de BIOS.",
+        "En un PC de escritorio o torre ATX con una ranura PCI Express x4 o x16 libre (donde van las tarjetas gráficas o capturadoras), puedes instalar una tarjeta adaptadora PCIe a M.2 NVMe. Es un adaptador pasivo barato que conecta los cuatro carriles PCIe de la placa base directamente al SSD NVMe, alcanzando su velocidad máxima real de 3.500 o 7.000 MB/s.",
+        "En una laptop o en cualquier equipo donde no haya ranuras PCIe internas disponibles, la mejor salida es montar el disco dentro de una carcasa externa USB-C NVMe (como la UGREEN CM559). Así lo conviertes en un pendrive ultrarrápido de 1.000 MB/s ideal para llevar máquinas virtuales, juegos portátiles o copias de seguridad."
+      ]
+    },
+    {
+      "id": "existe-conversor-activo-nvme-a-sata",
+      "heading": "¿Por qué tampoco existen adaptadores activos baratos de NVMe a SATA?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios buscan un chip conversor con alimentación externa que transforme un M.2 NVMe en SATA 2.5 pulgadas, igual que existen cajas USB-C para NVMe. Técnicamente sería posible diseñar un puente invertido (SATA host hacia PCIe device), pero ningún fabricante comercial lo produce para consumo doméstico porque carece de sentido económico y técnico.",
+        "Integrar un controlador puente complejo en una placa de 2.5 pulgadas costaría más que comprar un SSD SATA nuevo de 500 GB o 1 TB, añadiría latencia extra y caparía un disco de 7.000 MB/s a apenas 550 MB/s. Por esa razón, en el mercado solo encontrarás adaptadores SATA-a-SATA o conversores hacia puertos modernos como USB-C, Thunderbolt o U.2."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierde velocidad un SSD M.2 SATA al meterlo en un adaptador a SATA 2.5\"?",
+      "answer": "No pierde absolutamente nada de velocidad. Como el adaptador simplemente prolonga las pistas eléctricas del bus SATA III hasta el conector estándar de 2.5 pulgadas, el SSD seguirá entregando sus 530–560 MB/s reales tanto en lectura como en escritura."
+    },
+    {
+      "question": "¿Puedo usar un adaptador M.2 SATA a 2.5\" dentro de una PS4 o laptop vieja?",
+      "answer": "Sí, siempre que el adaptador tenga formato estándar de 2.5 pulgadas y un grosor de 7 mm o 9,5 mm con carcasa protectora cerrada. En PS4 o portátiles antiguos funciona exactamente igual que cualquier SSD SATA 2.5\" convencional."
+    },
+    {
+      "question": "¿Qué pasa si conecto por error un SSD M.2 SATA en una carcasa exclusiva para NVMe?",
+      "answer": "En una carcasa exclusiva para NVMe (chip JMS583 o ASM2362), el SSD M.2 SATA simplemente no aparecerá en Windows ni en macOS. Por eso conviene comprar carcasas con controlador dual como el RTL9210B, compatibles con ambos protocolos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

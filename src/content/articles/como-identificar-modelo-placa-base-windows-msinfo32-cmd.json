@@ -1,0 +1,202 @@
+{
+  "id": 44,
+  "slug": "como-identificar-modelo-placa-base-windows-msinfo32-cmd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Identificar el Modelo Exacto de tu Placa Base en Windows",
+  "metaDescription": "Usa `msinfo32` y un comando de CMD para sacar el nombre exacto de tu motherboard y comprobar cuántas ranuras M.2 Gen3/Gen4/Gen5 admite.",
+  "primaryKeyword": "como saber modelo placa base windows msinfo32",
+  "secondaryKeywords": [
+    "como saber modelo placa base windows msinfo32 paso a paso",
+    "como saber modelo placa base windows msinfo32 espana latinoamerica",
+    "guia como saber modelo placa"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / SATA III 2.5\"",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 NVMe & SATA",
+    "compatibleSystems": "PC de escritorio y Laptops Windows 10/11",
+    "keyAlert": "Una placa PCIe 3.0 acepta SSD PCIe 4.0, pero limita su velocidad real a ~3.500 MB/s"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué placa base tiene tu PC o laptop en segundos sin abrir la tapa, pulsa Windows + R, escribe msinfo32 y revisa los campos Fabricante de la placa base y Producto de la placa base. Si aparecen en blanco o genéricos, ejecuta en CMD el comando wmic baseboard get product,manufacturer,version o la instrucción equivalente en PowerShell para consultar la tabla SMBIOS real.",
+  "products": [
+    {
+      "name": "WD Blue SN580 1 TB NVMe PCIe 4.0",
+      "badge": "Opción Segura Universal",
+      "bestFor": "PCs y portátiles con ranura M.2 PCIe 3.0 o 4.0 que buscan equilibrio térmico y precio contenido",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD",
+      "keySpecs": [
+        "Controladora Western Digital Polaris 3 sin DRAM (HMB)",
+        "Memoria BiCS5 112-layer TLC NAND",
+        "600 TBW de resistencia y 5 años de garantía"
+      ],
+      "pros": [
+        "Retrocompatible con placas base PCIe 3.0 sin perder estabilidad",
+        "Consumo muy bajo y temperaturas contenidas en laptops sin disipador",
+        "Rendimiento sostenido sólido gracias a su caché nCache 4.0"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s de los modelos Gen4 de gama alta",
+        "Carece de memoria DRAM dedicada en el PCB"
+      ],
+      "analysis": "Si tras consultar msinfo32 descubres que tu placa base o laptop solo admite PCIe 3.0 x4 o buscas ampliar una segunda ranura M.2 sin generar calor extra, el WD Blue SN580 es la compra más sensata. Funciona a ~3.500 MB/s en equipos Gen3 y supera los 4.100 MB/s en placas Gen4 modernas, manteniendo un consumo reducido ideal para portátiles delgados.",
+      "queryES": "WD Blue SN580 1TB SSD NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO 2 TB NVMe PCIe 4.0",
+      "badge": "Máximo Rendimiento Gen4",
+      "bestFor": "Placas base de escritorio PCIe 4.0 o 5.0 con disipador M.2 para edición 4K y cargas pesadas",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "155 € – 185 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal 8 nm con DRAM LPDDR4 de 2 GB",
+        "Memoria Samsung V-NAND TLC de 176 capas",
+        "1.200 TBW en la versión de 2 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura prácticamente el techo teórico de las ranuras PCIe 4.0 x4",
+        "Eficiencia energética mejorada frente al 980 PRO",
+        "Caché DRAM dedicada para IOPS aleatorios muy altos"
+      ],
+      "cons": [
+        "Desperdiciado si tu motherboard solo soporta PCIe 3.0",
+        "Precio por terabyte superior al de unidades sin DRAM"
+      ],
+      "analysis": "Cuando confirmas en el manual de tu placa base que al menos una ranura M.2 está cableada a PCIe 4.0 x4 directo al procesador, el Samsung 990 PRO aprovecha cada megabyte por segundo del bus. Es especialmente recomendable para estaciones de trabajo, compilación y edición de vídeo pesada en PC de sobremesa con disipador integrado en la placa.",
+      "queryES": "Samsung 990 PRO 2TB NVMe M.2",
+      "queryUS": "Samsung 990 PRO 2TB PCIe 4.0 NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-1-msinfo32-paso-a-paso",
+      "heading": "Método 1: Usar msinfo32 para ver tu placa base al instante",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un SSD M.2 NVMe o un disco SATA, necesitas saber exactamente qué placa base (motherboard) monta tu ordenador. Comprar un SSD PCIe 4.0 o 5.0 para un equipo que solo tiene ranuras M.2 SATA o PCIe 3.0 te hará gastar dinero de más o incluso terminar con una unidad incompatible.",
+        "Windows incluye la herramienta Información del sistema (`msinfo32.exe`), que lee los datos grabados en el firmware UEFI/BIOS sin instalar software de terceros. Es el método más rápido tanto en PC de escritorio ensamblados como en portátiles de marca."
+      ],
+      "bullets": [
+        "Pulsa la combinación de teclas Windows + R para abrir la ventana Ejecutar.",
+        "Escribe msinfo32 y presiona Enter (o haz clic en Aceptar).",
+        "En la columna derecha de Resumen del sistema, busca las tres líneas consecutivas: Fabricante de la placa base, Producto de la placa base y Versión de la placa base.",
+        "Anota también el campo Modelo del sistema si usas un portátil (por ejemplo, HP Pavilion Laptop 15-eh1xxx o Lenovo IdeaPad 3 15ALC6), ya que en laptops el manual técnico se busca por modelo de equipo."
+      ],
+      "callout": {
+        "label": "Dato Clave en Laptops",
+        "text": "En muchos portátiles HP, Dell o Lenovo, el campo Producto de la placa base muestra un código interno de placa (como 88D0 o LNVNB161216). En esos casos, el dato útil para buscar las ranuras M.2 en la web oficial del fabricante es Modelo del sistema."
+      }
+    },
+    {
+      "id": "metodo-2-cmd-y-powershell",
+      "heading": "Método 2: Comandos en CMD y PowerShell si msinfo32 falla",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones, Windows muestra valores como To be filled by O.E.M. o deja las líneas en blanco en msinfo32. Cuando ocurre esto, consultar directamente la clase Win32_BaseBoard mediante la consola de comandos suele devolver el identificador real grabado en el chip BIOS.",
+        "Ten en cuenta que Microsoft comenzó a retirar la herramienta `wmic` en las compilaciones más recientes de Windows 11 (24H2 en adelante). Por eso conviene conocer tanto el comando clásico de CMD como su equivalente moderno en PowerShell, que funciona en cualquier versión actual."
+      ],
+      "table": {
+        "caption": "Comandos rápidos para identificar la placa base en Windows 10 y Windows 11",
+        "headers": [
+          "Consola",
+          "Comando exacto",
+          "Qué información devuelve",
+          "Compatibilidad"
+        ],
+        "rows": [
+          [
+            "CMD (Clásico)",
+            "wmic baseboard get product,manufacturer,version",
+            "Marca, modelo exacto de PCB y revisión",
+            "Windows 10 y Windows 11 hasta 23H2"
+          ],
+          [
+            "PowerShell (Moderno)",
+            "Get-CimInstance Win32_BaseBoard | Format-List Manufacturer,Product,Version",
+            "Los mismos datos SMBIOS mediante CIM",
+            "Windows 10 y todas las versiones de Windows 11"
+          ],
+          [
+            "PowerShell (Modelo Laptop)",
+            "Get-CimInstance Win32_ComputerSystem | Select Manufacturer,Model",
+            "Modelo comercial completo del portátil o PC OEM",
+            "Equipos HP, Lenovo, Acer, ASUS, Dell"
+          ],
+          [
+            "DXDiag (Interfaz gráfica)",
+            "dxdiag (en Windows + R)",
+            "Fabricante y modelo del sistema junto a versión de BIOS",
+            "Todas las versiones de Windows"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-leer-manual-placa-ranuras-m2",
+      "heading": "Cómo comprobar cuántas ranuras M.2 y qué PCIe soporta tu placa",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tengas el nombre exacto (por ejemplo, ASUS TUF GAMING B550-PLUS o MSI PRO B760M-P DDR4), búscalo en Google añadiendo la palabra specs o manual PDF. Entra únicamente en la página oficial del fabricante y ve al apartado Storage (Almacenamiento) de la ficha técnica.",
+        "No te fijes solo en cuántas ranuras M.2 tiene la placa; revisa cómo están cableadas. Muchas motherboards de gama media desactivan dos puertos SATA cuando instalas un SSD en la segunda ranura M.2, o limitan el segundo zócalo a PCIe 3.0 x2 (la mitad de ancho de banda que x4)."
+      ],
+      "bullets": [
+        "M.2 Key M PCIe x4: es la ranura estándar para SSD NVMe rápidos (Gen3 hasta ~3.500 MB/s, Gen4 hasta ~7.500 MB/s, Gen5 hasta ~14.500 MB/s).",
+        "M.2 SATA únicamente: habitual en laptops antiguos (2015-2018). Si conectas un SSD NVMe en una ranura cableada solo para SATA, el sistema no lo detectará.",
+        "Factor de forma físico: verifica que admita 2280 (80 mm de largo). Algunos ultrabooks y consolas portátiles solo aceptan 2230 o 2242.",
+        "Líneas compartidas: comprueba en el manual si el segundo puerto M.2 comparte ancho de banda con puertos SATA 5/6 o con la ranura PCIe secundaria."
+      ]
+    },
+    {
+      "id": "alternativas-si-sigue-sin-aparecer",
+      "heading": "Qué hacer si la BIOS oculta el nombre de la placa",
+      "level": 2,
+      "paragraphs": [
+        "En PCs premontados de oficina o equipos chinos económicos con placas genéricas X79/X99, la tabla SMBIOS puede estar vacía incluso en PowerShell. En ese escenario, tienes dos vías rápidas: descargar CPU-Z (pestaña Mainboard, donde muestra el chipset exacto como B550, H610 o HM470) o mirar la serigrafía blanca impresa directamente sobre el circuito de la placa base.",
+        "Conocer el chipset ya te da una pista enorme: por ejemplo, las placas Intel serie 400/500 suelen combinar PCIe 3.0 y 4.0 según la generación de CPU, mientras que las placas AM4 B450 se quedan en PCIe 3.0 x4 para su ranura M.2 principal. Aun así, confirmar el modelo físico evita errores al elegir capacidad, disipador y protocolo."
+      ],
+      "callout": {
+        "label": "Regla de Retrocompatibilidad",
+        "text": "Un SSD NVMe PCIe 4.0 siempre funciona dentro de una ranura M.2 PCIe 3.0 x4 (y viceversa), ajustando su velocidad al límite del puerto más lento. Lo único que NO es intercambiable entre sí es un SSD M.2 SATA y una ranura exclusivamente NVMe sin soporte SATA."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo saber qué tipo de SSD soporta mi placa base sin abrir el PC?",
+      "answer": "Sí. Obteniendo el modelo exacto de placa base con msinfo32 o PowerShell (o el modelo comercial del portátil) y consultando su hoja de especificaciones oficial en línea, sabrás cuántas ranuras M.2 tiene, qué longitudes admite (2280, 2242 o 2230) y si aceptan protocolo NVMe, SATA o ambos."
+    },
+    {
+      "question": "¿Por qué el comando wmic no funciona en mi Windows 11?",
+      "answer": "Microsoft eliminó WMIC por defecto en las compilaciones recientes de Windows 11 como Windows 11 24H2. En su lugar, abre PowerShell y ejecuta Get-CimInstance Win32_BaseBoard | Format-List Manufacturer,Product,Version para obtener exactamente los mismos datos de la placa base."
+    },
+    {
+      "question": "Si msinfo32 dice que mi placa es PCIe 3.0, ¿puedo poner un SSD PCIe 4.0?",
+      "answer": "Sí, la interfaz PCIe es retrocompatible. Un SSD PCIe 4.0 como el WD Blue SN580 o el Samsung 990 PRO funcionará sin problemas en una ranura M.2 NVMe PCIe 3.0 x4, aunque su velocidad máxima quedará limitada al techo del bus PCIe 3.0 (alrededor de 3.500 MB/s)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 162,
+  "slug": "como-detectar-microsd-o-ssd-falso-h2testw-validrive",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Detectar Tarjetas microSD y SSD Falsos con H2testw y ValiDrive",
+  "metaDescription": "Comprueba en minutos si una tarjeta o disco barato tiene capacidad trucada antes de guardar tus juegos o fotos y perderlos para siempre.",
+  "primaryKeyword": "como saber si microsd o ssd es falso h2testw",
+  "secondaryKeywords": [
+    "como saber si microsd o ssd es falso h2testw paso a paso",
+    "como saber si microsd o ssd es falso h2testw espana latinoamerica",
+    "guia como saber si microsd"
+  ],
+  "amazonBrandsModels": [
+    "SanDisk Extreme microSDXC A2",
+    "Samsung PRO Plus microSDXC"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "microSDXC / SSD externo USB / Pendrive",
+    "interfaceBus": "Prueba de escritura y lectura real en sectores",
+    "compatibleSystems": "Windows 10/11 (H2testw, ValiDrive) / macOS y Linux (F3)",
+    "keyAlert": "Una tarjeta o SSD falso siempre muestra la capacidad falsa en Windows; solo escribiendo y verificando datos reales se descubre la estafa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si una microSD o un SSD externo es falso, nunca confíes en la capacidad que muestra el Explorador de Windows, ya que el controlador puede estar trucado. Usa ValiDrive para un escaneo rápido destructivo en 1-3 minutos o H2testw (escribiendo y verificando toda la capacidad disponible) para confirmar el tamaño real exacto antes de guardar fotos o juegos.",
+  "products": [
+    {
+      "name": "SanDisk Extreme microSDXC 256GB / 512GB A2 V30",
+      "badge": "Referencia Original Consolas",
+      "bestFor": "Nintendo Switch, Steam Deck, cámaras 4K y drones comprando siempre a vendedor oficial.",
+      "interfaceSpec": "UHS-I U3 / V30 / A2",
+      "speedReadWrite": "Hasta 190 / 130 MB/s (lector propietario)",
+      "priceRange": "24 € – 48 € / USD (256 GB - 512 GB)",
+      "keySpecs": [
+        "Clasificación A2 para carga rápida de aplicaciones y juegos",
+        "Certificación V30 para grabación de vídeo 4K sin cortes",
+        "Resistente al agua, golpes, rayos X y temperaturas extremas"
+      ],
+      "pros": [
+        "Excelente velocidad de lectura y escritura aleatoria en Steam Deck y Switch",
+        "Garantía limitada de por vida en múltiples regiones (verificando originalidad)",
+        "Amplia disponibilidad en tiendas oficiales verificadas"
+      ],
+      "cons": [
+        "Es uno de los modelos más falsificados en marketplaces de terceros por su alta popularidad"
+      ],
+      "analysis": "La serie SanDisk Extreme A2 es una de las tarjetas más equilibradas para ampliar consolas portátiles como Steam Deck, ROG Ally o Nintendo Switch, pero precisamente por su fama es el blanco favorito de los falsificadores. Al comprarla en Amazon, asegúrate de que en la ficha aparezca 'Vendido y enviado por Amazon' o por la tienda oficial de SanDisk, y pásale ValiDrive nada más sacarla del blíster para confirmar sus 256 GB o 512 GB reales.",
+      "queryES": "SanDisk Extreme microSDXC A2",
+      "queryUS": "SanDisk Extreme microSDXC A2"
+    },
+    {
+      "name": "Samsung PRO Plus microSDXC 256GB / 512GB",
+      "badge": "Alta Fiabilidad",
+      "bestFor": "Usuarios que buscan durabilidad en consolas portátiles y cámaras con excelente control de calidad.",
+      "interfaceSpec": "UHS-I U3 / V30 / A2",
+      "speedReadWrite": "Hasta 180 / 130 MB/s",
+      "priceRange": "25 € – 50 € / USD (256 GB - 512 GB)",
+      "keySpecs": [
+        "NAND fabricada íntegramente por Samsung",
+        "Certificación A2 y V30 para vídeo 4K y juegos",
+        "Incluye adaptador SD en la mayoría de paquetes"
+      ],
+      "pros": [
+        "Consistencia térmica y de velocidad muy estable en descargas largas",
+        "Herramienta oficial Samsung Magician compatible para verificar autenticidad",
+        "10 años de garantía limitada"
+      ],
+      "cons": [
+        "Requiere un lector UHS-I compatible con DDR200 para alcanzar los 180 MB/s máximos"
+      ],
+      "analysis": "La Samsung PRO Plus ofrece una ventaja añadida frente a otras tarjetas microSD: puede verificarse directamente mediante el software oficial Samsung Magician en Windows cuando se conecta a través de un lector USB compatible, además de superar sin despeinarse las pruebas de H2testw. Su velocidad sostenida de escritura resulta ideal para instalar juegos pesados en consolas portátiles o grabar vídeo continuo sin caídas de fotogramas.",
+      "queryES": "Samsung PRO Plus microSDXC",
+      "queryUS": "Samsung PRO Plus microSDXC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-estafa-capacidad-trucada",
+      "heading": "Cómo funciona la estafa de las microSD y SSD externos falsos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un SSD externo de '4 TB' por 25 euros o una microSD de '1 TB' a precio de saldo, el estafador no ha fabricado memoria barata: ha reprogramado el firmware del controlador USB o SD. En realidad, dentro suele haber una memoria vieja de 16 GB, 32 GB o 64 GB (o una microSD pegada con silicona dentro de una carcasa de SSD con una tuerca para dar peso).",
+        "Al enchufarla, Windows, macOS o tu consola leen el tamaño que reporta el firmware manipulado y muestran alegremente 950 GB libres. El problema aparece cuando superas la capacidad física real: el controlador empieza a sobrescribir los sectores iniciales o a devolver datos corruptos. Tus fotos y partidas guardadas desaparecen sin previo aviso aunque los iconos de las carpetas sigan visibles."
+      ],
+      "bullets": [
+        "Señal de alerta #1: precios imposibles (por ejemplo, SSD de 2 TB o 4 TB por debajo de 40 €/$).",
+        "Señal de alerta #2: marcas genéricas o cajas que imitan a Samsung, SanDisk o Kingston con tipografías ligeramente borrosas.",
+        "Señal de alerta #3: velocidades de escritura por debajo de 10-15 MB/s al copiar archivos grandes en un puerto USB 3.0."
+      ],
+      "table": {
+        "caption": "Comparativa de herramientas gratuitas para detectar almacenamiento falso",
+        "headers": [
+          "Herramienta",
+          "Sistema operativo",
+          "Velocidad de prueba",
+          "¿Borra los datos?",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "ValiDrive (GRC)",
+            "Windows",
+            "Muy rápida (1 a 3 minutos)",
+            "Sí (prueba en unidad vacía)",
+            "Descartar estafas al instante nada más abrir el paquete"
+          ],
+          [
+            "H2testw",
+            "Windows",
+            "Lenta (llena el 100% del disco)",
+            "No borra archivos previos, pero llena el espacio libre",
+            "Certificar hasta el último megabyte de capacidad real"
+          ],
+          [
+            "F3 (Fight Flash Fraud)",
+            "macOS y Linux",
+            "Lenta (equivalente a H2testw)",
+            "Llena el espacio libre con archivos de prueba",
+            "Usuarios de Mac o Linux / Steam Deck en modo escritorio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "validar-al-instante-con-validrive",
+      "heading": "Método rápido: comprobar una unidad en 2 minutos con ValiDrive",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de recibir un SSD externo o una tarjeta microSD de 512 GB o 1 TB, probar toda su superficie con programas tradicionales puede tardar varias horas por USB 2.0 o lectores lentos. ValiDrive, creado por Gibson Research Corporation, resuelve este cuello de botella muestreando 576 sectores distribuidos por toda la supuesta capacidad de la unidad.",
+        "Descarga el ejecutable portátil (no requiere instalación), asegúrate de que la tarjeta o disco esté vacío porque realiza escrituras directas en bloques aleatorios, y pulsa 'Check Drive'. En menos de dos minutos verás un mapa de cuadrados verdes y rojos: si aparece un solo bloque rojo o un error de escritura/lectura, la unidad es falsa o está defectuosa. Devuélvela inmediatamente."
+      ],
+      "callout": {
+        "label": "Precaución con ValiDrive",
+        "text": "ValiDrive solo analiza unidades conectadas por USB (lectores de tarjetas o SSD externos) y advierte si detecta particiones activas para evitar pérdidas accidentales, pero úsalo siempre en tarjetas o discos recién comprados sin datos personales."
+      }
+    },
+    {
+      "id": "verificacion-completa-paso-a-paso-h2testw",
+      "heading": "Método definitivo: verificación completa paso a paso con H2testw",
+      "level": 2,
+      "paragraphs": [
+        "H2testw es el estándar histórico de referencia porque no muestrea zonas al azar: llena absolutamente todo el espacio disponible con archivos numerados de 1 GB (.h2w) y luego los lee uno por uno comprobando que cada bit coincide exactamente con lo escrito.",
+        "Para usarlo en Windows, formatea primero la tarjeta o SSD en exFAT o NTFS para que quede vacío. Abre H2testw, cambia el idioma a English si te resulta más cómodo, pulsa 'Select target' para elegir la letra de tu microSD o SSD, deja marcada la opción 'all available space' y haz clic en 'Write + Verify'."
+      ],
+      "bullets": [
+        "Si al terminar ves el mensaje 'Test finished without errors', la capacidad es 100% real y la unidad está sana.",
+        "Si ves 'The media is likely to be defective' indicando cuántos megabytes fueron válidos y cuántos se perdieron (por ejemplo, 'Only 31.2 GByte of 1000 GByte tested, data lost'), tienes una prueba irrefutable para abrir una disputa de devolución en Amazon o AliExpress.",
+        "Guarda una captura de pantalla del resultado de H2testw como evidencia para el soporte de la tienda."
+      ]
+    },
+    {
+      "id": "alternativa-mac-y-steam-deck-f3",
+      "heading": "Cómo hacer la misma comprobación en Mac o Steam Deck (F3)",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un Mac o quieres comprobar la tarjeta directamente desde el modo escritorio de una Steam Deck (Linux), H2testw no es compatible de forma nativa. En su lugar existe F3 (Fight Flash Fraud), la alternativa de código abierto que sigue exactamente la misma lógica de escritura y verificación.",
+        "En macOS puedes instalarlo en segundos desde la Terminal con Homebrew ejecutando 'brew install f3'. Después solo tienes que lanzar el comando 'f3write /Volumes/NOMBRE_UNIDAD' seguido de 'f3read /Volumes/NOMBRE_UNIDAD' para obtener el informe exacto de sectores reales y corruptos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿H2testw puede dañar mi tarjeta microSD o SSD si lo ejecuto una vez?",
+      "answer": "No. Escribir una sola pasada completa consume únicamente un ciclo de escritura (1 P/E cycle) de las celdas NAND, mientras que una memoria flash moderna soporta cientos o miles de ciclos completos. Es totalmente seguro realizar esta comprobación al estrenar una unidad."
+    },
+    {
+      "question": "¿Por qué H2testw dice que mi tarjeta de 128 GB solo tiene unos 119 GB disponibles?",
+      "answer": "Es completamente normal y no indica falsificación. Los fabricantes miden 1 GB como 1.000 millones de bytes (sistema decimal), mientras que Windows mide GiB en base binaria (1.073 millones de bytes). Por eso 128 GB equivalen aproximadamente a 119 GiB reales."
+    },
+    {
+      "question": "¿Sirve CrystalDiskInfo para detectar un SSD externo falso?",
+      "answer": "A veces ayuda a levantar sospechas si muestra un modelo genérico o lecturas SMART incoherentes, pero muchos discos falsos bloquean o falsifican también la información SMART. La única prueba infalible es escribir y verificar datos reales con ValiDrive o H2testw."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

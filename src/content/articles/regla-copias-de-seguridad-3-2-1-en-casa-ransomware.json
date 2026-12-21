@@ -1,0 +1,183 @@
+{
+  "id": 248,
+  "slug": "regla-copias-de-seguridad-3-2-1-en-casa-ransomware",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Regla de Copias de Seguridad 3-2-1 en Casa Contra Ransomware",
+  "metaDescription": "Cómo combinar tu SSD interno, un disco duro externo desconectado (air-gapped) y respaldo en la nube para no perder jamás fotos ni trabajo.",
+  "primaryKeyword": "regla copias de seguridad 3 2 1 en casa",
+  "secondaryKeywords": [
+    "regla copias de seguridad 3 2 1 en casa paso a paso",
+    "regla copias de seguridad 3 2 1 en casa espana latinoamerica",
+    "guia regla copias de seguridad"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "WD My Passport"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Interno + HDD Externo + Nube",
+    "interfaceBus": "NVMe / USB 3.0 / Red",
+    "compatibleSystems": "Windows, macOS, NAS Synology/QNAP",
+    "keyAlert": "Un disco externo siempre enchufado por USB NO te protege frente al ransomware: debe desconectarse tras copiar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla 3-2-1 consiste en mantener al menos 3 copias de tus archivos importantes, almacenadas en 2 tipos de soporte distintos (por ejemplo, el SSD interno de tu PC y un disco duro externo) y con 1 copia fuera de casa (en la nube o en un disco guardado en otra ubicación). Desconectar físicamente el disco externo tras cada respaldo bloquea el ransomware.",
+  "products": [
+    {
+      "name": "WD Elements Portable",
+      "badge": "Respaldo Económico",
+      "bestFor": "Copias manuales o semanales desconectadas (air-gapped) de gran capacidad",
+      "interfaceSpec": "USB 3.0 / 2.5\" HDD",
+      "speedReadWrite": "110 – 130 MB/s",
+      "priceRange": "65 € – 150 € / USD",
+      "keySpecs": [
+        "Capacidades de 1 TB hasta 5 TB en formato compacto sin fuente externa",
+        "Alimentación directa por el puerto USB",
+        "Funcionamiento sencillo tipo Plug & Play en Windows y Mac"
+      ],
+      "pros": [
+        "Coste por terabyte muy bajo para guardar archivos históricos y fotos familiares",
+        "Sin software intrusivo obligatorio ni configuraciones complejas"
+      ],
+      "cons": [
+        "No incluye cifrado por hardware integrado (requiere BitLocker o FileVault)",
+        "Más sensible a golpes que un SSD si se transporta con frecuencia"
+      ],
+      "analysis": "El WD Elements Portable es el candidato clásico para cumplir la segunda copia física de la regla 3-2-1 sin gastar de más. Su punto fuerte es la sencillez: lo conectas una vez a la semana para ejecutar tu copia incremental de documentos y fotos, lo expulsas de forma segura y lo guardas en un cajón desconectado de la corriente y de la red (aislamiento air-gapped).",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable External Hard Drive"
+    },
+    {
+      "name": "WD My Passport",
+      "badge": "Con Cifrado Hardware",
+      "bestFor": "Copias externas que vas a guardar fuera de casa (oficina o casa de un familiar)",
+      "interfaceSpec": "USB 3.0 / 2.5\" HDD",
+      "speedReadWrite": "110 – 135 MB/s",
+      "priceRange": "75 € – 165 € / USD",
+      "keySpecs": [
+        "Cifrado por hardware AES de 256 bits con protección por contraseña",
+        "Incluye software de respaldo programado WD Backup / Acronis",
+        "Diseño compacto disponible de 1 TB a 6 TB"
+      ],
+      "pros": [
+        "Protege tus datos con contraseña si dejas el disco en casa de un familiar u oficina",
+        "Disponible en varios colores para diferenciar discos de rotación semanal"
+      ],
+      "cons": [
+        "Requiere recordar la contraseña maestra: si la pierdes, los datos son irrecuperables",
+        "Puerto Micro-B propietario en la carcasa en la mayoría de versiones estándar"
+      ],
+      "analysis": "Si vas a cumplir la parte externa de la regla 3-2-1 llevando un disco duro físico a tu oficina o a casa de un familiar en lugar de pagar una suscripción en la nube, el WD My Passport añade cifrado por hardware AES-256 integrado. De este modo, si alguien extravía o accede físicamente a la unidad fuera de tu vivienda, tus archivos financieros y fotografías privadas permanecerán ilegibles.",
+      "queryES": "WD My Passport disco duro externo",
+      "queryUS": "WD My Passport Portable External Hard Drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-practico-regla-3-2-1",
+      "heading": "Qué significa exactamente 3-2-1 y por qué un solo disco externo no basta",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas creen tener una copia de seguridad segura porque copian sus fotos a un disco duro externo y luego las borran del ordenador para liberar espacio. En realidad, eso no es una copia de seguridad: sigue habiendo una única copia en un único dispositivo. Si ese disco cae al suelo o sufre un fallo eléctrico, los recuerdos desaparecen para siempre.",
+        "La regla 3-2-1 resuelve cualquier punto único de fallo con una estructura matemática sencilla: 3 copias totales de cada archivo crítico (el original más dos respaldos), almacenadas en al menos 2 medios físicos diferentes (por ejemplo, el SSD NVMe de tu portátil y un HDD externo de 2.5 pulgadas o un NAS), con al menos 1 copia ubicada fuera de tu domicilio para sobrevivir a incendios, robos o inundaciones."
+      ],
+      "bullets": [
+        "3 copias: tus datos activos en el PC/Mac + 1 copia local rápida + 1 copia externa o remota.",
+        "2 soportes distintos: evita que un fallo de firmware o un defecto de lote en un mismo modelo destruya dos copias a la vez.",
+        "1 copia fuera de casa (off-site): imprescindible frente a desastres físicos en la vivienda."
+      ]
+    },
+    {
+      "id": "por-que-el-ransomware-cifra-discos-conectados",
+      "heading": "Cómo actúa el ransomware y el valor del aislamiento físico (air-gap)",
+      "level": 2,
+      "paragraphs": [
+        "El ransomware moderno está programado para buscar mucho más allá de la carpeta Documentos. En cuanto infecta un equipo Windows o Mac, escanea automáticamente todas las letras de unidad asignadas (D:, E:, F:), las carpetas de red compartidas de un NAS doméstico e incluso carpetas locales sincronizadas con servicios en la nube que no tengan historial de versiones.",
+        "Si dejas tu disco duro externo enchufado permanentemente por USB para que Windows File History o Time Machine copien cada hora, el virus cifrará tanto tu SSD interno como tu disco de respaldo en cuestión de minutos. La defensa más económica y eficaz en casa es el aislamiento físico o air-gap: conectar el disco externo solo durante el proceso de copia y desenchufar el cable USB inmediatamente después."
+      ],
+      "callout": {
+        "label": "Error Crítico",
+        "text": "Un arreglo RAID 1 o RAID 5 en un NAS tampoco es una copia de seguridad frente a ransomware ni borrados accidentales: cualquier archivo cifrado o eliminado en una unidad se replica instantáneamente en los demás discos del RAID."
+      }
+    },
+    {
+      "id": "escenarios-para-montar-tu-3-2-1-en-casa",
+      "heading": "Dos formas prácticas de montar tu sistema 3-2-1 según tu presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un servidor empresarial para aplicar este método en casa. Dependiendo de cuántos terabytes manejes y de si prefieres pagar una cuota mensual en la nube o usar rotación de discos físicos, existen dos esquemas muy fáciles de mantener sin perder tiempo cada semana."
+      ],
+      "table": {
+        "caption": "Esquemas recomendados para implementar la regla 3-2-1 en el hogar",
+        "headers": [
+          "Elemento de la regla",
+          "Esquema A: PC + HDD Externo + Nube",
+          "Esquema B: PC + NAS + HDD Off-site"
+        ],
+        "rows": [
+          [
+            "Copia 1 (Original)",
+            "SSD interno del PC / Mac",
+            "SSD interno del PC / Mac"
+          ],
+          [
+            "Copia 2 (Local, otro medio)",
+            "HDD externo USB desconectado tras copiar",
+            "NAS doméstico (Synology/QNAP) con snapshots inmutables"
+          ],
+          [
+            "Copia 3 (Fuera de casa)",
+            "Nube con historial de versiones (Backblaze / OneDrive / iCloud)",
+            "Segundo HDD externo cifrado guardado en casa de un familiar"
+          ],
+          [
+            "Protección frente a ransomware",
+            "Muy alta (HDD desconectado + versionado nube)",
+            "Máxima (snapshots inmutables + disco externo aislado)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "automatizar-sin-complicaciones-y-probar-restauracion",
+      "heading": "Herramientas gratuitas para automatizar y la regla de probar la restauración",
+      "level": 2,
+      "paragraphs": [
+        "Una estrategia de respaldo falla si depende de copiar carpetas manualmente arrastrando iconos, porque tarde o temprano olvidarás actualizar una subcarpeta o duplicarás cientos de gigabytes. En macOS, Time Machine realiza copias incrementales automáticas cada vez que conectas tu disco externo. En Windows, puedes usar el Historial de archivos nativo o programas gratuitos y fiables como FreeFileSync (en modo espejo o actualización) o Veeam Agent for Microsoft Windows.",
+        "Por último, una copia de seguridad que nunca has verificado es solo una suposición. Cada tres o seis meses, elige al azar un par de carpetas antiguas en tu disco externo y en tu nube, ábrelas y comprueba que las fotografías y documentos se leen sin errores. También conviene revisar anualmente el estado S.M.A.R.T. de tus discos duros con CrystalDiskInfo para detectar sectores reasignados antes de que fallen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sincronizar mis carpetas con Google Drive, OneDrive o Dropbox ya cuenta como copia 3-2-1?",
+      "answer": "Solo parcialmente y con matices. La sincronización instantánea replica también los borrados accidentales y los archivos cifrados por ransomware. Para que la nube cuente como copia de seguridad real, debe ofrecer historial de versiones (al menos 30 días para revertir un ataque) y combinarse con un disco local separado."
+    },
+    {
+      "question": "¿Es mejor usar un HDD externo o un SSD externo para la copia de seguridad guardada en un cajón?",
+      "answer": "Para copias que permanecen desconectadas durante meses, un HDD mecánico tradicional es más recomendable que un SSD económico. Los HDD conservan los datos magnéticos durante muchos años sin electricidad, mientras que los SSD pueden perder carga en sus celdas NAND si pasan más de un año o dos completamente apagados."
+    },
+    {
+      "question": "¿Qué hago si solo tengo un portátil con 512 GB y no quiero pagar nube?",
+      "answer": "Compra dos discos duros externos de 1 TB o 2 TB (como un WD Elements y un WD My Passport cifrado). Haz copia semanal en el primero y guárdalo en casa; cada mes actualiza el segundo y déjalo guardado en tu oficina o en casa de un familiar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

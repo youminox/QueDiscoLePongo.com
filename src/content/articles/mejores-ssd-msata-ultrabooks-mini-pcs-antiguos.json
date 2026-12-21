@@ -1,0 +1,245 @@
+{
+  "id": 253,
+  "slug": "mejores-ssd-msata-ultrabooks-mini-pcs-antiguos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Mejores SSD mSATA para Revivir Ultrabooks y Mini PCs Antiguos",
+  "metaDescription": "Modelos mSATA (30×50 mm) fiables en Amazon para ThinkPad clásicos, Dell Latitude antiguos e Intel NUC de primera generación.",
+  "primaryKeyword": "mejores ssd msata",
+  "secondaryKeywords": [
+    "mejores ssd msata espana",
+    "mejores ssd msata latinoamerica",
+    "comparativa mejores ssd msata amazon"
+  ],
+  "amazonBrandsModels": [
+    "Transcend MSA230S mSATA",
+    "Kingston mSATA",
+    "Dogfish mSATA TLC",
+    "Samsung 860 EVO mSATA"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "mSATA (MO-300A, 30 × 50,8 mm)",
+    "interfaceBus": "SATA III 6 Gbps (retrocompatible SATA II 3 Gbps)",
+    "compatibleSystems": "ThinkPad X220/X230/T430, Dell Latitude E6430/E7440, Intel NUC antiguos",
+    "keyAlert": "No confundir con M.2 (22 mm) ni con tarjetas Wi-Fi Mini PCIe; aunque comparten conector físico, requieren pinout SATA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El formato mSATA está prácticamente retirado de los equipos modernos, pero sigue siendo la única vía para ampliar ultrabooks de 2011 a 2015 y los primeros Intel NUC. Hoy la compra más segura y fácil de encontrar nueva con garantía es el Transcend MSA230S mSATA, gracias a su memoria 3D TLC y caché DRAM dedicada. El Kingston mSATA (KC600) es su alternativa directa con cifrado por hardware, mientras que el Samsung 860 EVO mSATA solo compensa si lo hallas a precio razonable.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD mSATA (30 × 50 mm) disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Caché DRAM",
+      "Memoria NAND",
+      "Lectura / Escritura máx.",
+      "Disponibilidad / Perfil"
+    ],
+    "rows": [
+      [
+        "Transcend MSA230S mSATA",
+        "Sí (DDR3)",
+        "3D TLC",
+        "550 / 500 MB/s",
+        "Stock nuevo habitual / Mejor compra"
+      ],
+      [
+        "Kingston mSATA (KC600)",
+        "Sí (DDR3L)",
+        "3D TLC",
+        "550 / 520 MB/s",
+        "Stock empresarial / Cifrado AES-256"
+      ],
+      [
+        "Samsung 860 EVO mSATA",
+        "Sí (LPDDR4)",
+        "V-NAND TLC 64 capas",
+        "550 / 520 MB/s",
+        "Descontinuado; revisar precio y estado"
+      ],
+      [
+        "Dogfish mSATA TLC",
+        "No (Sin DRAM)",
+        "3D TLC",
+        "530 / 480 MB/s",
+        "Económico para uso secundario o Linux"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Transcend MSA230S mSATA",
+      "badge": "Mejor Compra Actual",
+      "bestFor": "Revivir ThinkPad clásicos, Dell Latitude e Intel NUC con garantía nueva de fábrica",
+      "interfaceSpec": "mSATA SATA III 6 Gbps",
+      "speedReadWrite": "550 / 500 MB/s",
+      "priceRange": "35 € – 85 € / USD",
+      "keySpecs": [
+        "Formato estándar MO-300A (50,8 × 29,85 × 4,85 mm)",
+        "Memoria 3D NAND TLC con caché DRAM DDR3 integrada",
+        "Capacidades de 128 GB, 256 GB, 512 GB y 1 TB con LDPC ECC"
+      ],
+      "pros": [
+        "Incluye caché DRAM física, clave para la fluidez del protocolo SATA en Windows 10/11",
+        "Uno de los pocos mSATA de marca reconocida con producción y stock estable",
+        "Soporte de comandos TRIM, S.M.A.R.T. y herramienta SSD Scope para clonación"
+      ],
+      "cons": [
+        "Precio por gigabyte superior al de un SSD SATA de 2,5 pulgadas moderno",
+        "La versión de 128 GB tiene escritura algo más lenta (~400 MB/s)"
+      ],
+      "analysis": "Cuando buscas un SSD mSATA hoy en día, el mayor problema no es la velocidad —cualquier unidad decente satura el bus SATA— sino encontrar un producto fabricado recientemente y con componentes fiables. El Transcend MSA230S destaca precisamente porque Transcend mantiene viva su línea de almacenamiento industrial y de actualización para equipos heredados. A diferencia de las tarjetas genéricas sin DRAM, el MSA230S conserva un chip de memoria DDR3 dedicado que agiliza las búsquedas aleatorias 4K del sistema operativo, logrando que un ThinkPad X230 o un Intel NUC Haswell arranque en menos de 15 segundos y responda con soltura bajo Windows 10 o distribuciones Linux actuales.",
+      "queryES": "Transcend MSA230S mSATA SSD",
+      "queryUS": "Transcend MSA230S mSATA SSD"
+    },
+    {
+      "name": "Kingston mSATA",
+      "badge": "Mejor en Fiabilidad Empresarial",
+      "bestFor": "Portátiles corporativos antiguos, TPVs y mini PCs que requieren estabilidad y cifrado",
+      "interfaceSpec": "mSATA SATA III 6 Gbps",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "42 € – 95 € / USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 con caché DRAM (serie KC600 mSATA)",
+        "Memoria 3D TLC NAND con cifrado hardware XTS-AES 256-bit",
+        "Capacidades habituales de 256 GB, 512 GB y 1 TB"
+      ],
+      "pros": [
+        "Excelente consistencia en escrituras y baja tasa de fallos en flotas antiguas",
+        "Soporte TCG Opal 2.0 y eDrive para seguridad en portátiles de trabajo",
+        "Garantía respaldada por Kingston con amplia distribución en España y Latinoamérica"
+      ],
+      "cons": [
+        "Suele costar entre un 15 % y un 25 % más que el modelo de Transcend",
+        "En algunos listados de Amazon se mezcla con stock antiguo del modelo UV500"
+      ],
+      "analysis": "La gama mSATA de Kingston, especialmente bajo la serie KC600 (y anteriormente UV500), está pensada para entornos donde el fallo de una unidad antigua cuesta más que el propio ordenador, como terminales punto de venta, portátiles de campo Dell Latitude o equipos industriales. Gracias a la combinación de controladora Silicon Motion con caché DRAM y celdas 3D TLC, mantiene tiempos de acceso muy bajos incluso cuando el disco supera el 75 % de ocupación. Si necesitas instalarlo en un portátil de trabajo antiguo con cifrado BitLocker activado por hardware, es la alternativa más completa del mercado.",
+      "queryES": "Kingston KC600 mSATA SSD",
+      "queryUS": "Kingston KC600 mSATA SSD"
+    },
+    {
+      "name": "Samsung 860 EVO mSATA",
+      "badge": "Referencia Histórica (Revisar Precio)",
+      "bestFor": "Quienes lo encuentren nuevo a precio justo o busquen compatibilidad probada al 100 %",
+      "interfaceSpec": "mSATA SATA III 6 Gbps",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "75 € – 150 € / USD (según stock)",
+      "keySpecs": [
+        "Controladora Samsung MJX con caché LPDDR4 de 512 MB (en 500 GB)",
+        "Memoria Samsung V-NAND 3-bit MLC (TLC) de 64 capas",
+        "Resistencia líder de hasta 300 TBW (500 GB) y 600 TBW (1 TB)"
+      ],
+      "pros": [
+        "El mSATA más rápido y duradero jamás fabricado para consumo",
+        "Caché Intelligent TurboWrite muy estable en transferencias largas",
+        "Compatibilidad impecable con placas base exigentes de Dell, Lenovo y HP"
+      ],
+      "cons": [
+        "Descontinuado por Samsung; muchos vendedores en marketplace inflan su precio",
+        "Riesgo de recibir unidades reacondicionadas o abiertas si no verificas el vendedor"
+      ],
+      "analysis": "Durante años el Samsung 860 EVO mSATA fue la recomendación automática e indiscutible para cualquier portátil con bahía mSATA. Su controladora MJX y su memoria V-NAND ofrecen una durabilidad y consistencia difíciles de igualar en este formato. Sin embargo, al haber cesado su producción masiva, hoy conviene comprarlo con cautela: si lo encuentras vendido directamente por una tienda fiable a un precio cercano al del Transcend o Kingston, sigue siendo una joya técnica; si te piden el doble que por un SSD NVMe moderno de 1 TB, no tiene sentido pagarlo porque la ganancia real frente al Transcend MSA230S es imperceptible en un equipo antiguo.",
+      "queryES": "Samsung 860 EVO mSATA SSD",
+      "queryUS": "Samsung 860 EVO mSATA SSD"
+    },
+    {
+      "name": "Dogfish mSATA TLC",
+      "badge": "Opción Económica",
+      "bestFor": "Proyectos secundarios, servidores ligeros Linux, emuladores o presupuestos mínimos",
+      "interfaceSpec": "mSATA SATA III 6 Gbps",
+      "speedReadWrite": "530 / 480 MB/s",
+      "priceRange": "22 € – 52 € / USD",
+      "keySpecs": [
+        "Controladora económica sin caché DRAM (SMI/Phison/Maxio según lote)",
+        "Memoria 3D NAND TLC",
+        "Disponible desde 64 GB y 128 GB hasta 512 GB y 1 TB"
+      ],
+      "pros": [
+        "Precio muy bajo, ideal para máquinas antiguas de bajo valor residual",
+        "Amplia variedad de capacidades pequeñas (64 GB / 128 GB) para routers pfSense o Linux"
+      ],
+      "cons": [
+        "Sin DRAM física: puede sufrir ligeros tirones durante actualizaciones pesadas de Windows",
+        "Control calidad y componentes internos variables entre distintas remesas"
+      ],
+      "analysis": "Dogfish se ha hecho un hueco en Amazon cubriendo nichos que las grandes marcas han abandonado, ofreciendo unidades mSATA a precios muy reducidos. Al carecer de caché DRAM dedicada, su rendimiento secuencial en pruebas rápidas parece similar al de marcas líderes, pero en multitarea intensa o al descomprimir parches grandes de Windows Update la velocidad cae con mayor rapidez. Donde realmente brilla el Dogfish mSATA TLC es en equipos de bajo coste, cortafuegos domésticos, consolas retro o portátiles secundarios con Linux ligero, donde gastar 80 euros en un disco superaría el valor del propio portátil.",
+      "queryES": "Dogfish mSATA SSD TLC",
+      "queryUS": "Dogfish mSATA SSD TLC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-msata-vs-m2-y-mini-pcie",
+      "heading": "Cómo no equivocarse: mSATA frente a M.2 y ranuras Mini PCIe Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar almacenamiento para un portátil de entre 2011 y 2015 es confundir mSATA con M.2 SATA. Aunque ambos son placas de circuito pequeñas sin carcasa exterior, el formato mSATA mide 30 mm de ancho por 50,8 mm de largo y utiliza un conector de 52 pines con una muesca desplazada a un lado. El formato M.2 es más estrecho (22 mm) y tiene pines mucho más finos.",
+        "Más delicada aún es la confusión con las ranuras Mini PCIe usadas para tarjetas Wi-Fi o módems 3G/4G (WWAN). Físicamente el conector es idéntico al mSATA, por lo que una tarjeta mSATA encajará mecánicamente en la ranura del Wi-Fi, pero no funcionará si la placa base no cableó las líneas eléctricas SATA hacia ese zócalo. En muchos ThinkPad (como los X220 y X230) y Dell Latitude de la época, el puerto etiquetado como WWAN sí admite mSATA, aunque conviene verificarlo siempre en el manual técnico del fabricante."
+      ],
+      "callout": {
+        "label": "Regla de Velocidad en Ranuras WWAN",
+        "text": "En algunos portátiles ThinkPad y HP EliteBook con procesadores Intel Core de 2ª generación (Sandy Bridge), la ranura mSATA funciona limitada a SATA II (3 Gbps, ~280 MB/s reales) en lugar de SATA III. Aun así, el salto frente a un disco mecánico sigue siendo enorme gracias a la latencia cero."
+      }
+    },
+    {
+      "id": "por-que-importa-cache-dram-en-msata",
+      "heading": "Por qué la caché DRAM importa más en un mSATA antiguo que en un NVMe",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los SSD NVMe modernos, que compensan la falta de DRAM tomando prestada memoria del sistema mediante HMB (Host Memory Buffer), el protocolo SATA III no dispone de HMB. Si un SSD mSATA carece de chip DRAM físico, debe leer y escribir constantemente su tabla de asignación de bloques directamente sobre las celdas flash NAND.",
+        "En equipos antiguos que ya van justos de procesador (por ejemplo, un Core i5 de 3ª o 4ª generación con 8 GB de RAM), añadir un SSD SATA con caché DRAM como el Transcend MSA230S o el Kingston KC600 reduce la latencia de respuesta y alarga la vida útil de la memoria flash. Por eso conviene evitar modelos sin DRAM si vas a instalar Windows 10 u 11 como sistema principal."
+      ],
+      "bullets": [
+        "Un SSD mSATA con DRAM mantiene la fluidez mientras instalas actualizaciones del sistema o abres múltiples pestañas.",
+        "Verifica también el modo SATA en la BIOS: debe estar configurado en AHCI (no en IDE ni en Intel Smart Response / RAID caché) antes de instalar el sistema operativo.",
+        "Si tu portátil traía originalmente un pequeño mSATA de 16 GB o 32 GB usado como caché (Intel SRT) junto a un disco duro, puedes retirarlo, instalar un mSATA de 256 GB o 512 GB y convertirlo en el disco principal del sistema."
+      ]
+    },
+    {
+      "id": "merece-la-pena-msata-o-ssd-2-5",
+      "heading": "¿Conviene usar la bahía mSATA o sustituir el disco principal de 2,5 pulgadas?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos ultrabooks y mini PCs de aquella generación incluyen tanto una bahía SATA de 2,5 pulgadas como una ranura mSATA interna. En términos de precio por gigabyte, un SSD SATA de 2,5 pulgadas estándar (como un Crucial MX500 o Samsung 870 EVO) suele ser más barato y ofrece mayores capacidades.",
+        "Sin embargo, aprovechar la ranura mSATA tiene dos ventajas claras: en equipos que solo admiten mSATA (como los primeros Intel NUC o ultrabooks muy delgados), es la única opción física posible; y en portátiles con ambas bahías, te permite instalar el sistema operativo en el mSATA y conservar un disco mecánico de 1 TB o 2 TB en la bahía de 2,5 pulgadas para fotos, películas o copias de seguridad sin gastar dinero extra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD mSATA adecuado para tu equipo antiguo",
+    "paragraphs": [
+      "Lo primero es confirmar físicamente o mediante el manual de servicio que tu portátil o mini PC cuenta con una ranura mSATA de tamaño completo (Full Size, 50,8 mm de largo) y no una ranura M.2 2242/2280 ni una bahía mSATA Half-Size (26,8 mm, presente en contados equipos Asus o Acer antiguos). Asimismo, asegúrate de tener a mano los dos pequeños tornillos M2x3 mm que sujetan la placa al chasis, ya que muchos fabricantes no los incluyen en la caja del SSD.",
+      "En cuanto al modelo, si buscas fiabilidad para uso diario con Windows, apuesta por el Transcend MSA230S de 256 GB o 512 GB por su equilibrio entre disponibilidad nueva, memoria TLC y caché DRAM. Si el equipo cumple funciones de trabajo con datos sensibles, el Kingston KC600 mSATA añade cifrado por hardware. Reserva el Samsung 860 EVO mSATA únicamente para ofertas razonables y opta por el Dogfish mSATA TLC cuando necesites gastar lo mínimo en un equipo secundario con Linux."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 en una ranura mSATA usando un adaptador?",
+      "answer": "En portátiles prácticamente nunca es viable por falta de espacio físico, ya que el adaptador añade longitud y grosor que impiden cerrar la tapa inferior. En mini PCs o placas de escritorio con espacio vertical libre sí existen adaptadores pasivos de M.2 SATA (llave B+M) a mSATA, pero nunca funcionarán con SSDs M.2 NVMe."
+    },
+    {
+      "question": "¿Qué capacidad máxima mSATA soportan los ThinkPad y Dell Latitude antiguos?",
+      "answer": "Equipos como los ThinkPad X220, X230, T430 o Dell Latitude E6430/E7440 soportan sin problemas SSD mSATA de 256 GB, 512 GB e incluso 1 TB siempre que la BIOS esté actualizada y el disco utilice particionado GPT (en modo UEFI) o MBR (en BIOS Legacy)."
+    },
+    {
+      "question": "¿Por qué mi portátil no reconoce el nuevo SSD mSATA en el instalador de Windows?",
+      "answer": "Las dos causas más habituales son que la ranura sea exclusivamente Mini PCIe para Wi-Fi sin líneas SATA conectadas, o que la BIOS tenga el puerto WWAN/mSATA deshabilitado en el menú Security -> I/O Port Access. También verifica que el conector haya entrado hasta el fondo en ángulo de 30 grados antes de atornillarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

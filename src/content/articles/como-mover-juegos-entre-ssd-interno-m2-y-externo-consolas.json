@@ -1,0 +1,205 @@
+{
+  "id": 210,
+  "slug": "como-mover-juegos-entre-ssd-interno-m2-y-externo-consolas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Mover Juegos entre Almacenamiento Interno, M.2 y Externo",
+  "metaDescription": "Ahorra gigabytes de descarga moviendo tu biblioteca en segundos en PlayStation 5, Xbox Series X|S y SteamOS sin perder actualizaciones.",
+  "primaryKeyword": "mover juegos ssd interno a m2 ps5 xbox",
+  "secondaryKeywords": [
+    "mover juegos ssd interno a m2 ps5 xbox paso a paso",
+    "mover juegos ssd interno a m2 ps5 xbox espana latinoamerica",
+    "guia mover juegos ssd interno"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X Heatsink",
+    "WD_BLACK C50"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / Tarjeta CFexpress / USB 3.2",
+    "interfaceBus": "PCIe 4.0 x4 NVMe / USB 3.2 Gen 1-2",
+    "compatibleSystems": "PS5, Xbox Series X|S, Steam Deck, ROG Ally",
+    "keyAlert": "Los juegos nativos de PS5 y Series X|S NO se ejecutan desde discos USB: solo se archivan en frío."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1611,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mover juegos entre el almacenamiento interno, un SSD M.2 o un disco externo USB en PS5, Xbox Series X|S y Steam Deck evita volver a descargar cientos de gigabytes y conserva intactos los parches instalados. En PS5 puedes ejecutar juegos nativos desde el SSD M.2 PCIe 4.0, mientras que en Xbox Series X|S necesitas la tarjeta de expansión oficial para jugar; en ambos casos, los discos USB sirven para archivar en frío títulos de nueva generación o ejecutar juegos retrocompatibles.",
+  "products": [
+    {
+      "name": "WD_BLACK SN850X Heatsink",
+      "badge": "Referencia PS5",
+      "bestFor": "Ampliar PlayStation 5 o PC sin complicaciones térmicas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 con disipador)",
+      "speedReadWrite": "7.300 / 6.300 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk/WD propietaria de 8 canales",
+        "Memoria BiCS5 TLC 3D NAND con caché DRAM DDR4",
+        "Disipador integrado compatible con la bahía de PS5 (600–1.200 TBW)"
+      ],
+      "pros": [
+        "Supera con holgura los 5.500 MB/s recomendados por Sony",
+        "Transferencias internas desde el SSD de PS5 por encima de 2,5 GB/s reales",
+        "Disipador de perfil exacto que permite cerrar la tapa metálica de PS5"
+      ],
+      "cons": [
+        "No es compatible con Xbox Series X|S ni Steam Deck (formato 2280)",
+        "Más caro que modelos sin DRAM como el SN770"
+      ],
+      "analysis": "El WD_BLACK SN850X con disipador de fábrica convierte la migración de juegos en PS5 en un trámite de pocos segundos. Al mover títulos de 100 GB desde el almacenamiento soldado de la consola hacia el M.2, mantiene escrituras sostenidas muy por encima de los SSD económicos sin DRAM. Es la opción directa si buscas ampliar capacidad sin perder tiempos de carga ni sufrir estrangulamiento térmico tras varias horas de partida.",
+      "queryES": "WD BLACK SN850X con disipador PS5",
+      "queryUS": "WD_BLACK SN850X with Heatsink"
+    },
+    {
+      "name": "WD_BLACK C50",
+      "badge": "Expansión Xbox",
+      "bestFor": "Ejecutar juegos Optimizado para Xbox Series X|S al instante",
+      "interfaceSpec": "Tarjeta de expansión PCIe Gen4 x2 (Xbox Velocity)",
+      "speedReadWrite": "2.400 / 2.400 MB/s",
+      "priceRange": "90 € – 160 € / USD",
+      "keySpecs": [
+        "Factor de forma propietario CFexpress tipo B modificado",
+        "Integración Plug & Play en la ranura trasera de Series X|S",
+        "Soporte completo para Quick Resume y DirectStorage"
+      ],
+      "pros": [
+        "Única alternativa junto a Seagate para jugar títulos Series X|S sin moverlos",
+        "Instalación en dos segundos sin abrir la consola ni usar destornillador",
+        "Rendimiento idéntico al SSD interno de Microsoft"
+      ],
+      "cons": [
+        "Coste por gigabyte muy superior a un SSD M.2 estándar de PC",
+        "No funciona en PS5, PC ni portátiles"
+      ],
+      "analysis": "Si utilizas Xbox Series X o Series S y te cansas de mover juegos pesados entre un HDD USB y el SSD interno, la tarjeta WD_BLACK C50 elimina ese cuello de botella. Al replicar la arquitectura Xbox Velocity, permite ejecutar títulos optimizados directamente desde la tarjeta, manteniendo Quick Resume activo y reduciendo las copias locales a operaciones puntuales entre unidades rápidas.",
+      "queryES": "WD BLACK C50 tarjeta expansion Xbox",
+      "queryUS": "WD_BLACK C50 Expansion Card Xbox"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-ejecucion-consolas",
+      "heading": "Qué juegos se pueden ejecutar desde cada unidad y cuáles solo se archivan",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a mover archivos, conviene tener clara la regla que imponen Sony y Microsoft: los juegos compilados de forma nativa para la generación actual exigen ancho de banda PCIe 4.0 para el streaming de texturas en tiempo real. Un puerto USB 3.2 Gen 1 o Gen 2 está limitado a entre 5 Gbps y 10 Gbps (unos 450 a 950 MB/s reales), cifra insuficiente para evitar tirones o pantallas de carga rotas en títulos modernos.",
+        "Por ese motivo, tanto PS5 como Xbox Series X|S permiten copiar o mover juegos de nueva generación a un disco duro o SSD externo USB como almacenamiento en frío. No podrás arrancarlos desde ahí, pero cuando quieras volver a jugarlos bastará con transferirlos de vuelta a la unidad interna o al SSD M.2 en unos minutos, evitando descargar de nuevo 120 o 150 GB desde internet."
+      ],
+      "table": {
+        "caption": "Compatibilidad de ejecución y archivo según consola y tipo de almacenamiento",
+        "headers": [
+          "Plataforma",
+          "Almacenamiento Interno",
+          "Expansión Rápida (M.2 / Tarjeta)",
+          "Disco Externo USB 3.0 / 3.2"
+        ],
+        "rows": [
+          [
+            "PlayStation 5 / PS5 Slim / Pro",
+            "Ejecuta PS5 y PS4",
+            "SSD M.2 2280 NVMe: Ejecuta PS5 y PS4",
+            "Solo ejecuta PS4; archiva juegos PS5 en frío"
+          ],
+          [
+            "Xbox Series X | Series S",
+            "Ejecuta Series X|S, One, 360 y Xbox",
+            "Tarjeta C50 / Seagate: Ejecuta todo",
+            "Ejecuta Xbox One, 360 y Xbox; archiva Series X|S"
+          ],
+          [
+            "Steam Deck / ROG Ally / Legion Go",
+            "Ejecuta toda la biblioteca",
+            "SSD M.2 2230/2280 o microSD: Ejecuta todo",
+            "Ejecuta juegos si está montado en escritorio/dock"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "En Xbox Series X|S existen excepciones contadas (juegos marcados como 'XboxOneGen9Aware' en Información de archivo) que sí arrancan desde USB 3.0 pese a mostrar el logotipo X|S."
+      }
+    },
+    {
+      "id": "mover-juegos-ps5",
+      "heading": "Paso a paso para mover juegos en PlayStation 5 entre interno, M.2 y USB",
+      "level": 2,
+      "paragraphs": [
+        "En PlayStation 5 el proceso es directo y permite seleccionar varios títulos en lote para no estar pendiente del mando. Sony separa claramente el almacenamiento ampliado USB del almacenamiento SSD M.2 dentro de los menús del sistema, y mantiene intactas tus partidas guardadas porque los datos de guardado siempre residen en la memoria interna de la consola o en la nube de PlayStation Plus.",
+        "Al mover de SSD interno a SSD M.2 NVMe, un juego de 80 GB suele tardar entre 45 y 70 segundos dependiendo de la controladora y la caché SLC del disco que hayas instalado. En sentido inverso (de M.2 a interno), la velocidad suele ser algo mayor al leer desde el M.2 y escribir en la controladora dedicada de Sony."
+      ],
+      "bullets": [
+        "Abre Ajustes > Almacenamiento desde la pantalla principal de PS5.",
+        "Entra en Almacenamiento de la consola > Juegos y aplicaciones (o en Almacenamiento SSD M.2 si quieres moverlos hacia fuera).",
+        "Pulsa el botón Opciones sobre un juego o selecciona 'Seleccionar elementos para mover' en la parte superior.",
+        "Marca los títulos deseados y elige 'Mover a almacenamiento SSD M.2' o 'Mover a almacenamiento ampliado USB'.",
+        "Si vas a mover juegos de PS4 y quieres ahorrar espacio rápido, activa en Ajustes > Almacenamiento > Ubicación de instalación la opción para que todos los títulos de PS4 se instalen por defecto en el disco USB."
+      ]
+    },
+    {
+      "id": "mover-juegos-xbox-series",
+      "heading": "Cómo mover o copiar juegos en Xbox Series X|S y evitar descargas dobles",
+      "level": 2,
+      "paragraphs": [
+        "Microsoft ofrece la gestión más flexible de las tres grandes plataformas porque distingue entre 'Mover' (traslada el juego y libera espacio en origen) y 'Copiar' (duplica el juego, ideal si vas a llevar tu disco duro a casa de un amigo con tu cuenta). Además, en los ajustes del sistema puedes fijar ubicaciones predeterminadas distintas para juegos optimizados y para juegos retrocompatibles.",
+        "Cuando transfieres un juego Optimizado para Xbox Series X|S de un disco duro mecánico USB (110–130 MB/s) de vuelta al SSD interno, un título de 100 GB tardará alrededor de 13 a 15 minutos. Si en su lugar usas un SSD externo USB 3.2 Gen 2 (unos 850–950 MB/s), el mismo traslado cae a poco más de 2 minutos."
+      ],
+      "bullets": [
+        "Ve a Mis juegos y aplicaciones > Ver todo > Administrar > Dispositivos de almacenamiento.",
+        "Selecciona la unidad de origen y pulsa en 'Mover o copiar'.",
+        "Marca los juegos que quieras transferir (puedes filtrar por 'Optimizado para Xbox Series X|S' o por tamaño).",
+        "Elige 'Mover selección' para liberar espacio o 'Copiar selección' para mantener respaldo en frío.",
+        "Para automatizar futuras descargas, entra en Sistema > Dispositivos de almacenamiento > Cambiar ubicaciones de instalación y asigna el interno o tarjeta para Series X|S y el USB para retrocompatibles."
+      ]
+    },
+    {
+      "id": "mover-juegos-steam-deck-steamos",
+      "heading": "Mover juegos en SteamOS (Steam Deck) entre NVMe interno y microSD o externo",
+      "level": 2,
+      "paragraphs": [
+        "En Steam Deck y consolas con SteamOS, la biblioteca de Steam integra un gestor nativo para cambiar la carpeta de instalación sin perder ni los archivos de configuración de Proton ni la caché de shaders precompilados que corresponda al juego. No hace falta entrar en modo escritorio salvo que quieras mover juegos de tiendas externas como Epic Games o GOG.",
+        "La ventaja en SteamOS es que tanto la tarjeta microSD UHS-I (hasta ~95 MB/s) como el SSD M.2 2230 interno permiten ejecutar juegos modernos sin restricciones de fabricante. Mover un juego pesado de la microSD al NVMe interno suele mejorar los tiempos de carga iniciales y la fluidez en títulos de mundo abierto con mucho streaming de mapa."
+      ],
+      "bullets": [
+        "Pulsa el botón Steam y entra en Parámetros > Almacenamiento.",
+        "Selecciona la unidad actual (Unidad interna o Tarjeta microSD).",
+        "Marca las casillas de los juegos que deseas reubicar.",
+        "Pulsa el botón X ('Mover') y selecciona la unidad de destino.",
+        "Si utilizas una carcasa SSD externa conectada a un dock USB-C, recuerda montarla previamente desde el modo Escritorio si quieres que SteamOS la reconozca de forma persistente."
+      ],
+      "callout": {
+        "label": "Precaución al Desconectar",
+        "text": "Nunca desconectes un disco USB en mitad de una transferencia ni sin expulsarlo desde el menú de la consola; en Xbox y PS5 puedes corromper el índice de archivos y forzar una reconstrucción completa de la base de datos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierden las partidas guardadas al mover un juego a un disco externo o SSD M.2?",
+      "answer": "No. En PS5, Xbox Series X|S y Steam Deck las partidas guardadas se almacenan de forma independiente al ejecutable del juego y se sincronizan además con la nube de cada plataforma. Mover el juego solo traslada los archivos de instalación y sus actualizaciones."
+    },
+    {
+      "question": "¿Cuánto tarda en moverse un juego de 100 GB entre el SSD interno y un M.2 o USB?",
+      "answer": "De SSD interno a SSD M.2 PCIe 4.0 en PS5 tarda entre 45 y 90 segundos. Si mueves 100 GB desde o hacia un SSD externo USB 3.2 rápido tardará unos 2 a 3 minutos, mientras que con un disco duro mecánico HDD USB 3.0 el tiempo sube a entre 13 y 18 minutos."
+    },
+    {
+      "question": "¿Puedo usar un mismo disco duro externo USB para PS5 y Xbox Series X|S a la vez?",
+      "answer": "No sin formatearlo cada vez. Tanto PlayStation como Xbox cifran y formatean la unidad USB con su propio sistema de archivos propietario cuando la configuras como almacenamiento de juegos, por lo que no puedes compartir una misma partición entre ambas consolas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

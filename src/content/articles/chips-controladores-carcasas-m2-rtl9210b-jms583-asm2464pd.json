@@ -1,0 +1,209 @@
+{
+  "id": 54,
+  "slug": "chips-controladores-carcasas-m2-rtl9210b-jms583-asm2464pd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Chips de Carcasas M.2: RTL9210B vs JMS583 vs ASM2364 vs ASM2464PD",
+  "metaDescription": "La comparativa interna que nadie mira: cuál se calienta menos, cuál soporta UASP/TRIM estable y qué chip exige USB4 a 40 Gbps.",
+  "primaryKeyword": "chip rtl9210b vs jms583 vs asm2464pd carcasa m2",
+  "secondaryKeywords": [
+    "chip rtl9210b vs jms583 vs asm2464pd carcasa m2 paso a paso",
+    "chip rtl9210b vs jms583 vs asm2464pd carcasa m2 espana latinoamerica",
+    "guia chip rtl9210b vs jms583"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN CM559 10Gbps",
+    "UGREEN Carcasa USB4 40Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Carcasas M.2 2280 / 2242 / 2230",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) / Gen 2x2 (20 Gbps) / USB4 (40 Gbps)",
+    "compatibleSystems": "PC Windows, Mac Apple Silicon, Linux, PS5, Steam Deck",
+    "keyAlert": "El chip puente define la temperatura, la estabilidad de TRIM/UASP y si el SSD sufre desconexiones"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chip puente interno es el componente que decide si una carcasa M.2 funciona estable o se desconecta al copiar archivos pesados. Para 10 Gbps, el Realtek RTL9210B es el más equilibrado por su bajo consumo, modo dual NVMe/SATA y gran estabilidad térmica. Si buscas 20 Gbps necesitas el ASMedia ASM2364, mientras que el ASM2464PD es la referencia actual para carcasas USB4 a 40 Gbps.",
+  "products": [
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe/SATA 10Gbps",
+      "badge": "Referencia RTL9210B 10 Gbps",
+      "bestFor": "Usuarios de PC, Mac y portátiles que priorizan estabilidad térmica y compatibilidad dual NVMe/SATA",
+      "interfaceSpec": "USB 3.2 Gen 2 Type-C (10 Gbps) con chip Realtek RTL9210B",
+      "speedReadWrite": "1.050 / 1.000 MB/s reales",
+      "priceRange": "22 € – 30 € / USD",
+      "keySpecs": [
+        "Controladora puente Realtek RTL9210B",
+        "Soporte dual M.2 NVMe PCIe y M.2 SATA",
+        "Chasis de aluminio con thermal pad incluido"
+      ],
+      "pros": [
+        "Temperaturas contenidas gracias a la eficiencia del RTL9210B",
+        "Compatible con UASP y paso de comandos TRIM en Windows y Linux",
+        "Montaje sin tornillos ni destornilladores"
+      ],
+      "cons": [
+        "Limitada a 10 Gbps (~1 GB/s máximo real)",
+        "No aprovecha puertos Thunderbolt 4 o USB4 por encima de 1.050 MB/s"
+      ],
+      "analysis": "La UGREEN CM559 demuestra por qué el Realtek RTL9210B domina el segmento de 10 Gbps. Al aceptar tanto unidades M.2 NVMe como M.2 SATA, evita errores de compra si reciclas un disco antiguo de un portátil. Su gestión energética reduce el consumo en reposo frente a puentes JMicron de primera generación, manteniendo la carcasa tibia incluso tras transferir 200 GB seguidos.",
+      "queryES": "UGREEN CM559 carcasa M2 NVMe SATA RTL9210B",
+      "queryUS": "UGREEN M2 NVMe SATA enclosure RTL9210B 10Gbps"
+    },
+    {
+      "name": "UGREEN Carcasa M.2 NVMe USB4 40Gbps",
+      "badge": "Referencia ASM2464PD 40 Gbps",
+      "bestFor": "Edición de video 4K/8K en Mac Silicon y PC con USB4 o Thunderbolt 3/4",
+      "interfaceSpec": "USB4 / Thunderbolt 4 (40 Gbps) con chip ASMedia ASM2464PD",
+      "speedReadWrite": "3.700 / 3.100 MB/s reales",
+      "priceRange": "85 € – 115 € / USD",
+      "keySpecs": [
+        "Controladora ASMedia ASM2464PD",
+        "Retrocompatible con USB 3.2 y Thunderbolt 3/4",
+        "Cuerpo de aluminio mecanizado con ventilador activo"
+      ],
+      "pros": [
+        "Supera los 3.500 MB/s reales en puertos USB4 y Thunderbolt",
+        "Soporte completo de comandos NVMe nativos vía túnel PCIe",
+        "Evita cuellos de botella en SSD PCIe 4.0 de alto rendimiento"
+      ],
+      "cons": [
+        "Precio notablemente superior a una caja de 10 Gbps",
+        "Genera bastante calor y suele requerir disipación activa o chasis grueso"
+      ],
+      "analysis": "El salto que aporta el ASMedia ASM2464PD frente a generaciones anteriores es la compatibilidad unificada: negocia túnel PCIe nativo tanto en puertos USB4 como en Thunderbolt 3 y 4, además de retroceder a USB 3.2 Gen 2x2 o Gen 2 en equipos antiguos. Esta carcasa de UGREEN exprime unidades como el WD Black SN850X o Samsung 990 PRO por encima de 3.600 MB/s sostenidos.",
+      "queryES": "UGREEN carcasa M2 NVMe USB4 40Gbps ASM2464PD",
+      "queryUS": "UGREEN USB4 M2 NVMe enclosure 40Gbps ASM2464PD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-chip-puente",
+      "heading": "Por qué el chip puente importa más que el diseño exterior",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras una carcasa externa para un SSD M.2, la ficha comercial suele destacar el acabado en aluminio o la cifra teórica de 10 Gbps o 40 Gbps. Sin embargo, el componente que traduce las señales PCIe NVMe (o SATA) al protocolo USB es un pequeño circuito integrado llamado chip puente o bridge controller.",
+        "Si ese chip tiene un firmware antiguo, mala gestión de energía o sufre sobrecalentamiento, tu SSD rápido se comportará peor que un pendrive barato: sufrirás caídas de velocidad a mitad de copia, desconexiones aleatorias en Windows o macOS y pérdida de soporte para funciones críticas como TRIM o lectura S.M.A.R.T."
+      ],
+      "bullets": [
+        "Traducción de protocolo: convierte paquetes PCIe NVMe en tramas USB (UASP) o establece un túnel PCIe directo en USB4/Thunderbolt.",
+        "Gestión energética (ASPM/LPM): un chip mal optimizado mantiene el SSD al 100 % de consumo incluso en reposo, disparando la temperatura de la carcasa.",
+        "Compatibilidad de firmware: determina si puedes actualizar el disco, clonar sistemas operativos o ejecutar TRIM desde el puerto USB."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-chips-m2",
+      "heading": "Comparativa técnica: RTL9210B vs JMS583 vs ASM2364 vs ASM2464PD",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado actual de España y Latinoamérica, cuatro controladoras concentran casi el 90 % de las carcasas fiables de marcas como UGREEN, Sabrent, Orico o Acasis. Conocer sus diferencias evita pagar de más o comprar un chip obsoleto."
+      ],
+      "table": {
+        "caption": "Especificaciones clave de los principales chips puente para carcasas M.2",
+        "headers": [
+          "Chip puente",
+          "Interfaz máxima",
+          "Protocolos SSD",
+          "Velocidad real típica",
+          "Comportamiento térmico"
+        ],
+        "rows": [
+          [
+            "Realtek RTL9210B",
+            "USB 3.2 Gen 2 (10 Gbps)",
+            "NVMe PCIe + M.2 SATA",
+            "950 – 1.050 MB/s",
+            "Muy bueno; bajo consumo en reposo"
+          ],
+          [
+            "JMicron JMS583",
+            "USB 3.2 Gen 2 (10 Gbps)",
+            "Solo NVMe PCIe",
+            "900 – 1.000 MB/s",
+            "Medio-alto; requiere buen thermal pad"
+          ],
+          [
+            "ASMedia ASM2364",
+            "USB 3.2 Gen 2x2 (20 Gbps)",
+            "Solo NVMe PCIe",
+            "1.800 – 2.050 MB/s",
+            "Medio; limitado por puertos 2x2 poco comunes"
+          ],
+          [
+            "ASMedia ASM2464PD",
+            "USB4 / TB4 (40 Gbps)",
+            "Solo NVMe PCIe",
+            "3.200 – 3.800 MB/s",
+            "Alto; exige disipador grueso o ventilador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rtl9210b-vs-jms583-en-10gbps",
+      "heading": "RTL9210B frente a JMS583 en carcasas de 10 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "El JMicron JMS583 fue el pionero que popularizó las carcasas NVMe económicas. Aunque las revisiones recientes (como la A3) corrigieron muchos fallos iniciales, sigue siendo más exigente con la alimentación del puerto USB y tiende a calentarse más cuando permanece conectado varias horas sin actividad.",
+        "El Realtek RTL9210B le ganó terreno por tres motivos prácticos: consume menos energía, incorpora modo de suspensión automática más agresivo y soporta tanto discos M.2 NVMe como M.2 SATA (la versión sin la letra B, RTL9210, solo soporta NVMe). Si trabajas con laptops con batería justa o quieres máxima compatibilidad en Mac, Linux y consolas, el RTL9210B es la apuesta más segura."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si ves una carcasa de 10 Gbps que anuncia compatibilidad dual (NVMe y SATA), casi con total seguridad monta un Realtek RTL9210B o un JMicron JMS581D. Los chips JMS583 y ASM2364/ASM2464PD no admiten discos M.2 SATA."
+      }
+    },
+    {
+      "id": "asm2364-vs-asm2464pd-alta-velocidad",
+      "heading": "ASM2364 vs ASM2464PD: cuándo dar el salto a 20 o 40 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "El ASMedia ASM2364 ofrece 20 Gbps mediante USB 3.2 Gen 2x2, alcanzando unos 2.000 MB/s reales. El problema es de ecosistema: ningún Mac con Apple Silicon soporta USB 3.2 Gen 2x2, y muchas laptops Windows tampoco incluyen ese puerto específico. Al conectarlo a un Mac o a un puerto USB-C convencional de 10 Gbps, caerá automáticamente a 1.000 MB/s.",
+        "En cambio, el ASMedia ASM2464PD sí resuelve esa fragmentación. Al operar sobre USB4 a 40 Gbps con compatibilidad oficial para Thunderbolt 3 y Thunderbolt 4, consigue entre 3.100 y 3.800 MB/s tanto en un MacBook Pro como en una placa base moderna con USB4. Eso sí, mover datos a casi 4 GB/s genera calor considerable, por lo que solo conviene elegirlo si realmente editas video pesado, compilas proyectos grandes o ejecutas máquinas virtuales desde el disco externo."
+      ]
+    },
+    {
+      "id": "como-saber-que-chip-tiene-tu-carcasa",
+      "heading": "Cómo comprobar qué chip lleva tu carcasa antes y después de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, revisa siempre la tabla de especificaciones técnicas del fabricante o las preguntas frecuentes del producto; marcas transparentes como UGREEN, Sabrent o Orico suelen indicar explícitamente 'RTL9210B' o 'ASM2464PD'.",
+        "Si ya tienes la carcasa en casa y quieres verificar qué controladora monta realmente, puedes consultarlo en segundos sin abrirla mediante el Administrador de dispositivos de Windows o utilidades gratuitas como CrystalDiskInfo o USB Device Tree Viewer (buscando el VID/PID del puente USB a NVMe)."
+      ],
+      "bullets": [
+        "VID 0BDA / PID 9210: corresponde a la familia Realtek RTL9210 / RTL9210B.",
+        "VID 152D / PID 0583: identifica al JMicron JMS583.",
+        "VID 174C / PID 2364 o 2464: identifica a los chips ASMedia ASM2364 y ASM2464PD."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor chip para una carcasa M.2 de uso diario?",
+      "answer": "Para el 90 % de los usuarios, el Realtek RTL9210B es la opción más recomendable. Ofrece velocidades reales de hasta 1.050 MB/s, funciona tanto con SSD NVMe como con M.2 SATA, consume poca batería en laptops y presenta la menor tasa de desconexiones en Windows, macOS y Linux."
+    },
+    {
+      "question": "¿Puedo usar un chip ASM2464PD de 40 Gbps en un puerto USB-C normal de 10 Gbps?",
+      "answer": "Sí. El ASMedia ASM2464PD es retrocompatible con puertos USB 3.2 Gen 2 (10 Gbps) e incluso USB 3.0 (5 Gbps). Sin embargo, la velocidad quedará limitada al máximo del puerto anfitrión (unos 1.000 MB/s en un puerto de 10 Gbps), por lo que solo amortizas su precio si usas equipos con USB4 o Thunderbolt."
+    },
+    {
+      "question": "¿Por qué mi carcasa con JMS583 se desconecta al copiar archivos grandes?",
+      "answer": "Las desconexiones suelen deberse a tres causas: sobrecalentamiento por falta de contacto del thermal pad, un cable USB-C de baja calidad incapaz de entregar suficiente corriente, o un firmware antiguo del JMS583 con problemas en el ahorro de energía (UASP/ASPM). Actualizar el firmware del chip y usar un cable certificado de 10 Gbps suele solucionarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol"
+  ]
+}

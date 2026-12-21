@@ -1,0 +1,205 @@
+{
+  "id": 240,
+  "slug": "controladoras-ssd-phison-samsung-wd-maxio-explicadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Controladoras de SSD (Phison, Samsung, WD, Maxio) y Cambios de Hardware",
+  "metaDescription": "Cómo influye el chip controlador en las temperaturas y velocidad real de tu disco y cómo verificar qué componente lleva tu unidad.",
+  "primaryKeyword": "controladoras ssd phison samsung maxio",
+  "secondaryKeywords": [
+    "controladoras ssd phison samsung maxio paso a paso",
+    "controladoras ssd phison samsung maxio espana latinoamerica",
+    "guia controladoras ssd phison samsung"
+  ],
+  "amazonBrandsModels": [
+    "Kingston KC3000",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / Chips Controladores ARM",
+    "interfaceBus": "PCIe 4.0 x4 / PCIe 5.0 x4 NVMe",
+    "compatibleSystems": "PC de escritorio, Laptops, PS5",
+    "keyAlert": "Un mismo modelo de SSD puede cambiar de controladora y NAND entre lotes sin cambiar su nombre comercial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La controladora es el procesador central del SSD: gestiona la memoria caché, la corrección de errores, el desgaste de las celdas NAND y el consumo térmico. Phison y Samsung dominan el segmento con DRAM dedicada de alto rendimiento, mientras Maxio ha revolucionado la gama media-alta con chips DRAM-less de 12 nm muy fríos ideales para portátiles y PS5.",
+  "products": [
+    {
+      "name": "Kingston KC3000",
+      "badge": "Referencia Phison E18 + DRAM",
+      "bestFor": "PC de escritorio, estaciones de trabajo y PS5 con cargas pesadas sostenidas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.000 / 7.000 MB/s",
+      "priceRange": "85 € – 155 € / USD",
+      "keySpecs": [
+        "Controladora Phison PS5018-E18 de 12 nm",
+        "Memoria 3D TLC NAND + Caché DRAM DDR4",
+        "Hasta 1.600 TBW (versión 2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento sostenido muy estable gracias a su DRAM dedicada",
+        "Excelente consistencia en escritura aleatoria 4K",
+        "Disipador de grafeno y aluminio de perfil bajo incluido"
+      ],
+      "cons": [
+        "Consume más energía bajo carga que los diseños DRAM-less modernos",
+        "Requiere flujo de aire o disipador adicional si se exprime al máximo en PC"
+      ],
+      "analysis": "El Kingston KC3000 es el ejemplo clásico de plataforma Phison E18 bien ejecutada. Su arquitectura de ocho canales con caché DRAM física evita caídas bruscas al trabajar con proyectos de vídeo 4K o bases de datos extensas, manteniendo una latencia baja incluso cuando la unidad supera el 75 % de ocupación.",
+      "queryES": "Kingston KC3000 1TB 2TB NVMe",
+      "queryUS": "Kingston KC3000 NVMe SSD"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Referencia Maxio MAP1602",
+      "bestFor": "Laptops delgadas, mini PC y PS5 donde prima el bajo calor y eficiencia",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 140 € / USD",
+      "keySpecs": [
+        "Controladora Maxio MAP1602A Falcon Lite (12 nm)",
+        "Diseño DRAM-less con HMB + 3D TLC NAND de 232 capas",
+        "1.000 TBW (1 TB) / 1.500 TBW (2 TB)"
+      ],
+      "pros": [
+        "Temperaturas notablemente más bajas que controladoras de 8 canales",
+        "Consumo en reposo y carga ideal para autonomía en laptops",
+        "Velocidad secuencial tope de PCIe 4.0 a menor coste"
+      ],
+      "cons": [
+        "Sin DRAM dedicada, depende de HMB en PC (en PS5 rinde bien pero con menor margen extremo)",
+        "Velocidad de escritura cae más rápido al saturar la caché pseudo-SLC en copias masivas"
+      ],
+      "analysis": "El Lexar NM790 demostró que un chip de cuatro canales como el Maxio MAP1602 puede competir en lectura secuencial con los mejores discos con DRAM. Al prescindir de chip DDR4 externo y usar un nodo eficiente, reduce varios grados centígrados en portátiles compactos sin sacrificar agilidad diaria.",
+      "queryES": "Lexar NM790 1TB 2TB NVMe",
+      "queryUS": "Lexar NM790 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-la-controladora-ssd",
+      "heading": "Qué hace exactamente la controladora dentro de un SSD NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparamos dos SSD M.2 con la misma etiqueta PCIe 4.0, la diferencia real entre una unidad ágil y otra que se ahoga copiando archivos pesados reside en la controladora. Este pequeño procesador multinúcleo, normalmente basado en núcleos ARM Cortex-R, traduce las peticiones del sistema operativo hacia los chips de memoria flash NAND mediante la tabla de mapeo FTL (Flash Translation Layer).",
+        "Además de dirigir el tráfico de datos por 4 u 8 canales paralelos, la controladora gestiona la caché pseudo-SLC, ejecuta la recolección de basura en segundo plano (Garbage Collection), aplica códigos de corrección de errores LDPC y vigila la temperatura para activar el estrangulamiento térmico (thermal throttling) antes de dañar el silicio."
+      ],
+      "bullets": [
+        "Controladoras de 8 canales (como Phison E18 o Samsung Elpis): buscan máximo paralelismo y IOPS sostenidos.",
+        "Controladoras de 4 canales (como Maxio MAP1602 o Phison E21T): priorizan eficiencia energética, menor coste y bajas temperaturas.",
+        "Proceso de fabricación (12 nm vs 8 nm vs 6 nm): cuanto menor es el nodo litográfico, menos calor disipa bajo cargas prolongadas."
+      ]
+    },
+    {
+      "id": "comparativa-familias-controladoras",
+      "heading": "Phison, Samsung, WD y Maxio frente a frente",
+      "level": 2,
+      "paragraphs": [
+        "No todas las marcas diseñan sus propios chips. Samsung, Western Digital (junto con SanDisk/Kioxia) y SK hynix fabrican tanto su propia controladora como su memoria NAND, lo que les permite afinar el firmware de forma cerrada. Por el contrario, fabricantes como Kingston, Corsair, Sabrent, Crucial o Lexar suelen recurrir a proveedores independientes como Phison, Silicon Motion, MaxioTech o InnoGrit."
+      ],
+      "table": {
+        "caption": "Principales familias de controladoras NVMe y su perfil de comportamiento",
+        "headers": [
+          "Fabricante y Chip",
+          "Canales / DRAM",
+          "Bus y Nodo",
+          "Perfil Térmico y Uso Ideal"
+        ],
+        "rows": [
+          [
+            "Phison E18 (PS5018-E18)",
+            "8 canales / Con DRAM",
+            "PCIe 4.0 / 12 nm",
+            "Templado-cálido; ideal para PC de escritorio y edición con disipador"
+          ],
+          [
+            "Phison E26 (PS5026-E26)",
+            "8 canales / Con DRAM",
+            "PCIe 5.0 / 12 nm",
+            "Muy caliente; exige disipador robusto o ventilación activa"
+          ],
+          [
+            "Samsung Pascal / Elpis",
+            "8 canales / Con DRAM",
+            "PCIe 4.0 / 8 nm",
+            "Muy eficiente y estable en IOPS; excelente en 980 PRO y 990 PRO"
+          ],
+          [
+            "WD Polaris / SanDisk Gen4",
+            "8 canales / Con DRAM",
+            "PCIe 4.0 / 16-12 nm",
+            "Rápido en gaming y cargas mixtas (WD_BLACK SN850X)"
+          ],
+          [
+            "Maxio MAP1602",
+            "4 canales / DRAM-less (HMB)",
+            "PCIe 4.0 / 12 nm",
+            "Muy frío y bajo consumo; perfecto para laptops y PS5"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un chip de 4 canales con NAND moderna de 232 capas puede igualar los 7.400 MB/s secuenciales de un diseño de 8 canales, pero estos últimos mantienen mejor las operaciones aleatorias cuando varias aplicaciones escriben al mismo tiempo."
+      }
+    },
+    {
+      "id": "cambios-silenciosos-de-hardware",
+      "heading": "El problema de los cambios silenciosos de hardware entre lotes",
+      "level": 2,
+      "paragraphs": [
+        "Una práctica habitual en la industria del almacenamiento consiste en modificar la controladora o sustituir memorias TLC por QLC en un modelo ya existente sin cambiar su nombre comercial ni su código SKU visible para el comprador. Esto ocurre especialmente en gamas económicas o de entrada cuando escasea un componente concreto.",
+        "Si un modelo analizado hace dos años montaba Phison E12S con TLC de Kioxia y un lote reciente pasa a montar Silicon Motion o Maxio con memoria QLC más lenta, el rendimiento fuera de la caché SLC puede caer de 1.500 MB/s a menos de 150 MB/s al copiar archivos de gran tamaño, además de reducirse la resistencia real frente a escrituras intensivas."
+      ],
+      "bullets": [
+        "Las marcas verticales como Samsung, WD/SanDisk o SK hynix rara vez alteran la receta básica de sus gamas insignia.",
+        "En marcas ensambladoras, conviene revisar la fecha de fabricación o el número de revisión en la etiqueta del PCB.",
+        "El firmware y la temperatura máxima de operación también varían si cambia el controlador interno."
+      ]
+    },
+    {
+      "id": "como-verificar-que-chip-lleva-tu-ssd",
+      "heading": "Cómo comprobar qué controladora y NAND lleva tu SSD sin abrirlo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas despegar la pegatina térmica de garantía para saber qué silicio esconde tu unidad. En Windows existen utilidades gratuitas ligeras desarrolladas por Vadim Ochkin (conocidas como Flash ID) específicas para cada familia de controladores: `phison_nvme_flash_id`, `smi_nvme_flash_id`, `maxio_nvme_flash_id` o `innogrit_nvme_flash_id`.",
+        "Al ejecutar el binario correspondiente como administrador y seleccionar el número de unidad física, la herramienta interroga directamente al firmware mediante comandos SMART/Vendor Specific y muestra en segundos el modelo exacto de controladora, la frecuencia de trabajo, si cuenta con chip DRAM física y la referencia exacta de los módulos NAND (TLC o QLC, fabricante y número de capas)."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Despegar la etiqueta metálica o de cobre de un SSD M.2 para leer el chip a simple vista puede anular la garantía oficial con el fabricante y empeorar la disipación si la pegatina actúa como difusor térmico."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es siempre mejor una controladora con caché DRAM que una DRAM-less?",
+      "answer": "Para edición de vídeo, máquinas virtuales o discos de sistema muy exigentes, la DRAM física aporta menor latencia y mayor estabilidad sostenida. Sin embargo, para gaming, ofimática y laptops, las controladoras DRAM-less modernas con HMB como Maxio MAP1602 ofrecen un rendimiento casi idéntico consumiendo menos batería y generando menos calor."
+    },
+    {
+      "question": "¿Puedo saber qué controladora lleva un SSD antes de comprarlo en Amazon?",
+      "answer": "En modelos insignia como Samsung 990 PRO, WD_BLACK SN850X o Kingston KC3000 la plataforma interna está fija y documentada. En gamas económicas, revisa reseñas recientes de usuarios o busca el código exacto de parte del fabricante (MPN) para confirmar si hubo revisión de hardware."
+    },
+    {
+      "question": "¿Afecta la controladora a la compatibilidad con PS5 o portátiles?",
+      "answer": "Sí, sobre todo por la temperatura y el consumo. Controladoras muy calientes de 8 canales sin disipador pueden sufrir estrangulamiento térmico dentro de una laptop ultrafina, mientras que chips de 12 nm como Maxio MAP1602 o Phison E21T se mantienen frescos incluso con flujos de aire limitados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

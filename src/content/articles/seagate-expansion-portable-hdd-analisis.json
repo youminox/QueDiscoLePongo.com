@@ -1,0 +1,246 @@
+{
+  "id": 133,
+  "slug": "seagate-expansion-portable-hdd-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-y-discos-externos",
+  "title": "Seagate Expansion Portable: Análisis para PC, Mac y Consolas",
+  "metaDescription": "Probamos el Seagate Expansion Portable (1 TB a 5 TB): diseño compacto plug-and-play, servicio Rescue Data Recovery y duelo contra WD Elements.",
+  "primaryKeyword": "seagate expansion portable analisis",
+  "secondaryKeywords": [
+    "seagate expansion portable analisis espana",
+    "seagate expansion portable analisis latinoamerica",
+    "comparativa seagate expansion portable analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Seagate Expansion Portable",
+    "WD Elements Portable",
+    "Seagate One Touch",
+    "Toshiba Canvio Basics"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD Externo 2.5\" (Sin alimentación externa)",
+    "interfaceBus": "USB 3.2 Gen 1 (USB 3.0) Micro-B a USB-A",
+    "compatibleSystems": "Windows, macOS (reformateando), PS4, PS5, Xbox",
+    "keyAlert": "Usa conector Micro-B 3.0 en el disco (no USB-C nativo) y tecnología SMR; ideal para copias frías y biblioteca de juegos, no para edición directa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 2098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Seagate Expansion Portable (1 TB a 5 TB) es uno de los discos duros externos de 2.5\" más equilibrados para copias de seguridad y almacenamiento frío en PC, Mac y consolas. Entrega unos 120–135 MB/s reales por USB 3.0, destaca por incluir 2 años de servicio Rescue Data Recovery en sus modelos recientes y ofrece una relación coste por terabyte imbatible frente a cualquier SSD externo.",
+  "comparisonTable": {
+    "caption": "Comparativa del Seagate Expansion Portable frente a sus principales rivales de 2.5 pulgadas",
+    "headers": [
+      "Modelo",
+      "Capacidades",
+      "Conector en Carcasa",
+      "Velocidad Real",
+      "Extras / Rescate Datos"
+    ],
+    "rows": [
+      [
+        "Seagate Expansion Portable",
+        "1 TB / 2 TB / 4 TB / 5 TB",
+        "USB 3.0 Micro-B (cable USB-A)",
+        "120–135 MB/s",
+        "Rescue Data Recovery (2 años)"
+      ],
+      [
+        "WD Elements Portable",
+        "1 TB / 2 TB / 4 TB / 5 TB / 6 TB",
+        "USB 3.0 Micro-B (cable USB-A)",
+        "115–130 MB/s",
+        "Sin rescate de datos ni cifrado"
+      ],
+      [
+        "Seagate One Touch HDD",
+        "1 TB / 2 TB / 4 TB / 5 TB",
+        "USB 3.0 Micro-B (cable USB-A)",
+        "120–135 MB/s",
+        "Aluminio, cifrado AES-256 + Rescue"
+      ],
+      [
+        "Toshiba Canvio Basics",
+        "1 TB / 2 TB / 4 TB",
+        "USB 3.0 Micro-B (cable USB-A)",
+        "120–135 MB/s",
+        "Minimalista, sin software ni rescate"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Seagate Expansion Portable 2 TB (STKM2000400)",
+      "badge": "Protagonista / Más Vendido",
+      "bestFor": "Copias de seguridad domésticas, biblioteca multimedia y juegos de PS4/Xbox",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) / HDD 2.5\"",
+      "speedReadWrite": "125 / 120 MB/s reales",
+      "priceRange": "72 € – 92 € / USD",
+      "keySpecs": [
+        "Formato ultracompacto de 11,7 mm de grosor (en 1 TB y 2 TB)",
+        "Plug-and-Play en Windows con formato exFAT de fábrica",
+        "Incluye Rescue Data Recovery Services según región y lote"
+      ],
+      "pros": [
+        "Excelente relación precio por terabyte frente a SSD portátiles",
+        "Incluye servicio oficial Rescue Data Recovery en modelos recientes",
+        "Muy silencioso y fresco al alimentarse por un único puerto USB"
+      ],
+      "cons": [
+        "Sigue utilizando conector propietario USB 3.0 Micro-B en lugar de USB-C",
+        "Cae en velocidad de escritura sostenida si copias más de 50 GB seguidos (SMR)"
+      ],
+      "analysis": "El Seagate Expansion Portable es un clásico renovado que apuesta por la sencillez funcional. Su chasis de plástico texturizado en negro mate resiste bien los arañazos del transporte diario en mochila y evita las huellas dactilares. En las versiones de 1 TB y 2 TB mantiene un perfil muy delgado de apenas 11,7 mm y un peso cercano a 159 gramos, mientras que en 4 TB y 5 TB el grosor sube a 20,9 mm al alojar más platos magnéticos. En nuestras pruebas de transferencia secuencial en Windows 11, alcanza picos de 130 MB/s en lectura y ~120 MB/s en escritura mientras la caché multimedia (Media Cache) tiene margen. Frente a sus competidores directos, el gran argumento a favor del modelo de Seagate es la inclusión del servicio Rescue Data Recovery en las ediciones actuales, un seguro muy valioso ante caídas accidentales.",
+      "queryES": "Seagate Expansion Portable 2TB disco duro externo",
+      "queryUS": "Seagate Expansion Portable 2TB External Hard Drive"
+    },
+    {
+      "name": "WD Elements Portable 2 TB (WDBU6Y0020BBK)",
+      "badge": "Rival Directo",
+      "bestFor": "Quienes priorizan disponibilidad global y prefieren discos Western Digital",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) / HDD 2.5\"",
+      "speedReadWrite": "120 / 115 MB/s reales",
+      "priceRange": "75 € – 95 € / USD",
+      "keySpecs": [
+        "Carcasa compacta ligera sin software preinstalado molesto",
+        "Alimentación directa por bus USB 3.0 (retrocompatible USB 2.0)",
+        "Disponible hasta 5 TB y 6 TB en la generación reciente"
+      ],
+      "pros": [
+        "Rendimiento muy estable y bajo consumo al conectarlo a televisores o consolas",
+        "Totalmente libre de software innecesario (Plug-and-Play puro)",
+        "Muy fácil de encontrar en oferta en Amazon España y USA"
+      ],
+      "cons": [
+        "No incluye servicio de recuperación de datos Rescue",
+        "Controladora USB soldada directamente al PCB del disco (no se puede sacar como SATA)"
+      ],
+      "analysis": "El WD Elements Portable es el espejo exacto del Seagate Expansion Portable y su mayor competidor en Amazon. Al igual que el Seagate, utiliza un disco mecánico de 2.5 pulgadas de 5.400 RPM con grabación SMR y conector USB 3.0 Micro-B. Su comportamiento en transferencias diarias de fotos, películas y copias de seguridad es prácticamente indistinguible, rondando los 115–125 MB/s. La carcasa del WD Elements es ligeramente más lisa y compacta en la mano, y tiene la ventaja de ofrecer versiones de hasta 6 TB en el mismo formato portátil. Sin embargo, al no incluir el plan Rescue Data Recovery ni cifrado hardware, en igualdad de precio el Seagate ofrece un poco más de valor añadido.",
+      "queryES": "WD Elements Portable 2TB disco duro externo",
+      "queryUS": "WD Elements Portable 2TB External Hard Drive"
+    },
+    {
+      "name": "Seagate One Touch HDD 2 TB",
+      "badge": "Acabado Premium + Cifrado",
+      "bestFor": "Usuarios que viajan con documentos sensibles y buscan acabado metálico",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) / HDD 2.5\"",
+      "speedReadWrite": "125 / 120 MB/s reales",
+      "priceRange": "80 € – 105 € / USD",
+      "keySpecs": [
+        "Cubierta superior en aluminio cepillado disponible en varios colores",
+        "Cifrado por hardware AES-256 con contraseña mediante Seagate Toolkit",
+        "Incluye Rescue Data Recovery y prueba de software de respaldo"
+      ],
+      "pros": [
+        "Protección por contraseña AES-256 sin penalizar la velocidad",
+        "Estética mucho más cuidada y rígida que el plástico del Expansion",
+        "Mismo respaldo de recuperación de datos Rescue incluido"
+      ],
+      "cons": [
+        "Entre 10 € y 15 € más caro que el Expansion Portable por el mismo disco interno",
+        "Sigue dependiendo de cable USB 3.0 Micro-B"
+      ],
+      "analysis": "Por dentro, el Seagate One Touch comparte la misma base mecánica y velocidades que el Expansion Portable, pero cambia por completo el envoltorio y el paquete de seguridad. Sustituye la carcasa íntegra de plástico por una tapa superior de aluminio cepillado más elegante y resistente a golpes leves. Su ventaja funcional real es la compatibilidad con cifrado por contraseña mediante Toolkit, algo fundamental si vas a llevar copias de trabajo, facturas o fotos personales fuera de casa. Si el disco no va a salir de tu escritorio, quédate con el Expansion Portable para ahorrar dinero; si lo vas a llevar en la mochila a diario, el One Touch justifica ese pequeño extra.",
+      "queryES": "Seagate One Touch 2TB disco duro externo",
+      "queryUS": "Seagate One Touch 2TB External Hard Drive"
+    },
+    {
+      "name": "Toshiba Canvio Basics 2 TB",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que solo necesitan almacenamiento sencillo en Windows",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) / HDD 2.5\"",
+      "speedReadWrite": "125 / 118 MB/s reales",
+      "priceRange": "65 € – 82 € / USD",
+      "keySpecs": [
+        "Diseño ultracompacto con acabado mate resistente a huellas",
+        "Sensor de impactos interno y tecnología ramp loading",
+        "Formateado en NTFS de fábrica para Windows"
+      ],
+      "pros": [
+        "Frecuentemente el modelo más barato de marca reconocida en 1 TB y 2 TB",
+        "Velocidades muy competitivas dentro del rango de los 5.400 RPM",
+        "Sensor de choque integrado que aparca los cabezales ante vibraciones"
+      ],
+      "cons": [
+        "Solo llega hasta 4 TB (no hay versión de 5 TB)",
+        "Sin servicio de rescate de datos ni software de copia automática"
+      ],
+      "analysis": "El Toshiba Canvio Basics es la tercera gran opción clásica del mercado y suele ganar la batalla del precio mínimo en capacidades de 1 TB y 2 TB. Al igual que el Seagate Expansion, prescinde de florituras para centrarse en mover archivos de forma fiable por USB 3.0. Un detalle importante para usuarios de Mac o consolas es que viene formateado en NTFS de fábrica (solo Windows), por lo que en macOS tendrás que borrarlo y pasarlo a exFAT o APFS desde la Utilidad de Discos antes de copiar archivos. Si buscas el menor precio posible en 2 TB sin importarte el servicio Rescue, es una compra muy sensata.",
+      "queryES": "Toshiba Canvio Basics 2TB disco duro externo",
+      "queryUS": "Toshiba Canvio Basics 2TB External Hard Drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-interna-y-conector-micro-b",
+      "heading": "Diseño, arquitectura interna y el detalle del conector Micro-B",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar el Seagate Expansion Portable desde un punto de vista técnico, conviene saber qué hay exactamente bajo su carcasa negra texturizada. En su interior monta una unidad mecánica de 2.5 pulgadas de 5.400 RPM con grabación magnética escalonada (SMR), conectada mediante un puente SATA-a-USB 3.2 Gen 1 (5 Gbps). En los lotes actuales, la unidad viene formateada de fábrica en exFAT, lo que permite leer y escribir directamente tanto en Windows como en macOS sin tener que reformatear nada nada más sacarlo de la caja.",
+        "El punto menos moderno del conjunto es el puerto físico del propio disco: mantiene el clásico conector USB 3.0 Micro-B en lugar de un puerto USB-C reversible. En la caja incluye un cable corto (~45 cm) de Micro-B a USB-A estándar. Si tu portátil moderno o MacBook solo dispone de puertos USB-C/Thunderbolt, necesitarás un adaptador USB-A a USB-C o un cable directo de Micro-B 3.0 a USB-C, algo fácil y barato de conseguir pero importante de prever."
+      ],
+      "bullets": [
+        "Formato en caja: exFAT compatible de serie con Windows y macOS.",
+        "Cable incluido: USB 3.0 Micro-B a USB-A de ~45 cm.",
+        "Sin adaptador de corriente: funciona con los 5V/900mA del puerto USB."
+      ],
+      "callout": {
+        "label": "Nota técnica",
+        "text": "En modelos de 4 TB y 5 TB el disco interno mide 15 mm de altura (frente a los 7 mm de los modelos de 1–2 TB), por lo que la carcasa del Expansion sube de 11,7 mm a 20,9 mm de grosor."
+      }
+    },
+    {
+      "id": "rendimiento-real-smr-y-temperaturas",
+      "heading": "Velocidad real de transferencia, comportamiento SMR y temperaturas",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas secuenciales con archivos de vídeo y copias de proyectos, el Seagate Expansion Portable entrega entre 120 y 135 MB/s tanto en lectura como en escritura inicial. Es exactamente el límite físico de los platos magnéticos de 2.5 pulgadas a 5.400 RPM, muy lejos de los 1.000 MB/s de un SSD externo NVMe, pero más que suficiente para mover una película 4K de 20 GB en menos de tres minutos.",
+        "Donde se nota su arquitectura SMR (Shingled Magnetic Recording) es en escrituras masivas continuas de más de 50 o 100 GB de golpe, o al copiar decenas de miles de fotos pequeñas a la vez. Una vez se llena la caché rápida CMR intermedia del disco, la velocidad desciende de forma temporal hasta unos 40–65 MB/s mientras la controladora reorganiza las pistas solapadas en segundo plano. A nivel térmico, el comportamiento es excelente: rara vez supera los 39–42 °C incluso tras una hora copiando archivos, y el ruido de giro es prácticamente inaudible en una habitación normal."
+      ]
+    },
+    {
+      "id": "uso-en-ps5-ps4-xbox-y-rescue-data-recovery",
+      "heading": "Compatibilidad en PS5, PS4, Xbox y valor de Rescue Data Recovery",
+      "level": 2,
+      "paragraphs": [
+        "El Seagate Expansion Portable es uno de los discos más utilizados para ampliar consolas sin gastar lo que cuesta un SSD. En PS4 y Xbox One permite instalar y jugar títulos directamente desde el disco USB. En PS5 y Xbox Series X|S, aunque los juegos nativos de nueva generación exigen el SSD interno por velocidad, el Expansion Portable funciona de maravilla como almacén frío: puedes ejecutar juegos retrocompatibles de PS4/Xbox One directamente desde él y archivar juegos pesados de PS5/Series X para no tener que volver a descargarlos de internet.",
+        "Por otro lado, su gran ventaja competitiva frente a WD Elements y Toshiba Canvio Basics es la inclusión de Rescue Data Recovery Services (habitualmente 2 años en la gama portátil actual vendida en canales oficiales). Los discos mecánicos portátiles son vulnerables a golpes mientras están girando; contar con recuperación profesional en laboratorio incluida en el precio aporta una red de seguridad que sus rivales directos no ofrecen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir capacidad y cuándo preferir un SSD externo",
+    "paragraphs": [
+      "Al comprar un Seagate Expansion Portable, la decisión más inteligente hoy pasa por evitar el modelo de 1 TB salvo oferta extrema: por apenas 15 o 20 €/$ más, la versión de 2 TB duplica el espacio manteniendo el mismo chasis delgado de 11,7 mm y peso pluma. Si tu prioridad es archivar bibliotecas enormes de fotografía RAW, vídeos familiares o decenas de juegos en frío, los modelos de 4 TB y 5 TB ofrecen el mejor coste por terabyte de todo el mercado portátil, asumiendo que son algo más gruesos (20,9 mm) y pesados (~257 g).",
+      "Eso sí, ten claro cuándo NO comprar un HDD portátil como el Expansion. Si trabajas editando vídeo directamente desde el disco externo, ejecutas máquinas virtuales, o llevas el disco en la mochila todos los días entre obras o rodajes con riesgo de caídas en marcha, un SSD externo como el Samsung T7 o Crucial X9 Pro multiplicará por ocho la velocidad y resistirá golpes sin partes móviles. El Expansion Portable brilla como almacén pasivo de gran capacidad en casa o la oficina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Seagate Expansion Portable en Mac sin tener que borrarlo?",
+      "answer": "Sí, los modelos actuales vienen formateados de fábrica en exFAT, por lo que funcionan directamente en Windows y macOS con lectura y escritura nativa. Sin embargo, si quieres usarlo con Time Machine en Mac, el propio sistema te pedirá formatearlo en APFS."
+    },
+    {
+      "question": "¿Puedo jugar a juegos de PS5 directamente desde el Seagate Expansion Portable?",
+      "answer": "No a los juegos nativos de PS5, ya que Sony exige el SSD interno PCIe 4.0 para ejecutarlos. Pero sí puedes jugar directamente a tus juegos de PS4 guardados en el Seagate y usarlo para archivar juegos de PS5 y moverlos de vuelta al SSD interno en pocos minutos sin volver a descargarlos."
+    },
+    {
+      "question": "¿Qué capacidad conviene más en el Seagate Expansion Portable: 2 TB, 4 TB o 5 TB?",
+      "answer": "El de 2 TB es el más cómodo para transportar por su grosor ultrafino de 11,7 mm. Si vas a dejarlo sobre el escritorio para copias de seguridad o consola, el de 4 TB o 5 TB ofrece un precio por terabyte mucho más bajo aunque sea el doble de grueso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

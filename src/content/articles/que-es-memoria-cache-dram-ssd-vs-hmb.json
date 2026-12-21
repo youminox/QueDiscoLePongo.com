@@ -1,0 +1,199 @@
+{
+  "id": 33,
+  "slug": "que-es-memoria-cache-dram-ssd-vs-hmb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Caché DRAM en un SSD vs HMB: Qué Es y Cuándo Se Nota de Verdad",
+  "metaDescription": "Descubre cómo funciona la tabla de mapeo en caché DRAM dedicada frente al Host Memory Buffer (HMB) en juegos, Windows y edición pesada.",
+  "primaryKeyword": "que es cache dram en ssd vs hmb",
+  "secondaryKeywords": [
+    "que es cache dram en ssd vs hmb paso a paso",
+    "que es cache dram en ssd vs hmb espana latinoamerica",
+    "guia que es cache dram"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD_BLACK SN770"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe / SATA 2.5\"",
+    "interfaceBus": "DRAM LPDDR4 dedicada vs Host Memory Buffer (PCIe)",
+    "compatibleSystems": "PC, Laptops, Mac y PlayStation 5",
+    "keyAlert": "Los SSD SATA sin DRAM sufren caídas severas; los NVMe con HMB rinden casi igual que con DRAM en uso normal"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1619,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La caché DRAM de un SSD es un chip de memoria RAM física soldado en la placa del disco que guarda la tabla de mapeo de bloques (FTL) para localizar tus archivos al instante. En cambio, HMB (Host Memory Buffer) permite a los SSD NVMe sin DRAM tomar prestados entre 32 MB y 64 MB de la memoria RAM del ordenador, logrando un rendimiento prácticamente idéntico en Windows y juegos a menor precio y temperatura.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Referente con caché DRAM",
+      "bestFor": "Edición 4K/8K, compilación de código, bases de datos y uso mixto exigente",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (DRAM LPDDR4)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "98 € – 180 € / USD",
+      "keySpecs": [
+        "1 GB de caché DRAM LPDDR4 por cada 1 TB de capacidad (hasta 4 GB)",
+        "Hasta 1.550.000 IOPS en escritura aleatoria",
+        "Controladora optimizada para cargas sostenidas con disco casi lleno"
+      ],
+      "pros": [
+        "Mantiene la velocidad estable bajo escrituras aleatorias intensas y simultáneas",
+        "Menor desgaste de las celdas NAND al gestionar la tabla FTL en DRAM física"
+      ],
+      "cons": [
+        "Precio más elevado y consumo ligeramente mayor que alternativas HMB"
+      ],
+      "analysis": "El Samsung 990 PRO representa la ventaja real de incluir memoria DRAM dedicada en un SSD de alto rendimiento. Su chip LPDDR4 independiente mantiene toda la tabla de direcciones LBA en memoria ultrarrápida dentro del propio SSD, evitando depender del bus PCIe para consultar ubicaciones cuando el disco está sometido a múltiples colas de trabajo o supera el 80 % de ocupación.",
+      "queryES": "Samsung 990 PRO 1TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB NVMe"
+    },
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Referente con HMB",
+      "bestFor": "Gaming, Windows diario y portátiles que buscan eficiencia y buen precio",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB 64 MB)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "72 € – 135 € / USD",
+      "keySpecs": [
+        "Utiliza Host Memory Buffer (64 MB de RAM del sistema) vía NVMe",
+        "PCB de una sola cara más fresco y barato de fabricar",
+        "Rendimiento en cargas de juegos al nivel de SSDs con DRAM"
+      ],
+      "pros": [
+        "Ahorro notable frente a modelos con DRAM manteniendo tiempos de carga idénticos",
+        "Menor consumo eléctrico en reposo para portátiles"
+      ],
+      "cons": [
+        "En carcasas USB externas o consolas sin soporte HMB depende de su pequeña SRAM interna"
+      ],
+      "analysis": "El WD_BLACK SN770 demostró al mercado que un SSD sin caché DRAM dedicada puede competir de tú a tú con unidades mucho más caras en gaming y uso general gracias a una buena implementación de HMB. Al reservar apenas 64 MB de la RAM del PC a través del protocolo NVMe, mantiene unas lecturas aleatorias 4K rapidísimas, consumiendo menos energía y ahorrando el coste del chip DRAM.",
+      "queryES": "WD_BLACK SN770 1TB NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "para-que-sirve-la-cache-dram-en-un-ssd",
+      "heading": "Para qué sirve realmente la caché DRAM (no guarda tus archivos)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más extendidos es pensar que la caché DRAM de un SSD funciona igual que la caché SLC, almacenando temporalmente los archivos que estás copiando. En realidad, la caché DRAM no guarda tus fotos, vídeos ni juegos: su función es almacenar la tabla de mapeo lógico-físico llamada FTL (Flash Translation Layer).",
+        "Dentro de un SSD, el controlador mueve constantemente los bloques de datos entre celdas NAND para repartir el desgaste (wear leveling) y limpiar bloques borrados (garbage collection). La tabla FTL es el índice gigante que le dice a la controladora en qué página exacta de qué chip NAND se encuentra cada archivo. Como regla aproximada, un SSD necesita alrededor de 1 MB de tabla FTL por cada 1 GB de almacenamiento (es decir, 1 GB de DRAM para un SSD de 1 TB).",
+        "Cuando el SSD cuenta con un chip de memoria DRAM LPDDR4 dedicado, consulta y actualiza ese índice a velocidades de memoria RAM (nanosegundos) sin tocar las celdas NAND. Si el SSD no tiene DRAM ni HMB, se ve obligado a leer y escribir partes de ese mapa continuamente en la propia memoria flash lenta, multiplicando la latencia y reduciendo la vida útil del disco."
+      ],
+      "bullets": [
+        "No confundir caché DRAM (índice de direcciones FTL) con caché pSLC (espacio temporal de escritura rápida).",
+        "La DRAM es volátil, pero el SSD guarda copias de seguridad del mapa en NAND al apagarse correctamente.",
+        "La presencia de DRAM física añade coste de fabricación, consumo eléctrico y un componente extra que genera calor."
+      ]
+    },
+    {
+      "id": "como-funciona-hmb-en-ssd-nvme",
+      "heading": "Qué es Host Memory Buffer (HMB) y cómo suple la falta de DRAM",
+      "level": 2,
+      "paragraphs": [
+        "Para abaratar los SSDs NVMe sin sacrificar el rendimiento de forma drástica, la especificación NVMe 1.2 introdujo el Host Memory Buffer (HMB). Esta tecnología permite que la controladora de un SSD sin chip DRAM negocie con el sistema operativo (Windows, Linux o macOS) el préstamo de una porción diminuta de la memoria RAM principal del ordenador a través del bus PCI Express.",
+        "Por lo general, un SSD con HMB solicita entre 32 MB y 64 MB de los 16 GB o 32 GB de RAM que tiene tu PC. Es una cantidad insignificante para el usuario (menos del 0,4 % de 16 GB), pero suficiente para alojar las partes activas de la tabla de mapeo FTL que se están consultando en ese momento.",
+        "Aunque la RAM del sistema está más lejos que un chip DRAM soldado en el propio SSD —porque las peticiones tienen que viajar por el bus PCIe hasta el controlador de memoria de la CPU—, las controladoras NVMe modernas ocultan casi toda esa latencia adicional en cargas diarias."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre SSD con DRAM dedicada, SSD NVMe con HMB y SSD sin DRAM ni HMB",
+        "headers": [
+          "Característica",
+          "SSD con DRAM dedicada",
+          "SSD NVMe con HMB",
+          "SSD SATA sin DRAM (DRAM-less)"
+        ],
+        "rows": [
+          [
+            "Dónde guarda el mapa FTL",
+            "Chip DRAM LPDDR4 propio (1 GB / TB)",
+            "RAM del PC vía PCIe (32–64 MB)",
+            "SRAM mínima + propia NAND lenta"
+          ],
+          [
+            "Rendimiento en Windows y juegos",
+            "Excelente",
+            "Prácticamente idéntico",
+            "Lento al copiar o actualizar mucho"
+          ],
+          [
+            "Escrituras pesadas / disco al 85 %",
+            "Muy estable",
+            "Ligera caída tras saturar caché",
+            "Caídas severas y tirones en el SO"
+          ],
+          [
+            "Uso en carcasa USB o PS5",
+            "Mantiene DRAM activa siempre",
+            "HMB se desactiva por USB y en PS5",
+            "Muy lento en copias externas"
+          ],
+          [
+            "Consumo y temperatura en laptop",
+            "Algo mayor",
+            "Muy eficiente y frío",
+            "Bajo consumo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Ojo crítico con los SSD SATA de 2,5 pulgadas",
+        "text": "El protocolo SATA III no soporta HMB. Por eso, mientras un NVMe sin DRAM (con HMB) va genial, un SSD SATA barato sin DRAM (como muchos modelos de entrada) sí sufre tirones graves al instalar actualizaciones de Windows o copiar archivos grandes. Si compras SATA 2,5\", prioriza modelos con DRAM como el Samsung 870 EVO o Crucial MX500."
+      }
+    },
+    {
+      "id": "cuando-se-nota-de-verdad-dram-vs-hmb",
+      "heading": "Cuándo se nota de verdad la diferencia entre DRAM y HMB",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas ciegas de uso doméstico, abrir el navegador, arrancar Windows 11 o cargar niveles en videojuegos, es prácticamente imposible distinguir un SSD con DRAM como el Samsung 990 PRO de un buen SSD con HMB como el WD_BLACK SN770. La diferencia en tiempos de carga suele oscilar entre 0,1 y 0,4 segundos.",
+        "Sin embargo, existen cuatro escenarios concretos donde la caché DRAM dedicada marca una ventaja real y medible:",
+        "1. Carcasas externas USB / Thunderbolt: el protocolo USB (incluso USB 3.2 Gen 2x2 o USB4 estándar sin túnel PCIe nativo completo) bloquea el acceso HMB a la RAM del host. Un SSD con DRAM conserva su mapa rápido dentro de la carcasa; uno HMB pierde esa ayuda.",
+        "2. PlayStation 5: la consola de Sony no habilita HMB para la ranura de expansión M.2, por lo que los SSDs con DRAM mantienen mejor consistencia en instalaciones masivas simultáneas, aunque buenos HMB rápidos siguen superando el mínimo exigido.",
+        "3. Edición de vídeo profesional, bases de datos y máquinas virtuales: cuando decenas de hilos escriben y leen de forma aleatoria y simultánea sobre un disco ocupado al 80 %, los 64 MB de HMB se quedan pequeños para mapear todo el disco a la vez y la latencia sube.",
+        "4. Clonaciones o copias sostenidas de más de 200 GB seguidos: la DRAM ayuda a reorganizar bloques mientras entra flujo continuo de datos."
+      ]
+    },
+    {
+      "id": "que-elegir-segun-tu-equipo",
+      "heading": "Cómo decidir entre DRAM o HMB sin gastar de más",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a ampliar un portátil de estudio, un PC gaming o buscas la mejor relación calidad-precio para tu disco principal, no pagues un sobreprecio elevado solo por la etiqueta 'con caché DRAM'. Un SSD NVMe con HMB y memoria 3D TLC fiable (como WD Blue SN580, WD_BLACK SN770 o Lexar NM790) te dará la misma agilidad diaria, menos calor dentro del chasis y más minutos de batería.",
+        "Reserva los modelos con caché DRAM dedicada —como el Samsung 990 PRO, WD_BLACK SN850X o Crucial T500— para estaciones de trabajo de vídeo/3D, servidores domésticos NAS con caché NVMe, unidades que vayan a vivir dentro de una carcasa USB rápida o cuando una oferta deje su precio a apenas 10 euros de distancia frente a un modelo HMB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El HMB consume memoria RAM importante de mi ordenador?",
+      "answer": "No. Un SSD NVMe con HMB reserva entre 32 MB y 64 MB de memoria RAM (como máximo 128 MB en casos raros). En un equipo con 16 GB de RAM eso supone menos del 0,4 %, por lo que nunca notarás falta de memoria para tus juegos o programas."
+    },
+    {
+      "question": "¿Un SSD sin DRAM dura menos años que uno con DRAM?",
+      "answer": "En SSDs NVMe modernos con HMB y memoria TLC, la diferencia de desgaste en uso doméstico o gaming es despreciable y ambos suelen ofrecer 5 años de garantía y 600 TBW por terabyte. Donde sí aumenta el desgaste es en SSDs SATA baratos sin DRAM ni HMB combinados con memoria QLC."
+    },
+    {
+      "question": "¿Cómo sé si un SSD lleva caché DRAM física o usa HMB?",
+      "answer": "Los fabricantes rara vez ponen 'sin DRAM' en el título comercial. Si en la ficha técnica oficial o en las especificaciones detalladas aparece el tipo de caché (por ejemplo, '1GB LPDDR4' en el Samsung 990 PRO), tiene DRAM física; si solo menciona 'HMB' o omite la caché dedicada en un NVMe económico, utiliza Host Memory Buffer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

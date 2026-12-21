@@ -1,0 +1,202 @@
+{
+  "id": 59,
+  "slug": "ssd-nuevo-aparece-en-bios-pero-no-en-este-equipo-inicializar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Mi SSD Nuevo Sale en BIOS Pero No en 'Este Equipo': Cómo Inicializarlo",
+  "metaDescription": "Paso a paso de 2 minutos en el Administrador de Discos de Windows 11 para inicializar en GPT, crear volumen simple NTFS y asignar letra.",
+  "primaryKeyword": "ssd nuevo no aparece en este equipo inicializar",
+  "secondaryKeywords": [
+    "ssd nuevo no aparece en este equipo inicializar paso a paso",
+    "ssd nuevo no aparece en este equipo inicializar espana latinoamerica",
+    "guia ssd nuevo no aparece"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / SATA 2.5\" / HDD 3.5\"",
+    "interfaceBus": "PCIe NVMe / SATA III 6 Gbps",
+    "compatibleSystems": "Windows 10, Windows 11 (PC de escritorio y laptops)",
+    "keyAlert": "Todo disco nuevo de fábrica llega sin tabla de particiones ni formato; Windows no le asignará letra hasta inicializarlo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu SSD nuevo aparece en la BIOS/UEFI pero no en 'Este Equipo', no está dañado: viene de fábrica sin inicializar. Para verlo en el Explorador de archivos, abre el Administrador de discos de Windows (clic derecho en Inicio > Administración de discos), haz clic derecho sobre el disco 'Sin inicializar', elige GPT, crea un Nuevo volumen simple en formato NTFS y asígnale una letra de unidad.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO 1TB PCIe 4.0 NVMe M.2",
+      "badge": "Referencia NVMe de Alto Rendimiento",
+      "bestFor": "PC de escritorio, laptops modernas y PS5 que exigen máxima velocidad sostenida",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 120 € / $99 – $119 USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal propia",
+        "Memoria V-NAND TLC con caché DRAM LPDDR4",
+        "600 TBW de resistencia y 5 años de garantía"
+      ],
+      "pros": [
+        "Detección inmediata en placas UEFI modernas",
+        "Software Samsung Magician para verificar firmware y salud",
+        "Rendimiento sostenido sobresaliente en cargas pesadas"
+      ],
+      "cons": [
+        "Precio superior frente a opciones sin DRAM",
+        "Requiere disipador en sesiones prolongadas de escritura"
+      ],
+      "analysis": "Al instalar un Samsung 990 PRO nuevo en una ranura M.2 secundaria, la BIOS lo reconoce al instante, pero Windows lo mostrará como espacio sin asignar. Inicializarlo en GPT aprovecha su direccionamiento moderno y evita cuellos de botella en particiones grandes.",
+      "queryES": "Samsung 990 PRO 1TB NVMe M2",
+      "queryUS": "Samsung 990 PRO 1TB NVMe M2"
+    },
+    {
+      "name": "Crucial BX500 1TB SATA 2.5\"",
+      "badge": "Opción Económica SATA 2.5\"",
+      "bestFor": "Ampliar laptops antiguos o PC de sobremesa con bahías SATA libres",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "58 € – 72 € / $59 – $74 USD",
+      "keySpecs": [
+        "Factor de forma 2.5\" de 7 mm",
+        "NAND 3D TLC/QLC según lote de capacidad",
+        "360 TBW de resistencia estimada"
+      ],
+      "pros": [
+        "Compatible con prácticamente cualquier PC o portátil con puerto SATA",
+        "Incluye acceso a herramienta de clonación Acronis for Crucial",
+        "Bajo consumo energético frente a discos mecánicos"
+      ],
+      "cons": [
+        "Velocidad limitada al techo físico de SATA III",
+        "Sin caché DRAM dedicada, cae en escrituras muy largas"
+      ],
+      "analysis": "El Crucial BX500 es uno de los SSD más instalados como unidad secundaria. Si tras conectarlo con cable SATA y alimentación aparece en la BIOS pero no en Windows, basta con seguir el asistente de inicialización y darle formato NTFS.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-bios-ve-ssd-pero-windows-no",
+      "heading": "Por qué la BIOS detecta tu SSD nuevo pero 'Este Equipo' lo oculta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un SSD M.2 NVMe o un disco SATA de 2.5 pulgadas, el fabricante lo entrega completamente limpio a nivel lógico. La BIOS o UEFI de la placa base lee el chip controlador del SSD a nivel de hardware y confirma que está conectado eléctricamente, por eso ves su nombre exacto y capacidad en la pantalla de arranque.",
+        "Sin embargo, el Explorador de archivos de Windows ('Este Equipo') no muestra dispositivos físicos crudos: únicamente enseña particiones formateadas con un sistema de archivos legible (como NTFS o exFAT) y una letra de unidad asignada (D:, E:, etc.). Como tu SSD recién sacado de la caja carece de tabla de particiones, Windows lo mantiene oculto para evitar escrituras accidentales hasta que tú lo inicialices."
+      ],
+      "bullets": [
+        "Estado hardware correcto: si aparece en BIOS, el puerto M.2 o cable SATA funciona bien.",
+        "Falta tabla de particiones: Windows necesita definir si el disco usará esquema GPT o MBR.",
+        "Falta volumen y formato: sin partición NTFS y letra asignada, el Explorador lo ignora."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Nunca necesitas descargar programas de terceros para inicializar un SSD nuevo. La herramienta nativa 'Administración de discos' de Windows 10 y Windows 11 resuelve el proceso completo en menos de dos minutos."
+      }
+    },
+    {
+      "id": "paso-a-paso-administrador-de-discos",
+      "heading": "Cómo inicializar el SSD nuevo paso a paso en Windows 11 y 10",
+      "level": 2,
+      "paragraphs": [
+        "Este procedimiento es idéntico tanto en PC de escritorio como en laptops o portátiles con doble ranura M.2. Asegúrate de tener el equipo conectado a la corriente si usas un portátil y sigue esta secuencia exacta sin saltarte pasos.",
+        "Al abrir el Administrador de discos, es muy probable que aparezca una ventana emergente automática titulada 'Inicializar disco'. Si no sale sola, podrás lanzarla manualmente con un clic derecho sobre la etiqueta del disco desconocido."
+      ],
+      "bullets": [
+        "1. Abre el menú de herramientas: haz clic derecho sobre el botón de Inicio de Windows (o pulsa Win + X) y selecciona 'Administración de discos'.",
+        "2. Localiza tu SSD nuevo: baja por la lista inferior hasta ver un disco marcado como 'Desconocido / Sin inicializar' con una franja negra que dice 'No asignado'.",
+        "3. Inicializa en GPT: si no salió la ventana automática, haz clic derecho donde pone 'Disco 1' (o el número que corresponda) y pulsa 'Inicializar disco'. Selecciona 'GPT (Tabla de particiones GUID)' y acepta.",
+        "4. Crea el volumen simple: haz clic derecho sobre el rectángulo negro de espacio 'No asignado' y elige 'Nuevo volumen simple'. Pulsa Siguiente dejando el tamaño máximo por defecto.",
+        "5. Asigna letra y formatea: elige la letra que prefieras (por ejemplo, D: o E:), selecciona sistema de archivos 'NTFS', deja el tamaño de unidad de asignación en 'Predeterminado', marca 'Dar formato rápido' y finaliza."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Elige siempre GPT frente a MBR en equipos modernos. GPT es obligatorio para discos de más de 2 TB, soporta más de cuatro particiones primarias y ofrece mejor integridad frente a fallos eléctricos."
+      }
+    },
+    {
+      "id": "diagnostico-estados-administracion-discos",
+      "heading": "Qué significa cada estado del SSD en el Administrador de discos",
+      "level": 2,
+      "paragraphs": [
+        "A veces el SSD nuevo ya viene con una partición oculta o sufre un conflicto de letra con un lector de tarjetas o memoria USB previa. Identificar el mensaje exacto que muestra Windows te ahorra tiempo y evita formatear otra unidad por error.",
+        "Revisa la siguiente tabla de diagnóstico rápido para aplicar la acción correcta según lo que veas en pantalla:"
+      ],
+      "table": {
+        "caption": "Diagnóstico y solución según el estado del SSD en Administración de discos",
+        "headers": [
+          "Estado visible en Windows",
+          "Causa habitual",
+          "Solución exacta"
+        ],
+        "rows": [
+          [
+            "Desconocido / Sin inicializar",
+            "Disco nuevo de fábrica sin tabla de particiones",
+            "Clic derecho > Inicializar disco en GPT > Nuevo volumen simple"
+          ],
+          [
+            "En línea, franja negra (No asignado)",
+            "Ya fue inicializado pero falta crear la partición",
+            "Clic derecho en la franja negra > Nuevo volumen simple NTFS"
+          ],
+          [
+            "Correcto (Partición básica), sin letra",
+            "Tiene formato pero Windows no le asignó letra (D:, E:)",
+            "Clic derecho en la partición > Cambiar la letra y rutas de acceso > Agregar"
+          ],
+          [
+            "No aparece en Administración de discos",
+            "Falta controlador de almacenamiento o está en Pool de espacios",
+            "Revisar 'Espacios de almacenamiento' en Panel de control o Administrador de dispositivos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-no-sale-en-administrador-discos",
+      "heading": "Qué revisar si tampoco aparece en el Administrador de discos",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmaste que el SSD figura en la BIOS pero ni siquiera asoma en el Administrador de discos de Windows, existen dos culpables habituales que conviene descartar antes de desmontar el equipo. El primero es la función 'Espacios de almacenamiento' de Windows, que en ocasiones secuestra unidades nuevas para agruparlas en un pool virtual; entra en Panel de control > Espacios de almacenamiento y comprueba si aparece ahí para eliminarlo del grupo.",
+        "El segundo culpable ocurre en placas base Intel recientes con la tecnología Intel VMD (Volume Management Device) activada o controladoras RAID mal configuradas. Si acabas de instalar un segundo NVMe y no aparece en Windows, abre el Administrador de dispositivos, despliega 'Controladoras de almacenamiento' y verifica que no haya dispositivos con triángulo amarillo pidiendo el driver oficial del chipset."
+      ],
+      "bullets": [
+        "Verifica las líneas PCIe compartidas: en muchas placas base de escritorio, usar un segundo M.2 desactiva los puertos SATA 5 y 6.",
+        "Comprueba el Administrador de dispositivos: busca en 'Unidades de disco' si el modelo del SSD aparece listado.",
+        "Actualiza la BIOS si es un NVMe PCIe 4.0/5.0 en una placa antigua que requiere microcódigo actualizado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierden datos al inicializar un SSD en GPT?",
+      "answer": "Al inicializar un disco completamente nuevo y vacío no pierdes nada porque no tiene información grabada. Sin embargo, si conectas un disco usado que ya tenía archivos y Windows te pide inicializarlo por un error de tabla de particiones, detente y usa herramientas de recuperación antes de confirmar, ya que inicializar sobrescribe los sectores de arranque."
+    },
+    {
+      "question": "¿Es mejor elegir formato rápido o formato completo en un SSD?",
+      "answer": "En un SSD debes marcar siempre 'Dar formato rápido'. Un formato completo tradicional escribe ceros en toda la superficie, lo cual es innecesario en unidades de estado sólido, tarda mucho tiempo y consume ciclos de escritura (TBW) de las celdas NAND flash sin aportar ningún beneficio."
+    },
+    {
+      "question": "¿Debo elegir NTFS o exFAT al formatear mi SSD interno en Windows?",
+      "answer": "Para un SSD interno en Windows (tanto para sistema operativo como para juegos, programas o almacenamiento), elige siempre NTFS. Es el sistema nativo de Windows, admite archivos gigantes, permisos de seguridad, compresión y es mucho más resistente ante cortes de luz que exFAT, el cual solo se recomienda para unidades USB externas compartidas con Mac."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

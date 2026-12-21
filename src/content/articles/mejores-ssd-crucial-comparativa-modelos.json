@@ -1,0 +1,280 @@
+{
+  "id": 211,
+  "slug": "mejores-ssd-crucial-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Mejores SSD Crucial (Micron): T500, T705, P310, MX500, BX500 y X9",
+  "metaDescription": "Guía de compra de toda la familia Crucial en Amazon: cuáles usan memoria TLC con DRAM, cuáles son económicos y cuál encaja en tu PC o Mac.",
+  "primaryKeyword": "mejores ssd crucial comparativa",
+  "secondaryKeywords": [
+    "mejores ssd crucial comparativa espana",
+    "mejores ssd crucial comparativa latinoamerica",
+    "comparativa mejores ssd crucial comparativa amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial T500",
+    "Crucial P310 2230",
+    "Crucial MX500",
+    "Crucial BX500",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / M.2 2230 / SATA 2.5\" / Externo USB-C",
+    "interfaceBus": "PCIe 4.0/5.0 NVMe, SATA III 6 Gbps, USB 3.2 Gen 2",
+    "compatibleSystems": "PC, Laptops, PS5, Steam Deck, Mac",
+    "keyAlert": "Crucial mezcla memoria TLC con DRAM (T500, MX500) y QLC sin DRAM (P3 Plus, BX500 recientes): elige según tu carga real."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "11 min de lectura",
+  "wordCount": 2186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Crucial (la marca de consumo de Micron) fabrica desde los SSD PCIe 4.0 más equilibrados del mercado hasta discos SATA clásicos para revivir portátiles antiguos. El Crucial T500 es el claro ganador para PC de escritorio y PlayStation 5 por su memoria TLC de 232 capas y caché DRAM, mientras que el Crucial MX500 sigue siendo el estándar SATA 2.5\" más fiable (evitando el BX500 para sistema operativo) y el Crucial X9 Pro domina en copias externas para Mac y laptops.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama Crucial (Micron) disponible en Amazon",
+    "headers": [
+      "Modelo Crucial",
+      "Formato e Interfaz",
+      "NAND y Caché",
+      "Lectura / Escritura",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Crucial T500",
+        "M.2 2280 PCIe 4.0 x4",
+        "Micron 232L TLC + DRAM",
+        "7.400 / 7.000 MB/s",
+        "PC gaming, edición 4K y PS5"
+      ],
+      [
+        "Crucial P310 2230",
+        "M.2 2230 PCIe 4.0 x4",
+        "Micron 232L QLC (HMB)",
+        "7.100 / 6.000 MB/s",
+        "Steam Deck, ROG Ally, Surface"
+      ],
+      [
+        "Crucial MX500",
+        "SATA 2.5\" 6 Gbps",
+        "Micron TLC + DRAM",
+        "560 / 510 MB/s",
+        "Revivir PC/laptop con Windows"
+      ],
+      [
+        "Crucial BX500",
+        "SATA 2.5\" 6 Gbps",
+        "QLC/TLC sin DRAM",
+        "540 / 500 MB/s",
+        "Almacenamiento secundario económico"
+      ],
+      [
+        "Crucial X9 Pro",
+        "Externo USB 3.2 Gen 2",
+        "Micron TLC (IP55)",
+        "1.050 / 1.050 MB/s",
+        "MacBook, iPad Pro y copias rápidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial T500",
+      "badge": "Ganador NVMe PCIe 4.0",
+      "bestFor": "PC de escritorio, portátiles modernos y PlayStation 5",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 165 € / USD",
+      "keySpecs": [
+        "Controladora Phison E25 con caché DRAM LPDDR4 dedicada",
+        "Memoria Micron TLC 3D NAND de 232 capas",
+        "Disponible con o sin disipador compatible con PS5 (600–1.200 TBW)"
+      ],
+      "pros": [
+        "Eficiencia energética sobresaliente: consume menos y se calienta menos que rivales de 8 canales",
+        "Velocidad de escritura aleatoria excelente para juegos y compilación",
+        "Precio habitualmente más ajustado que el Samsung 990 Pro"
+      ],
+      "cons": [
+        "Al llenarse por encima del 80 % y agotar la caché pSLC, la escritura sostenida cae por debajo de modelos de 8 canales",
+        "Sin versión de 4 TB en todos los mercados"
+      ],
+      "analysis": "El Crucial T500 representa el punto dulce de toda la gama Micron para usuarios de escritorio, portátiles y PS5. Al combinar la eficiente controladora Phison E25 de cuatro canales con memoria TLC de 232 capas y caché DRAM física, consigue exprimir el bus PCIe 4.0 hasta los 7.400 MB/s generando mucho menos calor que SSD más antiguos de ocho canales. En portátiles de trabajo se traduce en menor ruido del ventilador y mejor autonomía, mientras que en PS5 su versión con disipador ofrece tiempos de carga instantáneos sin estrangulamiento térmico. Si necesitas aún más ancho de banda en placas base PCIe 5.0 para IA o render pesado, Crucial ofrece el T705 (hasta 14.500 MB/s), aunque para el 95 % de usuarios el T500 es la compra inteligente.",
+      "queryES": "Crucial T500 1TB 2TB NVMe",
+      "queryUS": "Crucial T500 1TB 2TB Gen4 NVMe"
+    },
+    {
+      "name": "Crucial P310 2230",
+      "badge": "Mejor para Consolas Portátiles",
+      "bestFor": "Steam Deck, ASUS ROG Ally, MSI Claw y Microsoft Surface",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.100 / 6.000 MB/s",
+      "priceRange": "90 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Phison E27T de bajo consumo (sin DRAM, usa HMB)",
+        "Memoria Micron 232L QLC de alta densidad en formato corto de 30 mm",
+        "Disponible en 1 TB y 2 TB de una sola cara (single-sided)"
+      ],
+      "pros": [
+        "Uno de los SSD M.2 2230 más rápidos del mercado en lecturas secuenciales y aleatorias",
+        "Diseño de una sola cara que encaja sin forzar en Steam Deck y Surface",
+        "Consumo muy contenido ideal para dispositivos con batería"
+      ],
+      "cons": [
+        "Memoria QLC con resistencia moderada (220 TBW en 1 TB / 440 TBW en 2 TB)",
+        "No recomendado para servidores o edición de vídeo continua"
+      ],
+      "analysis": "El formato corto M.2 2230 solía conformarse con velocidades de 3.500 a 5.000 MB/s, pero el Crucial P310 rompe esa barrera superando los 7.100 MB/s de lectura. Está diseñado específicamente para consolas portátiles como Steam Deck, ROG Ally o Lenovo Legion Go (con adaptador) y ultrabooks compactos. Aunque utiliza memoria QLC para lograr 2 TB en un chip diminuto de una sola cara, la gran caché pseudo-SLC dinámica absorbe con soltura las descargas de Steam y los archivos de juego, manteniéndose fresco gracias a la controladora Phison E27T.",
+      "queryES": "Crucial P310 2230 1TB 2TB",
+      "queryUS": "Crucial P310 2230 1TB 2TB NVMe"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Rey del SATA 2.5\"",
+      "bestFor": "Revivir portátiles antiguos y PCs sin ranura M.2 con Windows o Linux",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "55 € – 125 € / USD",
+      "keySpecs": [
+        "Memoria TLC 3D NAND con caché DRAM dedicada",
+        "Protección integrada contra cortes de energía en escritura de metadatos",
+        "Garantía de 5 años y cifrado por hardware AES de 256 bits"
+      ],
+      "pros": [
+        "Mantiene la fluidez del sistema operativo incluso con múltiples actualizaciones en segundo plano",
+        "Incluye adaptador separador de 7 mm a 9,5 mm para laptops antiguas",
+        "Fiabilidad probada durante años frente a modelos SATA sin DRAM"
+      ],
+      "cons": [
+        "Limitado por el techo teórico de 560 MB/s del bus SATA III",
+        "Cada vez hay menos stock en capacidades de 2 TB y 4 TB"
+      ],
+      "analysis": "Cuando un portátil o PC de escritorio de hace ocho o diez años solo admite discos de 2,5 pulgadas y necesitas instalar Windows 10, Windows 11 o Linux, el Crucial MX500 sigue siendo la apuesta más segura junto al Samsung 870 EVO. Su secreto frente a discos baratos es la combinación de memoria TLC real y un chip de caché DRAM dedicado: evita los microcongelamientos del ratón cuando el sistema descarga actualizaciones o indexa archivos. Además, su firmware protege los datos en tránsito ante apagones repentinos, un seguro extra en equipos sin batería en buen estado.",
+      "queryES": "Crucial MX500 1TB 500GB SSD",
+      "queryUS": "Crucial MX500 1TB SATA 2.5 SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Económico Secundario",
+      "bestFor": "Almacenamiento de archivos, fotos y biblioteca de juegos en PC secundario",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "35 € – 95 € / USD",
+      "keySpecs": [
+        "Diseño DRAM-less (sin caché DRAM dedicada)",
+        "Memoria QLC en versiones modernas de 1 TB, 2 TB y 4 TB",
+        "Garantía limitada de 3 años"
+      ],
+      "pros": [
+        "Precio muy bajo por gigabyte para sustituir un HDD mecánico lento",
+        "Silencioso, ligero y con consumo mínimo en lectura",
+        "Perfecto como segundo disco de juegos o copias locales"
+      ],
+      "cons": [
+        "Cae por debajo de 100 MB/s cuando se satura su caché SLC en copias grandes",
+        "No es ideal como disco principal del sistema operativo si trabajas con multitarea pesada"
+      ],
+      "analysis": "El Crucial BX500 es uno de los SSD más vendidos en Amazon por su precio agresivo, pero conviene entender exactamente qué compras. Al carecer de caché DRAM física y emplear memoria QLC en sus capacidades actuales de 1 TB en adelante, brilla como disco secundario para guardar juegos, fotografías o máquinas virtuales ocasionales, donde supera por goleada a cualquier disco duro mecánico. Sin embargo, si vas a instalar en él tu sistema operativo principal y la diferencia con el MX500 es de apenas 10 o 15 euros, merece mucho más la pena dar el salto al MX500.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SATA 2.5 SSD"
+    },
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Mejor Externo Mac/PC",
+      "bestFor": "Fotógrafos, editores en MacBook y copias de seguridad portátiles",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) USB-C",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Chasis de aluminio anodizado ultracompacto con resistencia IP55 al agua y polvo",
+        "Memoria Micron TLC sin puente USB-NVMe propenso a sobrecalentarse",
+        "Compatible directo con Mac, Windows, iPad, iPhone 15/16 Pro y consolas"
+      ],
+      "pros": [
+        "Mantiene escrituras sostenidas cercanas a 900 MB/s durante cientos de gigabytes",
+        "Tamaño diminuto (65 × 50 mm) que cabe en cualquier bolsillo",
+        "Cifrado por contraseña y 5 años de garantía"
+      ],
+      "cons": [
+        "Solo incluye cable USB-C a USB-C (necesitas adaptador si tu PC solo tiene USB-A)",
+        "Si tu portátil tiene USB4/Thunderbolt y buscas 2.000 MB/s, necesitas el X10 Pro"
+      ],
+      "analysis": "A diferencia del Crucial X9 estándar (que usa memoria QLC más lenta en copias largas), el Crucial X9 Pro monta memoria Micron TLC en una arquitectura nativa USB-C de un solo chip. En pruebas prácticas con MacBook Air, Mac Mini o portátiles Windows, esto significa que puedes copiar 300 GB de vídeo 4K o catálogos de Lightroom sin que la velocidad se desplome a mitad de camino ni el chasis queme al tacto. Su certificación IP55 contra polvo y salpicaduras lo convierte además en un compañero fiable para trabajar en exteriores.",
+      "queryES": "Crucial X9 Pro 1TB 2TB SSD externo",
+      "queryUS": "Crucial X9 Pro 1TB 2TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tlc-qlc-crucial",
+      "heading": "Cómo descifrar el catálogo de Crucial: TLC con DRAM frente a QLC económico",
+      "level": 2,
+      "paragraphs": [
+        "Al ser la marca directa de Micron, uno de los mayores fabricantes de chips de memoria del planeta, Crucial tiene la ventaja de no depender de terceros para sus obleas NAND. Sin embargo, su catálogo divide claramente dos gamas de calidad que conviene no confundir al comprar en Amazon: los modelos orientados a rendimiento sostenido (T500, T705, MX500, X9 Pro) y los modelos de entrada centrados en coste por gigabyte (P3 Plus, P310, BX500, X9 estándar).",
+        "Los primeros utilizan memoria TLC (3 bits por celda) acompañada casi siempre de caché DRAM dedicada, lo que garantiza durabilidad alta (600 TBW por cada terabyte en NVMe) y estabilidad cuando el disco supera el 60 % de ocupación. Los segundos recurren a memoria QLC (4 bits por celda) y prescinden de DRAM, ofreciendo gran capacidad a precio bajo para lectura frecuente y juegos, pero con caídas bruscas de escritura si mueves archivos gigantes de golpe."
+      ],
+      "bullets": [
+        "Serie T (T500 / T705): gama entusiasta y profesional con Micron 232L TLC y DRAM.",
+        "Serie P (P3 Plus / P310): gama económica y formatos compactos 2230 con memoria QLC y HMB.",
+        "Serie SATA (MX500 / BX500): MX500 para sistema operativo principal; BX500 para archivo secundario.",
+        "Serie X (X9 Pro / X10 Pro): externos de aluminio con TLC; evita el X6 o X9 base si editas vídeo directo desde el disco."
+      ]
+    },
+    {
+      "id": "crucial-t500-vs-t705-pcie5",
+      "heading": "Crucial T500 vs Crucial T705: ¿merece la pena pagar por PCIe 5.0?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre el Crucial T500 (PCIe 4.0 hasta 7.400 MB/s) y el buque insignia Crucial T705 (PCIe 5.0 hasta 14.500 MB/s). En la práctica diaria, abrir Windows, cargar partidas o trabajar en Adobe Premiere no muestra diferencias perceptibles entre ambos, porque las aplicaciones están limitadas por la latencia aleatoria y la descompresión en CPU.",
+        "El T705 exige además una placa base compatible con M.2 PCIe 5.0 y un disipador masivo (o el propio de la placa) para evitar temperaturas superiores a 80 °C, y cuesta prácticamente el doble por terabyte. Salvo que trabajes con conjuntos de datos de inteligencia artificial locales o vídeo RAW sin comprimir de varias cámaras simultáneas, el Crucial T500 ofrece un equilibrio térmico y económico muy superior."
+      ],
+      "callout": {
+        "label": "Nota sobre Portátiles y PS5",
+        "text": "PlayStation 5 solo soporta PCIe 4.0 y los portátiles ultrafinos no pueden disipar el calor de un SSD PCIe 5.0 como el T705. En ambos escenarios, el Crucial T500 es el tope lógico de gama."
+      }
+    },
+    {
+      "id": "crucial-x9-pro-en-mac-y-pc",
+      "heading": "Rendimiento del Crucial X9 Pro en Mac, iPad y portátiles Windows",
+      "level": 2,
+      "paragraphs": [
+        "En equipos Apple con puertos Thunderbolt 3/4 o USB-C (MacBook Air M1/M2/M3, Mac Mini, iMac), el controlador USB de macOS negocia a 10 Gbps con el Crucial X9 Pro, alcanzando alrededor de 950–1.000 MB/s reales tanto en lectura como en escritura. Eso permite ejecutar librerías completas de Fotos, proyectos de Final Cut Pro o máquinas virtuales directamente desde el disco externo.",
+        "Frente a rivales directos como el Samsung T7 Shield, el X9 Pro es más pequeño y ligero, manteniendo un rendimiento sostenido muy parecido gracias a su memoria TLC. Si utilizas el mismo disco entre Mac y Windows, recuerda formatearlo en exFAT desde la Utilidad de Discos de macOS (esquema Mapa de particiones GUID) para evitar problemas de compatibilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD Crucial exacto según tu equipo",
+    "paragraphs": [
+      "Antes de añadir un modelo de Crucial al carrito, verifica primero qué ranura física tiene tu dispositivo. Si tu portátil o PC de escritorio tiene menos de cinco años, casi con total seguridad dispone de una ranura M.2 2280 NVMe compatible con el Crucial T500 (o con el P3 Plus si buscas ahorrar al máximo). En consolas portátiles como Steam Deck o ROG Ally necesitarás el formato corto M.2 2230 del Crucial P310.",
+      "Si estás actualizando un portátil o sobremesa antiguo que aún arranca desde un disco duro mecánico de 2,5 pulgadas y no tiene ranura M.2, el Crucial MX500 es la compra obligatoria para instalar Windows o Linux sin sufrir tirones. Reserva el Crucial BX500 únicamente como segundo disco de almacenamiento masivo o para ordenadores de uso muy básico donde el presupuesto manda. Por último, si necesitas espacio portátil para un MacBook con poca capacidad interna o copias de seguridad rápidas, el Crucial X9 Pro supera claramente en estabilidad térmica y escritura sostenida al X9 estándar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Crucial T500 con disipador cabe dentro de PlayStation 5?",
+      "answer": "Sí. La versión oficial del Crucial T500 con disipador (Heatsink) está diseñada específicamente con las dimensiones exactas que exige Sony para cerrar sin problemas la tapa metálica de la bahía de expansión de PS5, PS5 Slim y PS5 Pro."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Crucial MX500 y el BX500?",
+      "answer": "El MX500 incluye un chip de memoria DRAM dedicado, usa memoria TLC más duradera y ofrece 5 años de garantía, lo que lo hace ideal para el sistema operativo. El BX500 no tiene DRAM, suele usar memoria QLC en capacidades altas y reduce su velocidad drásticamente en escrituras largas."
+    },
+    {
+      "question": "¿El Crucial P310 2230 sirve para un PC de escritorio normal?",
+      "answer": "Sí funciona si tu placa base tiene un poste separador en la posición 2230 (la más corta, a 30 mm del conector) o si utilizas un extensor de plástico/metal de 2230 a 2280. No obstante, para un PC normal conviene más comprar un M.2 2280 como el T500 porque ofrece mayor durabilidad TLC al mismo precio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

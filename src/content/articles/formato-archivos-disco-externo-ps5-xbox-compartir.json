@@ -1,0 +1,198 @@
+{
+  "id": 226,
+  "slug": "formato-archivos-disco-externo-ps5-xbox-compartir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Formato de Discos Externos en PS5 y Xbox: ¿Se Puede Usar en Ambas?",
+  "metaDescription": "Por qué cada consola formatea la unidad con su sistema propietario para juegos y cuándo exFAT solo sirve para capturas y vídeos.",
+  "primaryKeyword": "formato disco externo ps5 xbox exfat",
+  "secondaryKeywords": [
+    "formato disco externo ps5 xbox exfat paso a paso",
+    "formato disco externo ps5 xbox exfat espana latinoamerica",
+    "guia formato disco externo ps5"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7 Shield",
+    "Seagate Game Drive PS5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD / HDD Externo USB 3.0+",
+    "interfaceBus": "USB 3.2 Gen 1 / Gen 2 (5–10 Gbps)",
+    "compatibleSystems": "PS5, PS4, Xbox Series X|S, Xbox One, PC, Mac",
+    "keyAlert": "No puedes compartir un mismo disco de juegos entre PS5 y Xbox sin borrar y reformatear todo el contenido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1213,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No es posible usar un mismo disco externo para almacenar juegos de PS5 y Xbox a la vez. Tanto Sony como Microsoft exigen formatear la unidad completa con su propio sistema de archivos cifrado y propietario para instalar juegos. El formato estándar exFAT solo sirve para reproducir música, vídeos o exportar capturas en ambas consolas y en PC.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield 1 TB / 2 TB",
+      "badge": "Recomendado Multiuso",
+      "bestFor": "Quienes alternan entre capturas 4K en exFAT o uso dedicado como almacenamiento extendido en PS5/Xbox",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C / Tipo-A",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "99 € – 179 € / USD",
+      "keySpecs": [
+        "Resistencia IP65 contra polvo, agua y caídas de hasta 3 metros",
+        "Control térmico estable sin estrangulamiento en transferencias largas",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A"
+      ],
+      "pros": [
+        "Satura los puertos USB de 10 Gbps de PS5 y Xbox Series X|S",
+        "Compatible de fábrica en exFAT para vídeos y copias en PC/Mac"
+      ],
+      "cons": [
+        "Al formatearlo para juegos en consola, el PC deja de leer su partición"
+      ],
+      "analysis": "El Samsung T7 Shield destaca por mantener velocidades sostenidas cercanas a 1.000 MB/s sin sobrecalentarse al mover juegos de 80 o 100 GB entre el SSD interno de la consola y el almacenamiento USB. Su carcasa engomada soporta golpes accidentales junto al televisor y funciona tanto para almacenamiento extendido en PS5/Xbox como en exFAT para contenido multimedia.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    },
+    {
+      "name": "Seagate Game Drive PS5 (HDD Externo)",
+      "badge": "Archivo Económico",
+      "bestFor": "Guardar bibliotecas grandes de juegos de PS5 en frío y ejecutar títulos de PS4",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps)",
+      "speedReadWrite": "130 / 120 MB/s",
+      "priceRange": "85 € – 145 € / USD",
+      "keySpecs": [
+        "Capacidades de 2 TB y 5 TB con licencia oficial PlayStation",
+        "Alimentación directa por un único cable USB sin adaptador de corriente",
+        "Formato compacto de 2,5 pulgadas con iluminación LED azul"
+      ],
+      "pros": [
+        "Coste por terabyte muy inferior al de cualquier SSD externo",
+        "Ideal para archivar juegos de PS5 sin volver a descargarlos"
+      ],
+      "cons": [
+        "Transferencias mucho más lentas que un SSD USB 10 Gbps"
+      ],
+      "analysis": "Aunque lleva el diseño oficial de PlayStation, internamente es un disco duro USB 3.0 estándar de 2,5 pulgadas que también puede formatearse en Xbox o en PC. Su punto fuerte es ofrecer hasta 5 TB a precio contenido para archivar títulos pesados que no juegas a diario.",
+      "queryES": "Seagate Game Drive PS5",
+      "queryUS": "Seagate Game Drive PS5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-se-pueden-compartir-juegos-ps5-xbox",
+      "heading": "Por qué PS5 y Xbox no permiten compartir un disco de juegos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas un disco duro o SSD externo por USB a una PlayStation 5 o a una Xbox Series X|S para instalar videojuegos, la consola te obliga a ejecutar un formateo completo de la unidad. Durante ese proceso se borran todas las particiones existentes y se crea un sistema de archivos propietario cifrado a nivel de hardware y cuenta.",
+        "Sony utiliza una variante propietaria basada en UFS/PFS cifrada para su almacenamiento extendido USB, mientras que Microsoft emplea un sistema de archivos propietario derivado de XVD/NTFS cifrado. Ninguna de las dos consolas puede leer el formato de la otra, y tampoco un ordenador con Windows o macOS podrá explorar las carpetas del disco para copiar archivos."
+      ],
+      "callout": {
+        "label": "Mito Frecuente Sobre Particiones",
+        "text": "Dividir el disco en dos particiones desde un PC (una para PS5 y otra para Xbox) tampoco funciona. Tanto PS5 como Xbox toman el control de toda la unidad física al formatearla como almacenamiento de juegos, eliminando cualquier partición previa."
+      }
+    },
+    {
+      "id": "tabla-compatibilidad-formatos-consolas",
+      "heading": "Qué sistema de archivos acepta cada consola según el uso",
+      "level": 2,
+      "paragraphs": [
+        "El comportamiento del puerto USB cambia por completo dependiendo de si quieres guardar juegos o simplemente reproducir archivos multimedia y exportar capturas de pantalla. La siguiente tabla resume exactamente qué formato necesitas en cada escenario:"
+      ],
+      "table": {
+        "caption": "Compatibilidad de sistemas de archivos en PS5, Xbox Series X|S y PC",
+        "headers": [
+          "Sistema de Archivos",
+          "¿Sirve para Juegos?",
+          "PS5 / PS4",
+          "Xbox Series / One",
+          "Lectura en PC / Mac"
+        ],
+        "rows": [
+          [
+            "Propietario PlayStation",
+            "Sí (PS4 directo / PS5 archivo)",
+            "Lectura y escritura",
+            "No reconocido (pide formatear)",
+            "No (cifrado)"
+          ],
+          [
+            "Propietario Xbox",
+            "Sí (Xbox One / 360 directo)",
+            "No reconocido (pide formatear)",
+            "Lectura y escritura",
+            "No (cifrado)"
+          ],
+          [
+            "exFAT",
+            "No (solo multimedia/capturas)",
+            "Sí (capturas y vídeo/música)",
+            "Sí (capturas y multimedia)",
+            "Sí (Windows y macOS nativo)"
+          ],
+          [
+            "NTFS",
+            "No",
+            "No compatible",
+            "Sí (solo lectura multimedia)",
+            "Sí en Windows / solo lectura en Mac"
+          ],
+          [
+            "FAT32",
+            "No (límite 4 GB por archivo)",
+            "Sí (actualizaciones y fotos)",
+            "Sí (multimedia)",
+            "Sí (Windows y macOS)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-usar-exfat-en-ps5-y-xbox",
+      "heading": "Cuándo conviene formatear el disco en exFAT",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es usar un mismo disco externo o pendrive entre una PS5, una Xbox y tu ordenador portátil, el único formato universal recomendado es exFAT. A diferencia de FAT32, exFAT no tiene el límite de 4 GB por archivo, lo que te permite exportar clips de juego grabados en 4K a 60 fps que superan fácilmente los 8 o 12 GB.",
+        "En PS5, un disco formateado en exFAT permite copiar tus capturas de la Galería multimedia, hacer copias de seguridad completas de la consola y reproducir películas o música desde la aplicación de medios. En Xbox Series X|S, además de servir como destino de grabación de clips largos (hasta 1 hora en 1080p si la unidad es USB 3.0), permite reproducir archivos MKV o MP4 en reproductores como VLC o Kodi."
+      ],
+      "bullets": [
+        "Formatea en exFAT desde Windows (clic derecho > Formatear > exFAT) o Utilidad de Discos en Mac.",
+        "Usa tamaño de unidad de asignación predeterminado para evitar desperdiciar espacio.",
+        "En PS5, las carpetas de música o vídeo deben colocarse en subcarpetas (por ejemplo, 'MUSIC' o 'VIDEO') para que el reproductor las indexe."
+      ]
+    },
+    {
+      "id": "como-recuperar-disco-de-consola-en-pc",
+      "heading": "Cómo volver a usar en PC un disco que estuvo en PS5 o Xbox",
+      "level": 2,
+      "paragraphs": [
+        "Si decides dejar de usar un disco externo en tu PS5 o Xbox y lo conectas a Windows, notarás que no aparece en 'Este equipo' con una letra de unidad. Esto ocurre porque Windows no reconoce la tabla de particiones cifrada de la consola.",
+        "Para recuperarlo en Windows, abre 'Administración de discos' (clic derecho en el botón Inicio), localiza el disco externo en la parte inferior, haz clic derecho sobre su partición sin asignar o desconocida y selecciona 'Nuevo volumen simple' o 'Inicializar disco' en GPT, eligiendo finalmente el formato exFAT o NTFS. En macOS basta con abrir Utilidad de Discos, activar 'Mostrar todos los dispositivos' y pulsar 'Borrar' eligiendo exFAT y mapa de particiones GUID."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo ejecutar juegos nativos de PS5 o Xbox Series X|S desde un disco USB?",
+      "answer": "No. Tanto los juegos nativos de PS5 como los optimizados para Xbox Series X|S requieren la velocidad del SSD interno (o la tarjeta de expansión propietaria en Xbox / SSD M.2 interno en PS5). Desde un disco USB externo solo puedes archivarlos para no volver a descargarlos, o ejecutar directamente juegos de la generación anterior (PS4 y Xbox One)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre formatear como almacenamiento multimedia o de juegos en Xbox?",
+      "answer": "Al conectar un disco USB 3.0 a Xbox, la consola pregunta si quieres usarlo para 'Multimedia' (mantiene el formato NTFS/exFAT legible en PC y guarda capturas) o para 'Juegos y aplicaciones' (borra todo y aplica el formato cifrado exclusivo de Xbox)."
+    },
+    {
+      "question": "¿Se pierden mis juegos si desconecto el disco externo de la PS5 para usarlo en otro sitio?",
+      "answer": "Si simplemente lo desconectas tras apagar la consola o usar 'Quitar de forma segura', tus juegos siguen intactos mientras no lo reformatees. Si lo conectas a Xbox o a un PC y aceptas formatearlo, perderás todos los juegos guardados en él."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

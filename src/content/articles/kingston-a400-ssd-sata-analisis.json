@@ -1,0 +1,246 @@
+{
+  "id": 127,
+  "slug": "kingston-a400-ssd-sata-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Kingston A400 SATA 2.5\": Análisis Honesto del Más Vendido",
+  "metaDescription": "Análisis sin filtros del Kingston A400 (240 GB, 480 GB y 960 GB): cuándo es una compra inteligente para PCs secundarios y cuándo invertir un poco más.",
+  "primaryKeyword": "kingston a400 analisis opiniones",
+  "secondaryKeywords": [
+    "kingston a400 analisis opiniones espana",
+    "kingston a400 analisis opiniones latinoamerica",
+    "comparativa kingston a400 analisis opiniones amazon"
+  ],
+  "amazonBrandsModels": [
+    "Kingston A400",
+    "Crucial BX500",
+    "Kingston KC600",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas (7 mm)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "Laptops antiguas, PC oficina, PS4, Xbox One",
+    "keyAlert": "Unidad DRAM-less económica: acelera drásticamente frente a un HDD mecánico, pero su caché SLC es pequeña y su rendimiento cae en escrituras muy pesadas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1843,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kingston A400 es una solución económica eficaz para revivir un portátil antiguo con disco duro mecánico, un PC de oficina o una caja registradora con presupuesto muy ajustado. Sin embargo, al carecer de caché DRAM y tener una resistencia TBW modesta, si el Crucial MX500, el Kingston KC600 o el Samsung 870 EVO cuestan solo unos euros más, merece la pena dar el salto.",
+  "comparisonTable": {
+    "caption": "Kingston A400 frente a sus rivales SATA 2.5\" directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de memoria",
+      "Caché DRAM",
+      "Lectura / Escritura",
+      "Resistencia (~500 GB)",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Kingston A400 (480 GB)",
+        "3D TLC / QLC según lote",
+        "No (DRAM-less)",
+        "500 / 450 MB/s",
+        "160 TBW",
+        "PCs secundarios y ofimática básica"
+      ],
+      [
+        "Crucial BX500 (500 GB)",
+        "Micron 3D TLC / QLC (1 TB+)",
+        "No (DRAM-less)",
+        "540 / 500 MB/s",
+        "120 TBW",
+        "Actualización básica con garantía Micron"
+      ],
+      [
+        "Kingston KC600 (512 GB)",
+        "3D TLC NAND",
+        "Sí (512 MB DDR3L)",
+        "550 / 520 MB/s",
+        "300 TBW",
+        "PC principal de trabajo o portátil diario"
+      ],
+      [
+        "Samsung 870 EVO (500 GB)",
+        "Samsung V-NAND 3-bit TLC",
+        "Sí (512 MB LPDDR4)",
+        "560 / 530 MB/s",
+        "300 TBW",
+        "Máxima fiabilidad y uso intensivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kingston A400",
+      "badge": "Rey del Presupuesto Ajustado",
+      "bestFor": "Revivir portátiles de hace 8–12 años, PCs de ofimática y equipos secundarios",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "500 / 450 MB/s (350 MB/s escritura en 240 GB)",
+      "priceRange": "22 € – 62 € / $23 – $65 USD",
+      "keySpecs": [
+        "Controladora variable (Phison S11 o Silicon Motion SM2259XT) sin DRAM",
+        "Chasis metálico de 7 mm compatible con cualquier bahía SATA 2.5\"",
+        "160 TBW (480 GB) / 300 TBW (960 GB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio de entrada imbatible para pasar de HDD mecánico a SSD",
+        "Carcasa metálica robusta que ayuda a disipar mejor que el plástico",
+        "Multiplica por 10 la agilidad de arranque frente a cualquier disco duro de 5.400 rpm"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada; puede ralentizarse al copiar archivos grandes o instalar actualizaciones pesadas",
+        "Hardware interno variable según lote de fabricación y solo 3 años de garantía"
+      ],
+      "analysis": "El Kingston A400 acumula decenas de miles de valoraciones en Amazon por una razón sencilla: cumple exactamente con lo que promete al menor coste posible. Si vienes de un disco duro mecánico tradicional en un portátil viejo con Windows 10 o Linux, el cambio es radical: el equipo arranca en 15 segundos y los programas abren al instante. No obstante, un análisis honesto exige señalar sus compromisos. Al ser un SSD sin memoria caché DRAM (DRAM-less) y utilizar una caché SLC dinámica reducida, cuando copias más de 15 o 20 GB seguidos o descomprimes archivos pesados, la velocidad de escritura puede caer por debajo de los 100 MB/s. Además, Kingston utiliza distintos proveedores de controladora y NAND según la remesa, por lo que no es un disco pensado para edición de vídeo ni uso profesional intensivo, sino para dar nueva vida a equipos básicos.",
+      "queryES": "Kingston A400 SSD 480GB SATA",
+      "queryUS": "Kingston A400 480GB SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Alternativa Económica Directa",
+      "bestFor": "Usuarios domésticos que buscan un SSD barato de fabricante de memoria propio",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "24 € – 64 € / $25 – $66 USD",
+      "keySpecs": [
+        "Fabricado por Micron (controladora Silicon Motion sin DRAM)",
+        "Caché SLC dinámica + software Acronis True Image para clonar incluido",
+        "120 TBW en versión de 480/500 GB y 3 años de garantía"
+      ],
+      "pros": [
+        "Incluye licencia gratuita de Acronis para clonar el disco viejo",
+        "Ligero y con buena velocidad de lectura secuencial para cargas rápidas"
+      ],
+      "cons": [
+        "Carcasa plástica que tiende a calentarse más que la metálica del A400",
+        "Las versiones de 1 TB y 2 TB emplean memoria QLC más lenta tras llenar la caché"
+      ],
+      "analysis": "El Crucial BX500 compite euro a euro y dólar a dólar contra el Kingston A400 en la gama de entrada SATA. Su mayor ventaja práctica es que Crucial incluye acceso al software Acronis True Image para clonar tu sistema operativo anterior sin pagar licencias extra. En rendimiento puro de escritorio se comporta de forma muy similar al A400, aunque su carcasa plástica retiene algo más de temperatura bajo copias largas y su resistencia oficial en 480 GB es ligeramente menor (120 TBW frente a 160 TBW).",
+      "queryES": "Crucial BX500 SSD SATA 2.5",
+      "queryUS": "Crucial BX500 SATA 2.5 SSD"
+    },
+    {
+      "name": "Kingston KC600",
+      "badge": "Salto de Calidad Recomendado",
+      "bestFor": "PC principal de uso diario, laptops de trabajo y clonación sin caídas de velocidad",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "39 € – 82 € / $42 – $85 USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 con caché DRAM DDR3L integrada",
+        "Memoria 3D TLC NAND consistente + cifrado por hardware XTS-AES 256-bit",
+        "300 TBW en 512 GB (600 TBW en 1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "La caché DRAM evita tirones del sistema operativo durante Windows Update",
+        "Casi el doble de durabilidad TBW y 5 años de garantía frente a los 3 del A400"
+      ],
+      "cons": [
+        "Cuesta entre 12 € y 18 € más que el Kingston A400 en la misma capacidad"
+      ],
+      "analysis": "El Kingston KC600 es el hermano mayor que muchos compradores pasan por alto al buscar el A400. Por una diferencia de precio moderada, añade caché DRAM dedicada, memoria TLC consistente, cifrado por hardware y 5 años de garantía oficial. Si el ordenador donde vas a instalar el SSD es tu equipo principal para trabajar o estudiar a diario, esa inversión extra evita por completo los pequeños microcortes cuando el disco supera el 70 % de capacidad.",
+      "queryES": "Kingston KC600 SSD SATA 2.5",
+      "queryUS": "Kingston KC600 SATA 2.5 SSD"
+    },
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Referencia Absoluta SATA",
+      "bestFor": "Estaciones SATA exigentes, NAS de caché, PS4 Pro y máxima longevidad",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "48 € – 98 € / $52 – $105 USD",
+      "keySpecs": [
+        "Controladora Samsung MKX + caché DRAM LPDDR4 dedicada",
+        "Memoria Samsung V-NAND 3-bit TLC de alta resistencia",
+        "300 TBW en 500 GB / 600 TBW en 1 TB / 2.400 TBW en 4 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura el límite real del bus SATA III incluso con transferencias sostenidas de 50 GB",
+        "Software Samsung Magician líder en diagnóstico y clonación (Data Migration)"
+      ],
+      "cons": [
+        "Es el modelo más caro de la comparativa en todas sus capacidades"
+      ],
+      "analysis": "El Samsung 870 EVO sigue siendo el estándar de oro entre los SSD SATA de 2.5 pulgadas. Gracias a su combinación de controladora MKX, caché DRAM LPDDR4 y memoria V-NAND TLC, mantiene velocidades sostenidas estables sin desplomes cuando se llena la caché TurboWrite. Aunque cuesta bastante más que un Kingston A400, es la elección correcta cuando la fiabilidad a largo plazo importa más que ahorrar 15 euros.",
+      "queryES": "Samsung 870 EVO SSD SATA 2.5",
+      "queryUS": "Samsung 870 EVO SATA 2.5 SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-rendimiento-real-kingston-a400",
+      "heading": "Arquitectura interna y rendimiento real del Kingston A400",
+      "level": 2,
+      "paragraphs": [
+        "El Kingston A400 nació con un objetivo claro: democratizar el salto desde el disco duro mecánico hacia el estado sólido. Para lograr ese precio tan agresivo, prescinde de chip de memoria DRAM (que almacena el mapa de ubicación de tus archivos para acceso inmediato) y delega esa tarea en una pequeña caché dentro de la propia memoria flash.",
+        "En lecturas cotidianas —abrir el navegador, cargar Word, iniciar Windows 10 u 11— esa limitación apenas se percibe: ronda los 500 MB/s secuenciales y unos tiempos de acceso cien veces inferiores a los de un HDD. Donde sí se nota su diseño económico es en escrituras simultáneas intensas: si descargas un juego de Steam mientras Windows instala actualizaciones en segundo plano, la latencia del sistema puede subir momentáneamente."
+      ],
+      "callout": {
+        "label": "Aviso sobre Lotes",
+        "text": "Kingston no fija una única controladora en la ficha del A400; dependiendo del año y la capacidad, puede montar Phison S11 o Silicon Motion SM2259XT con chips TLC o QLC en unidades recientes. Para un PC secundario es irrelevante, pero no es un modelo para cargas profesionales."
+      }
+    },
+    {
+      "id": "versiones-240gb-480gb-960gb-cual-conviene",
+      "heading": "Capacidades de 240 GB, 480 GB y 960 GB: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el modelo de 240 GB suele ser el gancho de precio más barato en Amazon, hoy resulta demasiado justo para Windows 11, el archivo de hibernación y las aplicaciones básicas. Además, su velocidad de escritura secuencial baja hasta los 350 MB/s y su límite de resistencia es de apenas 80 TBW.",
+        "La capacidad más equilibrada del Kingston A400 es la de 480 GB (160 TBW y 450 MB/s en escritura), ya que deja margen suficiente para no superar el 75 % de ocupación, punto a partir del cual los SSD sin DRAM pierden más rendimiento. La versión de 960 GB (300 TBW) solo compensa si está muy por debajo del precio de un Samsung 870 EVO o Kingston KC600 de 1 TB."
+      ],
+      "bullets": [
+        "240 GB: 80 TBW — solo para TPV, Linux ligero o PC muy básico.",
+        "480 GB: 160 TBW — punto dulce para portátiles antiguos de ofimática y estudiantes.",
+        "960 GB: 300 TBW — útil para ampliar almacenamiento de juegos antiguos en PS4 o PC secundario."
+      ]
+    },
+    {
+      "id": "cuando-si-y-cuando-no-comprar-a400",
+      "heading": "Para quién SÍ es buena compra (y cuándo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "El Kingston A400 es una compra totalmente lógica si tienes un portátil con procesador Intel Core de 3.ª a 7.ª generación o un AMD antiguo con disco mecánico lento, y no quieres gastar 50 € en un equipo que ya vale poco. También brilla en ordenadores de oficina dedicados a correo, hojas de cálculo y facturación en la nube.",
+        "Por el contrario, evita el A400 si será el disco principal de un PC donde trabajas a diario con archivos pesados, si lo vas a llenar por encima del 80 % de forma constante o si la diferencia de precio en oferta frente al Kingston KC600 o al Samsung 870 EVO es inferior a 12 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un SSD SATA de 2.5 pulgadas",
+    "paragraphs": [
+      "Lo primero es confirmar que tu equipo utiliza realmente un disco SATA de 2.5 pulgadas y no un M.2 moderno. Casi todos los portátiles fabricados entre 2008 y 2018 y los PCs de escritorio cuentan con bahía SATA de 2.5 pulgadas (o de 3.5 pulgadas con adaptador metálico en torres). El grosor estándar de 7 mm del Kingston A400 encaja tanto en ranuras finas de ultrabooks antiguos como en bahías de 9,5 mm usando un pequeño separador plástico.",
+      "El segundo punto clave es la herramienta de migración: a diferencia de Crucial o Samsung, Kingston no incluye software de clonación en las versiones OEM del A400 (solo en kits completos o mediante descarga limitada según región). Si planeas clonar tu disco duro viejo en lugar de hacer una instalación limpia de Windows, puedes apoyarte en herramientas gratuitas como Hasleo Disk Clone o Rescuezilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Kingston A400 sirve para PS4 o PS4 Pro?",
+      "answer": "Sí, cumple el formato de 2.5 pulgadas y el estándar SATA requerido por PlayStation 4 y PS4 Pro, reduciendo los tiempos de carga frente al disco duro de fábrica. Eso sí, en el modelo de 960 GB suele ser más recomendable invertir un poco más en un Samsung 870 EVO si juegas muchas horas diarias."
+    },
+    {
+      "question": "¿Por qué el Kingston A400 es más barato que el Kingston KC600?",
+      "answer": "Porque el A400 elimina la memoria caché DRAM dedicada, ofrece 3 años de garantía en lugar de 5 y cuenta con menor resistencia TBW oficial (160 TBW en 480 GB frente a 300 TBW del KC600). El KC600 también mantiene velocidades altas durante copias largas."
+    },
+    {
+      "question": "¿Cuánto dura realmente un Kingston A400 en un portátil de uso normal?",
+      "answer": "En un uso doméstico u ofimático típico (unos 15 a 25 GB escritos al día), la versión de 480 GB tardaría más de 17 años en agotar sus 160 TBW garantizados. Su vida útil práctica suele superar ampliamente la del propio portátil donde se instala."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

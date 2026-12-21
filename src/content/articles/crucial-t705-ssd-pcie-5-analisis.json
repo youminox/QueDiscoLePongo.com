@@ -1,0 +1,256 @@
+{
+  "id": 81,
+  "slug": "crucial-t705-ssd-pcie-5-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-nvme-m2",
+  "title": "Crucial T705 PCIe 5.0: Análisis del SSD de 14.500 MB/s",
+  "metaDescription": "Evaluamos el Crucial T705 Gen5 para placas AM5 y LGA1851: requisitos obligatorios de disipación, rendimiento en edición 8K y si merece el salto desde Gen4.",
+  "primaryKeyword": "crucial t705 analisis",
+  "secondaryKeywords": [
+    "crucial t705 analisis espana",
+    "crucial t705 analisis latinoamerica",
+    "comparativa crucial t705 analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial T705",
+    "Crucial T700",
+    "Samsung 990 PRO",
+    "Seagate FireCuda 540"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (doble cara en 2TB/4TB)",
+    "interfaceBus": "PCIe 5.0 x4 NVMe 2.0",
+    "compatibleSystems": "PC AM5 (X670/B650E/X870) e Intel LGA1700/1851",
+    "keyAlert": "Exige disipador robusto (propio o de placa base) para evitar thermal throttling a 85 °C."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 1987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial T705 es el SSD PCIe 5.0 de consumo más rápido del mercado, alcanzando hasta 14.500 MB/s en lectura y 12.700 MB/s en escritura secuencial gracias a su NAND Micron de 232 capas a 2400 MT/s. Solo merece la pena si trabajas con vídeo 8K RAW, modelos de IA locales o grandes compilaciones en plataformas AM5 o Intel recientes; para gaming puro, un Gen4 tope de gama sigue siendo más lógico por precio y temperatura.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Crucial T705 frente a sus rivales PCIe 5.0 y 4.0",
+    "headers": [
+      "Modelo",
+      "Interfaz",
+      "Lectura / Escritura máx.",
+      "Controladora y NAND",
+      "Disipador / Perfil térmico"
+    ],
+    "rows": [
+      [
+        "Crucial T705 (2 TB)",
+        "PCIe 5.0 x4",
+        "14.500 / 12.700 MB/s",
+        "Phison E26 + Micron 232L TLC (2400 MT/s)",
+        "Versión con disipador pasivo grande o sin él (obligatorio)"
+      ],
+      [
+        "Crucial T700 (2 TB)",
+        "PCIe 5.0 x4",
+        "12.400 / 11.800 MB/s",
+        "Phison E26 + Micron 232L TLC (2000 MT/s)",
+        "Requiere disipador grueso; alto consumo bajo carga"
+      ],
+      [
+        "Seagate FireCuda 540 (2 TB)",
+        "PCIe 5.0 x4",
+        "10.000 / 10.000 MB/s",
+        "Phison E26 + Micron 232L TLC",
+        "Más fresco que los 14 GB/s; incluye Rescue Data Recovery"
+      ],
+      [
+        "Samsung 990 PRO (2 TB)",
+        "PCIe 4.0 x4",
+        "7.450 / 6.900 MB/s",
+        "Samsung Pascal + V-NAND 176L TLC",
+        "Muy eficiente; versión con disipador fino compatible con PS5"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial T705",
+      "badge": "Ganador en Velocidad Bruta Gen5",
+      "bestFor": "Estaciones de trabajo 8K, entrenamiento/carga de IA local y entusiastas PC",
+      "interfaceSpec": "PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "14.500 / 12.700 MB/s",
+      "priceRange": "240 € – 520 € / USD",
+      "keySpecs": [
+        "Controladora Phison PS5026-E26 optimizada + caché DRAM LPDDR4",
+        "Memoria Micron 232-layer TLC NAND a 2400 MT/s",
+        "Resistencia de 600 TBW por cada 1 TB (hasta 2.400 TBW en 4 TB)"
+      ],
+      "pros": [
+        "Techo secuencial real cercano al límite físico del bus PCIe 5.0 x4",
+        "Escritura sostenida tras agotar la caché pSLC superior a 3.800 MB/s en 2 TB",
+        "Disponible con disipador de aluminio y cobre de gran masa térmica"
+      ],
+      "cons": [
+        "Precio elevado frente a unidades PCIe 4.0 de idéntica capacidad",
+        "Consumo de hasta 11 W bajo carga intensa; incompatible sin disipador en portátiles",
+        "Mejora marginal en tiempos de carga de videojuegos frente a Gen4"
+      ],
+      "analysis": "El Crucial T705 exprime por fin el potencial completo de la controladora Phison E26 al emparejarla con memoria Micron TLC de 232 capas operando a 2400 MT/s, frente a los 2000 MT/s del anterior T700. En la práctica, el modelo de 2 TB —el punto dulce de la gama— alcanza picos de 14.500 MB/s en lectura y 12.700 MB/s en escritura, duplicando a cualquier PCIe 4.0. Más impresionante aún es su comportamiento cuando se llena la caché SLC dinámica: mantiene tasas sostenidas en torno a 3.800–4.000 MB/s sin desplomarse. Eso sí, exige una ranura M.2 conectada directamente a la CPU en placas AMD X670E/B650E/X870 o Intel Z790/Z890 y un flujo de aire decente dentro de la caja para que no recorte frecuencias al rozar los 85 °C.",
+      "queryES": "Crucial T705 PCIe 5.0 NVMe",
+      "queryUS": "Crucial T705 PCIe 5.0 NVMe"
+    },
+    {
+      "name": "Crucial T700",
+      "badge": "Alternativa Gen5 Económica",
+      "bestFor": "Usuarios que quieren PCIe 5.0 a menor coste si está rebajado",
+      "interfaceSpec": "PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "12.400 / 11.800 MB/s",
+      "priceRange": "195 € – 430 € / USD",
+      "keySpecs": [
+        "Controladora Phison E26 + DRAM LPDDR4 dedicada",
+        "NAND Micron 232 capas TLC a 2000 MT/s",
+        "600 TBW por TB y garantía limitada de 5 años"
+      ],
+      "pros": [
+        "Suele encontrarse con descuentos atractivos frente al T705",
+        "Supera ampliamente los 12 GB/s en lecturas secuenciales",
+        "Misma fiabilidad de plataforma Micron/Phison"
+      ],
+      "cons": [
+        "Se calienta igual que el T705 pero rinde alrededor de un 15 % menos",
+        "Firmware inicial más agresivo con el estrangulamiento térmico"
+      ],
+      "analysis": "El Crucial T700 fue el primer gran referente PCIe 5.0 de Crucial y comparte casi toda la arquitectura física con el T705, incluida la controladora Phison E26 y la memoria de 232 capas. La diferencia radica en la frecuencia del bus NAND (2000 MT/s frente a 2400 MT/s) y en una afinación de firmware menos pulida en eficiencia. Solo compensa elegirlo por encima del T705 si la diferencia de precio en Amazon supera el 20 %.",
+      "queryES": "Crucial T700 PCIe 5.0",
+      "queryUS": "Crucial T700 PCIe 5.0"
+    },
+    {
+      "name": "Seagate FireCuda 540",
+      "badge": "Mayor Resistencia TBW",
+      "bestFor": "Creadores que buscan garantía con recuperación de datos incluida",
+      "interfaceSpec": "PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "10.000 / 10.000 MB/s",
+      "priceRange": "220 € – 390 € / USD",
+      "keySpecs": [
+        "Controladora Phison E26 con perfil térmico contenido",
+        "Hasta 2.000 TBW en la variante de 2 TB (superior a la media)",
+        "Incluye 3 años de servicio Seagate Rescue Data Recovery"
+      ],
+      "pros": [
+        "Resistencia TBW muy generosa para escritura diaria intensiva",
+        "Genera menos calor pico al limitarse a 10.000 MB/s",
+        "Servicio de recuperación de datos en laboratorio incluido"
+      ],
+      "cons": [
+        "Claramente más lento que el Crucial T705 en transferencias puras",
+        "No incluye disipador de serie en su versión estándar"
+      ],
+      "analysis": "El Seagate FireCuda 540 opta por un enfoque conservador dentro del estándar PCIe 5.0: recorta el techo teórico a 10.000 MB/s simétricos a cambio de reducir el estrés térmico y ofrecer una cifra de resistencia de 2.000 TBW en 2 TB (frente a los 1.200 TBW del T705). Para usuarios profesionales que priorizan la longevidad y el respaldo de Seagate Rescue frente a batir récords en CrystalDiskMark, es un rival muy serio.",
+      "queryES": "Seagate FireCuda 540 2TB",
+      "queryUS": "Seagate FireCuda 540 2TB"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Compra Inteligente PCIe 4.0",
+      "bestFor": "Gaming en PC/PS5 y uso mixto con gran eficiencia térmica",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "155 € – 310 € / USD",
+      "keySpecs": [
+        "Controladora propietaria Samsung Pascal (8 nm) + DRAM LPDDR4",
+        "V-NAND TLC de 176 capas de altísima consistencia IOPS",
+        "Software Samsung Magician y cifrado hardware AES-256"
+      ],
+      "pros": [
+        "Latencias aleatorias 4K excelentes, indistinguibles de Gen5 en juegos",
+        "Consumo de ~5,5 W frente a los ~11 W de los SSD Gen5",
+        "Coste notablemente inferior con hasta 4 TB disponibles"
+      ],
+      "cons": [
+        "Limitado por el ancho de banda PCIe 4.0 en copias secuenciales masivas",
+        "No aprovecha ranuras PCIe 5.0 de placas modernas"
+      ],
+      "analysis": "Aunque compite en una generación anterior, el Samsung 990 PRO sigue siendo la referencia obligada para poner en perspectiva al Crucial T705. En cargas aleatorias de lectura Q1T1 —las que determinan la agilidad de Windows y la carga de texturas en videojuegos—, el 990 PRO rinde prácticamente a la par, consumiendo la mitad de energía y costando bastante menos. Es el rival que demuestra cuándo no necesitas pagar el sobreprecio de PCIe 5.0.",
+      "queryES": "Samsung 990 PRO 2TB",
+      "queryUS": "Samsung 990 PRO 2TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-salto-a-2400-mts",
+      "heading": "Arquitectura interna: por qué el T705 llega a 14.500 MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Durante el primer año de vida del estándar PCIe 5.0, los SSD basados en la controladora Phison E26 se quedaron atascados alrededor de los 10.000 o 12.400 MB/s porque los chips de memoria flash no podían alimentar los ocho canales de la controladora a su máxima frecuencia. Con el Crucial T705, Micron resuelve ese cuello de botella utilizando su NAND TLC B58R de 232 capas certificada a 2400 MT/s.",
+        "El resultado se percibe de inmediato en la versión de 2 TB (14.500 MB/s en lectura y 12.700 MB/s en escritura) y en la de 4 TB (14.100 / 12.600 MB/s). La versión de 1 TB, por tener menos dies en paralelo, baja ligeramente a 13.600 / 10.200 MB/s. Todo el conjunto se apoya en una generosa caché DRAM LPDDR4 (2 GB en el modelo de 2 TB) que acelera la tabla de mapeo FTL y mantiene las IOPS aleatorias por encima del millón y medio."
+      ],
+      "bullets": [
+        "Capacidad de 1 TB: 13.600 MB/s lectura, 10.200 MB/s escritura, 600 TBW.",
+        "Capacidad de 2 TB: 14.500 MB/s lectura, 12.700 MB/s escritura, 1.200 TBW (mejor equilibrio).",
+        "Capacidad de 4 TB: 14.100 MB/s lectura, 12.600 MB/s escritura, 2.400 TBW."
+      ]
+    },
+    {
+      "id": "temperaturas-y-requisitos-de-placa-base",
+      "heading": "Temperaturas, consumo y requisitos obligatorios de disipación",
+      "level": 2,
+      "paragraphs": [
+        "Alcanzar 14,5 GB/s tiene un peaje físico inevitable: la controladora Phison E26 fabricada a 12 nm consume entre 10 y 11,5 vatios bajo estrés sostenido. Si montas la versión sin disipador del Crucial T705 al aire libre sin el escudo térmico de tu placa base, el disco superará los 85 °C en menos de cuarenta segundos, activará el estrangulamiento térmico (thermal throttling) y caerá por debajo de velocidades PCIe 3.0 para protegerse.",
+        "Crucial comercializa dos variantes: una con un disipador pasivo negro de aluminio y cobre anodizado de perfil alto (aprox. 21 mm de altura total) y otra desnuda pensada para aprovechar los enormes bloques M.2 que integran las placas base modernas ASUS ROG, MSI MEG/MPG o Gigabyte Aorus. Si eliges la versión sin disipador, asegúrate de que la almohadilla térmica de tu placa hace buen contacto con ambos lados en los modelos de 2 TB y 4 TB, ya que son de doble cara."
+      ],
+      "callout": {
+        "label": "Advertencia de Compatibilidad",
+        "text": "El Crucial T705 NO cabe en PlayStation 5 (supera la altura máxima de 11,25 mm en la versión con disipador y la consola está limitada a PCIe 4.0). Tampoco es recomendable en portátiles por su alto consumo y temperatura."
+      }
+    },
+    {
+      "id": "rendimiento-real-edicion-ia-frente-a-gaming",
+      "heading": "Rendimiento real: edición 8K y modelos de IA frente a gaming",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas reales de productividad pesada es donde el Crucial T705 justifica cada euro adicional. Al volcar proyectos multipista en DaVinci Resolve con códecs ProRes 4444 o RED RAW 8K, o al cargar pesos de modelos de lenguaje (LLM) de 40 a 70 GB directamente desde disco hacia la memoria del sistema, el salto respecto a un SSD PCIe 4.0 se traduce en tiempos de espera reducidos a casi la mitad.",
+        "Sin embargo, si tu objetivo principal es jugar en PC a títulos con DirectStorage o arrancar Windows 11 más rápido, la diferencia práctica frente a un Samsung 990 PRO o un WD_BLACK SN850X ronda apenas el 2 % al 5 % (décimas de segundo en pantallas de carga). Los juegos dependen mucho más de las lecturas aleatorias de bloques pequeños (4K Q1T1) y de la descompresión en CPU/GPU que del ancho de banda secuencial máximo."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Veredicto: ¿para quién sí merece la pena el Crucial T705?",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Crucial T705 (preferiblemente en 2 TB) si estás montando una estación de trabajo nueva sobre AMD Ryzen 7000/9000 (AM5) o Intel Core Ultra 200 (LGA1851) con ranura M.2 PCIe 5.0 nativa y mueves archivos gigantescos a diario. Es hoy el rey indiscutible del rendimiento secuencial en formato M.2 2280.",
+        "Descarta esta compra si tu placa base solo soporta PCIe 4.0 (el disco funcionará, pero limitado a ~7.400 MB/s), si buscas ampliar un portátil o consola, o si prefieres invertir la diferencia de precio en duplicar la capacidad comprando un SSD PCIe 4.0 de 4 TB."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el Crucial T705 y un SSD PCIe 4.0 sin tirar el dinero",
+    "paragraphs": [
+      "Antes de añadir un SSD PCIe 5.0 al carrito, revisa el diagrama de carriles PCIe en el manual de tu placa base. En algunas placas Intel Z790, usar la ranura M.2 Gen5 principal divide los carriles de la tarjeta gráfica de x16 a x8. Aunque una RTX 4090 apenas pierde un 1–2 % de rendimiento en x8, en placas AMD AM5 (X670E, B650E, X870) los carriles M.2 Gen5 suelen ser independientes de la GPU, ofreciendo una integración más limpia.",
+      "Por otro lado, decide si necesitas la versión con disipador integrado o la versión bare (desnuda). Si tu placa ya trae un disipador M.2 robusto con backplate inferior —imprescindible para los modelos de 2 TB y 4 TB de doble cara—, ahorra dinero comprando la versión sin disipador. Si tu ranura Gen5 está descubierta, la versión con disipador oficial de Crucial garantiza temperaturas seguras bajo cargas de 14.500 MB/s sin depender de ventiladores ruidosos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Crucial T705 en una placa base PCIe 4.0?",
+      "answer": "Sí, el estándar PCIe es retrocompatible. El Crucial T705 funcionará sin problemas en una ranura PCIe 4.0 x4, pero su velocidad máxima quedará limitada al techo del bus (~7.400 MB/s), por lo que estarías pagando por un rendimiento que no podrás aprovechar."
+    },
+    {
+      "question": "¿Es mejor comprar el Crucial T705 con disipador o sin disipador?",
+      "answer": "Si tu placa base incluye un disipador M.2 grande (como los Thermal Armor de gama media-alta), compra la versión sin disipador. Si tu ranura no tiene disipador integrado o es una lámina muy delgada, elige la versión con disipador de fábrica de Crucial para evitar caídas de velocidad por calor."
+    },
+    {
+      "question": "¿Qué capacidad del Crucial T705 rinde mejor?",
+      "answer": "La versión de 2 TB es la más rápida de toda la familia, alcanzando los 14.500 MB/s en lectura y 12.700 MB/s en escritura, además de ofrecer 1.200 TBW de resistencia y una caché pSLC más amplia que el modelo de 1 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

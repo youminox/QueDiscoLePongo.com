@@ -1,0 +1,192 @@
+{
+  "id": 262,
+  "slug": "cuanto-dura-ssd-apagado-sin-corriente-vs-hdd-cold-storage",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "¿Cuánto Dura un SSD Apagado en un Cajón vs un HDD (Cold Storage)?",
+  "metaDescription": "Qué dice el estándar JEDEC sobre la retención de carga en celdas NAND apagadas frente a la estabilidad magnética de un disco duro mecánico.",
+  "primaryKeyword": "cuanto dura ssd apagado sin corriente vs hdd",
+  "secondaryKeywords": [
+    "cuanto dura ssd apagado sin corriente vs hdd paso a paso",
+    "cuanto dura ssd apagado sin corriente vs hdd espana latinoamerica",
+    "guia cuanto dura ssd apagado"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Desktop",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD NAND Flash vs HDD Magnético 2.5\" / 3.5\"",
+    "interfaceBus": "Almacenamiento en frío (Cold Storage) sin alimentación",
+    "compatibleSystems": "Backups de PC, Mac, archivo fotográfico y NAS offline",
+    "keyAlert": "Un SSD muy desgastado guardado en un sitio caluroso puede empezar a perder datos en 1 año sin corriente; un HDD conserva la carga magnética durante 5 a 10+ años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1359,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el estándar JEDEC JESD218, un SSD de consumo nuevo debe retener sus datos apagado al menos 1 año a 30 °C, aunque en la práctica con poco desgaste y clima fresco suele aguantar de 2 a 5 años. Un disco duro mecánico (HDD), en cambio, almacena información de forma magnética y conserva los datos intactos entre 5 y 10 años sin conectarse a la corriente, siendo la mejor opción para archivo frío.",
+  "products": [
+    {
+      "name": "WD Elements Desktop (8 TB – 20 TB)",
+      "badge": "Mejor para Archivo Frío (Cold Storage)",
+      "bestFor": "Guardar copias de seguridad desconectadas durante años en un armario fresco",
+      "interfaceSpec": "HDD 3.5\" USB 3.2 Gen 1 + Fuente 12V",
+      "speedReadWrite": "190 – 245 MB/s",
+      "priceRange": "180 € – 390 € / USD",
+      "keySpecs": [
+        "Almacenamiento magnético sin fuga de carga eléctrica en reposo",
+        "Tecnología CMR en capacidades de 8 TB a 20 TB para escrituras limpias",
+        "Coste por terabyte muy inferior a cualquier SSD externo"
+      ],
+      "pros": [
+        "Conserva los datos de forma estable durante muchos años sin encenderse",
+        "Coste por gigabyte imbatible para copias completas de fotos y vídeos",
+        "Fácil recuperación en laboratorio si algún día falla la electrónica"
+      ],
+      "cons": [
+        "Sensible a golpes físicos y caídas durante el transporte",
+        "Requiere fuente de alimentación externa para leer o actualizar la copia"
+      ],
+      "analysis": "Para guardar un disco duro en un cajón o caja ignífuga como copia de seguridad offline dentro de una estrategia 3-2-1, un HDD de sobremesa como el WD Elements Desktop ofrece una estabilidad magnética que la memoria NAND Flash todavía no iguala.",
+      "queryES": "WD Elements Desktop disco duro externo",
+      "queryUS": "WD Elements Desktop external hard drive"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Mejor SSD para Backups Frecuentes",
+      "bestFor": "Copias portátiles que se conectan cada pocos meses y resisten golpes",
+      "interfaceSpec": "USB 3.2 Gen 2 Type-C (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "110 € – 260 € / USD (1 TB a 4 TB)",
+      "keySpecs": [
+        "Memoria V-NAND TLC de alta calidad con cifrado AES 256-bit",
+        "Certificación IP65 contra polvo y agua + resistencia a caídas de 3 metros",
+        "Controladora térmica estable que evita degradación por calor al escribir"
+      ],
+      "pros": [
+        "Inmune a vibraciones y golpes al transportarlo en mochila o maleta",
+        "Copia archivos 5 veces más rápido que un HDD portátil",
+        "Si se enchufa 1 o 2 veces al año, la controladora refresca las celdas"
+      ],
+      "cons": [
+        "No es recomendable olvidarlo 5 años sin corriente en un trastero caluroso",
+        "Mucho más caro por terabyte que un disco duro mecánico"
+      ],
+      "analysis": "Si prefieres un SSD externo por su resistencia física y velocidad al copiar, el Samsung T7 Shield es una apuesta segura siempre que recuerdes conectarlo al ordenador al menos una vez cada seis o doce meses para que su controladora verifique y refresque los bloques.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-pierde-datos-un-ssd-apagado",
+      "heading": "Por qué un SSD pierde la carga eléctrica cuando pasa años sin corriente",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro tradicional que magnetiza diminutas zonas metálicas de un plato, un SSD guarda los bits (ceros y unos) atrapando electrones dentro de celdas microscópicas de memoria NAND Flash (TLC o QLC). Esa trampa de electrones está aislada por una capa finísima de óxido.",
+        "Con el paso de los meses sin recibir alimentación eléctrica, parte de esos electrones se escapa lentamente por efecto túnel. Cuando el SSD está enchufado al ordenador, la controladora ejecuta rutinas en segundo plano (wear leveling y data refresh) para leer las celdas débiles y reescribirlas con carga fresca. Pero si guardas el SSD en un cajón durante años, nadie recarga esas celdas y, pasado cierto umbral, la corrección de errores (ECC) ya no puede reconstruir el archivo."
+      ],
+      "bullets": [
+        "Cuanto más desgastado esté el SSD (porcentaje de TBW consumido), más fino está el aislante de óxido y antes pierde la carga.",
+        "La temperatura multiplica las fugas: cada 5 °C o 10 °C extra en el lugar donde guardas el SSD reduce drásticamente el tiempo de retención.",
+        "La memoria QLC (4 bits por celda) necesita distinguir 16 niveles de voltaje distintos y es más sensible a la pérdida de carga que la TLC o la antigua MLC."
+      ]
+    },
+    {
+      "id": "que-dice-jedec-ssd-vs-hdd",
+      "heading": "Estándar JEDEC y comparativa real: SSD vs HDD en almacenamiento frío",
+      "level": 2,
+      "paragraphs": [
+        "El organismo JEDEC (estándar JESD218) define los requisitos mínimos que debe cumplir un SSD al final de su vida útil (cuando ya ha agotado sus ciclos de escritura oficiales). No es un límite automático de autodestrucción para un disco nuevo, pero marca una referencia técnica muy clara frente a la estabilidad de un disco magnético."
+      ],
+      "table": {
+        "caption": "Retención de datos sin corriente: SSD NAND Flash frente a HDD magnético",
+        "headers": [
+          "Soporte",
+          "Mecanismo físico",
+          "Retención mínima garantizada",
+          "Retención práctica habitual (20–25 °C)",
+          "Mayor enemigo en reposo"
+        ],
+        "rows": [
+          [
+            "SSD Consumo (TLC/QLC nuevo)",
+            "Carga eléctrica en celdas NAND",
+            "1 año a 30 °C (JEDEC fin de vida)",
+            "2 a 5 años (menor si está muy gastado)",
+            "Calor extremo (>35 °C) y desgaste previo"
+          ],
+          [
+            "SSD Empresarial",
+            "Carga eléctrica en NAND seleccionada",
+            "3 meses a 40 °C (según estándar JEDEC)",
+            "1 a 3 años (diseñado para estar encendido 24/7)",
+            "Dejarlo sin corriente largos periodos"
+          ],
+          [
+            "HDD 3.5\" / 2.5\" (CMR)",
+            "Polaridad magnética en platos",
+            "5 a 10 años en condiciones normales",
+            "10+ años (requiere giro ocasional por lubricante)",
+            "Humedad alta, golpes e imanes potentes"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Dato clave sobre la temperatura",
+        "text": "Un SSD que retiene datos durante 1 año a 30 °C puede perder la carga en apenas unas semanas si lo dejas en un coche al sol o en un desván a 50 °C. Por el contrario, guardado en un armario fresco a 20 °C y con poco uso previo, aguanta varios años sin problema."
+      }
+    },
+    {
+      "id": "problemas-hdd-guardado-muchos-anos",
+      "heading": "El riesgo oculto de dejar un disco duro mecánico (HDD) 10 años sin girar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la superficie magnética de un HDD conserva los ceros y unos durante más de una década sin electricidad, un disco duro sigue teniendo piezas mecánicas de precisión: motor de giro, rodamientos con fluido y brazo actuador.",
+        "Si un HDD permanece cinco u ocho años completamente inmóvil en un ambiente húmedo o con cambios bruscos de temperatura, el lubricante de los rodamientos puede espesarse o los cabezales pueden sufrir adherencia (stiction) al intentar arrancar de nuevo. Por eso, incluso con discos mecánicos, la buena práctica es conectarlos una vez al año durante diez minutos para verificar su estado SMART y comprobar que la copia sigue legible."
+      ]
+    },
+    {
+      "id": "protocolo-practico-cold-storage",
+      "heading": "Cómo hacer un archivo frío seguro si ya tienes un SSD o un HDD",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas tirar tu SSD externo si lo usas para copias de seguridad; simplemente adapta tu rutina de mantenimiento a la física del soporte que tienes en casa."
+      ],
+      "bullets": [
+        "Si guardas backups en un HDD externo (como WD Elements): guárdalo dentro de una funda rígida antiestática, en posición horizontal o vertical estable, lejos de fuentes de calor y humedad, y conéctalo cada 12 meses para pasar una verificación rápida.",
+        "Si guardas backups en un SSD externo (como Samsung T7 Shield): evita llenar un SSD muy viejo que ya usaste como disco de sistema durante años. Conéctalo al PC al menos cada 6–12 meses y deja el ordenador encendido un par de horas o usa herramientas de verificación de lectura.",
+        "Nunca dejes una copia única de recuerdos irremplazables en un solo dispositivo: combina un HDD externo en casa con una segunda copia en la nube o en otro disco guardado en casa de un familiar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si dejo mi laptop apagada en un armario durante 6 meses se borrará el SSD?",
+      "answer": "No. Seis meses a temperatura ambiente normal (18–25 °C) están muy por debajo del umbral de pérdida de carga de cualquier SSD moderno en buen estado. El riesgo real aparece cuando pasan varios años sin corriente, especialmente si el SSD está cerca de agotar su vida útil o se almacena en un sitio muy caluroso."
+    },
+    {
+      "question": "¿Basta con enchufar el SSD a un cargador USB de móvil para refrescar los datos?",
+      "answer": "Es mejor conectarlo al puerto USB de un ordenador (PC o Mac) durante un rato y realizar una lectura de comprobación o copiar/verificar archivos. Algunos cargadores de pared no negocian enlace de datos USB y la controladora del SSD puede entrar en reposo profundo sin ejecutar rutinas de mantenimiento."
+    },
+    {
+      "question": "¿Son mejores los discos duros CMR o SMR para cold storage?",
+      "answer": "Para almacenamiento frío que apenas se modifica tras escribir la copia inicial, tanto CMR como SMR conservan bien la polaridad magnética. Sin embargo, los discos CMR (habituales en unidades externas de sobremesa de 8 TB+) son mucho más recomendables porque permiten escribir terabytes sin caídas de velocidad ni reordenamientos internos lentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 149,
+  "slug": "crucial-t500-vs-samsung-990-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-nvme-m2",
+  "title": "Crucial T500 vs Samsung 990 PRO: Duelo de Eficiencia con DRAM",
+  "metaDescription": "Comparamos el Micron TLC 232L del Crucial T500 contra el Samsung 990 PRO en autonomía de portátil, cargas gaming y escritura pesada.",
+  "primaryKeyword": "crucial t500 vs samsung 990 pro",
+  "secondaryKeywords": [
+    "crucial t500 vs samsung 990 pro espana",
+    "crucial t500 vs samsung 990 pro latinoamerica",
+    "comparativa crucial t500 vs samsung amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial T500",
+    "Samsung 990 PRO",
+    "WD_BLACK SN850X",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (Single-Sided en 1 TB / 2 TB)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 2.0",
+    "compatibleSystems": "PC Escritorio, Laptops Windows, PS5 (con disipador)",
+    "keyAlert": "El Crucial T500 gana en eficiencia energética en portátiles; el Samsung 990 PRO gana en escritura sostenida tras llenar caché"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1860,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el Crucial T500 como el Samsung 990 PRO representan la élite del almacenamiento PCIe 4.0 con caché DRAM dedicada. El Crucial T500 es mejor compra para portátiles y gaming gracias a su memoria Micron TLC de 232 capas, menor consumo y temperaturas más contenidas; el Samsung 990 PRO es superior para creadores de contenido y escritura pesada continua por su mayor velocidad sostenida fuera de caché.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Crucial T500 vs Samsung 990 PRO y rivales PCIe 4.0",
+    "headers": [
+      "Modelo",
+      "Controladora / DRAM",
+      "Lectura / Escritura",
+      "Consumo / Eficiencia",
+      "Escritura Post-Caché",
+      "Capacidad Máxima"
+    ],
+    "rows": [
+      [
+        "Crucial T500",
+        "Phison E25 + DRAM LPDDR4",
+        "7.400 / 7.000 MB/s",
+        "Muy alta (ideal laptops)",
+        "~700 – 950 MB/s",
+        "500 GB – 4 TB"
+      ],
+      [
+        "Samsung 990 PRO",
+        "Samsung Pascal + DRAM LPDDR4",
+        "7.450 / 6.900 MB/s",
+        "Alta (8 nm)",
+        "~1.400 – 1.700 MB/s",
+        "1 TB – 4 TB"
+      ],
+      [
+        "WD_BLACK SN850X",
+        "WD Triton + DRAM DDR4",
+        "7.300 / 6.600 MB/s",
+        "Media (más caliente)",
+        "~1.500 MB/s",
+        "1 TB – 8 TB"
+      ],
+      [
+        "Lexar NM790",
+        "Maxio MAP1602 (HMB, sin DRAM)",
+        "7.400 / 6.500 MB/s",
+        "Muy alta (sin DRAM)",
+        "~1.000 MB/s",
+        "512 GB – 4 TB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial T500",
+      "badge": "Mejor Eficiencia y Calidad-Precio",
+      "bestFor": "Portátiles Windows, PS5 y PC gaming que buscan frescura y rapidez aleatoria",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 155 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5025-E25 de 4 canales con caché DRAM LPDDR4",
+        "Memoria Micron 3D TLC NAND de 232 capas de altísima densidad",
+        "Durabilidad de 600 TBW por cada TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento por vatio excepcional: alarga la batería de laptops y se calienta menos",
+        "Tiempos de carga gaming y lectura aleatoria 4K al nivel más alto de PCIe 4.0",
+        "Diseño de una sola cara (single-sided) en 1 TB y 2 TB, ideal para portátiles finos"
+      ],
+      "cons": [
+        "Tras saturar su caché pSLC (~300 GB en 2 TB), la escritura sostenida cae por debajo de 1.000 MB/s",
+        "Sin disipador en versión estándar (existe variante con disipador para PS5)"
+      ],
+      "analysis": "El Crucial T500 sorprendió al mercado al combinar una controladora Phison E25 de cuatro canales optimizada en consumo con la memoria Micron TLC de 232 capas. En lugar de utilizar una controladora de ocho canales más sedienta de energía, aprovecha la velocidad de interfaz de 2.400 MT/s de la NAND de Micron para saturar el bus PCIe 4.0 hasta los 7.400 MB/s gastando significativamente menos vatios. En pruebas de escritorio diario, apertura de juegos con DirectStorage y edición fotográfica, empata o incluso supera ligeramente al 990 PRO. Su única concesión frente al modelo de Samsung aparece cuando copias cientos de gigabytes de vídeo sin pausas: al agotarse la caché pSLC, su escritura directa sobre TLC desciende al entorno de los 700–950 MB/s.",
+      "queryES": "Crucial T500 SSD NVMe 2TB",
+      "queryUS": "Crucial T500 2TB PCIe Gen4 NVMe"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Rey en Cargas Pesadas",
+      "bestFor": "Estaciones de trabajo, edición de vídeo 4K/8K y escritura continua intensiva",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "100 € – 180 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora propia Samsung Pascal de 8 nm y 8 canales + DRAM LPDDR4",
+        "Memoria V-NAND 3-bit MLC (TLC) de 176 capas",
+        "Durabilidad de 600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades de ~1.500 MB/s incluso después de agotar toda la caché SLC",
+        "Excelente consistencia de latencia en cargas mixtas de lectura y escritura simultánea",
+        "Suite Samsung Magician muy completa para clonación y chequeo de salud"
+      ],
+      "cons": [
+        "Suele costar entre un 10 % y un 20 % más que el Crucial T500",
+        "Conviene actualizar su firmware al estrenarlo si procede de lotes antiguos (ya corregido de fábrica en unidades actuales)"
+      ],
+      "analysis": "El Samsung 990 PRO sigue siendo el estándar de oro para creadores de contenido y profesionales que mueven archivos masivos a diario. Gracias a su arquitectura de 8 canales fabricada en 8 nanómetros, ofrece un comportamiento más robusto cuando el disco supera el 60 % de ocupación o cuando se escriben más de 300 GB seguidos sin descanso. Donde el T500 baja a menos de 1.000 MB/s, el 990 PRO sostiene alrededor de 1.500 MB/s gracias a su mayor paralelismo interno. También destaca por la estabilidad de sus IOPS aleatorios bajo cargas pesadas de bases de datos o máquinas virtuales, justificando su sobreprecio si tu flujo de trabajo castiga el SSD cada día.",
+      "queryES": "Samsung 990 PRO 2TB NVMe",
+      "queryUS": "Samsung 990 PRO 2TB PCIe 4.0"
+    },
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Alternativa Gaming Pura",
+      "bestFor": "PC de sobremesa gaming y PlayStation 5 (versión con disipador)",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "95 € – 170 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora Western Digital propietaria + DRAM DDR4",
+        "Memoria Kioxia/WD BiCS5 TLC de 112 capas + Modo Juego 2.0",
+        "Disponible en versiones desde 1 TB hasta 8 TB"
+      ],
+      "pros": [
+        "Rendimiento gaming y de escritura sostenida muy cercano al Samsung 990 PRO",
+        "Suele encontrarse en oferta por debajo del precio del modelo de Samsung"
+      ],
+      "cons": [
+        "Consume más energía en reposo y carga que el Crucial T500 (menos ideal para portátiles)",
+        "Requiere buen flujo de aire o disipador de placa base en cargas largas"
+      ],
+      "analysis": "El WD_BLACK SN850X es el eterno rival directo del 990 PRO en PC de escritorio y PS5. Con un rendimiento sostenido muy sólido tras llenar caché (~1.500 MB/s) y excelentes tiempos de carga en juegos, su único punto débil frente al Crucial T500 es una eficiencia energética más discreta que lo hace menos recomendable para ultrabooks.",
+      "queryES": "WD BLACK SN850X 2TB NVMe",
+      "queryUS": "WD_BLACK SN850X 2TB NVMe"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Mejor Opción Sin DRAM",
+      "bestFor": "Ampliar almacenamiento de juegos y laptops con presupuesto ajustado",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 135 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 DRAM-less (usa Host Memory Buffer)",
+        "Memoria YMTC TLC de 232 capas altamente eficiente",
+        "Consumo muy bajo y temperaturas reducidas sin disipador"
+      ],
+      "pros": [
+        "Precio notablemente más bajo que el 990 PRO manteniendo velocidades pico de 7.400 MB/s",
+        "Muy fresco en portátiles delgados y PS5"
+      ],
+      "cons": [
+        "Al carecer de DRAM dedicada, rinde algo menos en edición pesada con disco muy lleno",
+        "PS5 no utiliza HMB, aunque para cargar juegos sigue funcionando sobrado"
+      ],
+      "analysis": "Si el presupuesto manda y no necesitas DRAM física para tareas de servidor o edición de vídeo profesional, el Lexar NM790 ofrece lecturas de 7.400 MB/s y un consumo bajísimo por menos dinero que el T500 y el 990 PRO.",
+      "queryES": "Lexar NM790 2TB NVMe",
+      "queryUS": "Lexar NM790 2TB PCIe Gen4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-4-canales-vs-8-canales",
+      "heading": "Phison E25 (4 canales) frente a Samsung Pascal (8 canales)",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia técnica fundamental entre el Crucial T500 y el Samsung 990 PRO está en cómo alcanzan los ~7.400 MB/s. El Samsung 990 PRO utiliza el enfoque clásico de gama alta: una controladora propia de 8 canales que reparte la carga en paralelo sobre memoria V-NAND de 176 capas. Esto le otorga una potencia bruta envidiable cuando se le exige escritura sostenida prolongada.",
+        "El Crucial T500 apuesta por una arquitectura más moderna con la controladora Phison E25 de solo 4 canales, compensando la mitad de canales gracias a la altísima velocidad por pin (2.400 MT/s) de la memoria Micron TLC de 232 capas. Al gestionar la mitad de canales activos, el chip genera menos calor y exige menos vatios al puerto M.2."
+      ],
+      "bullets": [
+        "Crucial T500: picos de consumo en torno a 5,0 – 5,8 W y temperaturas muy contenidas.",
+        "Samsung 990 PRO: picos de consumo cercanos a 6,5 – 7,5 W bajo escritura intensiva de 8 canales.",
+        "Ambos integran caché DRAM LPDDR4 dedicada, clave para mantener la agilidad del sistema operativo cuando el SSD supera el 75 % de capacidad ocupada."
+      ]
+    },
+    {
+      "id": "rendimiento-en-portatiles-y-bateria",
+      "heading": "Autonomía en portátiles y temperaturas en chasis delgados",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar el SSD en un portátil Windows (como un Lenovo Legion, ASUS ROG Zephyrus, HP Victus o Dell XPS), el consumo en reposo y en cargas mixtas ligeras marca una diferencia real en autonomía y ruido de ventiladores.",
+        "En nuestras comparativas de eficiencia, el Crucial T500 destaca como uno de los SSD con DRAM más eficientes del mercado PCIe 4.0. Además, tanto la versión de 1 TB como la de 2 TB del T500 y del 990 PRO tienen diseño de una sola cara (chips solo por arriba), lo que garantiza compatibilidad física con portátiles ultrafinos donde los discos de doble cara no caben."
+      ],
+      "callout": {
+        "label": "Nota sobre capacidad de 4 TB",
+        "text": "En 4 TB, el Samsung 990 PRO mantiene diseño single-sided (una sola cara), mientras que el Crucial T500 de 4 TB utiliza diseño double-sided (chips por ambas caras). Verifica el hueco de tu portátil antes de comprar 4 TB."
+      }
+    },
+    {
+      "id": "comportamiento-cache-slc-y-edicion-video",
+      "heading": "Escritura pesada y caída post-caché: dónde gana Samsung",
+      "level": 2,
+      "paragraphs": [
+        "Para el 90 % de los usuarios (arrancar Windows, abrir programas, jugar o mover carpetas de 20 a 50 GB), ambos discos se sienten idénticos porque toda la operación cabe dentro de la rápida caché pSLC (pseudo-SLC). Ahí ambos escriben a más de 6.000 MB/s sin pestañear.",
+        "La brecha real se abre en flujos de trabajo profesionales: por ejemplo, al volcar 400 GB seguidos de material RAW de cámara o descomprimir archivos gigantes. Cuando la caché pSLC se llena, el Crucial T500 cae a unos 700–950 MB/s (y más abajo si el disco está muy lleno y debe limpiar bloques a la vez). El Samsung 990 PRO, gracias a sus 8 canales, mantiene alrededor de 1.500 MB/s sostenidos."
+      ]
+    },
+    {
+      "id": "juegos-directstorage-y-ps5",
+      "heading": "Rendimiento en juegos PC, DirectStorage y PlayStation 5",
+      "level": 2,
+      "paragraphs": [
+        "En tiempos de carga de videojuegos en PC y rendimiento bajo la API DirectStorage de Microsoft, las diferencias entre el Crucial T500, el Samsung 990 PRO y el WD_BLACK SN850X son inferiores a medio segundo en la práctica. Ambos superan holgadamente los requisitos de PlayStation 5 (5.500 MB/s recomendados).",
+        "Si compras cualquiera de los dos para tu PS5, recuerda elegir la variante 'Heatsink' (con disipador de fábrica) o añadir un disipador M.2 de perfil bajo compatible por unos 8–10 euros para cumplir con las especificaciones térmicas de Sony."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿Crucial T500 o Samsung 990 PRO?",
+    "paragraphs": [
+      "La elección entre el Crucial T500 y el Samsung 990 PRO se resume en dos factores: el tipo de equipo donde vas a instalarlo y la diferencia de precio el día de tu compra. Si ambos cuestan prácticamente lo mismo en Amazon y vas a montarlo en un PC de escritorio bien ventilado para editar vídeo 4K/8K, compilar código pesado o mover cientos de gigabytes diarios, el Samsung 990 PRO es la apuesta más sólida por su escritura sostenida de 8 canales.",
+      "Por el contrario, si buscas el mejor SSD para un portátil, una PlayStation 5 o un PC gaming convencional, el Crucial T500 suele ser entre un 10 % y un 20 % más barato, consume menos energía, genera menos calor y ofrece exactamente la misma agilidad en lectura aleatoria y cargas de sistema gracias a su memoria Micron de 232 capas con DRAM."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 990 PRO sigue teniendo el problema de desgaste rápido de salud?",
+      "answer": "No. Ese fallo de firmware ocurrió en lotes iniciales de 2022–2023 y fue corregido definitivamente por Samsung mediante actualización. Todas las unidades nuevas de fábrica vienen ya actualizadas, aunque siempre conviene comprobarlo con Samsung Magician."
+    },
+    {
+      "question": "¿Puedo poner el Crucial T500 o el Samsung 990 PRO en una placa base PCIe 3.0?",
+      "answer": "Sí, ambos son 100 % retrocompatibles con ranuras M.2 NVMe PCIe 3.0 x4. Funcionarán con total estabilidad y máxima fluidez aleatoria, aunque su velocidad secuencial máxima quedará limitada por el bus de la placa a unos 3.500 MB/s."
+    },
+    {
+      "question": "¿Cuál de los dos dura más años (TBW)?",
+      "answer": "Ambos ofrecen exactamente la misma resistencia oficial certificada por el fabricante: 600 TBW para el modelo de 1 TB, 1.200 TBW para el de 2 TB y 2.400 TBW para el de 4 TB, respaldados por 5 años de garantía limitada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

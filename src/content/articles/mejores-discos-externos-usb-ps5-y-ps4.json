@@ -1,0 +1,246 @@
+{
+  "id": 227,
+  "slug": "mejores-discos-externos-usb-ps5-y-ps4",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Mejores Discos Externos USB para PS5 y PS4 (Juegos y Archivo)",
+  "metaDescription": "Comparamos SSD y HDD externos por USB 10 Gbps para ejecutar juegos de PS4 directo en tu PS5 y liberar el preciado espacio interno.",
+  "primaryKeyword": "mejores discos externos ps5 ps4",
+  "secondaryKeywords": [
+    "mejores discos externos ps5 ps4 espana",
+    "mejores discos externos ps5 ps4 latinoamerica",
+    "comparativa mejores discos externos ps5 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Seagate Game Drive PS5",
+    "WD_BLACK P40 SSD",
+    "Samsung T7 Shield",
+    "WD_BLACK P10 Game Drive"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD / HDD Externo USB 2.5\"",
+    "interfaceBus": "USB 3.2 Gen 1 (5 Gbps) / Gen 2 (10 Gbps)",
+    "compatibleSystems": "PS5, PS5 Slim, PS5 Pro, PS4, PS4 Pro",
+    "keyAlert": "Los juegos de PS5 se archivan en frío por USB (no se ejecutan directo); los de PS4 sí arrancan desde el disco externo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "10 min de lectura",
+  "wordCount": 2090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas la máxima velocidad para cargar juegos de PS4 al instante y mover títulos de PS5 en menos de 2 minutos, el Samsung T7 Shield (USB 10 Gbps) es la mejor compra equilibrada, seguido del WD_BLACK P40 si quieres llegar a 2.000 MB/s en PC. Si priorizas terabytes baratos para archivar juegos sin volver a descargarlos, el WD_BLACK P10 o el Seagate Game Drive PS5 ofrecen hasta 5 TB a menor precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores discos externos USB para PS5 y PS4 disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo / Bus USB",
+      "Velocidad Máxima",
+      "Capacidades",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Samsung T7 Shield",
+        "SSD USB 3.2 Gen 2 (10 Gbps)",
+        "1.050 / 1.000 MB/s",
+        "1 TB, 2 TB, 4 TB",
+        "Jugar PS4 rápido y mover PS5"
+      ],
+      [
+        "WD_BLACK P40 Game Drive SSD",
+        "SSD USB 3.2 Gen 2x2 (20 Gbps)",
+        "2.000 MB/s (1.050 en PS5)",
+        "500 GB, 1 TB, 2 TB",
+        "SSD gaming con RGB (PS5 + PC)"
+      ],
+      [
+        "Seagate Game Drive PS5",
+        "HDD USB 3.2 Gen 1 (5 Gbps)",
+        "130 / 120 MB/s",
+        "2 TB, 5 TB",
+        "Licencia oficial y archivo masivo"
+      ],
+      [
+        "WD_BLACK P10 Game Drive",
+        "HDD USB 3.2 Gen 1 (5 Gbps)",
+        "140 / 130 MB/s",
+        "2 TB, 4 TB, 5 TB, 6 TB",
+        "Máxima capacidad por euro/dólar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung T7 Shield SSD Externo 1 TB / 2 TB",
+      "badge": "Mejor SSD Calidad-Precio",
+      "bestFor": "Jugar títulos de PS4 con cargas mínimas y transferir juegos de PS5 en segundos",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C / Tipo-A",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "99 € – 189 € / USD",
+      "keySpecs": [
+        "Satura el puerto USB trasero de 10 Gbps de PS5 y PS4 Pro",
+        "Carcasa con protección IP65 contra polvo, salpicaduras y caídas",
+        "Rendimiento sostenido sin caídas térmicas en copias de 100 GB"
+      ],
+      "pros": [
+        "Cargas en juegos de PS4 casi idénticas a las del SSD interno",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A en la caja",
+        "Chasis recubierto de goma que no resbala ni se calienta al tacto"
+      ],
+      "cons": [
+        "En PS4 estándar (USB 5 Gbps) no aprovecha todo su techo de 1.050 MB/s",
+        "Precio por terabyte superior al de un HDD mecánico"
+      ],
+      "analysis": "El Samsung T7 Shield es la referencia práctica para ampliar cualquier PlayStation 5 por USB. Mientras muchos SSD externos económicos sufren estrangulamiento térmico tras copiar los primeros 30 o 40 GB y caen a velocidades de disco duro mecánico, el T7 Shield sostiene tasas cercanas a 950–1.000 MB/s de principio a fin. En pruebas reales con PS5, transferir un juego de 80 GB desde el almacenamiento interno hacia el T7 Shield toma poco más de minuto y medio, frente a los 12–15 minutos que requiere un HDD tradicional. Además, al incluir tanto cable USB-C como USB-A, puedes conectarlo directamente a los puertos traseros de 10 Gbps de la PS5 o al frontal USB-C sin adaptadores extra.",
+      "queryES": "Samsung T7 Shield 2TB SSD externo",
+      "queryUS": "Samsung T7 Shield 2TB portable SSD"
+    },
+    {
+      "name": "WD_BLACK P40 Game Drive SSD",
+      "badge": "Máximo Rendimiento Mixto",
+      "bestFor": "Jugadores que alternan entre PS5, PS4 y PC gaming con puerto USB 20 Gbps",
+      "interfaceSpec": "USB 3.2 Gen 2x2 (20 Gbps) / Retrocompatible 10 Gbps",
+      "speedReadWrite": "2.000 MB/s (1.050 MB/s en PS5)",
+      "priceRange": "115 € – 210 € / USD",
+      "keySpecs": [
+        "Controladora NVMe puenteada a USB 3.2 Gen 2x2 de 20 Gbps",
+        "Chasis metálico resistente a impactos de hasta 2 metros",
+        "Iluminación RGB personalizable desde Windows"
+      ],
+      "pros": [
+        "Velocidad tope de 1.050 MB/s garantizada en puertos 10 Gbps de PS5",
+        "Hasta 2.000 MB/s si en el futuro lo reutilizas en un PC compatible",
+        "Construcción muy robusta y diseño acorde a setups gaming"
+      ],
+      "cons": [
+        "PS5 no soporta USB 20 Gbps (Gen 2x2), así que en consola rinde igual que el T7 Shield",
+        "Suele costar algo más que opciones sin RGB"
+      ],
+      "analysis": "El WD_BLACK P40 es la apuesta más rápida de Western Digital para almacenamiento externo portátil. Aunque en PlayStation 5 su velocidad queda limitada por el estándar de los puertos de la consola (USB 3.2 Gen 2 de 10 Gbps, es decir, unos 1.050 MB/s reales), ofrece latencias mínimas en juegos de mundo abierto de PS4 como Red Dead Redemption 2, Bloodborne o Elden Ring (versión PS4). Su chasis metálico disipa bien el calor y resiste golpes de hasta dos metros. Si también tienes un ordenador de sobremesa con puerto USB-C de 20 Gbps y quieres un SSD versátil para ambos mundos, la inversión extra tiene sentido; si solo es para consola, el Samsung T7 Shield ofrece idéntico rendimiento por menos dinero.",
+      "queryES": "WD BLACK P40 Game Drive SSD",
+      "queryUS": "WD_BLACK P40 Game Drive SSD"
+    },
+    {
+      "name": "WD_BLACK P10 Game Drive (HDD)",
+      "badge": "Mejor Capacidad-Precio",
+      "bestFor": "Acumular decenas de juegos de PS4 y archivar títulos de PS5 sin gastar mucho",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps)",
+      "speedReadWrite": "140 / 130 MB/s",
+      "priceRange": "89 € – 169 € / USD",
+      "keySpecs": [
+        "Disco duro mecánico de 2,5 pulgadas en capacidades de 2 TB a 6 TB",
+        "Cubierta superior metálica que ayuda a disipar calor",
+        "Alimentación completa mediante cable USB-A incluido"
+      ],
+      "pros": [
+        "Permite comprar 4 TB o 5 TB por lo que cuesta un SSD de 1 TB",
+        "Más rápido que el disco duro interno original de una PS4 de serie",
+        "Muy fiable para guardar bibliotecas extensas en frío"
+      ],
+      "cons": [
+        "Tiempos de carga y transferencia mucho más lentos que un SSD",
+        "Contiene partes mecánicas sensibles a golpes mientras gira"
+      ],
+      "analysis": "El WD_BLACK P10 Game Drive demuestra por qué los discos duros mecánicos siguen teniendo todo el sentido en consolas. Por el precio de un SSD externo de 1 TB, el P10 te da 4 TB o incluso 5 TB reales para almacenar más de 80 o 100 juegos sin tener que borrar y volver a descargar parches gigantes de 120 GB cada semana. En PS4, de hecho, suele cargar ligeramente más rápido que el disco interno de 5.400 RPM que traía la consola de fábrica. En PS5 resulta perfecto como almacén en frío: cuando quieras volver a jugar a un título de PS5 archivado, lo mueves al SSD interno en unos minutos sin gastar ancho de banda.",
+      "queryES": "WD BLACK P10 Game Drive 5TB",
+      "queryUS": "WD_BLACK P10 Game Drive 5TB"
+    },
+    {
+      "name": "Seagate Game Drive PS5 (Licencia Oficial)",
+      "badge": "Diseño Oficial PlayStation",
+      "bestFor": "Quienes buscan estética a juego con la PS5 y compatibilidad plug-and-play garantizada",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps)",
+      "speedReadWrite": "130 / 120 MB/s",
+      "priceRange": "85 € – 149 € / USD",
+      "keySpecs": [
+        "Licencia oficial PlayStation con acabado blanco y LED azul",
+        "Disponible en 2 TB y 5 TB sin fuente de alimentación externa",
+        "Garantía estándar de 3 años de Seagate"
+      ],
+      "pros": [
+        "Estética integrada con el chasis blanco y azul de PlayStation 5",
+        "Silencioso y fresco incluso tras varias horas conectado",
+        "Configuración inmediata en menos de un minuto"
+      ],
+      "cons": [
+        "Misma velocidad mecánica que cualquier HDD USB 3.0 genérico",
+        "Pagas un pequeño sobreprecio frente al Seagate Expansion estándar"
+      ],
+      "analysis": "El Seagate Game Drive para PS5 cumple exactamente lo que promete: ofrece almacenamiento masivo oficial de 2 TB o 5 TB con una carcasa blanca y barra LED azul diseñada para combinar al lado de la consola. Técnicamente comparte arquitectura con los discos portátiles de 2,5 pulgadas de Seagate sobre interfaz USB 3.2 Gen 1 (5 Gbps), alcanzando unos 120–130 MB/s sostenidos. No está pensado para competir en velocidad contra un SSD NVMe externo, sino para resolver de forma limpia y económica el problema del espacio cuando coleccionas títulos de PS Plus o juegas ocasionalmente a tu catálogo de PS4.",
+      "queryES": "Seagate Game Drive PS5 2TB 5TB",
+      "queryUS": "Seagate Game Drive PS5 2TB 5TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-sony-juegos-ps5-vs-ps4-por-usb",
+      "heading": "Qué juegos puedes ejecutar y cuáles solo archivar por USB en PS5",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un disco externo para PlayStation 5 conviene tener muy clara la limitación oficial de Sony: ningún disco duro ni SSD conectado por USB permite ejecutar directamente juegos nativos de PS5. Esto se debe a que la consola exige velocidades de lectura y descompresión por hardware (Kraken) superiores a 5.500 MB/s que solo ofrece su SSD interno o una unidad M.2 PCIe 4.0 instalada en la bahía de expansión.",
+        "Sin embargo, el almacenamiento USB en PS5 tiene dos funciones clave que ahorran decenas de horas de descargas. En primer lugar, permite almacenar en frío juegos de PS5 ya descargados: mover un juego de 100 GB desde un SSD USB de 10 Gbps de vuelta al SSD interno tarda menos de dos minutos, mucho más rápido que descargarlo de internet. En segundo lugar, todos los juegos de PS4 sí se pueden instalar y ejecutar directamente desde el disco externo USB sin ocupar ni un megabyte del SSD interno de la PS5."
+      ],
+      "callout": {
+        "label": "Dónde Conectar el Disco en PS5",
+        "text": "Usa siempre uno de los dos puertos USB-A traseros (SuperSpeed 10 Gbps) o el puerto USB-C frontal de 10 Gbps (en PS5 Fat/Slim). El puerto USB-A frontal de la PS5 original es USB 2.0 (480 Mbps) y la consola lo rechazará para almacenar juegos."
+      }
+    },
+    {
+      "id": "ssd-externo-vs-hdd-externo-en-consola",
+      "heading": "SSD externo (10 Gbps) frente a HDD externo (5 Gbps): cuál te conviene",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre un SSD portátil como el Samsung T7 Shield y un HDD mecánico como el WD_BLACK P10 depende de cómo gestionas tu biblioteca. Un SSD externo por USB 3.2 Gen 2 multiplica por siete u ocho la velocidad de un disco duro mecánico, recortando los tiempos de carga en juegos de PS4 (como GTA V, Cyberpunk 2077 PS4 o The Witcher 3) casi a la mitad y reduciendo las transferencias de archivo de PS5 de 15 minutos a menos de 2 minutos.",
+        "Por el contrario, si tienes una biblioteca inmensa de 20 o 30 juegos instalados al mismo tiempo y no te importa esperar diez minutos cuando decides pasar un título de PS5 al almacenamiento interno, un HDD externo de 4 TB o 5 TB te ofrece el doble o triple de capacidad por el mismo presupuesto."
+      ],
+      "bullets": [
+        "Elige SSD externo (1–2 TB) si juegas a diario a títulos de PS4 exigentes o mueves juegos de PS5 con frecuencia.",
+        "Elige HDD externo (4–5 TB) si tienes conexión a internet lenta y prefieres tener toda tu colección archivada sin borrar nada.",
+        "Requisitos mínimos de Sony: interfaz USB 3.0 (SuperSpeed 5 Gbps) o superior, capacidad mínima de 250 GB y máxima de 8 TB."
+      ]
+    },
+    {
+      "id": "como-configurar-almacenamiento-ampliado-usb",
+      "heading": "Cómo formatear y activar el disco externo en PS5 y PS4",
+      "level": 2,
+      "paragraphs": [
+        "La configuración toma menos de dos minutos y no requiere ordenador previo. Conecta la unidad directamente al puerto SuperSpeed trasero sin usar concentradores (hubs) USB intermedios, ya que Sony bloquea la mayoría de hubs no alimentados.",
+        "En PS5, entra en Ajustes > Almacenamiento > Almacenamiento ampliado USB y pulsa 'Formatear como almacenamiento ampliado USB'. En PS4, ve a Ajustes > Dispositivos > Dispositivos de almacenamiento USB, selecciona tu unidad y elige 'Formatear como almacenamiento ampliado'. Desde ese mismo menú podrás activar la opción para que todos los futuros juegos de PS4 se descarguen automáticamente en el disco externo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el disco externo ideal para tu PS5 o PS4",
+    "paragraphs": [
+      "Lo primero es evitar comprar un disco duro con alimentación externa de escritorio salvo que busques capacidades extremas de 6 TB u 8 TB junto al televisor; las unidades portátiles de 2,5 pulgadas como el Samsung T7 Shield o el WD_BLACK P10 se alimentan directamente del puerto USB de la consola y se apagan solas cuando pones la PlayStation en modo reposo. También revisa si realmente necesitas un disco USB o si en PS5 te conviene más un SSD interno M.2 PCIe 4.0 con disipador: si tu prioridad es ejecutar más juegos nativos de PS5 a la vez sin mover archivos, un M.2 interno es la solución definitiva, mientras que el disco USB es el complemento más barato para juegos de PS4 y archivo.",
+      "Respecto a la capacidad, 1 TB en SSD suele quedarse corto si instalas cinco o seis juegos pesados de PS4, por lo que 2 TB es el punto óptimo si el presupuesto lo permite. Si optas por disco duro mecánico HDD, evita los modelos de 1 TB porque apenas cuestan menos que los de 2 TB; el mejor valor por gigabyte está siempre en las versiones de 4 TB y 5 TB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un disco externo que ya tenía en PS4 directamente en mi nueva PS5?",
+      "answer": "Sí. Si el disco externo ya estaba formateado como almacenamiento ampliado en tu PS4 con tu misma cuenta de PlayStation Network, solo tienes que desconectarlo de la PS4 de forma segura y enchufarlo en un puerto trasero de la PS5. Tus juegos de PS4 aparecerán listos para jugar sin tener que formatear ni descargar nada."
+    },
+    {
+      "question": "¿Un SSD USB de 20 Gbps como el WD_BLACK P40 va más rápido en PS5 que uno de 10 Gbps?",
+      "answer": "No. La PlayStation 5 (incluidos los modelos Slim y Pro) dispone de puertos USB de hasta 10 Gbps (USB 3.2 Gen 2). Por tanto, tanto un SSD de 20 Gbps como uno de 10 Gbps funcionarán en consola alrededor de los 1.000–1.050 MB/s máximos."
+    },
+    {
+      "question": "¿Se dañan los datos si dejo el disco externo conectado en modo reposo?",
+      "answer": "No, siempre que en Ajustes > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo mantengas activada la alimentación a los puertos USB (al menos 3 horas o siempre) y nunca desenchufes el cable de corriente de la consola sin apagarla por completo antes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro"
+  ]
+}

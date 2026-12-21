@@ -1,0 +1,182 @@
+{
+  "id": 290,
+  "slug": "solucion-error-lectura-lenta-reconstruir-base-datos-ps5-m2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Error de SSD M.2 No Reconocido o Lento en PS5: Soluciones Exactas",
+  "metaDescription": "Qué hacer si la PS5 muestra un mensaje de incompatibilidad, velocidad inferior a 5.500 MB/s o pide reconstruir la base de datos tras la instalación.",
+  "primaryKeyword": "error ssd m2 ps5 no reconocido o lento",
+  "secondaryKeywords": [
+    "error ssd m2 ps5 no reconocido o lento paso a paso",
+    "error ssd m2 ps5 no reconocido o lento espana latinoamerica",
+    "guia error ssd m2 ps5"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO Heatsink",
+    "WD_BLACK SN850X Heatsink"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 / 2242 / 2260 / 2280 / 22110 con disipador <=11,25 mm",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (>=5.500 MB/s recomendados)",
+    "compatibleSystems": "PS5 Estándar, PS5 Digital, PS5 Slim y PS5 Pro",
+    "keyAlert": "Un SSD PCIe 3.0 o M.2 SATA no arranca en PS5: la consola exige obligatoriamente protocolo PCIe 4.0 x4 NVMe."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1396,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu PS5 no detecta el SSD M.2, el error suele deberse a que el módulo es PCIe 3.0/SATA incompatible, no está insertado hasta el fondo a 30 grados antes de atornillar o el disipador choca con la tapa metálica. Si aparece lento (<5.500 MB/s) o pide reconstruir la base de datos, actualiza el firmware del SSD en un PC, limpia la caché desde el Modo Seguro y verifica que no tenga estrangulamiento térmico.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO Heatsink (1 TB / 2 TB / 4 TB)",
+      "badge": "Máxima Compatibilidad PS5",
+      "bestFor": "Jugadores que buscan 0 errores de lectura y disipador oficial homologado para PS5",
+      "interfaceSpec": "M.2 2280 · PCIe 4.0 x4 NVMe con disipador integrado",
+      "speedReadWrite": "7.450 / 6.900 MB/s (PS5 marca ~6.500+ MB/s)",
+      "priceRange": "115 € – 320 € / USD",
+      "keySpecs": [
+        "Disipador de aluminio delgado compatible con PS5, PS5 Slim y PS5 Pro",
+        "Controladora Samsung Pascal de 8 nm y memoria V-NAND TLC con DRAM",
+        "Firmware actualizable fácilmente mediante Samsung Magician"
+      ],
+      "pros": [
+        "Supera holgadamente los 5.500 MB/s exigidos por Sony en la prueba inicial",
+        "Control térmico excelente sin caídas de fotogramas en juegos pesados"
+      ],
+      "cons": [
+        "Precio más alto que modelos sin DRAM o disipadores genéricos"
+      ],
+      "analysis": "El Samsung 990 PRO con disipador integrado elimina por completo los fallos de montaje y las temperaturas críticas en PS5. Su perfil metálico encaja dentro de los 11,25 mm máximos de Sony permitiendo cerrar la tapa protectora de acero sin forzar el conector M.2.",
+      "queryES": "Samsung 990 PRO Heatsink PS5 1TB 2TB",
+      "queryUS": "Samsung 990 PRO w/ Heatsink 1TB 2TB PS5 SSD"
+    },
+    {
+      "name": "WD_BLACK SN850X Heatsink (1 TB / 2 TB / 4 TB)",
+      "badge": "Referencia Gaming Oficial",
+      "bestFor": "Usuarios de PS5 que quieren rendimiento sostenido idéntico al SSD interno de Sony",
+      "interfaceSpec": "M.2 2280 · PCIe 4.0 x4 NVMe con disipador integrado",
+      "speedReadWrite": "7.300 / 6.600 MB/s (PS5 marca ~6.300+ MB/s)",
+      "priceRange": "110 € – 310 € / USD",
+      "keySpecs": [
+        "Disipador compacto con iluminación LED desactivada dentro de la bahía",
+        "Memoria BiCS5 TLC + caché DRAM dedicada",
+        "Soporte oficial en Western Digital Dashboard para actualización de firmware"
+      ],
+      "pros": [
+        "Muy estable en sesiones largas de más de 4 horas sin thermal throttling",
+        "Cero errores de reconocimiento tras actualizaciones del sistema de PS5"
+      ],
+      "cons": [
+        "El disipador pesa ligeramente más que láminas pasivas finas"
+      ],
+      "analysis": "El WD_BLACK SN850X con disipador es uno de los discos más probados en PlayStation 5 desde su lanzamiento. Mantiene tasas de lectura secuencial superiores a 6.200 MB/s en el benchmark de la consola y evita los microcortes de carga en títulos con streaming de texturas exigente.",
+      "queryES": "WD BLACK SN850X Heatsink PS5 1TB 2TB",
+      "queryUS": "WD_BLACK SN850X 1TB 2TB Heatsink PS5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ps5-no-reconoce-ssd-m2-causas",
+      "heading": "Por qué la PS5 no reconoce el SSD M.2 al encender",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas un SSD M.2 y al encender la consola no aparece la pantalla de formateo —o sale el aviso 'No se puede usar la unidad SSD M.2'—, el problema casi siempre se reduce a tres factores: protocolo incompatible, inserción incompleta en el zócalo o un fallo eléctrico por falta del separador metálico.",
+        "La PlayStation 5 bloquea por hardware cualquier unidad que no sea PCIe 4.0 x4 NVMe. Si reutilizaste un SSD PCIe 3.0 antiguo o un M.2 SATA con dos muescas (Key-B+M), la consola se apagará o mostrará el mensaje de incompatibilidad inmediatamente. Igualmente frecuente es insertar el SSD demasiado plano sin notar el clic firme del conector M-Key, o olvidar colocar el espaciador cilíndrico metálico en el agujero 2280: si atornillas el SSD directamente contra la placa base sin el espaciador, el PCB se dobla y los pines traseros pierden contacto."
+      ],
+      "bullets": [
+        "Apaga completamente la PS5 (no en modo reposo) y desconecta el cable de alimentación antes de tocar la bahía M.2.",
+        "Retira el tornillo y el separador, extrae el SSD, limpia suavemente los contactos dorados e insértalo con un ángulo de 20 a 30 grados hasta que no se vean los pines.",
+        "Asegúrate de que el espaciador cilíndrico esté colocado exactamente en el orificio correspondiente al largo de tu disco (normalmente '80' para M.2 2280)."
+      ]
+    },
+    {
+      "id": "diagnostico-errores-ps5-tabla",
+      "heading": "Tabla de diagnóstico rápido según el error en pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Sony muestra mensajes distintos según si el problema es de bus PCIe, de velocidad de lectura en el benchmark inicial o de corrupción lógica en la tabla de archivos tras un apagón o extracción en caliente."
+      ],
+      "table": {
+        "caption": "Códigos y mensajes de error de SSD M.2 en PS5 y solución exacta",
+        "headers": [
+          "Síntoma o Mensaje en PS5",
+          "Causa Real",
+          "Solución Exacta"
+        ],
+        "rows": [
+          [
+            "La PS5 no muestra nada o pide apagar por SSD no compatible",
+            "SSD es PCIe 3.0 / SATA o está mal encajado",
+            "Verifica que sea PCIe 4.0 x4 NVMe y reasienta el módulo con el espaciador"
+          ],
+          [
+            "Velocidad de lectura inferior a 5.500 MB/s en el test",
+            "SSD económico DRAM-less lento o firmware antiguo",
+            "Actualiza firmware en PC; si es un Gen4 de 3.500-4.800 MB/s, funciona pero sin garantía oficial"
+          ],
+          [
+            "Reconstruyendo la base de datos en bucle al encender",
+            "Corrupción lógica por corte de luz o sobrecalentamiento",
+            "Arranca en Modo Seguro > Borrar caché y reconstruir base de datos"
+          ],
+          [
+            "Tirones en juegos tras 30 minutos o cierres CE-108255-1",
+            "Falta de disipador o thermal pad mal apoyado",
+            "Instala disipador de aluminio compatible <=11,25 mm con pad de 1 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "velocidad-inferior-5500-mbs-ps5",
+      "heading": "Qué significa que la PS5 marque menos de 5.500 MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Justo después de formatear el SSD nuevo, la PS5 ejecuta un breve test de lectura secuencial. Sony recomienda una velocidad mínima de 5.500 MB/s, pero el umbral real que dispara advertencias o diferencias en juego varía según el modelo.",
+        "Si compraste un SSD PCIe 4.0 de gama de entrada (como un Kingston NV2 o WD Blue SN580 que rondan los 3.500 a 4.150 MB/s), la consola te permitirá formatearlo y jugar en la mayoría de títulos, aunque mostrará un aviso informando de que la velocidad es inferior a la recomendada. En cambio, si tu SSD anuncia 7.000+ MB/s (como un Samsung 980/990 PRO o WD SN850X) y la PS5 marca menos de 5.500 MB/s, el problema suele ser un firmware antiguo de fábrica que requiere actualización en un PC Windows, o un SSD casi lleno sin caché SLC libre."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Algunas unidades de Samsung 980 PRO y 990 PRO fabricadas en lotes iniciales necesitaban actualizar su firmware desde Samsung Magician en un PC para corregir caídas de lectura en PS5 y evitar degradación prematura de bloques."
+      }
+    },
+    {
+      "id": "bucle-reconstruir-base-datos-modo-seguro",
+      "heading": "Cómo arreglar el bucle de reconstruir base de datos y caídas térmicas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu PS5 se reinicia pidiendo 'Reconstruir la base de datos' cada vez que la enciendes desde que pusiste el M.2, o si un juego instalado en el M.2 se congela con el código de error CE-108255-1, debes descartar tanto la corrupción del índice de archivos como el sobrecalentamiento del disipador.",
+        "Primero, apaga la consola por completo manteniendo el botón de encendido hasta escuchar dos pitidos (uno al pulsar y otro a los 7 segundos) para entrar en el Modo Seguro de PS5. Conecta el mando DualSense por cable USB-C, selecciona la opción 5 ('Borrar caché y reconstruir la base de datos') y elige primero 'Borrar caché del software del sistema'. Si persiste, repite eligiendo 'Reconstruir base de datos'.",
+        "Si el fallo reaparece tras jugar 20 o 30 minutos a títulos exigentes de PS5, abre la tapa de la bahía M.2 y revisa tu disipador. Instalar un SSD sin disipador —o colocar un disipador genérico sin retirar el plástico protector azul de la almohadilla térmica— provoca que la controladora supere los 85 °C y se desconecte temporalmente del bus PCIe, forzando a la PS5 a reconstruir la base de datos al detectar una extracción inesperada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar en PS5 un SSD PCIe 4.0 que da 5.000 MB/s en lugar de 5.500 MB/s?",
+      "answer": "Sí, la PS5 suele aceptar SSD PCIe 4.0 x4 de entre 3.500 y 5.200 MB/s tras mostrar una advertencia. En casi todos los juegos funciona sin diferencias perceptibles, aunque Sony no garantiza la ausencia de tiempos de carga ligeramente mayores en mundos abiertos con streaming muy agresivo."
+    },
+    {
+      "question": "¿Se borran mis juegos si reconstruyo la base de datos de la PS5?",
+      "answer": "No. Reconstruir la base de datos desde el Modo Seguro solo reorganiza el índice de archivos y limpia entradas corruptas del sistema; tus juegos, capturas y partidas guardadas permanecen intactos tanto en el almacenamiento interno como en el SSD M.2."
+    },
+    {
+      "question": "¿Tengo que quitar la tapa metálica de la bahía M.2 si el disipador es alto?",
+      "answer": "No es recomendable dejar la bahía sin su tapa metálica de acero, ya que esa tapa forma parte del túnel de presión negativa que fuerza el aire del ventilador principal a pasar por encima del SSD. Usa siempre un disipador que respete la altura máxima de 11,25 mm para poder cerrar la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

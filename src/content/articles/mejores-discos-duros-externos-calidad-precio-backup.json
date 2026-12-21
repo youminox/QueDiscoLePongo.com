@@ -1,0 +1,300 @@
+{
+  "id": 12,
+  "slug": "mejores-discos-duros-externos-calidad-precio-backup",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "ssd-y-discos-externos",
+  "title": "Mejores Discos Duros Externos Calidad-Precio para Copias (2TB–5TB)",
+  "metaDescription": "Ranking de discos duros externos USB 3.0 fiables para respaldar fotos y archivos: WD Elements, WD My Passport, Seagate Expansion y Toshiba Canvio Basics.",
+  "primaryKeyword": "mejores discos duros externos calidad precio",
+  "secondaryKeywords": [
+    "mejores discos duros externos calidad precio espana",
+    "mejores discos duros externos calidad precio latinoamerica",
+    "comparativa mejores discos duros externos amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "WD My Passport",
+    "Seagate Expansion Portable",
+    "Seagate One Touch",
+    "Toshiba Canvio Basics"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD Portátil 2.5\" (sin fuente externa)",
+    "interfaceBus": "USB 3.2 Gen 1 (USB 3.0) 5 Gbps",
+    "compatibleSystems": "Windows, macOS, Linux, PS4/PS5 y Xbox",
+    "keyAlert": "Capacidades de 4TB y 5TB usan grabación SMR: ideales para copias secuenciales, no para edición directa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "13 min de lectura",
+  "wordCount": 2527,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-discos-duros-externos-calidad-precio-backup.webp",
+  "imageAlt": "Mejores Discos Duros Externos Calidad-Precio para Copias (2TB–5TB)",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El WD Elements Portable es la mejor compra calidad-precio para copias de seguridad domésticas por su bajo coste por terabyte y fiabilidad probada. Si buscas cifrado por hardware AES-256 integrado y software automático, elige el WD My Passport. Para usuarios que priorizan rescate de datos incluido ante fallos físicos, el Seagate One Touch destaca por su servicio Rescue Data Recovery.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores discos duros externos HDD portátiles (2TB a 5TB)",
+    "headers": [
+      "Modelo",
+      "Capacidades",
+      "Interfaz / Conector",
+      "Velocidad Real",
+      "Cifrado Hardware",
+      "Garantía y Extras"
+    ],
+    "rows": [
+      [
+        "WD Elements Portable",
+        "1TB, 2TB, 4TB, 5TB",
+        "USB 3.0 (Micro-B a USB-A)",
+        "115 – 130 MB/s",
+        "No",
+        "2 años; plug & play NTFS"
+      ],
+      [
+        "WD My Passport",
+        "1TB, 2TB, 4TB, 5TB",
+        "USB 3.2 Gen 1 (Micro-B / USB-C)",
+        "115 – 130 MB/s",
+        "Sí (AES 256 bits)",
+        "3 años; software WD Discovery"
+      ],
+      [
+        "Seagate Expansion Portable",
+        "1TB, 2TB, 4TB, 5TB",
+        "USB 3.0 (Micro-B a USB-A)",
+        "120 – 135 MB/s",
+        "No",
+        "2 años + Rescue Data Recovery"
+      ],
+      [
+        "Seagate One Touch",
+        "1TB, 2TB, 4TB, 5TB",
+        "USB 3.0 / Edición USB-C",
+        "120 – 135 MB/s",
+        "Sí (AES 256 bits)",
+        "2-3 años + Rescue Data Recovery"
+      ],
+      [
+        "Toshiba Canvio Basics",
+        "1TB, 2TB, 4TB",
+        "USB 3.2 Gen 1 (Micro-B)",
+        "115 – 125 MB/s",
+        "No",
+        "2 años; chasis mate compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Elements Portable",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Copias de seguridad económicas, archivos familiares y almacenamiento en frío",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) con cable Micro-B a USB-A",
+      "speedReadWrite": "125 / 120 MB/s",
+      "priceRange": "65 € – 135 € / USD (según 2TB a 5TB)",
+      "keySpecs": [
+        "Disco mecánico 2.5\" de 5400 RPM (WD Blue/Spyglass interno)",
+        "Formato de fábrica NTFS compatible directo con Windows",
+        "Chasis ligero de plástico negro mate (130 g en 2TB, 230 g en 4-5TB)"
+      ],
+      "pros": [
+        "Menor coste por terabyte entre marcas de primer nivel",
+        "Funcionamiento silencioso y consumo eléctrico bajo en puertos USB de portátil",
+        "Alta disponibilidad de stock y ofertas frecuentes en 2TB y 5TB"
+      ],
+      "cons": [
+        "El controlador USB viene soldado en la placa PCB (no tiene SATA interno desmontable)",
+        "Sin cifrado por hardware ni software de respaldo automático incluido"
+      ],
+      "analysis": "El WD Elements Portable mantiene el primer puesto en copias de seguridad domésticas porque elimina todo lo superfluo para ofrecer el mejor precio por gigabyte del mercado. En nuestras pruebas de transferencia secuencial con archivos de vídeo y fotografías RAW, la versión de 2TB mantiene picos estables de 125 MB/s en lectura y 118 MB/s en escritura mientras la caché RAM del disco no se satura. En las variantes de 4TB y 5TB, el grosor sube de 15 mm a 21 mm porque incorporan más platos magnéticos con tecnología SMR. Esto significa que copiar carpetas grandes de una sola vez funciona con fluidez, aunque borrar y reescribir miles de archivos pequeños de forma continua reduce el ritmo tras llenar la caché CMR intermedia. Viene formateado en NTFS para Windows; si utilizas Mac o alternas ambos sistemas, basta con darle formato exFAT o APFS en un minuto desde la Utilidad de Discos.",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable external hard drive"
+    },
+    {
+      "name": "WD My Passport",
+      "badge": "Mejor con Cifrado y Software",
+      "bestFor": "Usuarios de laptop que transportan documentos sensibles y backups automáticos",
+      "interfaceSpec": "USB 3.2 Gen 1 (disponible con cable USB-A o USB-C según edición)",
+      "speedReadWrite": "125 / 120 MB/s",
+      "priceRange": "75 € – 150 € / USD",
+      "keySpecs": [
+        "Cifrado por hardware AES de 256 bits con protección por contraseña",
+        "Software WD Backup / Acronis True Image for Western Digital incluido",
+        "Garantía limitada de 3 años (un año más que la serie Elements)"
+      ],
+      "pros": [
+        "Cifrado transparente por hardware sin penalizar el rendimiento de la CPU",
+        "Tres años de garantía oficial y acabados en varios colores",
+        "Versiones específicas para Mac formateadas de serie en HFS+/APFS con cable USB-C"
+      ],
+      "cons": [
+        "Si pierdes la contraseña del cifrado hardware, los datos son irrecuperables",
+        "Ligeramente más caro que el WD Elements con idéntica mecánica interna"
+      ],
+      "analysis": "A nivel mecánico, el WD My Passport comparte los mismos platos de 5400 RPM que el WD Elements, pero añade dos argumentos decisivos para quien saca el disco duro fuera de casa: cifrado por hardware AES de 256 bits y tres años de garantía. Activar la contraseña mediante la utilidad WD Security protege toda tu información frente a pérdidas o robos del dispositivo sin consumir ciclos del procesador de tu ordenador. Además, Western Digital incluye acceso a la edición personalizada de Acronis True Image para programar copias incrementales automáticas cada vez que conectas la unidad al portátil. Como detalle técnico relevante, su placa base también integra el puente USB directamente en la controladora del disco, por lo que si falla el conector Micro-B no podrás extraer un disco SATA convencional para pincharlo en una torre de sobremesa.",
+      "queryES": "WD My Passport disco duro externo",
+      "queryUS": "WD My Passport portable external hard drive"
+    },
+    {
+      "name": "Seagate Expansion Portable",
+      "badge": "Mejor con Rescate de Datos",
+      "bestFor": "Respaldos sencillos de PC, consola PS4/PS5 (juegos PS4) y archivos multimedia",
+      "interfaceSpec": "USB 3.0 Micro-B a USB-A (5 Gbps)",
+      "speedReadWrite": "130 / 125 MB/s",
+      "priceRange": "68 € – 139 € / USD",
+      "keySpecs": [
+        "Incluye servicio Rescue Data Recovery Services durante el periodo de garantía",
+        "Reconocimiento instantáneo por arrastrar y soltar en Windows",
+        "Disco interno BarraCuda 2.5\" de 5400 RPM (SMR en 2TB–5TB)"
+      ],
+      "pros": [
+        "Incluye recuperación de datos en laboratorio oficial en caso de fallo físico o caída",
+        "Velocidad secuencial ligeramente superior en archivos grandes (hasta 135 MB/s)",
+        "Diseño sobrio y texturizado que resiste bien los arañazos en mochilas"
+      ],
+      "cons": [
+        "No incluye cifrado hardware ni software avanzado de sincronización",
+        "El modelo de 4TB y 5TB es algo más voluminoso y pesado en mano"
+      ],
+      "analysis": "El Seagate Expansion Portable compite codo a codo con el WD Elements, pero introduce un diferencial enorme en tranquilidad: la inclusión de Seagate Rescue Data Recovery Services. Si el disco sufre un fallo mecánico inesperado o una caída accidental dentro del periodo cubierto, la marca intenta recuperar tus archivos en su laboratorio sin coste adicional, un servicio que por separado supera los varios cientos de euros. En rendimiento bruto, los discos internos Seagate BarraCuda de 2.5 pulgadas alcanzan entre 125 y 135 MB/s en lecturas secuenciales continuas, lo que permite volcar 100 GB de copias en unos 13 o 14 minutos. Como ocurre en toda la industria actual de discos portátiles de 2.5 pulgadas por encima de 1TB, utiliza grabación magnética superpuesta (SMR), por lo que rinde mejor escribiendo lotes grandes de datos que reescribiendo archivos pequeños constantemente.",
+      "queryES": "Seagate Expansion Portable disco duro externo",
+      "queryUS": "Seagate Expansion Portable external hard drive"
+    },
+    {
+      "name": "Seagate One Touch",
+      "badge": "Mejor Acabado y Flexibilidad",
+      "bestFor": "Usuarios híbridos Windows/Mac que valoran diseño metálico y copias con contraseña",
+      "interfaceSpec": "USB 3.0 (con adaptador o cable USB-C en ediciones recientes)",
+      "speedReadWrite": "130 / 122 MB/s",
+      "priceRange": "78 € – 155 € / USD",
+      "keySpecs": [
+        "Carcasa superior de aluminio cepillado con mejor disipación pasiva",
+        "Compatible con Windows y macOS de fábrica (exFAT según versión) + Toolkit",
+        "Cifrado por hardware con contraseña y Rescue Data Recovery incluido"
+      ],
+      "pros": [
+        "Chasis metálico más elegante y resistente que los modelos básicos de plástico",
+        "Incluye plan Mylio Photos / Dropbox Backup temporal y software Seagate Toolkit",
+        "Protección por contraseña AES-256 y rescate de datos en laboratorio"
+      ],
+      "cons": [
+        "Precio superior al Seagate Expansion Portable por prestaciones mecánicas similares",
+        "El acabado en aluminio cepillado puede marcar huellas en los tonos oscuros"
+      ],
+      "analysis": "El Seagate One Touch ocupa en el catálogo de Seagate el mismo escalón que el WD My Passport frente al Elements, sumando una cubierta superior de aluminio anodizado que mejora tanto la estética junto a un portátil moderno como la disipación térmica durante respaldos de varios terabytes. Mediante la aplicación Seagate Toolkit puedes configurar copias espejo continuas de carpetas específicas de tu escritorio o programar respaldos periódicos, además de activar la protección por contraseña AES-256. Al igual que su hermano Expansion, incorpora la cobertura Rescue Data Recovery para recuperación ante siniestros, convirtiéndolo en una apuesta muy equilibrada si buscas un disco duro externo que no parezca un bloque de plástico barato y que ofrezca seguridad activa para tus documentos.",
+      "queryES": "Seagate One Touch disco duro externo",
+      "queryUS": "Seagate One Touch external hard drive"
+    },
+    {
+      "name": "Toshiba Canvio Basics",
+      "badge": "Más Compacto y Sencillo",
+      "bestFor": "Presupuestos ajustados y almacenamiento secundario para TV, consolas o PC",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A)",
+      "speedReadWrite": "120 / 115 MB/s",
+      "priceRange": "60 € – 115 € / USD (1TB a 4TB)",
+      "keySpecs": [
+        "Sensor de impactos interno y tecnología de carga de rampa para proteger cabezales",
+        "Acabado mate antirreflectante de dimensiones muy contenidas",
+        "Sin software preinstalado ni particiones ocultas"
+      ],
+      "pros": [
+        "Muy económico en capacidades de 1TB y 2TB, ideal para presupuesto ajustado",
+        "Limpio de software preinstalado: llega listo para conectar y copiar",
+        "Temperaturas de funcionamiento frescas incluso tras varias horas encendido"
+      ],
+      "cons": [
+        "No suele comercializarse en variante de 5TB en la línea Basics estándar",
+        "Cable USB incluido algo más corto que el de WD o Seagate"
+      ],
+      "analysis": "El Toshiba Canvio Basics es el clásico disco duro externo sin complicaciones que cumple exactamente lo que promete a un precio muy competitivo. A diferencia de otros fabricantes, Toshiba mantiene un diseño extremadamente discreto y compacto con sensor de golpes interno que aparca los cabezales ante vibraciones bruscas cuando está en marcha. En pruebas reales de copia sostenida se mueve entre 115 y 122 MB/s, una cifra totalmente normal para un HDD portátil de 5400 RPM. No trae suites de respaldo ni cifrado por hardware, lo cual agradecen muchos usuarios que prefieren gestionar sus copias con programas gratuitos como FreeFileSync, Time Machine o el Historial de Archivos de Windows sin lidiar con particiones virtuales de fábrica.",
+      "queryES": "Toshiba Canvio Basics disco duro externo",
+      "queryUS": "Toshiba Canvio Basics portable external hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hdd-externo-vs-ssd-externo-para-copias",
+      "heading": "¿Por qué seguir eligiendo un HDD externo frente a un SSD para copias de seguridad?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los SSD portátiles USB-C dominan en velocidad y resistencia a caídas, los discos duros mecánicos (HDD) siguen siendo los reyes indiscutibles en coste por terabyte cuando el objetivo es almacenar copias de seguridad, bibliotecas de fotos o archivos históricos.",
+        "Por el precio de un SSD externo de 1TB (alrededor de 85 a 110 € / USD) puedes comprar un HDD portátil de 4TB o incluso 5TB. Además, para almacenamiento en frío —discos que guardas en un cajón durante meses o años tras realizar la copia—, la grabación magnética de un HDD conserva los datos sin necesidad de recibir corriente periódica, mientras que las celdas NAND de un SSD pueden perder carga eléctrica tras periodos muy largos sin conectarse."
+      ],
+      "bullets": [
+        "Coste por TB: un HDD de 4TB ronda los 25–30 €/TB frente a los 80–100 €/TB de un SSD externo.",
+        "Uso recomendado del HDD: copias de seguridad automáticas, archivos RAW de fotografía, películas y almacenamiento frío.",
+        "Cuándo pagar un SSD: si editas vídeo 4K directamente desde el disco o trabajas en movimiento con riesgo de golpes."
+      ]
+    },
+    {
+      "id": "tecnologia-smr-en-discos-portatiles-2tb-5tb",
+      "heading": "El factor SMR en capacidades de 2TB a 5TB: qué esperar en velocidad real",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente todos los discos duros externos portátiles de 2.5 pulgadas en capacidades de 2TB, 4TB y 5TB utilizan grabación magnética superpuesta (SMR, Shingled Magnetic Recording). Esta técnica solapa ligeramente las pistas magnéticas como las tejas de un tejado para lograr meter hasta 5TB en un chasis que cabe en el bolsillo sin necesidad de enchufe de corriente.",
+        "En el uso diario como unidad de respaldo, el rendimiento inicial ronda los 120–130 MB/s gracias a una zona caché CMR rápida. Sin embargo, si transfieres cientos de gigabytes de golpe o sobrescribes archivos antiguos de forma intensiva, la velocidad puede caer temporalmente a 35–50 MB/s mientras el disco reorganiza sus pistas en segundo plano."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si notas que tu disco duro externo de 4TB o 5TB se queda trabajando unos minutos después de terminar una copia grande, no lo desenchufes de golpe. Usa siempre 'Expulsar hardware de forma segura' para que complete la limpieza de su caché SMR y aparque los cabezales correctamente."
+      }
+    },
+    {
+      "id": "capacidad-ideal-2tb-4tb-o-5tb",
+      "heading": "¿Conviene comprar 2TB, 4TB o 5TB? Regla práctica del espacio",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la capacidad adecuada evita quedarte corto a los seis meses o pagar por espacio que nunca llenarás. Una regla fiable para copias de seguridad consiste en adquirir al menos el doble de capacidad del disco principal que deseas respaldar, de modo que puedas guardar versiones anteriores de tus archivos.",
+        "En términos puramente económicos, el salto de 1TB a 2TB cuesta apenas 15 o 20 euros/dólares adicionales, por lo que los modelos de 1TB han perdido casi todo sentido en calidad-precio. El punto dulce actual del mercado está en los 2TB para portátiles domésticos y en los 4TB o 5TB si respaldas ordenadores de sobremesa con grandes colecciones multimedia."
+      ],
+      "bullets": [
+        "2TB: ideal para portátiles con SSD de 512 GB o 1TB y copias de documentos personales y fotos.",
+        "4TB: el equilibrio perfecto para familias con varios dispositivos o bibliotecas de vídeo.",
+        "5TB: el máximo disponible en formato portátil 2.5\" sin fuente de alimentación externa."
+      ]
+    },
+    {
+      "id": "formato-exfat-ntfs-apfs-windows-mac",
+      "heading": "Compatibilidad con Windows, Mac y consolas: cuidado con el formato de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de estos discos llegan formateados en NTFS de fábrica. Esto significa que funcionan al instante en Windows, pero en un Mac solo te dejarán leer archivos y no podrás copiar nada dentro a menos que instales controladores de terceros o reformatees la unidad.",
+        "Si vas a usar el disco exclusivamente en macOS (por ejemplo con Time Machine), formatéalo en APFS. Si necesitas mover archivos libremente entre un PC Windows y un Mac sin perder compatibilidad, el formato exFAT es la opción universal recomendada antes de empezar a volcar tus datos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu disco duro externo para backups sin equivocarte",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, ten en cuenta tres aspectos prácticos que marcan la durabilidad de un disco duro portátil. Primero, la regla de oro 3-2-1 de copias de seguridad: nunca confíes tus recuerdos irreemplazables a un único disco duro externo; mantén una copia en tu equipo, otra en el disco externo y una tercera en la nube o en otra unidad física guardada aparte.",
+      "Segundo, revisa el tipo de cable que incluye tu ordenador. Todos los discos portátiles de 2.5 pulgadas analizados aquí usan un conector USB Micro-B en el cuerpo del disco y un cable hacia USB-A tradicional en el otro extremo. Si tienes un MacBook moderno o un portátil ultraligero con puertos únicamente USB-C, necesitarás un adaptador USB-A a USB-C o comprar un cable directo Micro-B a USB-C (o elegir las versiones USB-C de WD My Passport y Seagate One Touch).",
+      "Por último, recuerda que un HDD mecánico posee platos giratorios y cabezales flotando a nanómetros de distancia. Mientras la luz LED parpadee o notes vibración en la carcasa, mantenlo apoyado sobre una superficie plana y evita moverlo o meterlo en la mochila hasta expulsarlo por completo en el sistema operativo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la vida útil real de un disco duro externo portátil?",
+      "answer": "Con un trato cuidadoso y sin golpes mientras está encendido, un disco duro externo portátil suele durar entre 5 y 7 años de uso regular para copias de seguridad. Si únicamente se conecta una vez al mes para respaldar archivos y se guarda en un lugar seco y fresco, puede superar fácilmente los 8 o 10 años, aunque siempre es recomendable renovar el soporte principal cada 5 años por precaución."
+    },
+    {
+      "question": "¿Puedo usar un disco duro externo de 2.5 pulgadas en PS5 o Xbox Series X/S?",
+      "answer": "Sí, cualquiera de estos modelos USB 3.0 funciona en PS5 y Xbox Series X/S. Sin embargo, debido a las limitaciones de velocidad de los discos mecánicos, únicamente podrás ejecutar directamente juegos de la generación anterior (PS4 o Xbox One). Los títulos nativos de PS5 y Xbox Series X/S pueden almacenarse en el disco duro externo como archivo frío, pero tendrás que moverlos al SSD interno para jugar."
+    },
+    {
+      "question": "¿Es mejor WD Elements o Seagate Expansion si cuestan lo mismo?",
+      "answer": "A igualdad exacta de precio y capacidad, el Seagate Expansion ofrece una ventaja clara gracias a la inclusión del servicio Rescue Data Recovery Services, que cubre un intento de recuperación de datos en laboratorio oficial ante fallos físicos. El WD Elements, por su parte, suele bajar más de precio en campañas de ofertas y ofrece una construcción muy consistente en las variantes de 2TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto",
+    "exfat-vs-ntfs-vs-apfs-formato-ssd-externo-windows-mac"
+  ]
+}

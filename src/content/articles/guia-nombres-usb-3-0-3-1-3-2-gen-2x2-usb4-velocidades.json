@@ -1,0 +1,198 @@
+{
+  "id": 50,
+  "slug": "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "USB 3.0, 3.2 Gen 1, Gen 2, Gen 2x2 y USB4: Velocidades Reales",
+  "metaDescription": "Desenredamos el confuso renombrado de puertos USB (5, 10, 20 y 40 Gbps) y cuántos MB/s reales obtendrás con tu SSD externo en cada puerto.",
+  "primaryKeyword": "diferencia usb 3 2 gen 1 gen 2 gen 2x2 usb4",
+  "secondaryKeywords": [
+    "diferencia usb 3 2 gen 1 gen 2 gen 2x2 usb4 paso a paso",
+    "diferencia usb 3 2 gen 1 gen 2 gen 2x2 usb4 espana latinoamerica",
+    "guia diferencia usb 3 2"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7 Shield",
+    "UGREEN Carcasa USB4 40Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo y Carcasas USB-C / USB-A",
+    "interfaceBus": "USB 5 / 10 / 20 / 40 Gbps y Thunderbolt",
+    "compatibleSystems": "Windows, macOS, Linux, PS5, Xbox Series, iPadOS",
+    "keyAlert": "Los Mac con Apple Silicon y Thunderbolt 3/4 no soportan USB 3.2 Gen 2x2 (20 Gbps) y bajan automáticamente a 10 Gbps."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1425,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "USB 3.0, USB 3.1 Gen 1 y USB 3.2 Gen 1 son exactamente el mismo estándar de 5 Gbps (~450 MB/s reales). USB 3.1 Gen 2 y USB 3.2 Gen 2 duplican la cifra a 10 Gbps (~1.050 MB/s reales). USB 3.2 Gen 2x2 alcanza 20 Gbps (~2.000 MB/s reales) solo en puertos compatibles de PC, mientras que USB4 llega a 40 Gbps (~3.100-3.800 MB/s reales) tunelizando PCIe.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield 1 TB / 2 TB",
+      "badge": "Estándar 10 Gbps Universal",
+      "bestFor": "Usuarios de Windows, Mac, PS5 y móviles que buscan 1.000 MB/s estables sin problemas de compatibilidad",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "99 € – 179 € / USD",
+      "keySpecs": [
+        "Controladora NVMe nativa sobre puente USB 3.2 Gen 2",
+        "Certificación IP65 contra agua y polvo con recubrimiento de goma",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A de 10 Gbps"
+      ],
+      "pros": [
+        "Mantiene ~950-1.000 MB/s sostenidos incluso en copias largas sin caídas bruscas",
+        "Compatible al 100 % con puertos USB-C de Mac, PC, consolas y iPhone Pro",
+        "Disipación térmica muy superior al T7 normal gracias a su carcasa elastomérica"
+      ],
+      "cons": [
+        "Limitado a 10 Gbps aunque se conecte a un puerto USB4 o Thunderbolt 4",
+        "Sin ranura para cordón ni LED de actividad visible bajo luz fuerte"
+      ],
+      "analysis": "El Samsung T7 Shield es la prueba de que un SSD externo USB 3.2 Gen 2 (10 Gbps) sigue siendo la compra más equilibrada para la mayoría. Al no depender de los dos carriles simultáneos que exige Gen 2x2, funciona a su velocidad máxima en prácticamente cualquier ordenador moderno, incluido cualquier MacBook Air o Pro, consolas PS5 o portátiles Windows de gama media.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    },
+    {
+      "name": "UGREEN Carcasa M.2 NVMe USB4 40Gbps",
+      "badge": "Máxima Velocidad USB4 / TB4",
+      "bestFor": "Edición de vídeo 4K/8K ProRes y librerías pesadas en Mac o PC con puertos USB4/Thunderbolt",
+      "interfaceSpec": "USB4 / Thunderbolt 3 y 4 (40 Gbps)",
+      "speedReadWrite": "3.800 / 3.400 MB/s",
+      "priceRange": "85 € – 115 € / USD",
+      "keySpecs": [
+        "Controlador ASMedia ASM2464PD compatible con USB4 y USB 3.2",
+        "Chasis de aluminio con ventilador interno activo para discos PCIe 4.0",
+        "Retrocompatible con puertos de 20 Gbps, 10 Gbps y 5 Gbps"
+      ],
+      "pros": [
+        "Alcanza hasta 3.700-3.800 MB/s reales con un SSD NVMe PCIe 4.0 rápido",
+        "Funciona tanto por protocolo PCIe (USB4/Thunderbolt) como por USB tradicional",
+        "Evita el límite de los 10 Gbps en ordenadores Mac gracias a la compatibilidad USB4"
+      ],
+      "cons": [
+        "Precio muy superior al de una carcasa estándar de 10 Gbps",
+        "El ventilador integrado puede escucharse levemente bajo cargas sostenidas"
+      ],
+      "analysis": "Las carcasas USB4 basadas en el chip ASMedia ASM2464PD han resuelto la brecha histórica entre Thunderbolt y USB. Si trabajas con proyectos de vídeo pesado directamente desde una unidad externa en un Mac con chip M1/M2/M3/M4 o en un portátil Windows con puerto USB4, esta arquitectura desbloquea velocidades cercanas a las de un SSD interno PCIe 3.0 x4.",
+      "queryES": "UGREEN Carcasa M.2 NVMe USB4 40Gbps",
+      "queryUS": "UGREEN USB4 NVMe SSD enclosure 40Gbps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambiaron-los-nombres-usb",
+      "heading": "Por qué el consorcio USB-IF renombró los estándares varias veces",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has mirado la ficha técnica de una placa base o un portátil y te has perdido entre siglas como USB 3.1 Gen 1, USB 3.2 Gen 2 o SuperSpeed 10Gbps, no es culpa tuya. El organismo responsable del estándar (USB-IF) decidió agrupar versiones anteriores bajo el paraguas del número más reciente cada vez que publicaba una revisión, generando confusión comercial.",
+        "Así, el antiguo USB 3.0 de 5 Gbps pasó a llamarse USB 3.1 Gen 1 y posteriormente USB 3.2 Gen 1. Del mismo modo, el USB 3.1 original de 10 Gbps fue rebautizado como USB 3.1 Gen 2 y luego USB 3.2 Gen 2. Hoy la tendencia intenta simplificar la etiqueta en las cajas mostrando directamente la velocidad comercial: USB 5Gbps, USB 10Gbps, USB 20Gbps y USB4 40Gbps."
+      ],
+      "callout": {
+        "label": "Regla Rápida",
+        "text": "Ignora si dice 3.0, 3.1 o 3.2 delante y busca siempre el sufijo 'Gen' o los Gbps: Gen 1 = 5 Gbps, Gen 2 = 10 Gbps, Gen 2x2 = 20 Gbps y USB4 = 40 Gbps."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-velocidades-reales",
+      "heading": "Tabla de equivalencias y velocidades reales en MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental no confundir gigabits por segundo (Gbps) con megabytes por segundo (MB/s). Aunque 1 byte equivale a 8 bits, los protocolos USB consumen parte del ancho de banda en codificación de señal (8b/10b en USB 5Gbps y 128b/132b a partir de 10Gbps) y cabeceras del protocolo UASP/BOT.",
+        "En la práctica, un disco externo conectado a un puerto USB siempre rendirá algo por debajo de la división teórica entre 8. Esta tabla muestra lo que obtendrás en pruebas reales como CrystalDiskMark o AmorphousDiskMark:"
+      ],
+      "table": {
+        "caption": "Equivalencia de nombres USB y rendimiento máximo real con SSD externo",
+        "headers": [
+          "Nombre actual / clásico",
+          "Ancho de banda",
+          "Conector habitual",
+          "Velocidad real típica (MB/s)"
+        ],
+        "rows": [
+          [
+            "USB 3.2 Gen 1 (antes 3.0 / 3.1 Gen 1)",
+            "5 Gbps",
+            "USB-A azul o USB-C",
+            "400 – 460 MB/s"
+          ],
+          [
+            "USB 3.2 Gen 2 (antes 3.1 Gen 2)",
+            "10 Gbps",
+            "USB-A rojo/celeste o USB-C",
+            "950 – 1.050 MB/s"
+          ],
+          [
+            "USB 3.2 Gen 2x2",
+            "20 Gbps",
+            "Solo USB-C",
+            "1.850 – 2.050 MB/s"
+          ],
+          [
+            "USB4 (v1) / Thunderbolt 3 y 4",
+            "40 Gbps",
+            "Solo USB-C",
+            "2.800 – 3.800 MB/s"
+          ],
+          [
+            "USB4 v2 / Thunderbolt 5",
+            "80 Gbps",
+            "Solo USB-C",
+            "5.500 – 6.200 MB/s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-usb-3-2-gen-2x2-en-mac",
+      "heading": "La trampa del USB 3.2 Gen 2x2 (20 Gbps) en Mac y portátiles",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un SSD externo de 20 Gbps (como el Crucial X10 Pro, Kingston XS2000 o Samsung T9) esperando ver 2.000 MB/s en su MacBook Pro con Thunderbolt 4 o en un portátil estándar, y se llevan la sorpresa de que no pasa de 950-1.000 MB/s.",
+        "El motivo es arquitectónico: USB 3.2 Gen 2x2 utiliza dos carriles de 10 Gbps en paralelo sobre el cable USB-C, un modo opcional que Apple decidió no implementar en sus controladores macOS ni en los chips M1, M2, M3 o M4. Lo mismo ocurre en muchos portátiles Windows con puertos Thunderbolt 4 antiguos o placas base económicas.",
+        "Cuando conectas una unidad Gen 2x2 a un puerto que no soporta el modo dual de carriles, ambos dispositivos negocian el nivel común más alto: USB 3.2 Gen 2 de 10 Gbps. Por ello, si usas Mac y necesitas más de 1.050 MB/s, debes dar el salto directo a una unidad o carcasa USB4 / Thunderbolt."
+      ],
+      "bullets": [
+        "Windows de escritorio (placas Intel serie 600/700/800 o AMD AM5): suelen incluir al menos un puerto USB-C trasero de 20 Gbps.",
+        "macOS (Apple Silicon): pasa de 10 Gbps (USB 3.2 Gen 2) directamente a 40 Gbps (USB4 / Thunderbolt 4), saltándose los 20 Gbps.",
+        "Consolas PS5: el puerto USB-C frontal y los traseros tipo A de alta velocidad son USB 3.2 Gen 2 de 10 Gbps."
+      ]
+    },
+    {
+      "id": "usb4-vs-thunderbolt-4-para-ssd",
+      "heading": "USB4 frente a Thunderbolt 3 y 4: en qué se diferencian para discos externos",
+      "level": 2,
+      "paragraphs": [
+        "A efectos prácticos con almacenamiento externo, USB4 y Thunderbolt 4 comparten la capacidad de alcanzar 40 Gbps tunelizando líneas PCI Express directamente hacia el SSD NVMe interno. Eso reduce la latencia frente al protocolo USB clásico (UASP) y permite aprovechar lecturas por encima de 3.000 MB/s.",
+        "La diferencia clave está en los requisitos mínimos: Thunderbolt 4 obliga al fabricante del ordenador a garantizar los 40 Gbps completos y 32 Gbps dedicados a datos PCIe, mientras que USB4 permite variantes opcionales de 20 Gbps en equipos muy básicos (aunque la inmensa mayoría de portátiles USB4 modernos implementan 40 Gbps). Para asegurar compatibilidad total entre plataformas, las carcasas con controlador ASMedia ASM2464PD o doble chip (Thunderbolt + USB 3.2) son las más versátiles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable USB-C cualquiera sirve para alcanzar 10, 20 o 40 Gbps?",
+      "answer": "No. Muchos cables USB-C incluidos con cargadores de móvil solo tienen hilos internos para carga y datos USB 2.0 (480 Mbps / ~40 MB/s). Para 10 o 20 Gbps necesitas un cable certificado USB 3.2 corto (idealmente de 0,5 a 1 metro), y para 40 Gbps hace falta un cable USB4 o Thunderbolt 4 pasivo de hasta 0,8-1 metro (o activo si es más largo)."
+    },
+    {
+      "question": "¿Puedo conectar un SSD USB 3.2 Gen 2 en un puerto USB 3.0 antiguo?",
+      "answer": "Sí, la retrocompatibilidad es total. Si conectas un SSD de 10 Gbps a un puerto USB 3.0 (5 Gbps) usando un cable USB-C a USB-A de calidad, funcionará sin problemas, aunque su velocidad máxima quedará limitada a unos 430-460 MB/s por el techo del puerto del ordenador."
+    },
+    {
+      "question": "¿Cómo sé si el puerto USB-C de mi PC es de 5, 10, 20 o 40 Gbps?",
+      "answer": "Fíjate en los iconos junto al conector: 'SS' suele indicar 5 Gbps, 'SS 10' o un '10' indica 10 Gbps, '20' corresponde a Gen 2x2 y un rayo o el número '40' señala Thunderbolt o USB4. Si no hay iconos, consulta el manual de la placa base o portátil, o revisa el Administrador de dispositivos en Windows."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

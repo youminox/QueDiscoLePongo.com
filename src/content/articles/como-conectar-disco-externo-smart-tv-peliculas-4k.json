@@ -1,0 +1,196 @@
+{
+  "id": 232,
+  "slug": "como-conectar-disco-externo-smart-tv-peliculas-4k",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Conectar un Disco Externo a tu Smart TV para Películas 4K",
+  "metaDescription": "Puerto USB HDD de 1A, formatos admitidos por LG webOS, Samsung Tizen y Google TV, y por qué discos mayores de 2 TB fallan en teles viejas.",
+  "primaryKeyword": "conectar disco externo smart tv peliculas 4k",
+  "secondaryKeywords": [
+    "conectar disco externo smart tv peliculas 4k paso a paso",
+    "conectar disco externo smart tv peliculas 4k espana latinoamerica",
+    "guia conectar disco externo smart"
+  ],
+  "amazonBrandsModels": [
+    "Kingston XS1000",
+    "WD Elements Portable"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo / HDD 2.5\" USB",
+    "interfaceBus": "USB 3.2 / USB 2.0 (puerto HDD 1A)",
+    "compatibleSystems": "LG webOS, Samsung Tizen, Google TV / Android TV",
+    "keyAlert": "Si el disco hace clic o se desconecta, lo conectaste a un puerto USB de 0.5A en lugar del puerto USB HDD de 1A."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver películas 4K desde un disco externo en tu Smart TV, conéctalo al puerto etiquetado como USB HDD (1A) en la parte trasera, formatea la unidad en NTFS o exFAT (nunca FAT32 por el límite de 4 GB por archivo) y usa tabla de particiones GPT en discos de más de 2 TB, teniendo en cuenta que televisores anteriores a 2018 suelen aceptar solo MBR hasta 2 TB.",
+  "products": [
+    {
+      "name": "Kingston XS1000",
+      "badge": "Más rápido y silencioso",
+      "bestFor": "Copiar películas 4K pesadas en segundos sin ruidos junto al televisor",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "75 € – 130 € / USD",
+      "keySpecs": [
+        "Formato ultracompacto de 29 gramos sin piezas mecánicas",
+        "Consumo estable sin picos de arranque de motor",
+        "Compatible con TVs USB-A mediante adaptador o cable USB-C a USB-A"
+      ],
+      "pros": [
+        "Copias una película 4K de 50 GB desde el PC en menos de un minuto",
+        "Cero vibraciones ni chasquidos durante escenas silenciosas",
+        "Muy discreto para quedar oculto detrás del panel del televisor"
+      ],
+      "cons": [
+        "Solo incluye cable USB-C a USB-C en algunas regiones (verifica si trae adaptador USB-A)",
+        "Coste por terabyte mayor que un HDD tradicional"
+      ],
+      "analysis": "El Kingston XS1000 es una solución excelente para usar como videoteca 4K portátil en el salón. Al no tener motor ni platos giratorios, evita los picos de corriente al encender la tele y no emite ningún zumbido detrás del televisor. Además, pasar un archivo Remux de 60 GB desde el ordenador lleva menos de un minuto frente a los casi 10 minutos de un disco duro mecánico.",
+      "queryES": "Kingston XS1000 SSD externo",
+      "queryUS": "Kingston XS1000 external SSD"
+    },
+    {
+      "name": "WD Elements Portable",
+      "badge": "Mayor capacidad por euro",
+      "bestFor": "Colecciones enormes de películas 4K y series en 2 TB o 4 TB",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A)",
+      "speedReadWrite": "125 – 135 MB/s",
+      "priceRange": "65 € – 125 € / USD",
+      "keySpecs": [
+        "Cable USB-A incluido compatible directamente con cualquier Smart TV",
+        "Preformateado en NTFS de fábrica (listo para archivos > 4 GB)",
+        "Capacidades de 1 TB, 2 TB, 4 TB y 5 TB"
+      ],
+      "pros": [
+        "Precio imbatible por terabyte para guardar decenas de películas UHD",
+        "Funciona sin formatear en la mayoría de LG, Samsung y Sony modernas",
+        "Ancho de banda suficiente incluso para Remux 4K de 100 Mbps"
+      ],
+      "cons": [
+        "Necesita conectarse obligatoriamente al puerto USB HDD de 1A",
+        "Las versiones de 4 TB o 5 TB requieren que la tele soporte tablas GPT"
+      ],
+      "analysis": "Si quieres tener cientos de gigabytes de cine y series almacenados sin gastar mucho, el WD Elements Portable de 2 TB sigue siendo el estándar más seguro para Smart TV. Viene formateado en NTFS de serie, trae cable USB-A listo para enchufar y el modelo de 2 TB es compatible incluso con televisores antiguos limitados a particiones MBR.",
+      "queryES": "WD Elements Portable 2TB",
+      "queryUS": "WD Elements Portable 2TB external hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "puerto-usb-hdd-1a-vs-0-5a",
+      "heading": "El secreto del puerto USB HDD (1A): por qué tu disco hace clic o se desconecta",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al enchufar un disco duro externo a una Smart TV no tiene nada que ver con la película ni con el formato: es un problema de energía eléctrica. La mayoría de los televisores tienen dos o tres puertos USB, pero solo uno está diseñado para alimentar discos duros mecánicos. Ese puerto suele venir marcado como 'USB HDD', '5V 1A' o '900mA' en azul o negro.",
+        "Los puertos USB 2.0 estándar del televisor entregan únicamente 500 mA (0,5 amperios), pensados para pendrives o receptores de teclado. Cuando conectas un disco duro de 2,5 pulgadas a un puerto de 0,5A, el motor intenta girar, la tensión cae y el disco emite un 'clic-clic' repetitivo mientras aparece y desaparece en pantalla. Si tu tele solo tiene puertos de 0,5A o vas a usar un disco duro grande de 3,5 pulgadas, necesitarás una carcasa con fuente de alimentación propia o un hub USB alimentado a la corriente."
+      ],
+      "bullets": [
+        "Revisa las etiquetas traseras del televisor y busca 'HDD IN', '1A' o '0.9A'.",
+        "Evita usar cables USB alargadores baratos: provocan caídas de voltaje adicionales.",
+        "Los SSD externos (como el Kingston XS1000) toleran mejor la falta de pico de arranque, aunque en puertos de 0,5A también pueden desconectarse durante lecturas intensas."
+      ]
+    },
+    {
+      "id": "formatos-ntfs-exfat-fat32-smart-tv",
+      "heading": "Qué formato elegir: NTFS, exFAT o FAT32 según tu televisor",
+      "level": 2,
+      "paragraphs": [
+        "Una película en 4K HDR con buena compresión suele pesar entre 15 GB y 35 GB, y un Remux 4K sin pérdida supera fácilmente los 60 GB. El formato FAT32, que traen muchos pendrives y discos antiguos, impide copiar cualquier archivo que supere los 4 GB, así que queda descartado por completo.",
+        "La alternativa más universal para Smart TVs de LG (webOS), Samsung (Tizen) y Sony/TCL (Google TV) es NTFS. Casi todos los televisores actuales leen discos NTFS sin problemas, aunque los usuarios de Mac deben recordar que macOS solo lee NTFS pero no permite copiar archivos en él sin software adicional (como Paragon NTFS) o sin formatear en exFAT. El formato exFAT funciona de forma nativa tanto en Windows como en Mac, pero algunos televisores económicos o de hace más de cinco años no lo reconocen en su reproductor integrado."
+      ],
+      "table": {
+        "caption": "Compatibilidad de sistemas de archivos y discos en Smart TV",
+        "headers": [
+          "Sistema Smart TV",
+          "NTFS (Windows)",
+          "exFAT (Win/Mac)",
+          "Soporte > 2 TB (GPT)"
+        ],
+        "rows": [
+          [
+            "LG webOS (2020 o posterior)",
+            "Sí (Lectura)",
+            "Sí (webOS 5.0+)",
+            "Sí, hasta 4–8 TB sin problemas"
+          ],
+          [
+            "Samsung Tizen (2019+)",
+            "Sí (Lectura)",
+            "Sí",
+            "Sí (2 TB+ en puertos USB 1A)"
+          ],
+          [
+            "Google TV / Android TV",
+            "Sí (con VLC/Kodi)",
+            "Sí (Android 13+ o vía Kodi)",
+            "Sí en modelos recientes"
+          ],
+          [
+            "Smart TVs antiguas (< 2018)",
+            "Sí en mayoría",
+            "Rara vez soportado",
+            "Limitado a 2 TB (solo MBR)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-fallan-discos-mas-de-2tb-mbr-gpt",
+      "heading": "Por qué los discos de más de 2 TB fallan en televisores antiguos (MBR vs GPT)",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste un disco duro de 4 TB o 5 TB, lo llenaste de películas y al enchufarlo en tu televisor aparece vacío o directamente no lo detecta, el culpable suele ser la tabla de particiones. Por limitaciones técnicas del estándar antiguo MBR (Master Boot Record), el tamaño máximo de partición reconocible es de 2 TB. Por eso, cualquier disco de 3 TB, 4 TB o más viene configurado de fábrica con tabla GPT (GUID Partition Table).",
+        "Los televisores inteligentes fabricados antes de 2018 (y algunos modelos básicos de gama de entrada actuales) solo incluyen controladores para leer tablas MBR. En esos casos, el disco de 4 TB funciona perfecto en tu PC, pero es invisible para la tele. La única solución sin cambiar de televisor es usar un disco de 2 TB formateado en MBR, o bien conectar un TV Box moderno (como un Xiaomi TV Box, Apple TV o Nvidia Shield) o un reproductor multimedia dedicado al puerto HDMI."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "En Google TV y Android TV, si el reproductor nativo de la tele no abre tu disco en exFAT o NTFS, instala la aplicación gratuita Kodi o Nova Video Player desde Play Store: incluyen controladores propios para leer casi cualquier formato."
+      }
+    },
+    {
+      "id": "consejos-para-reproducir-4k-sin-tirones",
+      "heading": "Códecs, bitrate y cómo evitar tirones en películas 4K HDR",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas temen que un puerto USB 2.0 del televisor sea demasiado lento para ver cine en 4K, pero la matemática juega a tu favor. El estándar USB 2.0 ofrece unos 35–40 MB/s reales, lo que equivale a 280–320 Mbps. Incluso un archivo Blu-ray UHD Remux 4K muy pesado ronda picos de 80 a 110 Mbps, así que un puerto USB 2.0 bien alimentado tiene ancho de banda de sobra.",
+        "Cuando una película 4K da tirones o se queda muda desde un disco externo, el cuello de botella casi siempre es el códec de vídeo o audio, no la velocidad del disco. Samsung dejó de incluir soporte oficial para sonido DTS en sus televisores hace años, y muchos modelos antiguos no decodifican Dolby Vision en perfil MKV ni códecs AV1. Revisa siempre que tus archivos 4K estén codificados en H.265 (HEVC) con pista de audio AC3 o EAC3 (Dolby Digital Plus), que son compatibles con la práctica totalidad de televisores modernos."
+      ],
+      "bullets": [
+        "Usa la opción 'Expulsar con seguridad' en el menú del televisor antes de desenchufar el disco para no corromper el índice de archivos.",
+        "Evita meter miles de fotos y documentos sueltos en el mismo disco de las películas: el indexador de la tele tardará minutos en escanear la unidad cada vez que la enciendas.",
+        "Si el televisor dice 'Formato de audio no compatible', cambia la pista de audio en el reproductor de la tele de DTS a AC3/Dolby Digital."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cable USB-C a USB-A para conectar un SSD externo a la Smart TV?",
+      "answer": "Sí, sin ningún problema. La mayoría de Smart TVs solo tienen puertos USB-A rectangulares. Si tu SSD externo (como el Kingston XS1000 o Samsung T7) trae un cable USB-C a USB-A incluido o usas un adaptador certificado de buena calidad, funcionará a la velocidad máxima que permita el puerto del televisor."
+    },
+    {
+      "question": "¿Es malo dejar el disco duro externo conectado siempre al televisor?",
+      "answer": "No es peligroso, pero muchos televisores mantienen energizados los puertos USB incluso en modo espera (standby) para descargas o grabaciones, lo que hace que un disco duro mecánico siga girando y vibrando innecesariamente. Si no vas a usarlo a diario, es mejor expulsarlo desde el menú y desconectarlo o usar un SSD sin partes móviles."
+    },
+    {
+      "question": "¿Por qué mi Mac no me deja copiar películas en un disco formateado en NTFS para la tele?",
+      "answer": "macOS puede leer discos NTFS de serie, pero bloquea la escritura por cuestiones de licencia. Si tu televisor es moderno (LG webOS 5.0+, Samsung Tizen reciente o Google TV), formatea el disco en exFAT desde Utilidad de Discos en tu Mac: así podrás copiar películas desde Mac o Windows y verlas en la Smart TV sin programas extra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

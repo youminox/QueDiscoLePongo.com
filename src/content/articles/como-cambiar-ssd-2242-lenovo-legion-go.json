@@ -1,0 +1,193 @@
+{
+  "id": 114,
+  "slug": "como-cambiar-ssd-2242-lenovo-legion-go",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Cambiar el SSD M.2 2242 de Lenovo Legion Go sin Errores",
+  "metaDescription": "Cuidados con el sensor térmico, la lámina blindada Wi-Fi y cómo montar un SSD 2230 de 2 TB usando adaptador extensor a 2242.",
+  "primaryKeyword": "como cambiar ssd lenovo legion go",
+  "secondaryKeywords": [
+    "como cambiar ssd lenovo legion go paso a paso",
+    "como cambiar ssd lenovo legion go espana latinoamerica",
+    "guia como cambiar ssd lenovo"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "Corsair MP600 Micro 2242"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2242 (compatible 2230 con extensor)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "Lenovo Legion Go (8APU1)",
+    "keyAlert": "Usa únicamente SSD de una sola cara (single-sided) y desconecta la batería antes de tocar la lámina metálica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Lenovo Legion Go utiliza de fábrica un SSD M.2 2242 PCIe 4.0 NVMe de una sola cara. Puedes sustituirlo directamente por un modelo 2242 como el Corsair MP600 Micro, o instalar un SSD M.2 2230 de 2 TB (como el WD_BLACK SN770M) añadiendo un económico extensor plástico o de PCB de 2230 a 2242, manteniendo siempre la funda blindada y el sensor térmico intactos.",
+  "products": [
+    {
+      "name": "Corsair MP600 Micro 2242 1TB / 2TB",
+      "badge": "Encaje Nativo 2242",
+      "bestFor": "Quienes buscan instalar un SSD en Legion Go sin usar adaptadores",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "5.100 / 4.300 MB/s",
+      "priceRange": "95 € – 185 € / USD",
+      "keySpecs": [
+        "Formato nativo M.2 2242 de una sola cara (single-sided)",
+        "Memoria 3D TLC NAND de alta densidad sin DRAM (usa HMB)",
+        "Consumo optimizado para consolas portátiles"
+      ],
+      "pros": [
+        "Atornillado directo sin necesidad de extensores ni piezas extra",
+        "Diseño de una cara que no presiona el módulo Wi-Fi inferior",
+        "Temperaturas contenidas bajo la lámina blindada original"
+      ],
+      "cons": [
+        "Menor disponibilidad en tiendas que los modelos 2230",
+        "La versión de 2 TB suele costar algo más que un 2230 equivalente"
+      ],
+      "analysis": "El Corsair MP600 Micro en formato 2242 encaja como un guante en la bahía de la Lenovo Legion Go. Al ser de una sola cara (single-sided), evita cualquier presión física sobre los cables y chips cercanos y permite reutilizar la envoltura metálica original sin forzar las pestañas ni perder disipación.",
+      "queryES": "Corsair MP600 Micro 2242",
+      "queryUS": "Corsair MP600 Micro 2242 NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN770M 1TB / 2TB (2230 + Extensor)",
+      "badge": "Opción 2230 con Adaptador",
+      "bestFor": "Usuarios que prefieren aprovechar ofertas de SSD 2230 para Steam Deck/ROG Ally",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "90 € – 175 € / USD",
+      "keySpecs": [
+        "Formato M.2 2230 compatible mediante extensor 2230-a-2242",
+        "Memoria NAND TLC de Western Digital con caché nCache 4.0",
+        "Hasta 1.200 TBW en la variante de 2 TB"
+      ],
+      "pros": [
+        "Muy fácil de encontrar en oferta en Amazon",
+        "Rendimiento sostenido excelente en juegos AAA pesados",
+        "Reutilizable en el futuro en Steam Deck o ASUS ROG Ally"
+      ],
+      "cons": [
+        "Exige comprar aparte un adaptador extensor de 2230 a 2242",
+        "El extensor debe quedar firme para que la funda original no haga cortocircuito"
+      ],
+      "analysis": "Si ya tienes un WD_BLACK SN770M o encuentras la versión de 2 TB a buen precio, solo necesitas un extensor mecánico de 2230 a 2242 (cuesta menos de 5 €). Su memoria TLC rápida y su bajo consumo lo convierten en uno de los candidatos más fiables para ampliar la Legion Go hasta 2 TB.",
+      "queryES": "WD BLACK SN770M 2TB",
+      "queryUS": "WD_BLACK SN770M 2TB 2230 NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-fisicos-ssd-legion-go",
+      "heading": "Requisitos físicos: por qué el grosor y las caras importan tanto",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la ASUS ROG Ally (que acepta M.2 2230 de serie) o la ROG Ally X (que admite M.2 2280), la Lenovo Legion Go monta una ranura M.2 2242 PCIe 4.0 x4 justo debajo de la zona superior izquierda de la placa, muy cerca del módulo inalámbrico Wi-Fi y de un sensor de temperatura ambiental.",
+        "El detalle crítico que muchos pasan por alto es que el SSD debe ser obligatoriamente de una sola cara (single-sided), con todos los chips de memoria y la controladora en la cara superior. Un SSD 2242 o 2280 modificado de doble cara queda arqueado al apretar el tornillo, presiona los componentes situados debajo y puede provocar sobrecalentamiento o fallos en la antena Wi-Fi."
+      ],
+      "table": {
+        "caption": "Compatibilidad de formatos M.2 dentro de Lenovo Legion Go",
+        "headers": [
+          "Formato M.2",
+          "¿Cabe sin modificar?",
+          "Requisito técnico",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "M.2 2242 Single-Sided",
+            "Sí, encaje nativo",
+            "Chips solo en cara superior",
+            "Ideal (ej. Corsair MP600 Micro)"
+          ],
+          [
+            "M.2 2230 Single-Sided",
+            "Sí, con extensor a 2242",
+            "Adaptador de 12 mm + tornillo",
+            "Excelente alternativa (ej. SN770M)"
+          ],
+          [
+            "M.2 2242 Double-Sided",
+            "No recomendado",
+            "Toca el módulo Wi-Fi inferior",
+            "Evitar por presión y calor"
+          ],
+          [
+            "M.2 2280 estándar",
+            "No cabe de fábrica",
+            "Exige adaptador en L y recortar carcasa",
+            "Riesgoso; anula garantía física"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-clonado-o-recuperacion-lenovo",
+      "heading": "Antes de abrir: clonar Windows o usar el Lenovo Recovery Media",
+      "level": 2,
+      "paragraphs": [
+        "Tienes dos caminos para dejar tu Legion Go lista tras cambiar el SSD. El más rápido si ya tienes tus juegos y configuraciones afinadas es clonar el SSD original hacia el nuevo usando una carcasa externa M.2 NVMe USB-C y programas como Macrium Reflect o Clonezilla. Así mantienes exactamente tu sistema, controladores de Legion Space y perfiles TDP.",
+        "La alternativa oficial es descargar la imagen de recuperación de Lenovo (Lenovo Digital Download Recovery Service) introduciendo el número de serie de tu consola en la web de soporte para crear un pendrive USB-C de arranque. Recuerda también entrar en la BIOS (manteniendo pulsado Subir Volumen + Encendido) y activar temporalmente la opción 'Disable Built-in Battery' si quieres cortar la alimentación de la placa antes de abrirla."
+      ],
+      "bullets": [
+        "Ten a mano un destornillador Phillips PH0 de precisión y una púa de plástico fina.",
+        "Retira la tarjeta microSD de la ranura superior antes de hacer palanca en la tapa trasera para no partirla.",
+        "Prepara un segundo USB o carcasa externa si vas a clonar el sistema antes del desmontaje."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cambio-ssd-legion-go",
+      "heading": "Paso a paso: desmontaje, funda blindada Wi-Fi y montaje seguro",
+      "level": 2,
+      "paragraphs": [
+        "1. Retira los mandos TrueStrike laterales, apaga por completo la consola (no la dejes en suspensión) y extrae cualquier tarjeta microSD. Quita los 6 tornillos de la tapa trasera: dos largos en la parte superior y cuatro más cortos en la inferior, guardándolos separados por tamaño.",
+        "2. Introduce la púa de plástico por la unión superior junto a las rejillas de ventilación y deslízala suavemente por los bordes para soltar las pestañas de plástico sin forzar el soporte integrado. Al retirar la tapa, desconecta el cable de la batería tirando hacia atrás con cuidado desde los laterales del conector plástico, nunca de los cables.",
+        "3. Localiza el SSD cubierto por una lámina metálica/plástica negra (blindaje EMI contra interferencias del Wi-Fi) y un pequeño cable adherido con cinta que corresponde al sensor térmico. Despega suavemente la cinta amarilla/negra sin tirar del cable del sensor, retira el tornillo M2 del SSD original y extráelo en ángulo de 20 grados.",
+        "4. Desliza el nuevo SSD 2242 (o el 2230 acoplado al extensor) dentro de la funda blindada original, insértalo en el zócalo M.2, atorníllalo sin apretar en exceso y vuelve a fijar el sensor térmico en su posición original sobre el lateral de la funda. Reconecta la batería, cierra la tapa asegurando que todas las pestañas encajen y enciende la consola conectada al cargador."
+      ],
+      "callout": {
+        "label": "Cuidado con la Lámina Blindada",
+        "text": "Nunca deseches la funda metálica del SSD original. En la Legion Go actúa como escudo electromagnético para evitar que el bus PCIe 4.0 cause cortes o pérdida de velocidad en la tarjeta Wi-Fi situada justo debajo."
+      }
+    },
+    {
+      "id": "comprobaciones-posteriores-y-temperaturas",
+      "heading": "Comprobaciones tras el primer arranque y gestión térmica",
+      "level": 2,
+      "paragraphs": [
+        "Al encender tras reconectar la batería, la Legion Go puede tardar unos 20 o 30 segundos extra en completar el chequeo inicial de memoria antes de mostrar el logotipo de Legion. Una vez en Windows, abre CrystalDiskInfo o el Administrador de discos para confirmar que el SSD opera en modo PCIe 4.0 x4 y que se aprovecha todo el volumen de la partición.",
+        "Vigila las temperaturas del controlador del SSD durante descargas largas de Steam (que suelen estresar la escritura sostenida en consolas portátiles). En pruebas habituales con la funda blindada original bien colocada, unidades como el MP600 Micro o el SN770M se mantienen entre 58 °C y 72 °C, lejos del umbral de estrangulamiento térmico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde la garantía de Lenovo al cambiar el SSD de la Legion Go?",
+      "answer": "En España, la Unión Europea y la mayoría de países, abrir la tapa trasera para ampliar el almacenamiento no anula la garantía legal del hardware, siempre que no rompas conectores, pestañas o componentes internos durante el proceso. Conviene guardar el SSD original por si alguna vez debes enviarla al servicio técnico."
+    },
+    {
+      "question": "¿Sirve un SSD M.2 2230 sin extensor pegándolo con cinta?",
+      "answer": "No es recomendable. Aunque el conector M.2 sea idéntico, sin el tornillo sujetando el extremo posterior el SSD queda flotando y las vibraciones o golpes al transportar la consola pueden sacarlo ligeramente del zócalo. Un extensor rígido de 2230 a 2242 cuesta pocos euros y garantiza una fijación mecánica sólida."
+    },
+    {
+      "question": "¿Es necesario añadir un disipador de cobre extra sobre el SSD?",
+      "answer": "En la Legion Go el espacio vertical entre el SSD y la tapa trasera es muy reducido. Un disipador metálico grueso puede presionar la carcasa trasera y deformarla. La lámina térmica y blindada de serie suele ser suficiente; como máximo podrías añadir una lámina de grafeno ultrafina de 0,5 mm si usas un SSD muy caluroso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

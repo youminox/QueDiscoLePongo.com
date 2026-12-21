@@ -1,0 +1,177 @@
+{
+  "id": 214,
+  "slug": "que-es-shucking-discos-externos-pin-3-3v-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Shucking de Discos Externos: Qué Es, Pin 3.3V SATA y Riesgos Reales",
+  "metaDescription": "Por qué muchos usuarios extraen discos de 12–18 TB de cajas WD Elements Desktop, cómo solucionar el reinicio del pin 3.3V y pérdida de garantía.",
+  "primaryKeyword": "que es shucking discos externos pin 3 3v",
+  "secondaryKeywords": [
+    "que es shucking discos externos pin 3 3v paso a paso",
+    "que es shucking discos externos pin 3 3v espana latinoamerica",
+    "guia que es shucking discos"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Desktop",
+    "Seagate Exos X18"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" SATA III (extraído de caja USB)",
+    "interfaceBus": "SATA III 6 Gbps (Pin 3 Power Disable)",
+    "compatibleSystems": "PC de escritorio, NAS Synology/QNAP, Servidores",
+    "keyAlert": "El pin 3 del conector de alimentación SATA impide que el disco gire en fuentes ATX antiguas si recibe 3,3V constantes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El shucking consiste en comprar un disco duro externo de escritorio (como un WD Elements o My Book de 12 TB a 20 TB) en oferta, abrir su carcasa de plástico y extraer el disco SATA 3.5\" interno para instalarlo dentro de un PC o NAS. En muchas unidades de Western Digital aparece el bloqueo del pin 3.3V (Power Disable): si tu fuente de alimentación envía 3,3 voltios por el pin 3 SATA, el disco ni siquiera arranca hasta que aíslas ese pin con cinta Kapton o usas un adaptador Molex a SATA.",
+  "products": [
+    {
+      "name": "WD Elements Desktop",
+      "badge": "Favorito para Shucking",
+      "bestFor": "Conseguir discos de 12 TB a 20 TB con helio a menor precio por terabyte",
+      "interfaceSpec": "USB 3.0 externo (interior SATA III 3.5\" CMR)",
+      "speedReadWrite": "210 – 250 MB/s (disco interno)",
+      "priceRange": "190 € – 360 € / USD (según capacidad)",
+      "keySpecs": [
+        "Desde 8 TB suele montar discos sellados con helio de clase empresarial (etiqueta blanca)",
+        "Tecnología CMR (Conventional Magnetic Recording) en capacidades altas",
+        "Requiere atención al pin 3.3V en fuentes ATX de PC antiguas"
+      ],
+      "pros": [
+        "En ofertas puntuales (Black Friday o Prime Day) baja mucho el coste por TB",
+        "En 12 TB o más suele esconder discos equivalentes a WD Red Plus o Ultrastar",
+        "Carcasa fácil de abrir con púas de plástico sin destruir las pestañas"
+      ],
+      "cons": [
+        "Abrir la caja puede invalidar la garantía según región y estado físico",
+        "Las versiones de 4 TB a 6 TB pueden incluir discos SMR lentos para RAID"
+      ],
+      "analysis": "El WD Elements Desktop lleva años siendo la referencia entre quienes montan servidores domésticos y NAS de gran capacidad. Su atractivo económico radica en que, a partir de los 10 TB y especialmente en 12 TB, 14 TB y 18 TB, Western Digital introduce en su interior unidades con helio CMR de etiqueta blanca derivadas de sus líneas Red Plus y Ultrastar. Eso sí, exige comprobar el comportamiento del pin 3.3V antes de atornillarlo definitivamente en una torre de PC.",
+      "queryES": "WD Elements Desktop 14TB 16TB",
+      "queryUS": "WD Elements Desktop External Hard Drive"
+    },
+    {
+      "name": "Seagate Exos X18",
+      "badge": "Alternativa Interna Directa",
+      "bestFor": "Quienes prefieren garantía completa de 5 años sin abrir carcasas",
+      "interfaceSpec": "SATA III 6 Gbps (3.5\" CMR Enterprise)",
+      "speedReadWrite": "270 / 260 MB/s",
+      "priceRange": "240 € – 340 € / USD",
+      "keySpecs": [
+        "Discos empresariales CMR de 7.200 RPM con helio",
+        "Clasificación de carga de trabajo de 550 TB/año y MTBF de 2,5 millones de horas",
+        "Garantía oficial directa de 5 años sin restricciones de carcasa"
+      ],
+      "pros": [
+        "Sin sorpresas: sabes exactamente qué modelo, caché y RPM estás comprando",
+        "Garantía de 5 años frente a los 2 años habituales de los discos externos",
+        "Compatible con cualquier fuente sin necesidad de tapar pines"
+      ],
+      "cons": [
+        "Más ruidoso en reposo y búsqueda que un disco de 5.400 RPM",
+        "A veces cuesta entre un 15 % y un 25 % más que un externo en oferta"
+      ],
+      "analysis": "Si la diferencia de precio respecto a un disco externo en oferta es pequeña, comprar directamente un Seagate Exos X18 elimina todos los inconvenientes del shucking. Obtienes velocidad de 7.200 RPM, certificación para funcionamiento 24/7 en cabinas multi-bahía, soporte técnico directo con el fabricante durante cinco años y cero problemas con el estándar SATA 3.3.",
+      "queryES": "Seagate Exos X18 16TB SATA",
+      "queryUS": "Seagate Exos X18 16TB SATA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existe-el-shucking",
+      "heading": "Por qué se hace shucking y qué discos hay realmente dentro",
+      "level": 2,
+      "paragraphs": [
+        "El término shucking proviene del inglés (desgranar o abrir ostras) y describe la práctica de extraer un disco duro interno de 3,5 pulgadas de una carcasa externa USB de sobremesa. La razón es puramente económica: por políticas de distribución minorista, las grandes cadenas rebajan con frecuencia los discos externos de 12 TB a 20 TB por debajo del precio de un disco interno equivalente.",
+        "No todos los discos externos valen la pena para esta práctica. En unidades portátiles de 2,5 pulgadas (como WD My Passport o Elements Portable), el puerto USB va soldado directamente a la placa controladora del disco, por lo que no existe conector SATA al que enchufarlo en un PC. El shucking útil se limita a modelos de 3,5 pulgadas con alimentador de corriente de pared."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre hacer shucking y comprar un disco interno OEM/Retail",
+        "headers": [
+          "Criterio",
+          "Shucking (WD Elements / Seagate Expansion)",
+          "Disco Interno (WD Red Plus / Seagate Exos)"
+        ],
+        "rows": [
+          [
+            "Precio por TB en oferta",
+            "Muy bajo en capacidades de 12 TB – 20 TB",
+            "Estándar (suele ser un 15–30 % más caro)"
+          ],
+          [
+            "Garantía oficial",
+            "2 años (riesgo de rechazo si rompes pestañas)",
+            "3 a 5 años directa sin restricciones"
+          ],
+          [
+            "Certeza del modelo (CMR vs SMR)",
+            "Variable en 4–8 TB; casi siempre CMR en >=10 TB",
+            "100 % conocida antes de comprar"
+          ],
+          [
+            "Problema del Pin 3.3V SATA",
+            "Frecuente en discos WD White Label",
+            "Inexistente en versiones SATA estándar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-el-pin-3-3v-sata",
+      "heading": "El misterio del pin 3.3V (Power Disable) y cómo solucionarlo sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "Si extraes un disco de etiqueta blanca de un WD Elements, lo conectas a tu PC y ves que no aparece en la BIOS ni vibra al encender el equipo, no está averiado. La revisión SATA 3.3 introdujo la función Power Disable (PWDIS) en el pin 3 del conector de alimentación SATA, diseñada originalmente para que los centros de datos puedan reiniciar discos bloqueados de forma remota enviando una señal de 3,3 voltios.",
+        "El problema es que muchas fuentes de alimentación ATX domésticas suministran 3,3V constantes a ese pin siguiendo el estándar antiguo. El disco interpreta esa corriente continua como una orden permanente de 'mantenerse apagado'. Curiosamente, los backplanes de la mayoría de NAS modernos como Synology o QNAP no alimentan el pin 3, por lo que en un NAS suelen arrancar a la primera."
+      ],
+      "bullets": [
+        "Solución 1 (Cinta Kapton): cubre únicamente los primeros tres pines del lado izquierdo del conector de alimentación SATA (pines 1, 2 y 3, que comparten la línea de 3,3V) usando cinta Kapton resistente al calor. Nunca uses cinta aislante de PVC barata porque se despega y deja residuos.",
+        "Solución 2 (Adaptador Molex a SATA): los conectores Molex de 4 pines solo llevan líneas de 12V y 5V, pero no de 3,3V. Usar un adaptador Molex a SATA de tipo crimpado (evita los moldeados de plástico fundido que pueden sobrecalentarse) resuelve el problema al instante.",
+        "Solución 3 (Fuente modular): si tu fuente es modular reciente y sigue la especificación SATA 3.3, es posible que ya no incluya el cable naranja de 3,3V en el mazo SATA."
+      ],
+      "callout": {
+        "label": "Seguridad Eléctrica",
+        "text": "Si optas por un adaptador Molex a SATA, elige siempre modelos con pines crimpados individuales y nunca los de plástico inyectado barato, conocidos por provocar cortocircuitos en líneas de 5V."
+      }
+    },
+    {
+      "id": "riesgos-garantia-smr-temperatura",
+      "heading": "Riesgos reales: garantía, discos SMR ocultos y cifrado de la placa USB",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la carcasa de plástico, realiza siempre una prueba de superficie o escaneo SMART completo por USB mientras el disco sigue intacto. Si la unidad llega defectuosa de fábrica por un golpe en el transporte, podrás devolverla en tienda sin haber manipulado la caja. Además, si abres las pestañas con púas de plástico sin partirlas y guardas la carcasa junto al puente USB, podrás volver a montarlo en caso de tramitar garantía en países donde la ley exige demostrar que el fallo no fue por mal uso.",
+        "Ten en cuenta también dos detalles técnicos importantes: en capacidades de 4 TB a 6 TB, algunas marcas introducen discos SMR (Shingled Magnetic Recording) dentro de sus cajas externas, muy lentos para reconstruir arreglos RAID o ZFS. Y en modelos como ciertos WD My Book antiguos, el chip puente USB cifra los datos en tiempo real; si metes un disco con datos ya grabados en un PC por SATA, no podrás leer la partición sin pasar por su placa USB original."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los NAS Synology o QNAP necesitan tapar el pin 3.3V en discos WD extraídos?",
+      "answer": "En la gran mayoría de modelos Synology y QNAP recientes no hace falta tapar ningún pin. Sus placas traseras (backplanes) no suministran tensión de 3,3V al pin 3 SATA, por lo que el disco arranca directamente al insertarlo en la bahía."
+    },
+    {
+      "question": "¿Cómo sé si el disco que saqué es CMR o SMR sin abrir la caja antes?",
+      "answer": "No hay garantía al 100 % en capacidades pequeñas, pero en discos de 10 TB, 12 TB o superiores de WD Elements, My Book y Seagate Expansion prácticamente todos los modelos fabricados son CMR con helio, ya que la densidad de esos platos no suele recurrir a SMR en cajas de consumo."
+    },
+    {
+      "question": "¿Puedo usar cinta aislante negra normal para tapar el pin 3.3V?",
+      "answer": "No es recomendable. La cinta aislante común es gruesa, se deforma al insertar el conector SATA y su adhesivo se reblandece con el calor del disco. Utiliza siempre cinta Kapton (poliamida) de 2 o 3 mm de ancho, que soporta altas temperaturas y tiene un grosor mínimo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

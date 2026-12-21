@@ -1,0 +1,183 @@
+{
+  "id": 174,
+  "slug": "que-es-msata-y-como-distinguirlo-de-mini-pcie-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Qué Es mSATA y Cómo Distinguirlo de una Ranura Mini PCIe Wi-Fi",
+  "metaDescription": "Aunque comparten el mismo conector físico de 52 pines, sus señales eléctricas cambian: cómo saber si tu portátil antiguo admite SSD mSATA.",
+  "primaryKeyword": "diferencia msata y mini pcie",
+  "secondaryKeywords": [
+    "diferencia msata y mini pcie paso a paso",
+    "diferencia msata y mini pcie espana latinoamerica",
+    "guia diferencia msata y mini"
+  ],
+  "amazonBrandsModels": [
+    "Transcend MSA230S mSATA",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "mSATA (MO-300) vs Mini PCIe (52 pines)",
+    "interfaceBus": "SATA III 6 Gbps vs PCIe x1 / USB 2.0",
+    "compatibleSystems": "Portátiles 2011–2015, Mini PCs industriales, Placas antiguas",
+    "keyAlert": "Tienen exactamente el mismo conector físico de 52 pines y la muesca en el mismo sitio, pero si la ranura no está cableada a SATA, un SSD mSATA no funcionará."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "mSATA (Mini-SATA) es un formato antiguo de SSD compacto previo al actual M.2, muy común en portátiles fabricados entre 2011 y 2015. Aunque utiliza exactamente el mismo conector físico de 52 pines que una tarjeta Wi-Fi Mini PCIe, sus señales eléctricas son distintas: mSATA transmite datos SATA y Mini PCIe transmite carriles PCIe/USB. Por eso, un SSD mSATA solo funcionará si el fabricante cableó esa ranura al controlador SATA de la placa base.",
+  "products": [
+    {
+      "name": "Transcend MSA230S (mSATA 256 GB / 512 GB)",
+      "badge": "Repuesto mSATA Fiable",
+      "bestFor": "Portátiles antiguos con ranura mSATA dedicada y mini PCs industriales",
+      "interfaceSpec": "mSATA (SATA III 6 Gbps)",
+      "speedReadWrite": "550 / 500 MB/s",
+      "priceRange": "35 € – 65 € / USD",
+      "keySpecs": [
+        "Formato estándar Full-Size mSATA (50,8 x 29,85 mm)",
+        "Memoria 3D NAND con caché DDR3 DRAM",
+        "Soporte TRIM, ECC y S.M.A.R.T."
+      ],
+      "pros": [
+        "Todavía disponible con stock nuevo y garantía oficial",
+        "Incluye caché DRAM real, algo raro en discos mSATA económicos",
+        "Velocidad máxima del bus SATA III para revivir portátiles veteranos"
+      ],
+      "cons": [
+        "Precio por gigabyte más alto que un SSD SATA de 2,5 pulgadas",
+        "No encaja en ranuras modernas M.2"
+      ],
+      "analysis": "El Transcend MSA230S es una de las pocas opciones de marca reconocida que sigue fabricándose en formato mSATA con memoria 3D NAND y caché DRAM dedicada. Permite recuperar portátiles de marcas como Lenovo ThinkPad, Dell Latitude o HP EliteBook de hace una década sin sacrificar fiabilidad frente a marcas genéricas desconocidas.",
+      "queryES": "Transcend MSA230S mSATA SSD",
+      "queryUS": "Transcend 512GB mSATA SATA III SSD MSA230S"
+    },
+    {
+      "name": "Samsung 870 EVO (SATA 2.5\")",
+      "badge": "Alternativa 2,5\"",
+      "bestFor": "Portátiles que tienen bahía de disco duro 2,5\" además o en lugar de mSATA",
+      "interfaceSpec": "SATA III 6 Gbps (2,5 pulgadas)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 105 € / USD",
+      "keySpecs": [
+        "Formato estándar de 2,5 pulgadas (7 mm)",
+        "Memoria V-NAND TLC y caché LPDDR4",
+        "Hasta 2.400 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Mucho más barato por gigabyte que cualquier disco mSATA",
+        "Mayor capacidad disponible (hasta 4 TB)",
+        "Software Samsung Magician muy completo"
+      ],
+      "cons": [
+        "Requiere sustituir el disco duro principal de 2,5\" si no hay segunda bahía",
+        "No entra en una ranura interna mSATA"
+      ],
+      "analysis": "Si tu portátil tiene una bahía estándar de 2,5 pulgadas ocupada por un viejo disco duro mecánico, sustituirlo por un Samsung 870 EVO es casi siempre mejor inversión que buscar un SSD mSATA caro y de menor capacidad. Obtendrás la misma velocidad SATA III pero con mayor durabilidad y mejor precio.",
+      "queryES": "Samsung 870 EVO SSD SATA",
+      "queryUS": "Samsung 870 EVO SATA III SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-msata-y-por-que-se-confunde-con-mini-pcie",
+      "heading": "Qué es exactamente mSATA y por qué tiene el mismo conector que una tarjeta Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Antes de que el estándar M.2 unificara todo bajo un mismo techo, la industria necesitaba reducir el tamaño de los discos SATA de 2,5 pulgadas para meterlos en los primeros Ultrabooks, portátiles empresariales y mini PCs. Así nació mSATA (Mini-SATA) en 2009, adoptando una tarjeta diminuta de unos 50 x 30 mm (tamaño completo o Full-Size) sin carcasa de plástico.",
+        "Para ahorrar costes de diseño, la organización SATA-IO decidió reutilizar exactamente el mismo conector físico de borde de 52 pines y la misma muesca asimétrica que ya usaban las tarjetas de red inalámbrica Mini PCI Express (Mini PCIe). Físicamente, un SSD mSATA entra sin hacer fuerza en una ranura Mini PCIe de Wi-Fi o módem 3G/WWAN, y viceversa.",
+        "Sin embargo, aunque los pines metálicos encajen a la perfección, el cableado eléctrico que llega por debajo de la placa base es completamente distinto. Una ranura Mini PCIe estándar transporta líneas PCI Express y USB 2.0, mientras que una ranura mSATA está conectada a un puerto SATA del chipset. Si conectas un SSD mSATA en una ranura Mini PCIe pura (como la de la tarjeta Wi-Fi), en el mejor de los casos el ordenador no lo detectará; en placas muy antiguas sin protección eléctrica, existe incluso riesgo de cortocircuito en las líneas de voltaje."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre mSATA, Mini PCIe y el estándar actual M.2",
+        "headers": [
+          "Característica",
+          "mSATA (MO-300)",
+          "Mini PCIe (Wi-Fi / WWAN)",
+          "M.2 (NGFF) Actual"
+        ],
+        "rows": [
+          [
+            "Conector físico",
+            "52 pines con 1 muesca lateral",
+            "52 pines con 1 muesca lateral (idéntico)",
+            "67/75 pines más estrecho (M-Key / B-Key)"
+          ],
+          [
+            "Tamaño habitual",
+            "50,8 x 29,85 mm (Full-Size)",
+            "26,8 x 30 mm (Half) o 50,8 x 30 mm",
+            "22 x 80 mm (2280) o 22 x 30/42 mm"
+          ],
+          [
+            "Señal eléctrica",
+            "SATA I / II / III (hasta 6 Gbps)",
+            "PCIe x1 + USB 2.0",
+            "PCIe x4 NVMe y/o SATA"
+          ],
+          [
+            "Uso principal",
+            "SSD de almacenamiento o caché",
+            "Tarjetas Wi-Fi, Bluetooth, módem 3G/4G",
+            "SSD NVMe/SATA y Wi-Fi moderno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-tu-ranura-admite-msata",
+      "heading": "Cómo saber con seguridad si la ranura de tu portátil admite mSATA",
+      "level": 2,
+      "paragraphs": [
+        "Dado que mirar el conector plástico no basta para distinguirlos, necesitas verificar tres pistas clave antes de comprar un SSD mSATA para ampliar tu ordenador antiguo.",
+        "La primera pista está impresa en la propia placa base, justo al lado del zócalo. Los fabricantes suelen serigrafiar etiquetas en texto blanco diminuto: si ves palabras como 'mSATA', 'SSD', 'SATA' o 'mSATA/WWAN', la ranura está cableada para almacenamiento. En cambio, si junto al conector pone 'WLAN', 'WiFi' o 'Mini PCIe' únicamente, no servirá para un SSD.",
+        "La segunda pista es el tamaño físico disponible hasta el tornillo de fijación. La gran mayoría de tarjetas Wi-Fi antiguas tienen formato Half-Size (media altura, unos 27 mm de largo), mientras que casi todos los SSD mSATA son Full-Size (unos 51 mm de largo). Si el espacio hasta el poste del tornillo mide solo 3 cm, ahí solo iba una tarjeta Wi-Fi. La excepción son las ranuras WWAN (para tarjetas de datos móviles 3G/4G): muchas sí miden 51 mm de largo y, en marcas como Lenovo ThinkPad (series T420, T430, X220, X230) o Dell Latitude, el fabricante cableó esa ranura WWAN de forma híbrida para aceptar tanto módems como SSD mSATA."
+      ],
+      "bullets": [
+        "Consulta el manual técnico (Hardware Maintenance Manual) de tu modelo exacto de portátil buscando 'mSATA' o 'WWAN slot'.",
+        "En placas base de escritorio de 2011-2014 (chipsets Intel Z68, Z77, Z87), las ranuras mSATA se diseñaron originalmente para cachés Intel Smart Response de 20-32 GB, pero aceptan SSD mSATA completos de 256 GB o 512 GB como disco principal."
+      ],
+      "callout": {
+        "label": "Advertencia Importante",
+        "text": "No confundas mSATA con M.2 SATA. Aunque ambos usan el protocolo SATA, un disco M.2 (más estrecho, 22 mm de ancho) no entra físicamente en una ranura mSATA (30 mm de ancho), ni tampoco existen adaptadores pasivos que quepan dentro de un portátil cerrado."
+      }
+    },
+    {
+      "id": "cuando-vale-la-pena-comprar-msata-o-alternativas",
+      "heading": "Cuándo merece la pena comprar un SSD mSATA y cuándo es mejor usar la bahía 2,5\"",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día los SSD mSATA son un producto de nicho con menos producción, lo que hace que cuesten más dinero por gigabyte que un SSD SATA estándar de 2,5 pulgadas. Sin embargo, siguen siendo muy útiles en dos escenarios concretos: portátiles ultrafinos de 2012-2014 que carecen de bahía de 2,5 pulgadas (como ciertos ASUS Zenbook antiguos o Acer Aspire S3) y equipos profesionales donde quieres mantener un disco duro mecánico grande de 1 TB o 2 TB en la bahía principal mientras instalas Windows en el SSD mSATA.",
+        "Si tu portátil solo tiene un disco duro mecánico de 2,5 pulgadas y dudas si abrir la ranura WWAN para añadir un mSATA o cambiar directamente el disco principal, casi siempre compensa más reemplazar el disco duro de 2,5\" por un SSD SATA moderno como el Samsung 870 EVO o Crucial MX500: te costará menos, tendrá mayor resistencia y podrá reutilizarse fácilmente en el futuro en una carcasa USB externa estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 moderno en una ranura mSATA con un adaptador?",
+      "answer": "En un PC de escritorio o placa industrial con espacio libre sí existen placas adaptadoras que convierten M.2 SATA a mSATA, pero en un portátil cerrado el conjunto es demasiado largo y grueso para caber dentro de la carcasa. Además, un SSD M.2 NVMe jamás funcionará en un puerto mSATA por incompatibilidad de protocolo."
+    },
+    {
+      "question": "¿Qué velocidad alcanza un SSD mSATA frente a un SATA de 2,5 pulgadas?",
+      "answer": "Exactamente la misma si la ranura de tu portátil es SATA III (6 Gbps): alrededor de 530-560 MB/s en lectura y escritura secuencial. En portátiles de 2011 o 2012 donde el puerto mSATA secundario estaba limitado a SATA II (3 Gbps), la velocidad tope rondará los 270-285 MB/s, aunque seguirá siendo mucho más rápido y ágil que cualquier disco duro mecánico."
+    },
+    {
+      "question": "¿Puedo quitar la tarjeta Wi-Fi de mi portátil para poner ahí un SSD mSATA?",
+      "answer": "En el 99 % de los portátiles, no. La ranura dedicada a la tarjeta Wi-Fi suele ser de tamaño corto (Half-Size) y únicamente lleva señales PCIe y USB, careciendo de las pistas de datos SATA necesarias para que el sistema reconozca un SSD mSATA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

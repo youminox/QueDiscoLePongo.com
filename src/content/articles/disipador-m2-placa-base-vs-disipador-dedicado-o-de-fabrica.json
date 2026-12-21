@@ -1,0 +1,181 @@
+{
+  "id": 138,
+  "slug": "disipador-m2-placa-base-vs-disipador-dedicado-o-de-fabrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Disipador M.2 de tu Placa Base vs SSD con Disipador de Fábrica",
+  "metaDescription": "Cuándo basta la chapa térmica integrada en tu placa base y cuándo conviene comprar un disipador de torre o SSD con heatsink preinstalado.",
+  "primaryKeyword": "disipador placa base o ssd con disipador",
+  "secondaryKeywords": [
+    "disipador placa base o ssd con disipador paso a paso",
+    "disipador placa base o ssd con disipador espana latinoamerica",
+    "guia disipador placa base o"
+  ],
+  "amazonBrandsModels": [
+    "Thermalright HR-09 2280",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (1 cara / 2 caras)",
+    "interfaceBus": "PCIe 3.0 / PCIe 4.0 / PCIe 5.0 NVMe",
+    "compatibleSystems": "PC de escritorio, PS5, Laptops",
+    "keyAlert": "Nunca intentes colocar el disipador de la placa base encima de un SSD que ya trae heatsink de fábrica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu placa base ya incluye un disipador M.2 integrado, compra el SSD sin disipador de fábrica: la chapa de la placa ofrece un rendimiento térmico equivalente en unidades PCIe 3.0 y PCIe 4.0 y mantiene la estética limpia. Reserva los SSD con heatsink preinstalado para PlayStation 5 o placas base económicas sin blindaje M.2, y los disipadores dedicados de torre (como el Thermalright HR-09) para SSD PCIe 5.0 o cargas de escritura intensiva.",
+  "products": [
+    {
+      "name": "Thermalright HR-09 2280",
+      "badge": "Mejor Disipador Dedicado",
+      "bestFor": "PCs de escritorio sin disipador en la placa base o SSD PCIe 4.0/5.0 bajo cargas extremas",
+      "interfaceSpec": "Aluminio + Heatpipe de cobre (M.2 2280)",
+      "speedReadWrite": "Reducción térmica de 12 °C a 22 °C",
+      "priceRange": "12 € – 18 € / $12 – $17 USD",
+      "keySpecs": [
+        "Diseño tipo torre con aletas de aluminio y heatpipe de cobre niquelado",
+        "Compatible con SSD M.2 2280 de una sola cara y doble cara",
+        "Incluye dos almohadillas térmicas de alta conductividad (14.8 W/mK)"
+      ],
+      "pros": [
+        "Supera ampliamente a cualquier chapa plana de placa base en disipación sostenida",
+        "Precio muy accesible frente a pagar el sobreprecio de fábrica del SSD"
+      ],
+      "cons": [
+        "Altura considerable (48 mm): puede chocar con disipadores de CPU grandes o la tarjeta gráfica en ranuras cercanas"
+      ],
+      "analysis": "El Thermalright HR-09 2280 demuestra que no hace falta gastar 30 euros extra en la versión 'Heatsink' de un SSD. Gracias a su tubo de calor (heatpipe) de cobre y a su bloque de aletas verticales, aprovecha el flujo de aire de los ventiladores de la caja para mantener incluso los SSD PCIe 4.0 más exigentes por debajo de los 55 °C en escrituras continuas. Antes de comprarlo, mide el espacio libre entre tu ranura M.2 y el disipador del procesador.",
+      "queryES": "Thermalright HR-09 2280 disipador SSD M.2",
+      "queryUS": "Thermalright HR-09 2280 SSD Heatsink"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Referencia PCIe 4.0 (Con o Sin Heatsink)",
+      "bestFor": "Workstations, gaming exigente y PS5 (en su variante con disipador integrado)",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 · M.2 2280",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 175 € / $99 – $179 USD",
+      "keySpecs": [
+        "Controladora Pascal de 8 nm con recubrimiento de níquel para disipar calor",
+        "Disponible en versión estándar (placa fina trasera) y versión Heatsink para PS5",
+        "Hasta 1.200 TBW en 2 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Excelente eficiencia térmica nativa frente a la generación 980 PRO",
+        "La versión con disipador cumple milimétricamente con las medidas de PS5"
+      ],
+      "cons": [
+        "La versión Heatsink impide usar el embellecedor metálico de tu placa base"
+      ],
+      "analysis": "El Samsung 990 PRO ilustra perfectamente cuándo elegir cada variante. Si lo vas a montar en un PC de sobremesa cuya placa base ya trae escudo térmico M.2, la versión estándar sin disipador encaja debajo de la chapa de la placa sin conflictos. En cambio, si su destino es una PlayStation 5 o una placa base básica sin cubiertas M.2, la edición con Heatsink de fábrica llega lista para atornillar en dos minutos sin perder la garantía.",
+      "queryES": "Samsung 990 PRO 1TB 2TB NVMe PCIe 4.0",
+      "queryUS": "Samsung 990 PRO SSD 1TB 2TB PCIe 4.0"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-tres-tipos-de-disipacion-m2",
+      "heading": "Chapa de placa base vs disipador de fábrica vs disipador dedicado",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar un SSD M.2 NVMe rápido, surge siempre la misma duda: ¿aprovecho la placa metálica que ya venía con mi placa base, pago más por la versión con disipador preinstalado o compro un disipador independiente? La respuesta depende tanto del flujo de aire de tu equipo como de la generación PCIe del SSD.",
+        "Las placas base modernas de gama media y alta (B550, B650, B760, X670, Z790) incluyen piezas de aluminio anodizado con almohadillas térmicas preaplicadas llamadas M.2 Shield Frozr, Thermal Guard o Q-Latch Heatsink. Estas placas planas aportan suficiente masa térmica para absorber los picos de calor de cualquier SSD PCIe 3.0 o PCIe 4.0 en gaming, edición y uso diario."
+      ],
+      "table": {
+        "caption": "Qué solución térmica elegir según tu equipo y tipo de SSD",
+        "headers": [
+          "Solución de disipación",
+          "Capacidad térmica",
+          "Compatibilidad física",
+          "Cuándo elegirla"
+        ],
+        "rows": [
+          [
+            "Chapa integrada en placa base",
+            "Media-Alta (suficiente hasta PCIe 4.0)",
+            "Perfecta en PC de escritorio (sin conflictos con GPU)",
+            "Tu placa base ya la trae de serie y compras un SSD estándar"
+          ],
+          [
+            "Disipador de fábrica del SSD",
+            "Media-Alta (perfil compacto)",
+            "Ideal para PS5; puede chocar con placas base con blindaje fijo",
+            "Vas a instalarlo en PS5 o en una placa base económica sin chapas M.2"
+          ],
+          [
+            "Disipador dedicado (tipo torre/aletas)",
+            "Muy Alta (con heatpipes y aletas)",
+            "Requiere comprobar altura libre bajo disipador de CPU o GPU",
+            "SSD PCIe 5.0 muy calientes o servidores/workstations sin chapa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-error-de-comprar-ssd-con-disipador-para-placa-con-escudo",
+      "heading": "Por qué no debes combinar un SSD con disipador de fábrica y una placa con blindaje",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los tropiezos más frecuentes al montar un PC nuevo es comprar un SSD que ya trae su propio bloque metálico preinstalado (como un WD Black SN850X Heatsink o un Corsair MP600 Pro LPX) e intentar encajarlo en una ranura M.2 de placa base que también tiene su propia tapa térmica.",
+        "Físicamente es imposible cerrar la tapa de la placa base encima de un disipador de fábrica porque el grosor total se duplica. Si quitas la tapa de la placa base, en muchos modelos actuales dejarás un hueco estético visible o perderás la sujeción de un sistema sin tornillos pensado para presionar sobre la chapa original. Y si intentas despegar el disipador que venía pegado de fábrica en el SSD, corres el riesgo real de arrancar un chip de memoria NAND o anular la garantía del fabricante."
+      ],
+      "callout": {
+        "label": "Advertencia Importante",
+        "text": "Antes de atornillar el disipador integrado de tu placa base sobre un SSD nuevo, retira SIEMPRE el film plástico transparente (normalmente azul o con texto 'Remove') que protege la almohadilla térmica de silicona. Dejarlo puesto actúa como aislante térmico y dispara las temperaturas por encima de 85 °C."
+      }
+    },
+    {
+      "id": "diferencias-entre-pcie-3-4-y-5-y-portatiles",
+      "heading": "PCIe 3.0, PCIe 4.0, PCIe 5.0 y el caso especial de laptops y PS5",
+      "level": 2,
+      "paragraphs": [
+        "No todos los SSD generan la misma cantidad de calor. Un SSD PCIe 3.0 económico apenas consume 3 o 4 vatios bajo carga y rara vez necesita más que la brisa interna de la caja. Un SSD PCIe 4.0 de alto rendimiento (7.000+ MB/s) sube a 6–8 vatios en escrituras sostenidas; aquí sí es muy recomendable contar al menos con la chapa de la placa base o un disipador de perfil bajo para evitar que el thermal throttling reduzca su velocidad.",
+        "Los SSD PCIe 5.0 de última generación (12.000–14.500 MB/s) consumen entre 10 y 14 vatios y superan los 80 °C en segundos si no llevan refrigeración seria: para ellos, un disipador dedicado con heatpipes como el Thermalright HR-09 o los grandes bloques integrados en placas base X670E/Z790 de gama alta son casi obligatorios."
+      ],
+      "bullets": [
+        "En laptops: jamás intentes meter un disipador de aluminio grueso ni un SSD con heatsink de fábrica; no cerrará la tapa inferior. Usa únicamente láminas ultrafinas de cobre o grafeno de 0,5 mm o una almohadilla térmica que transfiera calor hacia la tapa metálica del portátil.",
+        "En PlayStation 5: Sony exige disipador obligatorio. La altura máxima total (SSD + disipador) dentro de la bahía de PS5 es de 11,25 mm, por lo que un SSD con heatsink de fábrica diseñado para PS5 o un disipador plano económico como el Sabrent M.2 PS5 o be quiet! MC1 encajan sin problemas.",
+        "Un mito común: la memoria NAND flash prefiere trabajar templada (entre 35 °C y 50 °C) para retener datos a largo plazo; es la controladora del SSD la que necesita mantenerse por debajo de 70–75 °C."
+      ]
+    },
+    {
+      "id": "como-mejorar-temperaturas-si-ya-tienes-disipador",
+      "heading": "Trucos rápidos si tu SSD sigue pasando de 70 °C con el disipador puesto",
+      "level": 2,
+      "paragraphs": [
+        "Si ya instalaste un disipador pero notas temperaturas altas en HWInfo64 o CrystalDiskInfo, revisa primero el contacto físico. En muchos SSD de una sola cara (single-sided), la etiqueta de papel del fabricante está pegada sobre los chips: no hace falta arrancarla (las etiquetas modernas suelen llevar una fina lámina de cobre conductora y quitarla puede invalidar la garantía), pero asegúrate de que la almohadilla térmica tenga el grosor adecuado para tocar tanto la controladora como las memorias NAND sin dejar huecos de aire.",
+        "Por último, evalúa la ubicación de la ranura M.2 en tu placa base. La ranura principal superior (conectada directo a la CPU) suele quedar justo encima de la tarjeta gráfica, recibiendo aire caliente en juegos; si tu placa tiene una segunda ranura M.2 PCIe 4.0 debajo de la gráfica con buen flujo frontal, mover allí un SSD secundario suele bajar su temperatura entre 6 °C y 10 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo quitar la pegatina del SSD antes de poner el disipador de la placa base?",
+      "answer": "No hace falta y en la mayoría de marcas puede invalidar la garantía. Las etiquetas actuales de fabricantes como Samsung, WD o Kingston son muy finas e incluso incorporan capas de cobre para conducir el calor. Coloca la almohadilla térmica directamente encima de la etiqueta."
+    },
+    {
+      "question": "¿Qué pasa si mi SSD es de doble cara y la placa base solo trae almohadilla térmica arriba?",
+      "answer": "Funciona correctamente en la mayoría de casos porque la controladora —el componente que más se calienta— siempre está en la cara superior. Sin embargo, si el SSD lleva chips NAND en la cara inferior, conviene evitar que la parte trasera toque tornillos o soportes metálicos y asegurar que la placa base tenga espacio libre debajo."
+    },
+    {
+      "question": "¿Vale la pena comprar un disipador M.2 de 10 euros si mi placa base no trae ninguno?",
+      "answer": "Sí, totalmente. Si tu placa base es de gama de entrada y deja el SSD M.2 al aire libre, añadir un disipador básico de aluminio con almohadilla térmica (como un be quiet! MC1 o Thermalright M.2 Pro) reduce las temperaturas máximas entre 10 °C y 18 °C y evita caídas de velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

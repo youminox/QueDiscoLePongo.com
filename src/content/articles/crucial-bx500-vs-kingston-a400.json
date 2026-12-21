@@ -1,0 +1,250 @@
+{
+  "id": 163,
+  "slug": "crucial-bx500-vs-kingston-a400",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Crucial BX500 vs Kingston A400: Mejor SSD Barato para Laptop",
+  "metaDescription": "El duelo más buscado para revivir portátiles viejos: fiabilidad histórica, controladoras, temperaturas y cuál comprar hoy en Amazon.",
+  "primaryKeyword": "crucial bx500 vs kingston a400",
+  "secondaryKeywords": [
+    "crucial bx500 vs kingston a400 espana",
+    "crucial bx500 vs kingston a400 latinoamerica",
+    "comparativa crucial bx500 vs kingston amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial BX500",
+    "Kingston A400",
+    "Crucial MX500",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SATA 2.5 pulgadas (7 mm)",
+    "interfaceBus": "SATA III 6 Gbps (Sin caché DRAM)",
+    "compatibleSystems": "Laptops antiguos, PC de escritorio, PS4, carcasas USB",
+    "keyAlert": "Ambos son modelos económicos sin DRAM: en versiones de 1 TB o más, el Crucial BX500 suele montar QLC; para sistema operativo intensivo, el Samsung 870 EVO es muy superior."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1819,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre estos dos SSD SATA económicos, el Crucial BX500 (especialmente hasta 500 GB) ofrece mejor rendimiento de arranque y menor tasa histórica de fallos de controladora que el Kingston A400, conocido por bloqueos en su clásica Phison S11. Sin embargo, si el presupuesto te permite sumar 15-20 €/$, el Samsung 870 EVO o el Crucial MX500 con DRAM dedicada son inversiones muchísimo más sólidas para un PC principal.",
+  "comparisonTable": {
+    "caption": "Comparativa de SSD SATA 2.5 pulgadas económicos y gama alta en Amazon",
+    "headers": [
+      "Modelo",
+      "Caché DRAM",
+      "Tipo de NAND habitual",
+      "Lectura / Escritura máx.",
+      "TBW (480-500 GB)",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Crucial BX500",
+        "No (Sin DRAM)",
+        "TLC (<=500 GB) / QLC (>=1 TB)",
+        "540 / 500 MB/s",
+        "120 TBW",
+        "Revivir laptop antiguo con presupuesto mínimo"
+      ],
+      [
+        "Kingston A400",
+        "No (Sin DRAM)",
+        "3D TLC/QLC variable según lote",
+        "500 / 450 MB/s",
+        "160 TBW",
+        "PC secundario básico o consola antigua"
+      ],
+      [
+        "Crucial MX500",
+        "Sí (DDR3L)",
+        "Micron 3D TLC",
+        "560 / 510 MB/s",
+        "180 TBW",
+        "Uso diario estable con DRAM (si hay stock)"
+      ],
+      [
+        "Samsung 870 EVO",
+        "Sí (LPDDR4)",
+        "Samsung V-NAND TLC",
+        "560 / 530 MB/s",
+        "300 TBW",
+        "Mejor SSD SATA para Windows, Mac viejo y trabajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial BX500 240GB / 480GB / 1TB",
+      "badge": "Ganador Económico",
+      "bestFor": "Revivir un portátil antiguo con disco duro mecánico gastando lo mínimo posible.",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "28 € – 65 € / USD (480 GB - 1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259XT sin DRAM",
+        "Carcasa ligera de plástico de 7 mm",
+        "120 TBW (480 GB) / 360 TBW (1 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Arranque de Windows 10/11 mucho más ágil que cualquier HDD mecánico",
+        "Software Crucial Storage Executive y licencia Acronis para clonar gratis",
+        "Menor historial de muertes súbitas de controladora que el A400"
+      ],
+      "cons": [
+        "Las versiones de 1 TB y 2 TB suelen utilizar memoria QLC, volviéndose lentas en copias grandes",
+        "La carcasa plástica tiende a calentarse algo más bajo uso continuo"
+      ],
+      "analysis": "El Crucial BX500 lleva años siendo el punto de partida más sensato para darle una segunda vida a un portátil con 6 u 8 años de antigüedad. Su controladora Silicon Motion sin DRAM maneja con solvencia las lecturas de arranque de Windows y programas de ofimática, ofreciendo una mejora abismal frente a un disco duro de 5400 RPM. Eso sí, hay que conocer su límite: en capacidades de 1 TB y 2 TB, Crucial emplea memoria QLC, por lo que al copiar archivos pesados de más de 40 GB seguidos la escritura puede caer por debajo de 100 MB/s.",
+      "queryES": "Crucial BX500 SSD SATA",
+      "queryUS": "Crucial BX500 SATA SSD"
+    },
+    {
+      "name": "Kingston A400 240GB / 480GB / 960GB",
+      "badge": "Alternativa Ultra-Básica",
+      "bestFor": "Equipos secundarios de oficina, TPV o usuarios que lo encuentren notablemente más barato en oferta.",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "500 / 450 MB/s",
+      "priceRange": "27 € – 62 € / USD (480 GB - 960 GB)",
+      "keySpecs": [
+        "Controladora Phison S11 (o equivalente según revisión) sin DRAM",
+        "Carcasa metálica resistente de 7 mm",
+        "160 TBW (480 GB) / 300 TBW (960 GB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Chasis de aluminio que disipa ligeramente mejor el calor pasivo",
+        "Disponible en casi cualquier tienda física y online",
+        "Precio muy bajo en promociones"
+      ],
+      "cons": [
+        "Historial conocido de fallos 'SATAFIRM S11' en remesas antiguas",
+        "Cambios frecuentes de controladora y NAND sin previo aviso",
+        "Rendimiento aleatorio y escritura sostenida inferiores al BX500 y muy por debajo del 870 EVO"
+      ],
+      "analysis": "El Kingston A400 es probablemente el SSD SATA más vendido de la historia por su omnipresencia en tiendas físicas y su precio de derribo. Su carcasa metálica transmite buena sensación al tacto, pero internamente ha pasado por múltiples revisiones de controladora y memorias. Las primeras generaciones con Phison S11 acumularon fama por el temido fallo 'SATAFIRM S11' que bloqueaba el disco en modo lectura. Aunque los lotes actuales han mejorado, sigue siendo un disco muy básico para tareas ligeras y difícil de recomendar si cuesta casi lo mismo que un Crucial BX500.",
+      "queryES": "Kingston A400 SSD SATA",
+      "queryUS": "Kingston A400 SATA SSD"
+    },
+    {
+      "name": "Samsung 870 EVO 500GB / 1TB",
+      "badge": "Recomendación Profesional",
+      "bestFor": "Laptop principal de trabajo, PC de escritorio o iMac donde la fiabilidad y velocidad constante importan.",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 95 € / USD (500 GB - 1 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4 dedicada",
+        "Memoria Samsung V-NAND 3D TLC",
+        "300 TBW (500 GB) / 600 TBW (1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura el bus SATA III de forma constante incluso al 80% de ocupación",
+        "Resistencia TBW más del doble de alta que el BX500 y A400",
+        "5 años de garantía y software Samsung Magician"
+      ],
+      "cons": [
+        "Cuesta entre 15 y 30 €/$ más que los modelos de gama de entrada"
+      ],
+      "analysis": "Cuando alguien duda entre el Crucial BX500 y el Kingston A400 para su ordenador principal de trabajo o estudios, conviene mirar un escalón arriba. El Samsung 870 EVO incorpora memoria DRAM dedicada, chips TLC propios de altísima calidad y 600 TBW en su versión de 1 TB. No sufre caídas bruscas de rendimiento al instalar actualizaciones grandes de Windows ni al trabajar con archivos pesados, y sus 5 años de garantía lo convierten en la compra más inteligente si puedes estirar un poco el presupuesto.",
+      "queryES": "Samsung 870 EVO SSD SATA",
+      "queryUS": "Samsung 870 EVO SATA SSD"
+    },
+    {
+      "name": "Crucial MX500 500GB / 1TB",
+      "badge": "Clásico con DRAM",
+      "bestFor": "Usuarios que buscan las ventajas de la caché DRAM a un precio intermedio cuando hay stock disponible.",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "50 € – 88 € / USD (500 GB - 1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2258/SM2259 con caché DRAM DDR3L",
+        "Memoria Micron 3D TLC",
+        "180 TBW (500 GB) / 360 TBW (1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Incluye DRAM dedicada, evitando ralentizaciones en multitarea",
+        "Carcasa metálica con protección integrada ante cortes de energía (para datos en caché)",
+        "Excelente relación calidad-precio frente al 870 EVO"
+      ],
+      "cons": [
+        "Su disponibilidad en Amazon empieza a reducirse progresivamente al ser un modelo veterano"
+      ],
+      "analysis": "El Crucial MX500 es el hermano mayor del BX500 y representa la diferencia entre un SSD básico y uno completo. Gracias a su chip DRAM y a sus memorias TLC de Micron, mantiene la fluidez del sistema operativo intacta con el paso de los años y ofrece 5 años de garantía. Siempre que lo encuentres a buen precio en Amazon, es una compra mucho más recomendable que cualquiera de los dos modelos económicos enfrentados en este duelo.",
+      "queryES": "Crucial MX500 SSD SATA",
+      "queryUS": "Crucial MX500 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ambos-son-gama-entrada-sin-dram",
+      "heading": "Arquitectura sin DRAM: qué implica en el uso diario de tu portátil",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los SSD NVMe modernos que usan la RAM del ordenador mediante HMB, el protocolo SATA III de 2.5 pulgadas no soporta HMB. Esto significa que un SSD SATA sin caché DRAM dedicada (como el Crucial BX500 y el Kingston A400) debe recurrir a una pequeña memoria interna dentro de la controladora o directamente a las celdas flash para consultar dónde está guardado cada archivo.",
+        "En un uso ligero —abrir el navegador, redactar documentos, ver vídeo en streaming y encender Windows— el cambio respecto a un disco duro mecánico sigue siendo espectacular: pasas de esperar minuto y medio a arrancar en 15 segundos. Sin embargo, cuando Windows Update descarga actualizaciones grandes mientras abres varios programas a la vez, tanto el BX500 como el A400 pueden mostrar breves microcongelaciones o latencias altas."
+      ],
+      "bullets": [
+        "Crucial BX500: gestiona mejor la caché pSLC en lecturas y escrituras cortas cotidianas.",
+        "Kingston A400: sufre más en cargas mixtas simultáneas (leer y escribir al mismo tiempo).",
+        "Capacidad mínima aconsejada: evita los modelos de 120 GB o 240 GB hoy en día; 480/500 GB es el mínimo práctico para que Windows no sature el disco."
+      ]
+    },
+    {
+      "id": "fiabilidad-historica-y-temperaturas",
+      "heading": "Fiabilidad histórica, controladoras y temperaturas reales",
+      "level": 2,
+      "paragraphs": [
+        "Si revisamos la trayectoria de ambos discos en portátiles, el punto más delicado del Kingston A400 ha sido la inconsistencia de sus componentes y los fallos de la controladora Phison S11 en generaciones anteriores, que dejaban la unidad bloqueada mostrando apenas unos megabytes de tamaño. Aunque Kingston ha ido actualizando el hardware interno, la falta de transparencia sobre qué NAND o controladora incluye cada lote sigue restándole confianza.",
+        "El Crucial BX500, respaldado por Micron (uno de los mayores fabricantes de memoria del mundo), presenta una tasa de incidencias menor, aunque su carcasa de plástico disipa peor el calor que el chasis metálico del A400. En un portátil con poca ventilación, el BX500 puede rozar los 60-65 °C durante copias de archivos enormes, algo tolerable pero que conviene tener presente."
+      ],
+      "callout": {
+        "label": "Alerta sobre Capacidades QLC",
+        "text": "En el Crucial BX500 de 1 TB y 2 TB es habitual que monte memoria QLC en lugar de TLC. Si necesitas 1 TB o más para instalar Windows y mover archivos grandes, merece la pena pagar la diferencia por un Samsung 870 EVO o Crucial MX500."
+      }
+    },
+    {
+      "id": "cuando-elegir-bx500-a400-o-dar-el-salto",
+      "heading": "Veredicto: cuándo comprar BX500, cuándo A400 y cuándo subir de gama",
+      "level": 2,
+      "paragraphs": [
+        "Si tu presupuesto es estrictamente cerrado y buscas un disco de 480 GB o 500 GB para resucitar un portátil antiguo de estudio o navegación, el Crucial BX500 es la opción ganadora frente al Kingston A400. Ofrece mejor agilidad en el sistema, incluye software de clonación Acronis gratuito y mantiene una mayor consistencia de fabricación.",
+        "El Kingston A400 solo tiene sentido si lo encuentras en una oferta puntual claramente más barata que el BX500 para un equipo secundario sin datos críticos. Y si el portátil es tu herramienta principal de trabajo diario, no lo dudes: invierte un poco más en un Samsung 870 EVO o un Crucial MX500 y olvídate de ralentizaciones durante años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos clave antes de comprar un SSD SATA 2.5\" para tu laptop",
+    "paragraphs": [
+      "Antes de comprar un SSD SATA de 2.5 pulgadas para un portátil antiguo, confirma primero si el equipo tiene una ranura M.2 oculta que te permita instalar un NVMe más rápido, aunque en portátiles anteriores a 2017 lo habitual es contar únicamente con la bahía SATA de 2.5 pulgadas. Verifica también que el grosor sea de 7 mm (tanto el BX500 como el A400 cumplen esta medida estándar, compatible con el 99% de laptops).",
+      "Si vas a sustituir el disco duro actual por el SSD nuevo sin reinstalar Windows desde cero, necesitarás un cable adaptador USB 3.0 a SATA (unos 8-10 €/$) para conectar el SSD por fuera, clonar tu sistema operativo con Acronis True Image (gratis con Crucial) o Macrium/Clonezilla, y luego hacer el intercambio físico con un destornillador de estrella pequeño."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más años, el Crucial BX500 o el Kingston A400?",
+      "answer": "Ambos ofrecen 3 años de garantía oficial y cifras de resistencia similares en 480-500 GB (120 TBW en el BX500 y 160 TBW en el A400). En la práctica doméstica, ninguno se agota por desgaste de escritura, pero el BX500 tiene menor historial de fallos prematuros de controladora."
+    },
+    {
+      "question": "¿Puedo poner el Crucial BX500 en un portátil que originalmente traía un disco SATA II?",
+      "answer": "Sí, SATA III es totalmente retrocompatible con placas base SATA II y SATA I. El portátil funcionará sin problemas a unos 260-280 MB/s en lugar de 540 MB/s, pero el tiempo de acceso casi instantáneo seguirá haciendo que el equipo vuele comparado con el disco duro antiguo."
+    },
+    {
+      "question": "¿El Kingston A400 o el Crucial BX500 incluyen el cable SATA o tornillos en la caja?",
+      "answer": "No. Ambos vienen únicamente con la unidad SSD dentro del blíster. Si lo vas a instalar en un portátil, reutilizarás el soporte y tornillos del disco duro anterior; si es para un PC de escritorio, necesitarás un cable de datos SATA III aparte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

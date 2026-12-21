@@ -1,0 +1,179 @@
+{
+  "id": 78,
+  "slug": "donde-poner-el-ssd-bahia-principal-o-caddy-dvd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "¿Dónde Va el SSD de Windows: en la Bahía Principal o en el Caddy DVD?",
+  "metaDescription": "La regla de oro para no perder velocidad SATA III ni sufrir errores de arranque o suspensión al instalar dos discos en un portátil.",
+  "primaryKeyword": "donde poner ssd bahia principal o caddy dvd",
+  "secondaryKeywords": [
+    "donde poner ssd bahia principal o caddy dvd paso a paso",
+    "donde poner ssd bahia principal o caddy dvd espana latinoamerica",
+    "guia donde poner ssd bahia"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Salcar Caddy 9.5mm"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\" (7 mm) + Caddy ODD (9.5 mm o 12.7 mm)",
+    "interfaceBus": "SATA III (6 Gbps) en bahía principal vs SATA II/III en puerto ODD",
+    "compatibleSystems": "Portátiles / Laptops antiguos con lector de DVD/CD",
+    "keyAlert": "En muchos portátiles antiguos el puerto del lector DVD está limitado a SATA II (3 Gbps) o SATA I (1,5 Gbps) y no siempre soporta arranque directo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1372,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SSD que contiene Windows debe ir siempre en la bahía principal interna del portátil, nunca en el caddy del lector DVD. El puerto óptico suele estar limitado a SATA II (300 MB/s), carece a menudo de prioridad de arranque en BIOS y provoca fallos de suspensión o pantallazos azules al despertar el equipo. El disco duro mecánico (HDD) antiguo es el que debe pasar al caddy como almacén secundario.",
+  "products": [
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "SSD Principal Recomendado",
+      "bestFor": "Bahía principal SATA 2.5\" para instalar Windows y aplicaciones",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 120 € / USD",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4",
+        "Memoria V-NAND 3D TLC con hasta 600 TBW (1 TB)",
+        "5 años de garantía y software Samsung Magician"
+      ],
+      "pros": [
+        "Aprovecha al máximo los 550+ MB/s del bus SATA III en la bahía principal",
+        "Caché DRAM física que evita tirones en Windows 10 y Windows 11"
+      ],
+      "cons": [
+        "Algo más caro que modelos económicos sin DRAM"
+      ],
+      "analysis": "Cuando vas a revivir un portátil antiguo con dos discos, el Samsung 870 EVO es la apuesta más segura para ocupar la bahía principal donde irá el sistema operativo. Gracias a su caché DRAM dedicada y su controladora MKX, mantiene una respuesta impecable incluso en equipos con poca memoria RAM, y su grosor estándar de 7 mm encaja tanto en bahías de 7 mm como en huecos antiguos de 9,5 mm usando el marco adaptador.",
+      "queryES": "Samsung 870 EVO 1TB SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA"
+    },
+    {
+      "name": "Salcar Caddy 9.5mm",
+      "badge": "Adaptador para el HDD Viejo",
+      "bestFor": "Reutilizar el disco duro HDD antiguo en el hueco del lector DVD",
+      "interfaceSpec": "Adaptador Slimline SATA ODD a SATA 2.5\"",
+      "speedReadWrite": "Hasta 6 Gbps (según placa base)",
+      "priceRange": "10 € – 15 € / USD",
+      "keySpecs": [
+        "Chasis de aluminio para disipar el calor del HDD mecánico",
+        "Interruptor físico lateral para compatibilidad con ASUS, HP, Lenovo y Acer",
+        "Incluye destornillador y tornillos de fijación lateral"
+      ],
+      "pros": [
+        "Permite aprovechar el disco duro mecánico viejo para guardar fotos y copias",
+        "Conmutador integrado que soluciona fallos de apagado lento en placas antiguas"
+      ],
+      "cons": [
+        "Debes medir si tu lector DVD es de 9,5 mm o 12,7 mm antes de comprarlo"
+      ],
+      "analysis": "El Salcar Caddy de 9,5 mm (también disponible en versión de 12,7 mm para portátiles más gruesos) es el complemento ideal para trasladar el disco duro mecánico original al espacio del lector óptico. Su carcasa de aluminio ayuda a disipar el calor generado por el HDD y su pequeño interruptor selector de canales resuelve los clásicos problemas de incompatibilidad eléctrica en portátiles HP, Lenovo o Toshiba.",
+      "queryES": "Salcar Caddy 9.5mm SATA SSD HDD",
+      "queryUS": "Salcar 9.5mm SATA Caddy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-bahia-principal-vs-caddy-dvd",
+      "heading": "Diferencias técnicas entre la bahía principal y el puerto del lector DVD",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, tanto la bahía principal del disco duro como el adaptador caddy que sustituye a la grabadora de DVD terminan conectando un disco SATA de 2,5 pulgadas a la placa base. Sin embargo, a nivel eléctrico y de chipset, ambos puertos no reciben el mismo trato por parte del fabricante del portátil.",
+        "En portátiles fabricados entre 2010 y 2018 (la generación más habitual para este tipo de ampliación), la bahía principal va conectada a los carriles SATA III (6 Gbps) prioritarios del chipset Intel o AMD, con soporte completo de gestión energética, detección en BIOS para arranque directo y compatibilidad garantizada con TRIM. Por el contrario, el conector Slimline SATA del lector óptico (ODD) se diseñó pensando en una unidad lenta de CD/DVD, por lo que muchos fabricantes lo recortaron a SATA II (3 Gbps) o incluso SATA I (1,5 Gbps) y lo excluyeron de la lista de arranque principal."
+      ],
+      "table": {
+        "caption": "Comparativa real: colocar el SSD de Windows en la bahía principal frente al caddy DVD",
+        "headers": [
+          "Característica técnica",
+          "Bahía principal (Recomendado para SSD)",
+          "Caddy en puerto DVD (Recomendado para HDD)"
+        ],
+        "rows": [
+          [
+            "Velocidad real habitual",
+            "SATA III completo (~520 - 560 MB/s)",
+            "A menudo limitado a SATA II (~250 - 280 MB/s)"
+          ],
+          [
+            "Arranque desde BIOS/UEFI",
+            "100 % compatible y prioritario",
+            "Algunas BIOS bloquean el arranque desde ODD"
+          ],
+          [
+            "Suspensión e hibernación",
+            "Estable sin desconexiones",
+            "Posibles fallos al despertar si el SSD está en caddy"
+          ],
+          [
+            "Protección contra golpes (G-Sensor)",
+            "Activa en muchos portátiles ThinkPad/HP",
+            "Inactiva (por eso un SSD tolera bien ir aquí si hiciera falta, pero mejor el HDD en caddy con cuidado)"
+          ],
+          [
+            "Ahorro de energía y apagado",
+            "Gestión ACPI nativa",
+            "Puede requerir ajustar el interruptor del caddy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problemas-reales-de-poner-ssd-en-caddy",
+      "heading": "Los tres fallos más frecuentes si pones el SSD con Windows en el caddy",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios colocan el SSD nuevo en el caddy DVD para no desmontar la tapa inferior del portátil o evitar clonar antes de tiempo, pero esa comodidad suele salir cara a medio plazo. El primer problema es la pérdida inmediata de hasta la mitad del rendimiento secuencial: si el puerto óptico funciona a SATA II, tu SSD de 550 MB/s quedará estrangulado alrededor de 260-280 MB/s.",
+        "El segundo fallo aparece al cerrar la tapa del portátil o suspender Windows. Cuando el sistema entra en suspensión profunda, corta la alimentación del bus óptico para ahorrar batería; al despertar, el controlador SATA del caddy tarda más en reinicializarse y Windows no encuentra la unidad de sistema, provocando un pantallazo azul (CRITICAL_PROCESS_DIED o UNEXPECTED_STORE_EXCEPTION). Por último, en bastantes portátiles HP, Dell y Toshiba antiguos, la BIOS directamente oculta el puerto ODD en el orden de arranque."
+      ],
+      "callout": {
+        "label": "Excepción Única",
+        "text": "Solo tiene sentido dejar el SSD en el caddy si tu portátil tiene un fallo físico en el conector de la bahía principal o si un tornillo pasado impide acceder a ella y la BIOS sí permite arrancar desde el puerto óptico."
+      }
+    },
+    {
+      "id": "como-medir-grosor-caddy-y-orden-instalacion",
+      "heading": "Cómo elegir el grosor correcto del caddy (9,5 mm o 12,7 mm) y orden de montaje",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el adaptador caddy, extrae la grabadora de DVD (normalmente basta quitar un único tornillo en la base del portátil marcado con el icono de un disco y tirar suavemente hacia fuera). Mide su grosor con una regla: los portátiles más antiguos y gruesos suelen usar lectores de 12,7 mm, mientras que los modelos más estilizados a partir de 2013 utilizan 9,5 mm. Comprar la medida equivocada hará que el caddy baile dentro o no entre en la ranura.",
+        "El orden ideal de instalación es sencillo: primero clona tu disco duro antiguo al SSD nuevo (usando un cable adaptador SATA a USB o tras instalarlo temporalmente), coloca el SSD nuevo en la bahía principal interna, instala el disco duro HDD antiguo dentro del caddy e insértalo en el hueco del DVD. Así podrás reutilizar además el embellecedor plástico frontal de tu lector original para mantener la estética intacta del portátil."
+      ],
+      "bullets": [
+        "Paso 1: Verifica en la base del portátil si el lector DVD mide 9,5 mm o 12,7 mm de grosor.",
+        "Paso 2: Clona el sistema o haz una instalación limpia de Windows en el SSD nuevo.",
+        "Paso 3: Monta el SSD en la bahía principal interna para asegurar SATA III y arranque estable.",
+        "Paso 4: Coloca el HDD antiguo en el caddy, átalo con sus 4 tornillos y formatéalo en Windows como unidad D: para datos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner el HDD viejo en el caddy y dejar Windows en el SSD principal sin formatear el HDD?",
+      "answer": "Sí, pero ten cuidado en el primer arranque: al tener dos discos con Windows instalado, la BIOS podría intentar arrancar desde el HDD antiguo o generar conflicto en Windows Boot Manager. Lo ideal es arrancar primero solo con el SSD nuevo en la bahía principal para confirmar que todo funciona, y luego insertar el caddy con el HDD para formatear sus particiones antiguas desde Windows."
+    },
+    {
+      "question": "¿Por qué mi portátil no se apaga del todo tras instalar un caddy DVD?",
+      "answer": "Es un síntoma clásico en portátiles HP, Lenovo y Acer antiguos debido a una señal eléctrica en el pin de diagnóstico del puerto Slimline SATA. Muchos caddies de calidad incluyen un pequeño interruptor físico de 2 o 3 posiciones en la placa trasera: apaga el equipo, cambia el interruptor de posición y el apagado volverá a funcionar con normalidad."
+    },
+    {
+      "question": "¿Un HDD mecánico sufre vibraciones o se calienta demasiado dentro de un caddy?",
+      "answer": "Los caddies de aluminio disipan bastante bien el calor pasivo de un disco duro de 5.400 rpm, que apenas consume 1,5-2 W. Para evitar vibraciones molestas en el teclado, asegúrate de colocar los 4 tornillos laterales de fijación que sujetan el HDD al chasis del caddy y ajusta las pestañas plásticas si el adaptador las incluye."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

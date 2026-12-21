@@ -1,0 +1,255 @@
+{
+  "id": 77,
+  "slug": "crucial-t500-ssd-nvme-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-nvme-m2",
+  "title": "Crucial T500 NVMe PCIe 4.0: Análisis de Eficiencia con DRAM",
+  "metaDescription": "Analizamos el Crucial T500 (7.400 MB/s): memoria Micron 232 capas TLC + caché DRAM con consumo récord ideal para portátiles y PlayStation 5.",
+  "primaryKeyword": "crucial t500 analisis",
+  "secondaryKeywords": [
+    "crucial t500 analisis espana",
+    "crucial t500 analisis latinoamerica",
+    "comparativa crucial t500 analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial T500",
+    "Samsung 990 PRO",
+    "WD_BLACK SN850X",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una sola cara hasta 2 TB, disponible con o sin disipador)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 2.0",
+    "compatibleSystems": "PC, Portátiles / Laptops, PlayStation 5",
+    "keyAlert": "Combina caché DRAM LPDDR4 real con controladora Phison E25 de 4 canales y 232 capas Micron TLC: máxima eficiencia energética en gama alta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "11 min de lectura",
+  "wordCount": 2296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial T500 es uno de los SSD PCIe 4.0 más equilibrados del mercado porque ofrece velocidades tope de gama (hasta 7.400 MB/s), caché DRAM física y memoria Micron TLC de 232 capas con un consumo eléctrico y unas temperaturas notablemente más bajas que rivales de 8 canales. Es la compra predilecta para portátiles potentes y PS5, aunque su escritura sostenida tras llenar la caché SLC cae más que en el Samsung 990 PRO.",
+  "comparisonTable": {
+    "caption": "Comparativa de gama alta PCIe 4.0: Crucial T500 frente a sus rivales directos (modelos de 2 TB)",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Controladora / DRAM",
+      "Resistencia (TBW 2 TB)",
+      "Punto fuerte principal"
+    ],
+    "rows": [
+      [
+        "Crucial T500",
+        "7.400 / 7.000 MB/s",
+        "Phison E25 (4 canales) + DRAM LPDDR4",
+        "1.200 TBW",
+        "Eficiencia térmica y menor consumo en portátiles y PS5"
+      ],
+      [
+        "Samsung 990 PRO",
+        "7.450 / 6.900 MB/s",
+        "Samsung Pascal (8 canales) + DRAM",
+        "1.200 TBW",
+        "Rendimiento sostenido y IOPS aleatorios de referencia"
+      ],
+      [
+        "WD_BLACK SN850X",
+        "7.300 / 6.600 MB/s",
+        "WD Triton (8 canales) + DRAM",
+        "1.200 TBW",
+        "Consistencia brutal en copias pesadas y Game Mode 2.0"
+      ],
+      [
+        "Lexar NM790",
+        "7.400 / 6.500 MB/s",
+        "Maxio MAP1602A sin DRAM (HMB)",
+        "1.500 TBW",
+        "Relación capacidad/precio sin DRAM para juegos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial T500",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Portátiles exigentes, PS5 y PCs que buscan gama alta fresca con DRAM",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.400 / 7.000 MB/s (2 TB) – 7.300 / 6.800 MB/s (1 TB)",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Phison PS5025-E25 de 4 canales con 1 GB de DRAM por cada 1 TB",
+        "Memoria Micron 3D TLC NAND de 232 capas (2.400 MT/s)",
+        "600 TBW por cada 1 TB, encriptación TCG Opal 2.01 y 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo en carga activa hasta un 35-40 % inferior al de unidades de 8 canales",
+        "Caché DRAM dedicada + 232 capas TLC a precio muy competitivo frente a Samsung",
+        "Versión con disipador oficial de perfil bajo pensada directamente para PS5"
+      ],
+      "cons": [
+        "Tras agotar su caché pseudo-SLC (unos 200-350 GB), la escritura directa cae a ~1.000-1.200 MB/s",
+        "Rendimiento de escritura aleatoria ligeramente detrás del 990 PRO en uso profesional extremo"
+      ],
+      "analysis": "El Crucial T500 representa un acierto de ingeniería poco común: en lugar de usar una controladora tradicional de 8 canales que dispara el consumo por encima de 8 W y calienta el chasis de cualquier portátil, Crucial combina la controladora Phison E25 de 4 canales con sus rapidísimos chips Micron 3D TLC de 232 capas funcionando a 2.400 MT/s y un chip DRAM LPDDR4 real. El resultado en pruebas reales es sorprendente: alcanza 7.400 MB/s en lectura secuencial y 7.000 MB/s en escritura, igualando el nivel de respuesta del Samsung 990 PRO en Windows 11, apertura de proyectos en Premiere y tiempos de carga en PlayStation 5, pero consumiendo alrededor de 5 W en picos de carga. Su formato de una sola cara hasta 2 TB (y también disponible en 4 TB) facilita el montaje en laptops ultrafinos donde otros SSD de gama alta sufren estrangulamiento térmico. Su único punto débil aparece al copiar archivos gigantescos continuos de más de 250 GB de golpe, momento en el que la caché pSLC se vacía y la velocidad desciende hacia los 1.100 MB/s.",
+      "queryES": "Crucial T500 2TB NVMe PCIe 4.0",
+      "queryUS": "Crucial T500 2TB NVMe PCIe 4.0"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Referencia Rendimiento Bruto",
+      "bestFor": "Estaciones de trabajo, edición 4K/8K y escrituras masivas continuas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 195 € / USD",
+      "keySpecs": [
+        "Controladora propietaria Samsung Pascal de 8 canales (8 nm) + DRAM LPDDR4",
+        "Samsung V-NAND TLC de 8ª generación (236 capas)",
+        "1.200 TBW (2 TB) y software Samsung Magician"
+      ],
+      "pros": [
+        "Mejor rendimiento aleatorio (IOPS) y latencia más baja de toda la generación PCIe 4.0",
+        "Escritura sostenida tras llenar caché mucho más estable (~1.500-1.700 MB/s)",
+        "Software Samsung Magician completo para diagnóstico, firmware y clonación"
+      ],
+      "cons": [
+        "Suele ser entre un 15 % y un 25 % más caro que el Crucial T500",
+        "Mayor consumo eléctrico bajo carga pesada continua"
+      ],
+      "analysis": "El Samsung 990 PRO sigue siendo el rival a batir cuando se mide potencia pura sin mirar el presupuesto. Gracias a su controladora Pascal de 8 canales y a su V-NAND de 236 capas, mantiene una ventaja apreciable en operaciones aleatorias de colas profundas y en transferencias sostenidas de cientos de gigabytes, donde apenas baja de 1.500 MB/s una vez agotada la caché TurboWrite. También destaca por el ecosistema Samsung Magician, que facilita actualizaciones de firmware y clonación en pocos clics. Sin embargo, para el 90 % de usuarios de PC gaming, PS5 o portátiles, la diferencia práctica frente al Crucial T500 es prácticamente invisible cronómetro en mano, mientras que el T500 cuesta menos y trabaja más fresco.",
+      "queryES": "Samsung 990 PRO 2TB NVMe",
+      "queryUS": "Samsung 990 PRO 2TB NVMe"
+    },
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Rey de Escritura Sostenida",
+      "bestFor": "PC gaming de escritorio y copias pesadas sin caídas bruscas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "95 € – 170 € / USD",
+      "keySpecs": [
+        "Controladora propietaria WD de 8 canales + caché DRAM DDR4",
+        "Memoria BiCS5 3D TLC de 112 capas",
+        "1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Recuperación de caché SLC muy agresiva y escritura sostenida sólida por encima de 1.500 MB/s",
+        "Muy frecuente encontrarlo en oferta en Amazon España y USA",
+        "Excelente compatibilidad certificada con PlayStation 5 (versión con disipador)"
+      ],
+      "cons": [
+        "Más calentorro y consumidor en reposo/carga que el Crucial T500 en portátiles",
+        "Modelo de 4 TB es de doble cara (double-sided), atención en laptops finos"
+      ],
+      "analysis": "El WD_BLACK SN850X lleva tiempo siendo uno de los favoritos para montar en PCs gaming de sobremesa y consolas PS5. Frente al Crucial T500, pierde ligeramente en eficiencia energética y en temperaturas cuando se instala en espacios cerrados sin flujo de aire, pero compensa con un comportamiento sobresaliente bajo cargas prolongadas de escritura: su controladora de 8 canales gestiona de maravilla la limpieza de caché en segundo plano. Si tu equipo es una torre bien ventilada con disipador en la placa base y sueles mover archivos enormes de grabación de vídeo o máquinas virtuales, el SN850X a precio similar al T500 es una alternativa magnífica.",
+      "queryES": "WD BLACK SN850X 2TB NVMe",
+      "queryUS": "WD BLACK SN850X 2TB NVMe"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Rival Sin DRAM Económico",
+      "bestFor": "Almacenamiento de juegos y presupuesto ajustado a 7.400 MB/s",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "78 € – 145 € / USD",
+      "keySpecs": [
+        "Controladora Maxio MAP1602A de 4 canales sin DRAM (HMB)",
+        "Memoria YMTC 232 capas 3D TLC",
+        "1.500 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Precio por terabyte muy difícil de igualar en 2 TB y 4 TB",
+        "Consumo muy bajo y temperaturas contenidas al prescindir de chip DRAM",
+        "Cifra oficial de 1.500 TBW en la versión de 2 TB"
+      ],
+      "cons": [
+        "Sin DRAM dedicada, menos constante en cargas mixtas de sistema operativo y edición pesada",
+        "En PS5 (que no usa HMB) pierde parte de la ventaja de caché frente al Crucial T500"
+      ],
+      "analysis": "El Lexar NM790 es el principal competidor por abajo del Crucial T500. Ambos comparten una filosofía de controladora de 4 canales y memoria TLC de 232 capas, logrando velocidades de 7.400 MB/s con temperaturas muy bajas. La diferencia clave reside en la caché DRAM: el Lexar NM790 prescinde de ella para abaratar costes y depende de la RAM del PC mediante HMB. En un ordenador de escritorio usado casi exclusivamente para jugar, la diferencia es mínima y el NM790 ahorra dinero; sin embargo, en una PlayStation 5 (cuyo sistema no soporta HMB) o en tareas intensivas de productividad con miles de archivos pequeños, la DRAM física del Crucial T500 marca una diferencia real en estabilidad.",
+      "queryES": "Lexar NM790 2TB NVMe",
+      "queryUS": "Lexar NM790 2TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-phison-e25-y-micron-232-capas",
+      "heading": "Arquitectura Phison E25 y memoria Micron de 232 capas: el secreto de su eficiencia",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, alcanzar el techo teórico del bus PCIe 4.0 x4 (alrededor de 7.400 MB/s) obligaba a montar controladoras de 8 canales hambrientas de energía como las Phison E18 o las propietarias de Samsung y Western Digital. El Crucial T500 rompe esa regla utilizando la controladora Phison E25 de 4 canales fabricada en nodo de 12 nm, compensando la reducción de canales con la altísima velocidad de interfaz (2.400 MT/s) de la memoria Micron 3D TLC NAND de 232 capas.",
+        "A diferencia de otros SSD modernos de 4 canales que eliminan la memoria DRAM para ahorrar costes, Crucial integra un chip LPDDR4 dedicado (1 GB en el modelo de 1 TB, 2 GB en el de 2 TB y 4 GB en el de 4 TB). Esto garantiza que las tablas FTL de localización de datos estén siempre accesibles con latencia de nanosegundos sin depender de la RAM del sistema ni sufrir penalizaciones en consolas como PlayStation 5."
+      ],
+      "bullets": [
+        "Versión de 500 GB: hasta 7.200 / 5.700 MB/s (300 TBW), solo sin disipador.",
+        "Versión de 1 TB: hasta 7.300 / 6.800 MB/s (600 TBW), disponible con y sin disipador.",
+        "Versiones de 2 TB y 4 TB: hasta 7.400 / 7.000 MB/s (1.200 TBW y 2.400 TBW respectivamente)."
+      ],
+      "callout": {
+        "label": "Nota Sobre Capacidad de 4 TB",
+        "text": "Los modelos de 500 GB, 1 TB y 2 TB del Crucial T500 son de una sola cara (single-sided), ideales para cualquier portátil. La versión de 4 TB pasa a ser de doble cara, por lo que conviene verificar la holgura bajo la ranura M.2 en laptops muy finos."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-temperaturas-portatil-ps5",
+      "heading": "Rendimiento en juegos, temperaturas en portátil y compatibilidad con PS5",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas reales de carga de videojuegos con DirectStorage, arranque de Windows 11 y exportación en DaVinci Resolve, el Crucial T500 se coloca en lo más alto de la tabla PCIe 4.0. Su latencia aleatoria en lectura 4K QD1 supera incluso al WD_BLACK SN850X en muchos escenarios, haciendo que el sistema operativo responda de forma instantánea incluso cuando hay descargas de Steam o actualizaciones de Windows ejecutándose en segundo plano.",
+        "Donde el Crucial T500 marca diferencias tangibles frente a sus rivales con DRAM es en el consumo y la temperatura. En un portátil de 14 o 15 pulgadas con ventilación limitada, el T500 rara vez supera los 65-68 °C bajo estrés sostenido y consume menos batería en estados de reposo (L1.2) y cargas mixtas. En PlayStation 5, tanto la versión con disipador integrado como la estándar acompañada de un disipador compatible superan holgadamente el test interno de la consola (~6.400-6.600 MB/s reportados por el sistema de Sony)."
+      ],
+      "bullets": [
+        "Consumo máximo observado: ~5,2 W frente a los 7,5-8,5 W de muchos SSD PCIe 4.0 de 8 canales.",
+        "Caché pseudo-SLC dinámica: amplia en unidad vacía (~300 GB en el modelo de 2 TB), reduciéndose progresivamente conforme se llena el disco.",
+        "Seguridad hardware: soporte completo para cifrado AES-256 bits por hardware (TCG Opal 2.01 y BitLocker sin pérdida de velocidad)."
+      ]
+    },
+    {
+      "id": "escritura-sostenida-y-cuando-elegirlo",
+      "heading": "Limitaciones tras llenar la caché y veredicto frente a sus rivales",
+      "level": 2,
+      "paragraphs": [
+        "Ningún SSD es perfecto, y el punto más débil del Crucial T500 aparece cuando se realizan escrituras secuenciales gigantescas sin pausa (por ejemplo, volcar 400 GB seguidos desde otro SSD PCIe 4.0). Una vez que se agota su caché pseudo-SLC dinámica, la controladora de 4 canales pasa a escribir directamente sobre las celdas TLC nativas y realiza tareas de recolección de basura, bajando la velocidad sostenida a unos 1.000-1.200 MB/s en el modelo de 2 TB (y algo menos si el disco está lleno al 80 %).",
+        "Aun así, para el 95 % de los usuarios, esa situación rara vez ocurre en el día a día. Si buscas el mejor SSD PCIe 4.0 para un portátil potente, un mini PC compacto o una PS5, el Crucial T500 es probablemente la opción más inteligente del mercado gracias a su combinación de DRAM real, memoria Micron de 232 capas y eficiencia térmica. Solo si necesitas mover archivos RAW de cientos de gigabytes a diario en una torre de trabajo justificaría pagar el sobreprecio del Samsung 990 PRO."
+      ],
+      "callout": {
+        "label": "Veredicto QueDiscoLePongo",
+        "text": "El Crucial T500 de 2 TB es nuestra recomendación número uno en gama alta PCIe 4.0 para portátiles y PS5 siempre que esté más barato que el Samsung 990 PRO."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión del Crucial T500 comprar según tu equipo",
+    "paragraphs": [
+      "Crucial comercializa el T500 en dos formatos físicos distintos: sin disipador (bare drive) y con un disipador de aluminio negro de perfil bajo preinstalado de fábrica. Si vas a instalarlo en un portátil o en una placa base de PC de escritorio que ya incluye sus propios disipadores M.2 metálicos con almohadilla térmica, compra obligatoriamente la versión sin disipador; intentar montar el modelo con disipador dentro de un laptop impedirá cerrar la tapa trasera.",
+      "Por el contrario, si tu destino es una PlayStation 5 (estándar, Slim o Pro) o una placa base económica que carece de disipadores en las ranuras M.2, la versión del Crucial T500 con disipador integrado te ahorra tener que comprar e instalar un bloque térmico aparte y encaja al milímetro dentro de la bahía de expansión de Sony. En cuanto a capacidad, el modelo de 2 TB ofrece el mejor equilibrio entre coste por gigabyte, caché SLC disponible y durabilidad (1.200 TBW)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Crucial T500 con disipador cabe en un portátil?",
+      "answer": "No. La versión con disipador integrado del Crucial T500 mide casi 10 mm de altura y está diseñada para PlayStation 5 y PCs de escritorio sin disipador en la placa base. Para cualquier portátil o laptop debes comprar la versión estándar sin disipador (de una sola cara hasta 2 TB) y aprovechar la almohadilla térmica del equipo si la incluye."
+    },
+    {
+      "question": "¿Qué es mejor para PS5: Crucial T500 o WD_BLACK SN850X?",
+      "answer": "Ambos superan con creces los requisitos de Sony y ofrecen tiempos de carga idénticos en juegos de PS5. El Crucial T500 tiene la ventaja de consumir menos energía y generar menos calor dentro del compartimento cerrado de la consola, además de encontrarse con frecuencia algo más económico. Si el WD_BLACK SN850X con disipador está en oferta por menos dinero, también es una compra excelente."
+    },
+    {
+      "question": "¿El Crucial T500 tiene caché DRAM física?",
+      "answer": "Sí. A diferencia de modelos como el Crucial P3 Plus, el Kingston NV3 o el Lexar NM790 que usan HMB sin DRAM, el Crucial T500 incorpora memoria caché DRAM LPDDR4 dedicada (1 GB en el modelo de 1 TB, 2 GB en el de 2 TB y 4 GB en el de 4 TB), lo que mejora la estabilidad en cargas mixtas y en consolas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 166,
+  "slug": "por-que-disco-1tb-muestra-931gb-windows-tb-vs-tib",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Por Qué un Disco de 1 TB Muestra 931 GB en Windows (TB vs TiB)",
+  "metaDescription": "Explicación sencilla del sistema decimal (base 10) de los fabricantes frente al sistema binario (base 2) de Windows y tabla real hasta 20 TB.",
+  "primaryKeyword": "por que disco 1tb muestra 931gb windows",
+  "secondaryKeywords": [
+    "por que disco 1tb muestra 931gb windows paso a paso",
+    "por que disco 1tb muestra 931gb windows espana latinoamerica",
+    "guia por que disco 1tb"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "Seagate BarraCuda 3.5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Aplica a todos los HDD 3.5\", HDD 2.5\", SSD SATA, M.2 NVMe y USB",
+    "interfaceBus": "Estándar SI Decimal (1 TB = 10^12 B) vs IEC Binario (1 TiB = 2^40 B)",
+    "compatibleSystems": "Windows 10/11, macOS, Linux, PS5, Xbox y NAS",
+    "keyAlert": "No es un defecto de fábrica ni un disco falso: Windows calcula en gibibytes (GiB) binarios pero sigue mostrando la etiqueta clásica «GB»"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un disco duro o SSD de 1 TB muestra 931 GB en Windows porque los fabricantes miden la capacidad en sistema decimal (1 TB = 1.000.000.000.000 bytes, base 10), mientras que Windows la calcula en sistema binario (1 GiB = 1.073.741.824 bytes, base 2), aunque siga escribiendo «GB» en pantalla. Dividir un billón de bytes entre 1.024 tres veces da exactamente 931,32 GiB.",
+  "products": [
+    {
+      "name": "WD Elements Portable",
+      "badge": "Ejemplo Disco Externo",
+      "bestFor": "Copias de seguridad portátiles en PC y Mac sin alimentación externa",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A, 5 Gbps)",
+      "speedReadWrite": "120 – 130 MB/s",
+      "priceRange": "55 € – 135 € / $52 – $125 USD",
+      "keySpecs": [
+        "Capacidades comerciales de 1 TB (931 GiB) hasta 5 TB (4,54 TiB)",
+        "Formateado de fábrica en NTFS para Windows",
+        "Diseño compacto de 2,5\" alimentado por USB"
+      ],
+      "pros": [
+        "Plug & Play inmediato en Windows sin formatear",
+        "Bajo consumo eléctrico compatible con casi cualquier puerto USB 3.0",
+        "Precio por terabyte muy ajustado para copias de seguridad"
+      ],
+      "cons": [
+        "Velocidad mecánica limitada frente a un SSD externo",
+        "Requiere formateo a exFAT para escribir archivos desde macOS sin software adicional"
+      ],
+      "analysis": "El WD Elements Portable es uno de los discos donde más usuarios descubren por primera vez esta diferencia matemática: al conectar la versión de 1 TB en Windows, el Explorador de archivos muestra 931 GB disponibles, y en el modelo de 2 TB marca 1,81 TB. Al venir formateado en NTFS, apenas reserva unos pocos megabytes para la tabla maestra de archivos ($MFT), por lo que la diferencia del 7 % responde íntegramente a la conversión entre terabytes decimales y tebibytes binarios.",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable external hard drive"
+    },
+    {
+      "name": "Seagate BarraCuda 3.5",
+      "badge": "Ejemplo Disco Interno PC",
+      "bestFor": "Ampliar almacenamiento masivo en PC de escritorio con bahía de 3,5\"",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "180 – 210 MB/s",
+      "priceRange": "55 € – 175 € / $50 – $165 USD",
+      "keySpecs": [
+        "Disponible en 1 TB, 2 TB, 4 TB y 8 TB (7,27 TiB reales en Windows)",
+        "Caché de hasta 256 MB según capacidad",
+        "Factor de forma estándar 3,5 pulgadas para sobremesa"
+      ],
+      "pros": [
+        "Excelente relación capacidad-precio para bibliotecas de juegos, fotos y vídeo",
+        "Fácil instalación en cualquier torre ATX o micro-ATX con cable SATA",
+        "Altas velocidades secuenciales para ser un disco mecánico"
+      ],
+      "cons": [
+        "Las versiones de 2 TB a 8 TB actuales emplean grabación SMR, más lenta en escrituras sostenidas",
+        "No recomendado para funcionar 24/7 dentro de un NAS en RAID"
+      ],
+      "analysis": "En discos internos de gran capacidad como el Seagate BarraCuda 3.5 de 4 TB u 8 TB, el salto entre la cifra de la etiqueta y la que reporta Windows se vuelve aún más llamativo. Un BarraCuda de 4 TB aparece en el Administrador de discos de Windows como 3.726 GB (3,63 TB), mientras que el modelo de 8 TB marca 7,27 TB reales. Es exactamente la misma proporción matemática del 9,09 % aplicada a unidades de varios terabytes.",
+      "queryES": "Seagate BarraCuda 3.5 disco duro interno",
+      "queryUS": "Seagate BarraCuda 3.5 internal hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-matematica-detras-de-931-gb",
+      "heading": "La matemática exacta: por qué 1 TB se convierte en 931 GB",
+      "level": 2,
+      "paragraphs": [
+        "La confusión nace de que la industria del almacenamiento y los sistemas operativos tradicionales usan el mismo nombre («gigabyte» y «terabyte») para referirse a dos unidades matemáticas distintas. Los fabricantes de discos duros, SSD, tarjetas SD y memorias USB utilizan el Sistema Internacional de Unidades (SI), basado en potencias de 10. Para ellos, un kilobyte son 1.000 bytes, un megabyte son 1.000.000 de bytes, un gigabyte equivale a 1.000.000.000 de bytes y un terabyte son exactamente 1.000.000.000.000 bytes (un billón español).",
+        "En cambio, la memoria RAM y el sistema operativo Windows trabajan históricamente en base binaria (potencias de 2), donde cada salto multiplica por 1.024 en lugar de por 1.000. Aunque la Comisión Electrotécnica Internacional (IEC) creó en 1998 los términos «kibibyte» (KiB), «mebibyte» (MiB), «gibibyte» (GiB) y «tebibyte» (TiB) para evitar este malentendido, Windows siguió mostrando las siglas «GB» y «TB» en el Explorador de archivos."
+      ],
+      "bullets": [
+        "Paso 1: Un disco de 1 TB contiene 1.000.000.000.000 bytes reales.",
+        "Paso 2: Dividimos entre 1.024 para pasar a KiB = 976.562.500 KiB.",
+        "Paso 3: Dividimos entre 1.024 para pasar a MiB = 953.674,31 MiB.",
+        "Paso 4: Dividimos entre 1.024 para pasar a GiB = 931,32 GiB (lo que Windows llama «931 GB»)."
+      ],
+      "callout": {
+        "label": "Regla Rápida de Cálculo",
+        "text": "Para saber cuánto espacio verá Windows en cualquier unidad nueva, multiplica los terabytes de la caja por 0,9095 (en discos de TB) o multiplica los gigabytes por 0,9313 (en unidades de GB)."
+      }
+    },
+    {
+      "id": "tabla-capacidad-real-windows-hasta-20tb",
+      "heading": "Tabla de capacidad real en Windows: desde 250 GB hasta 20 TB",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto mayor es la capacidad del disco duro o SSD que compras, más grande parece la «pérdida» de gigabytes en cifras absolutas, aunque el porcentaje es siempre constante. Un SSD de 500 GB muestra 465 GB en Windows, mientras que un disco NAS de 20 TB muestra 18,19 TB reales antes de formatear o crear volúmenes RAID."
+      ],
+      "table": {
+        "caption": "Conversión exacta de capacidad comercial (TB decimales) a espacio real en Windows (TiB/GiB binarios)",
+        "headers": [
+          "Capacidad en la caja (Base 10)",
+          "Bytes reales exactos",
+          "Espacio mostrado en Windows (Base 2)",
+          "Diferencia numérica aparente"
+        ],
+        "rows": [
+          [
+            "250 GB",
+            "250.000.000.000 B",
+            "232,8 GB (232,8 GiB)",
+            "17,2 GB menos (-6,87 %)"
+          ],
+          [
+            "500 GB",
+            "500.000.000.000 B",
+            "465,6 GB (465,6 GiB)",
+            "34,4 GB menos (-6,87 %)"
+          ],
+          [
+            "1 TB (1.000 GB)",
+            "1.000.000.000.000 B",
+            "931,3 GB (931,3 GiB)",
+            "68,7 GB menos (-6,87 %)"
+          ],
+          [
+            "2 TB",
+            "2.000.000.000.000 B",
+            "1,81 TB / 1.862 GB",
+            "138 GB menos (-9,09 % en TB)"
+          ],
+          [
+            "4 TB",
+            "4.000.000.000.000 B",
+            "3,63 TB / 3.725 GB",
+            "275 GB menos (-9,09 % en TB)"
+          ],
+          [
+            "8 TB",
+            "8.000.000.000.000 B",
+            "7,27 TB / 7.450 GB",
+            "550 GB menos (-9,09 % en TB)"
+          ],
+          [
+            "12 TB",
+            "12.000.000.000.000 B",
+            "10,91 TB / 11.175 GB",
+            "825 GB menos (-9,09 % en TB)"
+          ],
+          [
+            "16 TB",
+            "16.000.000.000.000 B",
+            "14,55 TB / 14.901 GB",
+            "1,45 TB menos (-9,09 % en TB)"
+          ],
+          [
+            "20 TB",
+            "20.000.000.000.000 B",
+            "18,19 TB / 18.626 GB",
+            "1,81 TB menos (-9,09 % en TB)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "windows-vs-macos-linux-y-consolas",
+      "heading": "Por qué en Mac sí ves 1 TB y en Windows ves 931 GB",
+      "level": 2,
+      "paragraphs": [
+        "Si conectas exactamente el mismo disco externo de 1 TB a un MacBook con macOS, el Finder te mostrará «1 TB» (o 999,8 GB disponibles). Esto no significa que Apple te regale más espacio ni que el disco cambie de tamaño al cambiar de ordenador: simplemente, desde Mac OS X 10.6 Snow Leopard (2009), Apple adoptó el estándar decimal en base 10 para que el Finder coincidiera con lo impreso en las cajas de los discos duros.",
+        "En el ecosistema Linux, la mayoría de herramientas gráficas modernas como GNOME Disks muestran explícitamente las unidades «TB» (decimal) o «TiB» (binario) sin ambigüedades, mientras que utilidades de consola como df permiten elegir entre df -h (base 2) y df -H (base 10). Por su parte, consolas como PS5 y Xbox Series X|S también suelen reportar el espacio en base binaria o descontando la partición reservada del sistema operativo, motivo por el que una PS5 de «825 GB» deja unos 667 GB libres para juegos."
+      ]
+    },
+    {
+      "id": "otros-factores-espacio-ocupado",
+      "heading": "Otros factores que restan algunos megabytes o gigabytes reales",
+      "level": 2,
+      "paragraphs": [
+        "Además de la diferencia matemática entre TB y TiB, un disco recién formateado nunca muestra el 100 % de esos 931,32 GiB libres por dos motivos técnicos legítimos:",
+        "En primer lugar, el sistema de archivos (NTFS, exFAT, APFS o ext4) reserva una pequeña fracción del espacio para su propia estructura de metadatos: la tabla de asignación de archivos, el registro diario (journaling) y los permisos de seguridad. En un disco de 1 TB en NTFS esto suele consumir apenas unos cientos de megabytes. En segundo lugar, si el disco contiene la instalación de Windows, las particiones ocultas de arranque EFI, recuperación (WinRE) y el archivo de paginación o hibernación ocuparán entre 25 GB y 50 GB adicionales."
+      ],
+      "bullets": [
+        "Comprueba la capacidad bruta en Windows abriendo «Administración de discos» (clic derecho en el botón Inicio): verás el tamaño total de la unidad física en GiB.",
+        "Si un disco nuevo de «1 TB» aparece en Administración de discos con mucho menos de 931 GB (por ejemplo 500 GB o 120 GB), revisa si hay espacio «No asignado» o si se trata de una unidad falsificada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me han estafado si mi disco duro de 1 TB solo tiene 931 GB en Windows?",
+      "answer": "No, es completamente normal en todos los discos duros, SSD y pendrives legítimos del mundo. Los 931 GB que muestra Windows equivalen exactamente a 1.000.000.000.000 bytes (1 TB decimal) expresados en gigabytes binarios (GiB)."
+    },
+    {
+      "question": "¿Por qué un disco de 2 TB muestra 1,81 TB y no 1,86 TB?",
+      "answer": "Porque 2 billones de bytes divididos entre 1.024 tres veces dan 1.862,6 GiB (1,862 gigabytes binarios), pero al dividir una cuarta vez entre 1.024 para expresarlo en terabytes binarios (TiB), el resultado es 1,8189 TiB, que Windows redondea a 1,81 TB."
+    },
+    {
+      "question": "¿Se puede hacer algo para recuperar esos 69 GB que faltan?",
+      "answer": "No hay nada que recuperar porque no han desaparecido: los mil millones de bytes están ahí físicamente y puedes llenarlos por completo. Si conectas el mismo disco a un Mac o a una utilidad que mida en base 10, verás que marca exactamente 1 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": 283,
+  "slug": "mejores-ssd-m2-2242-lenovo-thinkpad-legion-go",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD M.2 2242 (42 mm) para Lenovo, Legion Go y Mini PCs",
+  "metaDescription": "Selección de discos nativos M.2 2242 y combos 2230+extensor verificados para ThinkPad, IdeaPad Slim, Legion Go y ultrabooks compactos.",
+  "primaryKeyword": "mejores ssd m2 2242 nvme",
+  "secondaryKeywords": [
+    "mejores ssd m2 2242 nvme espana",
+    "mejores ssd m2 2242 nvme latinoamerica",
+    "comparativa mejores ssd m2 2242 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Corsair MP600 Micro 2242",
+    "Sabrent Rocket 2242",
+    "Transcend MTE400S 2242",
+    "WD_BLACK SN770M"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2242 (22 x 42 mm) y M.2 2230 + Extensor 2242",
+    "interfaceBus": "PCIe 4.0 x4 y PCIe 3.0 x4 NVMe (M-Key)",
+    "compatibleSystems": "Lenovo Legion Go, ThinkPad, IdeaPad Slim, Mini PCs",
+    "keyAlert": "Legion Go y muchos ThinkPad finos solo admiten SSD de una sola cara (Single-Sided): evita unidades 2242 de doble cara gruesas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 2059,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para actualizar una Lenovo Legion Go o un portátil ThinkPad/IdeaPad moderno con ranura de 42 mm, el Corsair MP600 Micro 2242 es la opción nativa más rápida y equilibrada en PCIe 4.0 de una sola cara. Si buscas el mejor equilibrio en 2 TB o mayor disponibilidad en Amazon, combinar el WD_BLACK SN770M (2230) con un adaptador extensor a 2242 ofrece un rendimiento superior y temperaturas más contenidas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 2242 nativos y combos 2230+extensor",
+    "headers": [
+      "Modelo",
+      "Formato Real",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Caras (PCB)",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Corsair MP600 Micro 2242",
+        "2242 nativo",
+        "PCIe 4.0 x4",
+        "5.100 / 4.300 MB/s",
+        "Una cara (Single-Sided)",
+        "Lenovo Legion Go y laptops PCIe 4.0"
+      ],
+      [
+        "WD_BLACK SN770M (+ extensor)",
+        "2230 + extensor 2242",
+        "PCIe 4.0 x4",
+        "5.150 / 4.900 MB/s",
+        "Una cara (Single-Sided)",
+        "Hasta 2 TB con máxima fiabilidad gaming"
+      ],
+      [
+        "Sabrent Rocket 2242",
+        "2242 nativo",
+        "PCIe 4.0 x4 / 3.0",
+        "5.000 / 4.200 MB/s",
+        "Doble cara en 2 TB+",
+        "Mini PCs y laptops con hueco trasero"
+      ],
+      [
+        "Transcend MTE400S 2242",
+        "2242 nativo",
+        "PCIe 3.0 x4",
+        "2.000 / 1.700 MB/s",
+        "Una cara (Single-Sided)",
+        "ThinkPad antiguos, NAS y Mini PCs fríos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Corsair MP600 Micro 1 TB / 2 TB (M.2 2242)",
+      "badge": "Mejor 2242 Nativo PCIe 4.0",
+      "bestFor": "Lenovo Legion Go, IdeaPad Slim y ThinkPad modernos con bahía M.2 2242 de una sola cara",
+      "interfaceSpec": "M.2 2242 PCIe 4.0 x4 NVMe 1.4 (Single-Sided)",
+      "speedReadWrite": "5.100 / 4.300 MB/s",
+      "priceRange": "95 € – 185 € / USD",
+      "keySpecs": [
+        "Controladora Phison E21T sin DRAM con soporte HMB y memoria 3D TLC NAND",
+        "Diseño ultradelgado de una sola cara (2,4 mm de grosor) compatible con Legion Go",
+        "Resistencia de hasta 600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Encaja directo en ranuras 2242 sin necesidad de adaptadores ni extensores metálicos",
+        "Diseño single-sided que no presiona los componentes bajo el SSD en consolas portátiles",
+        "Memoria TLC real con excelente estabilidad en cargas largas de juegos y Windows"
+      ],
+      "cons": [
+        "En sesiones muy largas de escritura continua dentro de la Legion Go puede calentarse si no se conserva la lámina térmica original",
+        "El stock de la versión de 2 TB fluctúa en Amazon frente a modelos 2230"
+      ],
+      "analysis": "El Corsair MP600 Micro fue diseñado pensando específicamente en el vacío que existía en el formato M.2 2242 PCIe 4.0 de una sola cara. Hasta su llegada, la mayoría de los SSD 2242 rápidos eran de doble cara —incompatibles con la Lenovo Legion Go y varios ultrabooks Lenovo— o modelos PCIe 3.0 lentos. Gracias a la controladora Phison E21T de bajo consumo y memoria 3D TLC, alcanza 5.100 MB/s de lectura sin disparar el consumo eléctrico de la batería. Al ser nativo de 42 mm, solo tienes que retirar el disco original, colocar la funda de blindaje térmico de fábrica si tu equipo la trae y atornillarlo en la posición 2242 sin piezas intermedias.",
+      "queryES": "Corsair MP600 Micro 2242 NVMe",
+      "queryUS": "Corsair MP600 Micro 2242 NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN770M (+ Extensor 2230 a 2242)",
+      "badge": "Mejor Alternativa hasta 2 TB",
+      "bestFor": "Usuarios de Legion Go o ThinkPad que quieren 2 TB de marca top con extensor de 42 mm",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe + bracket extensor a M.2 2242",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "105 € – 210 € / USD",
+      "keySpecs": [
+        "Controladora propia Western Digital + memoria Kioxia/WD BiCS5 TLC de alta densidad",
+        "Formato 2230 de una sola cara que se convierte en 2242 con un extensor de 5 euros",
+        "Hasta 1.200 TBW en 2 TB y soporte nCache 4.0 para cargas rápidas de juegos"
+      ],
+      "pros": [
+        "Escritura secuencial superior (4.900 MB/s) y excelente gestión energética",
+        "Al usar un extensor de plástico/PCB, los 12 mm finales quedan vacíos y ayudan a ventilar",
+        "Muy fácil de encontrar en 1 TB y 2 TB en Amazon España y USA"
+      ],
+      "cons": [
+        "Requiere comprar aparte (o en pack) un pequeño adaptador extensor 2230 a 2242",
+        "Un poco más caro por gigabyte que un disco 2280 convencional"
+      ],
+      "analysis": "Aunque el WD_BLACK SN770M es físicamente un SSD M.2 2230 (30 mm), se ha convertido en una de las mejores opciones para ranuras 2242 gracias a un sencillo adaptador extensor de 12 mm que cuesta apenas unos euros en Amazon. ¿Por qué merece la pena? Porque el SN770M monta memoria TLC de altísima calidad de Western Digital en una sola cara, ofrece 5.150 / 4.900 MB/s reales y tiene una disponibilidad mucho más estable en capacidad de 2 TB que los 2242 nativos. Además, si en el futuro cambias a una Steam Deck o ASUS ROG Ally (que usan 2230), solo quitas el extensor y reutilizas el SSD.",
+      "queryES": "WD_BLACK SN770M 2TB NVMe",
+      "queryUS": "WD_BLACK SN770M 2TB NVMe SSD"
+    },
+    {
+      "name": "Sabrent Rocket 2242 NVMe",
+      "badge": "Alta Capacidad para Mini PCs",
+      "bestFor": "Mini PCs, cajas externas compactas y portátiles con espacio libre debajo del conector M.2",
+      "interfaceSpec": "M.2 2242 PCIe 4.0 x4 (o PCIe 3.0 según variante) NVMe",
+      "speedReadWrite": "5.000 / 4.200 MB/s (Gen4)",
+      "priceRange": "110 € – 240 € / USD",
+      "keySpecs": [
+        "Disponible en versiones PCIe 3.0 y PCIe 4.0 en formato nativo de 42 mm",
+        "Incluye licencia gratuita de Acronis True Image for Sabrent para clonar el sistema",
+        "Controladora Phison con sensor térmico y soporte TRIM/SMART completo"
+      ],
+      "pros": [
+        "Buena opción nativa si necesitas capacidades de 2 TB o incluso 4 TB en 42 mm",
+        "Software de clonación incluido para migrar Windows sin reinstalar",
+        "Rendimiento sólido en lectura y escritura aleatoria 4K"
+      ],
+      "cons": [
+        "Las variantes de alta capacidad suelen ser de doble cara (double-sided) y NO caben en Legion Go ni en algunos ThinkPad finos",
+        "Precio elevado en comparación con el Corsair MP600 Micro"
+      ],
+      "analysis": "Sabrent fue pionera en fabricar SSD M.2 2242 de gran capacidad cuando casi ninguna marca apostaba por los 42 milímetros. Sus unidades ofrecen un rendimiento muy competitivo y vienen acompañadas de Acronis True Image para facilitar la migración del disco original. Sin embargo, es imprescindible verificar el grosor antes de comprarlo: sus modelos de 2 TB y 4 TB suelen llevar chips NAND por ambas caras del circuito impreso (double-sided). Encajan sin problemas en Mini PCs, placas industriales y ciertos portátiles con ranura M.2 elevada, pero pueden doblar el conector en una Lenovo Legion Go o en un ThinkPad ultradelgado.",
+      "queryES": "Sabrent Rocket 2242 NVMe SSD",
+      "queryUS": "Sabrent Rocket 2242 NVMe SSD"
+    },
+    {
+      "name": "Transcend MTE400S M.2 2242",
+      "badge": "Más Fresco para ThinkPad Antiguos",
+      "bestFor": "ThinkPad antiguos (T480/T490/X280 en ranura WWAN o principal), NAS y Mini PCs PCIe 3.0",
+      "interfaceSpec": "M.2 2242 PCIe 3.0 x4 NVMe 1.3 (Single-Sided)",
+      "speedReadWrite": "2.000 / 1.700 MB/s",
+      "priceRange": "45 € – 85 € / USD",
+      "keySpecs": [
+        "Diseño de una sola cara con consumo eléctrico muy bajo y mínima emisión de calor",
+        "Memoria 3D NAND TLC con caché SLC y corrección de errores LDPC",
+        "Ideal para ranuras secundarias o equipos sin flujo de aire activo"
+      ],
+      "pros": [
+        "Apenas se calienta incluso sin disipador en portátiles cerrados",
+        "Precio muy accesible en capacidades de 256 GB, 512 GB y 1 TB",
+        "Compatibilidad probada con BIOS antiguas de Lenovo ThinkPad y Dell"
+      ],
+      "cons": [
+        "Limitado a PCIe 3.0 (~2.000 MB/s), más lento que los Gen4 en Legion Go",
+        "No está pensado para cargas gaming pesadas en PCIe 4.0"
+      ],
+      "analysis": "No todo el mundo busca 5.000 MB/s en una consola portátil. Si quieres ampliar un Lenovo ThinkPad de hace unos años, un portátil empresarial compacto o un Mini PC que funciona como servidor doméstico 24/7, meter un SSD PCIe 4.0 rápido en un chasis sin ventilación dedicada solo añade calor inútil. El Transcend MTE400S trabaja en PCIe 3.0 con un consumo muy contenido y formato de una sola cara, ofreciendo 2.000 MB/s de lectura que superan ampliamente a cualquier SSD SATA, con temperaturas siempre bajo control y un precio muy ajustado.",
+      "queryES": "Transcend MTE400S 2242 NVMe",
+      "queryUS": "Transcend MTE400S 2242 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-m2-2242-single-sided-vs-double-sided",
+      "heading": "El filtro crítico antes de comprar: una cara (Single-Sided) vs doble cara",
+      "level": 2,
+      "paragraphs": [
+        "El formato M.2 2242 mide 22 mm de ancho por 42 mm de largo, exactamente la mitad que un SSD estándar de escritorio (2280). Al haber tan poco espacio en el circuito impreso para colocar la controladora y los chips de memoria NAND, algunos fabricantes optan por soldar chips por ambas caras del SSD (double-sided) para alcanzar 1 TB, 2 TB o 4 TB.",
+        "El problema es que en la Lenovo Legion Go y en portátiles delgados como los ThinkPad X1 Carbon, ThinkPad T14 o IdeaPad Slim, debajo de la ranura M.2 pasan cables planos, módulos Wi-Fi o componentes soldados a la placa base con menos de 1 milímetro de holgura. Si intentas forzar un SSD 2242 de doble cara, el disco quedará arqueado al apretar el tornillo, generando estrés mecánico en las soldaduras o aplastando la tarjeta inalámbrica."
+      ],
+      "bullets": [
+        "Para Lenovo Legion Go: exige siempre un SSD Single-Sided (como el Corsair MP600 Micro o el combo WD_BLACK SN770M 2230 + extensor).",
+        "Para Lenovo ThinkPad en ranura secundaria WWAN: comprueba antes en la ficha técnica de tu modelo exacto si la ranura WWAN admite SSD NVMe (algunos modelos limitan la ranura por lista blanca en BIOS o usan interfaz B+M Key)."
+      ]
+    },
+    {
+      "id": "ssd-2242-nativo-vs-2230-con-extensor",
+      "heading": "SSD 2242 nativo frente a usar un 2230 con adaptador extensor: qué conviene más",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a la popularidad de Steam Deck y ASUS ROG Ally, el mercado de SSD M.2 2230 (30 mm) ha crecido muchísimo más rápido que el de 2242 (42 mm). Esto hace que hoy sea muy fácil encontrar discos 2230 rápidos de 1 TB y 2 TB de marcas como Western Digital, Sabrent o Corsair a mejor precio.",
+        "¿Es seguro usar un extensor de 2230 a 2242? Totalmente, siempre que utilices un extensor rígido de PCB o aluminio atornillado por la parte trasera del disco. El extensor no lleva ningún circuito electrónico ni reduce la velocidad: simplemente alarga físicamente los 12 milímetros que faltan para que la muesca coincida con el tornillo de la posición 2242."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si actualizas una Lenovo Legion Go, conserva siempre la funda metálica adhesiva (EMI/thermal shield) del SSD original de 512 GB y colócala alrededor del nuevo disco para proteger el módulo Wi-Fi inferior de interferencias y calor."
+      }
+    },
+    {
+      "id": "clonar-sistema-o-instalacion-limpia-lenovo",
+      "heading": "Clonar el disco original vs instalar Windows desde cero en Legion Go o ThinkPad",
+      "level": 2,
+      "paragraphs": [
+        "En portátiles Lenovo ThinkPad o IdeaPad, hacer una clonación previa usando una carcasa USB-C NVMe externa (como las basadas en chip RTL9210B) y software gratuito como Macrium Reflect o Hasleo Disk Clone te permite cambiar el disco en 15 minutos conservando todos tus programas y particiones de recuperación.",
+        "En la Lenovo Legion Go también puedes clonar el SSD original con una carcasa USB-C, o bien descargar la imagen oficial de recuperación de Lenovo (Lenovo Digital Download Recovery Service) en un pendrive USB para dejar el nuevo SSD de 1 TB o 2 TB exactamente como viene de fábrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor SSD M.2 2242 para tu dispositivo",
+    "paragraphs": [
+      "Lo primero que debes confirmar antes de abrir la cartera es si tu equipo usa realmente M.2 2242 NVMe (M-Key, una sola muesca) o M.2 2242 SATA antiguo (B+M Key, dos muescas). Muchos portátiles fabricados antes de 2018 utilizaban bahías 2242 exclusivas para SATA III y no reconocen un SSD NVMe PCIe moderno; por el contrario, la Legion Go y los ThinkPad recientes solo aceptan NVMe.",
+      "El segundo factor decisivo es la altura por debajo del PCB: si compras para una consola portátil o un ultrabook fino, limita tu búsqueda a modelos de una sola cara (Single-Sided). En capacidad, 1 TB es el punto dulce actual en relación precio-espacio, pero si piensas instalar varios juegos AAA que superan los 120 GB cada uno, dar el salto a 2 TB mediante el Corsair MP600 Micro o el WD_BLACK SN770M con extensor te evitará volver a abrir el equipo en un par de años. Por último, vigila las temperaturas: evita los adaptadores sin funda térmica si vas a realizar descargas de Steam continuas durante horas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 2280 normal en una Lenovo Legion Go o ThinkPad 2242?",
+      "answer": "No de forma nativa sin modificar la carcasa, ya que un M.2 2280 mide 80 mm de largo y choca con la batería o el chasis en bahías diseñadas para 42 mm. Aunque existen adaptadores artesanales en ángulo para Legion Go, comprometen la refrigeración y pueden presionar la tapa trasera; es mucho más seguro usar un 2242 nativo o un 2230 con extensor."
+    },
+    {
+      "question": "¿Un SSD M.2 2230 con extensor pierde velocidad frente a un 2242 nativo?",
+      "answer": "No pierde absolutamente nada de velocidad. El extensor es simplemente una pieza pasiva de plástico, aluminio o fibra de vidrio que alarga el extremo donde va el tornillo; los pines eléctricos PCIe 4.0 siguen conectándose directamente a la placa base."
+    },
+    {
+      "question": "¿Todos los Lenovo ThinkPad admiten un segundo SSD en la ranura 2242 WWAN?",
+      "answer": "No todos. Mientras que modelos como los ThinkPad T480 o T14 Gen 1 aceptaban ciertos SSD NVMe B+M Key en la ranura del módem 4G/WWAN, en generaciones más recientes Lenovo bloquea el arranque o la detección de discos en el puerto WWAN mediante la BIOS. Verifica siempre la hoja de especificaciones PSREF de tu ThinkPad exacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

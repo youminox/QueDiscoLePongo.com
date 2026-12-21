@@ -1,0 +1,183 @@
+{
+  "id": 68,
+  "slug": "tras-clonar-ssd-grande-solo-muestra-tamano-viejo-extender-volumen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cloné mi Disco a un SSD Más Grande y Falta Espacio: Cómo Extenderlo",
+  "metaDescription": "Cómo mover la partición de recuperación que bloquea el botón 'Extender volumen' en Windows para aprovechar el 100% de tu nuevo 1 TB o 2 TB.",
+  "primaryKeyword": "despues de clonar ssd falta espacio no asignado",
+  "secondaryKeywords": [
+    "despues de clonar ssd falta espacio no asignado paso a paso",
+    "despues de clonar ssd falta espacio no asignado espana latinoamerica",
+    "guia despues de clonar ssd"
+  ],
+  "amazonBrandsModels": [
+    "Sabrent EC-SSHD",
+    "Crucial MX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD NVMe M.2 / SSD SATA 2.5\" (Windows 10 y 11)",
+    "interfaceBus": "GPT (UEFI) / MBR",
+    "compatibleSystems": "PC de sobremesa y Portátiles con Windows 10 / 11",
+    "keyAlert": "Windows bloquea 'Extender volumen' si la Partición de Recuperación está entre C: y el espacio no asignado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando clonas un disco de 256 GB o 500 GB a un SSD de 1 TB o 2 TB, el espacio extra queda como 'No asignado' al final del disco. Si Windows muestra la opción 'Extender volumen' en gris, es porque la Partición de Recuperación está en medio bloqueando el paso; debes mover esa partición al final con una herramienta gratuita o recrearla tras expandir C:.",
+  "products": [
+    {
+      "name": "Sabrent EC-SSHD",
+      "badge": "Carcasa para Clonar SATA",
+      "bestFor": "Clonar discos duros o SSD SATA 2.5\" y 3.5\" por USB sin abrir la torre",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) a SATA III con fuente externa",
+      "speedReadWrite": "Hasta 450 MB/s en SSD SATA",
+      "priceRange": "22 € – 30 € / USD",
+      "keySpecs": [
+        "Compatible con unidades SATA 2.5\" y 3.5\" (incluye adaptador de corriente)",
+        "Diseño sin herramientas y soporte UASP para clonación rápida",
+        "Compatible con Windows y macOS"
+      ],
+      "pros": [
+        "Permite conectar discos de sobremesa de 3.5\" que no funcionan solo por USB",
+        "Estable durante clonaciones largas de cientos de gigabytes"
+      ],
+      "cons": [
+        "No sirve para SSD M.2 NVMe (para esos necesitas una carcasa USB-C NVMe)"
+      ],
+      "analysis": "Si estás migrando un HDD antiguo o un SSD SATA de 2.5\" a una unidad mayor, una base o carcasa con soporte UASP como la Sabrent EC-SSHD evita cortes de energía durante la clonación y acelera el proceso de copia sector a sector.",
+      "queryES": "Sabrent EC-SSHD carcasa SATA USB",
+      "queryUS": "Sabrent EC-SSHD USB 3.0 SATA"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "SSD SATA Fiable",
+      "bestFor": "Ampliar portátiles o PC antiguos sin ranura M.2 NVMe",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\")",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "70 € – 130 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Memoria 3D TLC con caché DRAM LPDDR3 dedicada",
+        "Incluye licencia de Acronis True Image for Crucial para clonar",
+        "Protección contra pérdida de energía y 5 años de garantía"
+      ],
+      "pros": [
+        "Su software incluido permite redimensionar particiones automáticamente antes de clonar",
+        "Rendimiento muy estable incluso cuando el disco supera el 80 % de ocupación"
+      ],
+      "cons": [
+        "Limitado por el bus SATA III frente a unidades NVMe modernas"
+      ],
+      "analysis": "El Crucial MX500 sigue siendo la referencia en formato SATA 2.5\". Una ventaja práctica al comprarlo es que incluye acceso a Acronis True Image, cuya opción automática ajusta el tamaño de la partición C: al clonar para evitar que te quede espacio sin asignar.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-espacio-no-asignado-y-bloqueado",
+      "heading": "Por qué Windows muestra el tamaño viejo y bloquea 'Extender volumen'",
+      "level": 2,
+      "paragraphs": [
+        "Al hacer una clonación exacta (sector por sector o clonación directa) desde un disco pequeño de 256 GB hacia uno nuevo de 1 TB, el programa copia la tabla de particiones tal cual estaba. El resultado en el Administrador de discos de Windows (diskmgmt.msc) suele ser una barra con las particiones originales al principio y un gran bloque negro llamado 'No asignado' a la derecha.",
+        "El problema surge porque Windows 10 y Windows 11 colocan una pequeña Partición de Recuperación (WinRE, de unos 500 MB a 1 GB) justo a la derecha de la unidad C:. La herramienta nativa de Windows solo permite extender un volumen si el espacio no asignado está inmediatamente pegado a su derecha. Al haber una partición de recuperación en medio, el botón 'Extender volumen' aparece desactivado en gris."
+      ],
+      "table": {
+        "caption": "Métodos para recuperar el espacio no asignado tras clonar un SSD en Windows",
+        "headers": [
+          "Método",
+          "Dificultad",
+          "¿Mantiene la Recuperación?",
+          "Cuándo usarlo"
+        ],
+        "rows": [
+          [
+            "Administrador de discos nativo",
+            "Muy fácil",
+            "Sí (si no estorba)",
+            "Solo cuando el espacio negro está justo al lado de C:"
+          ],
+          [
+            "Software de particiones (MiniTool / DiskGenius / Macrium)",
+            "Fácil (visual)",
+            "Sí (la mueve al final)",
+            "Recomendado para la mayoría de usuarios sin usar comandos"
+          ],
+          [
+            "Desactivar WinRE + Diskpart + Reactivar",
+            "Media (terminal)",
+            "Sí (se recrea al final)",
+            "Cuando no quieres instalar programas de terceros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-1-mover-particion-sin-comandos",
+      "heading": "Método 1 (Más fácil): mover la partición de recuperación con software gratuito",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida y segura de resolver este bloqueo sin borrar nada es utilizar un gestor de particiones gratuito como DiskGenius, NIUBI Partition Editor Free o MiniTool Partition Wizard Free. Estos programas permiten desplazar físicamente la partición de recuperación hasta el extremo derecho del disco en un par de clics.",
+        "Sigue este orden exacto:"
+      ],
+      "bullets": [
+        "Abre el gestor de particiones y selecciona tu nuevo SSD.",
+        "Haz clic derecho sobre la Partición de Recuperación (situada a la derecha de C:) y elige 'Mover/Redimensionar'.",
+        "Arrastra el bloque de esa partición completamente hacia la derecha del todo, dejando el espacio no asignado pegado justo al lado de C:.",
+        "Haz clic derecho en la partición C:, selecciona 'Extender' o 'Redimensionar' y arrastra su borde derecho hasta ocupar todo el espacio libre.",
+        "Pulsa 'Aplicar' (Apply). Es posible que el ordenador se reinicie una vez para completar el cambio fuera de Windows."
+      ],
+      "callout": {
+        "label": "Seguridad ante todo",
+        "text": "Si todavía conservas el SSD o disco duro antiguo sin formatear, guárdalo intacto hasta comprobar que el nuevo SSD arranca con toda la capacidad extendida. Así tienes una copia de respaldo física al 100 %."
+      }
+    },
+    {
+      "id": "metodo-2-recrear-particion-con-diskpart",
+      "heading": "Método 2 (Sin instalar programas): usar Reagentc y Diskpart en Windows",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres no instalar software adicional, puedes desactivar temporalmente el entorno de recuperación de Windows (WinRE), eliminar esa partición intermedia con Diskpart, extender C: desde el Administrador de discos y volver a crear la partición de recuperación al final (o dejarla integrada en C:).",
+        "Para hacerlo con seguridad, abre Símbolo del sistema (CMD) como Administrador y ejecuta primero 'reagentc /disable' para guardar la imagen de recuperación dentro de Windows (C:\\Windows\\System32\\Recovery\\Winre.wim). Después abre 'diskpart', selecciona tu disco con 'list disk' y 'select disk X', busca la partición de recuperación con 'list partition', selecciónala con 'select partition Y' y bórrala usando 'delete partition override'. Al instante verás que el Administrador de discos ya te deja hacer clic en 'Extender volumen' sobre C:."
+      ]
+    },
+    {
+      "id": "comprobacion-mbr-limite-2tb",
+      "heading": "Caso especial: ¿clonaste a un SSD de 4 TB y solo te deja usar 2 TB?",
+      "level": 2,
+      "paragraphs": [
+        "Existe una segunda causa muy común cuando das el salto a un SSD de 4 TB desde un disco antiguo: la tabla de particiones MBR (Master Boot Record). El estándar MBR tiene un límite técnico máximo de 2 TB por disco; cualquier gigabyte por encima de los 2.048 GB quedará bloqueado e inaccesible aunque no haya ninguna partición de recuperación estorbando.",
+        "La solución en este escenario es convertir el disco de MBR a GPT sin perder datos usando la herramienta oficial integrada en Windows 10 y 11 llamada 'mbr2gpt.exe' (ejecutada desde CMD como Administrador con 'mbr2gpt /convert /allowFullOS') y asegurarte de que tu placa base tenga el modo de arranque UEFI activado en la BIOS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo mis archivos o Windows al mover la partición de recuperación para extender C:?",
+      "answer": "No. Mover una partición con herramientas fiables o eliminar temporalmente la partición de recuperación tras ejecutar 'reagentc /disable' no borra tus archivos personales ni programas instalados en C:. Aun así, conservar el disco antiguo sin formatear durante el proceso es la mejor garantía."
+    },
+    {
+      "question": "¿Puedo evitar este problema antes de clonar el disco?",
+      "answer": "Sí. Programas como Macrium Reflect, Hasleo Disk Clone o Acronis True Image permiten arrastrar las particiones al destino antes de iniciar la clonación: simplemente copias la partición C: primero, la estiras dejando unos 800 MB libres al final, y arrastras la partición de recuperación al último lugar."
+    },
+    {
+      "question": "¿Es peligroso borrar la partición de recuperación para siempre?",
+      "answer": "No impide que Windows arranque o funcione normalmente, pero perderás las herramientas de reparación automática al inicio (como restaurar sistema o entrar en modo seguro desde el menú de fallo de arranque). Siempre es recomendable dejar unos 750-1000 MB al final y reactivarla o moverla intacta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

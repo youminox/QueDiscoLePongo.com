@@ -1,0 +1,191 @@
+{
+  "id": 148,
+  "slug": "por-que-instalar-m2-desactiva-puertos-sata-5-y-6-placa-base",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Por Qué Instalar un SSD M.2 Desactiva Puertos SATA en tu Placa Base",
+  "metaDescription": "Entiende el reparto de carriles del chipset en placas B450, B550, B660 y Z690 y en qué conectores SATA debes enchufar tus discos.",
+  "primaryKeyword": "instalar m2 desactiva puertos sata placa base",
+  "secondaryKeywords": [
+    "instalar m2 desactiva puertos sata placa base paso a paso",
+    "instalar m2 desactiva puertos sata placa base espana latinoamerica",
+    "guia instalar m2 desactiva puertos"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD Blue PC HDD 3.5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (NVMe / SATA) + SATA III 3.5\" / 2.5\"",
+    "interfaceBus": "Carriles PCIe / SATA compartidos del Chipset",
+    "compatibleSystems": "PC de escritorio AMD AM4/AM5 e Intel LGA1200/1700/1851",
+    "keyAlert": "Los puertos SATA 5 y 6 (o SATA 1) suelen compartir línea eléctrica con la segunda ranura M.2"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar un SSD M.2 desactiva determinados puertos SATA (habitualmente los puertos 5 y 6, o el SATA 1 en placas antiguas) porque el chipset de la placa base tiene un número limitado de carriles de datos y comparte las mismas pistas físicas entre la ranura M.2 secundaria y esos conectores SATA. Si un disco duro desaparece tras montar un M.2, basta con cambiar su cable SATA a los puertos 1 al 4.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "SSD M.2 Principal",
+      "bestFor": "Ranura M.2_1 conectada directo al procesador (CPU) sin desactivar puertos SATA",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm con caché DRAM LPDDR4",
+        "Memoria V-NAND TLC de alta durabilidad (600 TBW por cada TB)",
+        "Ideal para instalar en la ranura M2_1 superior de placas B550, B660 y Z690"
+      ],
+      "pros": [
+        "En la ranura M2_1 conectada a la CPU jamás anula puertos SATA del chipset",
+        "Rendimiento máximo constante para Windows, juegos y edición"
+      ],
+      "cons": [
+        "Si lo instalas en una ranura M2_2 del chipset, puede inhabilitar puertos SATA en ciertas placas"
+      ],
+      "analysis": "Colocar un SSD NVMe de alto rendimiento como el Samsung 990 PRO en la primera ranura M.2 (la más cercana al procesador) garantiza acceso directo a los carriles PCIe de la CPU, evitando cuellos de botella del chipset y dejando libres todos tus conectores SATA inferiores.",
+      "queryES": "Samsung 990 PRO 1TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB NVMe"
+    },
+    {
+      "name": "WD Blue PC HDD 3.5",
+      "badge": "Almacenamiento Masivo SATA",
+      "bestFor": "Conectar en los puertos SATA 1–4 para archivos, copias y juegos pesados",
+      "interfaceSpec": "SATA III 6 Gbps (3.5 pulgadas)",
+      "speedReadWrite": "180 – 215 MB/s (7200 RPM según capacidad)",
+      "priceRange": "65 € – 115 € / USD",
+      "keySpecs": [
+        "Interfaz SATA III 6 Gbps estándar compatible con cualquier conector activo",
+        "Tecnología CMR en modelos seleccionados de 1 TB a 4 TB",
+        "Perfecto como disco secundario D: junto a un SSD NVMe para el sistema"
+      ],
+      "pros": [
+        "Gran capacidad por euro para almacenar bibliotecas multimedia y backups",
+        "No requiere configuración compleja: solo mover el cable al puerto SATA correcto"
+      ],
+      "cons": [
+        "Desaparecerá de Windows y la BIOS si queda enchufado al puerto SATA compartido con tu M.2"
+      ],
+      "analysis": "Es muy común que tras añadir un segundo SSD M.2 a tu PC, el disco duro mecánico WD Blue donde guardas tus fotos o juegos deje de aparecer en 'Este equipo'. El disco no se ha estropeado: simplemente el cable SATA estaba conectado al puerto 5 o 6 que quedó deshabilitado.",
+      "queryES": "WD Blue disco duro interno 3.5",
+      "queryUS": "WD Blue PC internal hard drive 3.5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocurre-reparto-carriles-chipset",
+      "heading": "El cuello de botella del chipset: por qué se comparten pistas físicas",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué desaparecen tus discos duros SATA al montar un SSD M.2 nuevo, hay que mirar cómo se comunican los componentes dentro de un PC de escritorio. El procesador (CPU) suele ofrecer 4 carriles PCIe dedicados exclusivamente a la primera ranura M.2 (llamada habitualmente M2_1). Esa ranura rara vez afecta a los puertos SATA.",
+        "El problema aparece con las ranuras M.2 secundarias (M2_2 o M2_3) y en chipsets de gama media como AMD B450 o B550. Esas ranuras no van directas a la CPU, sino al chipset de la placa base. Como el chipset tiene un número finito de carriles HSIO (High-Speed I/O) configurables como PCIe o SATA, los fabricantes usan un conmutador electrónico (mux): si detectan una unidad insertada en la ranura M.2, desvían esos carriles hacia el SSD y apagan físicamente dos puertos SATA de la placa."
+      ],
+      "bullets": [
+        "Un SSD M.2 NVMe usa hasta 4 carriles PCIe, por lo que suele desactivar 2 puertos SATA (normalmente SATA3_5 y SATA3_6).",
+        "Un SSD M.2 SATA (con dos muescas B+M) solo utiliza 1 carril SATA, por lo que suele desactivar únicamente 1 puerto SATA (a menudo SATA_1 o SATA_2)."
+      ]
+    },
+    {
+      "id": "comportamiento-segun-chipset-amd-intel",
+      "heading": "Qué puertos SATA se desactivan en placas B450, B550, B660 y Z690",
+      "level": 2,
+      "paragraphs": [
+        "No todas las placas base desactivan los mismos conectores ni bajo las mismas condiciones. Depende tanto del chipset como del diseño concreto de ASUS, MSI, Gigabyte o ASRock. Sin embargo, existen patrones muy claros que conviene conocer antes de abrir la caja del ordenador:"
+      ],
+      "table": {
+        "caption": "Comportamiento habitual de puertos SATA compartidos según plataforma",
+        "headers": [
+          "Chipset / Plataforma",
+          "Ranura M.2 conflictiva",
+          "Puertos SATA afectados habitualmente",
+          "Excepción frecuente"
+        ],
+        "rows": [
+          [
+            "AMD B450 / X470",
+            "M2_1 o M2_2 (según placa)",
+            "SATA 5 y SATA 6 (o SATA 1 si es M.2 SATA)",
+            "Placas con solo 1 ranura M.2 conectada a CPU"
+          ],
+          [
+            "AMD B550",
+            "M2_2 (conectada al chipset)",
+            "SATA 5 y SATA 6",
+            "M2_1 va directo a CPU Ryzen y no anula SATA"
+          ],
+          [
+            "Intel B660 / B760",
+            "M2_2 o M2_3 (si soporta M.2 SATA)",
+            "SATA 1 / SATA 5-6 (solo si pones M.2 SATA)",
+            "Si usas SSD NVMe en B660/Z690 suelen quedar activos todos"
+          ],
+          [
+            "Intel Z690 / Z790 / AM5 B650",
+            "Múltiples M.2 (3 a 5 ranuras)",
+            "Rara vez desactivan SATA; en Z690 solo con M.2 SATA",
+            "Consultar tabla de bifurcación del manual oficial"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-solucionarlo-en-dos-minutos",
+      "heading": "Cómo solucionarlo paso a paso si un disco desapareció de Windows",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de instalar un SSD M.2 y al encender el PC notas que tu disco duro secundario o tu grabadora DVD han desaparecido de la BIOS y de Windows, no entres en pánico: tus datos están intactos y el disco no se ha quemado.",
+        "La solución física lleva menos de dos minutos y no requiere reinstalar nada ni tocar configuraciones complejas de la BIOS:"
+      ],
+      "bullets": [
+        "1. Apaga el ordenador por completo, desconecta el cable de alimentación de la fuente y pulsa el botón de encendido unos segundos para descargar condensadores.",
+        "2. Abre la tapa lateral y localiza los conectores SATA en la esquina inferior derecha de la placa base. Suelen estar serigrafiados como SATA1, SATA2, SATA3, SATA4, SATA5 y SATA6.",
+        "3. Desenchufa el cable de datos SATA del disco que desapareció (probablemente está en SATA5 o SATA6) y conéctalo en SATA1, SATA2, SATA3 o SATA4.",
+        "4. Enciende el PC y entra en la BIOS (tecla Supr o F2) para confirmar que tanto el nuevo SSD M.2 como tu disco SATA aparecen listados en el apartado de almacenamiento."
+      ],
+      "callout": {
+        "label": "Cómo verificarlo sin adivinar",
+        "text": "Descarga el manual en PDF de tu placa base y busca con Ctrl+F la palabra 'share' o 'bandwidth'. Encontrarás una tabla exacta indicando qué puertos SATA quedan anulados según la ranura M.2 ocupada."
+      }
+    },
+    {
+      "id": "casos-donde-no-quedan-puertos-libres",
+      "heading": "Qué hacer si necesitas usar los 6 puertos SATA y todas las ranuras M.2",
+      "level": 2,
+      "paragraphs": [
+        "Para usuarios con servidores caseros, estaciones de edición o PC con muchos discos duros de 3,5 pulgadas, perder dos puertos SATA al llenar la segunda ranura M.2 puede ser un problema real si ya tenías ocupados los conectores 1 al 4.",
+        "En esa situación tienes dos salidas limpias: instalar una tarjeta controladora PCIe x1 o x4 con puertos SATA adicionales en una ranura PCIe libre inferior de tu placa base, o utilizar una base externa USB 3.2 o carcasa multi-bahía para los discos de copia de seguridad que no necesitan estar activos permanentemente dentro de la torre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borran los datos de mi disco duro si estaba conectado a un puerto SATA que se desactivó?",
+      "answer": "No. Al deshabilitarse el puerto SATA por compartir carriles con la ranura M.2, la placa base simplemente corta la comunicación de datos con ese conector. En cuanto apagues el PC y muevas el cable a un puerto SATA activo (como SATA 1 o SATA 2), todos tus archivos volverán a aparecer intactos."
+    },
+    {
+      "question": "¿Instalar un SSD en la primera ranura M.2 (M2_1) también desactiva puertos SATA?",
+      "answer": "En la inmensa mayoría de placas base modernas (AMD B550, X570, AM5 e Intel serie 500/600/700), la primera ranura M2_1 se conecta directamente a los carriles del procesador y no comparte ancho de banda con ningún puerto SATA. Solo placas antiguas de gama básica o plataformas con procesadores Athlon/Celeron recortados comparten esa línea."
+    },
+    {
+      "question": "¿Afecta esto también a la velocidad de mi tarjeta gráfica (GPU)?",
+      "answer": "En placas base convencionales para usuario general, usar M2_2 y desactivar SATA 5/6 no reduce los 16 carriles de la tarjeta gráfica. Solo en ciertas placas de gama entusiasta con ranuras M.2 PCIe 5.0 adicionales (como algunas Z790 o X670E) ocupar una ranura M.2 concreta vinculada a la CPU puede dividir la ranura principal de la GPU de x16 a x8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

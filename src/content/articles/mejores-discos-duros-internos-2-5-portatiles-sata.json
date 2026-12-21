@@ -1,0 +1,251 @@
+{
+  "id": 291,
+  "slug": "mejores-discos-duros-internos-2-5-portatiles-sata",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Mejores Discos Duros Internos 2.5\" (7 mm) para Bahía Secundaria",
+  "metaDescription": "Cuándo todavía tiene sentido un HDD mecánico 2.5\" de 1 TB a 2 TB como segundo disco de archivo en laptops: Seagate BarraCuda 2.5\" y WD Blue Mobile.",
+  "primaryKeyword": "mejores discos duros internos 2 5 portatiles",
+  "secondaryKeywords": [
+    "mejores discos duros internos 2 5 portatiles espana",
+    "mejores discos duros internos 2 5 portatiles latinoamerica",
+    "comparativa mejores discos duros internos amazon"
+  ],
+  "amazonBrandsModels": [
+    "Seagate BarraCuda 2.5",
+    "WD Blue Mobile 2.5",
+    "Toshiba L200 2.5",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas SATA (7 mm de grosor)",
+    "interfaceBus": "SATA III 6 Gbps (5.400 RPM HDD vs Flash SSD)",
+    "compatibleSystems": "Laptops con bahía 2.5\", Mini PCs, PS4/PS3, Cajas USB",
+    "keyAlert": "Nunca instales Windows 10/11 en un HDD 2.5\" de 5.400 RPM; úsalo solo como segundo disco de almacenamiento frío."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 2051,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu laptop tiene un SSD M.2 principal para Windows y quieres aprovechar la bahía secundaria SATA de 7 mm para guardar archivos grandes gastando poco, el Seagate BarraCuda 2.5\" (1 TB o 2 TB) y el WD Blue Mobile 2.5\" son las opciones mecánicas más fiables. Sin embargo, para capacidades de 1 TB o si buscas silencio total y resistencia a golpes, un SSD SATA económico como el Crucial BX500 es hoy mejor inversión.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos internos SATA 2.5\" (7 mm) para bahía secundaria de laptops y Mini PCs",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Altura / Grosor",
+      "Caché / RPM",
+      "Velocidad Real",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Seagate BarraCuda 2.5\"",
+        "HDD Mecánico (SMR)",
+        "7 mm (hasta 2 TB)",
+        "128 MB / 5.400 RPM",
+        "~130 – 140 MB/s",
+        "Segundo disco barato de 2 TB en laptops gaming"
+      ],
+      [
+        "WD Blue Mobile 2.5\"",
+        "HDD Mecánico (SMR)",
+        "7 mm (1 TB / 2 TB)",
+        "128 MB / 5.400 RPM",
+        "~125 – 135 MB/s",
+        "Archivo de fotos, vídeo y backups en equipos portátiles"
+      ],
+      [
+        "Toshiba L200 2.5\"",
+        "HDD Mecánico (SMR)",
+        "7 mm (1 TB / 2 TB)",
+        "128 MB / 5.400 RPM",
+        "~125 – 135 MB/s",
+        "Alternativa silenciosa con sensor de impactos integrado"
+      ],
+      [
+        "Crucial BX500",
+        "SSD SATA Flash (TLC/QLC)",
+        "7 mm",
+        "Sin DRAM (Flash)",
+        "~500 – 540 MB/s",
+        "Sustituto moderno silencioso, veloz y resistente a golpes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Seagate BarraCuda 2.5\" (1 TB / 2 TB)",
+      "badge": "Líder en Capacidad 7 mm",
+      "bestFor": "Añadir 2 TB económicos en la bahía secundaria de portátiles gaming, Mini PCs o PS4",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5 pulgadas (7 mm en 1-2 TB)",
+      "speedReadWrite": "140 / 135 MB/s secuenciales",
+      "priceRange": "55 € – 85 € / USD",
+      "keySpecs": [
+        "Formato fino de 7 mm en versiones de 500 GB, 1 TB y 2 TB",
+        "128 MB de búfer caché con velocidad de giro de 5.400 RPM",
+        "Tecnología de grabación SMR orientada a lectura y archivo"
+      ],
+      "pros": [
+        "Uno de los pocos HDD de 2 TB que mantiene el grosor estricto de 7 mm",
+        "Muy bajo consumo eléctrico en reposo y carga frente a modelos de 7.200 RPM",
+        "Amplia disponibilidad y compatibilidad probada en laptops ASUS, Acer, HP y Lenovo"
+      ],
+      "cons": [
+        "Las versiones de 3 TB, 4 TB y 5 TB miden 15 mm de alto y NO caben en laptops",
+        "La escritura SMR cae si copias cientos de gigabytes seguidos de una sola vez"
+      ],
+      "analysis": "El Seagate BarraCuda 2.5\" de 1 TB o 2 TB (modelos ST1000LM048 y ST2000LM015) es el estándar clásico cuando necesitas el mayor volumen de almacenamiento por euro en una bahía secundaria de portátil. Su principal ventaja técnica es mantener un perfil ultrafino de 7 mm hasta los 2 TB, mientras que otros discos de alta capacidad suben a 9,5 mm o 15 mm y chocan con la carcasa inferior. Al girar a 5.400 RPM y contar con 128 MB de caché, responde bien para almacenar bibliotecas de música, películas, documentos, máquinas virtuales archivadas o juegos ligeros que ya no caben en el SSD NVMe principal. Eso sí, recuerda que su tecnología SMR penaliza las escrituras continuas muy largas, por lo que conviene copiar lotes grandes por tandas y evitarlo para edición de vídeo directa.",
+      "queryES": "Seagate BarraCuda 2.5 2TB 7mm interno",
+      "queryUS": "Seagate BarraCuda 2TB Internal Hard Drive HDD 2.5 Inch 7mm"
+    },
+    {
+      "name": "WD Blue Mobile 2.5\" (1 TB / 2 TB)",
+      "badge": "Más Silencioso y Estable",
+      "bestFor": "Usuarios que priorizan baja vibración y fiabilidad mecánica para copias de seguridad internas",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5 pulgadas (7 mm)",
+      "speedReadWrite": "135 / 130 MB/s secuenciales",
+      "priceRange": "58 € – 88 € / USD",
+      "keySpecs": [
+        "Tecnología NoTouch Ramp Load: los cabezales nunca tocan el plato",
+        "128 MB de caché y 5.400 RPM con diseño ultrafino de 7 mm",
+        "Protección frente a golpes en reposo y baja emisión acústica"
+      ],
+      "pros": [
+        "Vibración y ruido mecánico muy reducidos sobre el reposamuñecas del portátil",
+        "Tecnología de aparcado de cabezales fiable al mover el portátil",
+        "Excelente compatibilidad con cajas externas USB 3.0 si luego lo reciclas"
+      ],
+      "cons": [
+        "Velocidad de acceso aleatorio limitada frente a cualquier SSD",
+        "Precio muy cercano al de un SSD SATA de 1 TB en ofertas"
+      ],
+      "analysis": "La familia WD Blue Mobile (como el WD10SPZX de 1 TB o el WD20SPZX de 2 TB) compite directamente con el BarraCuda apostando por un comportamiento acústico muy refinado. En un portátil fino, un disco duro mecánico mal equilibrado transmite un leve cosquilleo al teclado o a la mesa; Western Digital reduce ese efecto con un motor de 5.400 RPM bien amortiguado y su sistema NoTouch Ramp Load, que estaciona los cabezales fuera de la superficie magnética cuando no hay lectura ni cuando se apaga el equipo. Es una pieza sólida como segundo disco interno para guardar años de fotografías RAW, copias locales de seguridad o carpetas de Descargas, siempre teniendo presente que el sistema operativo y los programas deben residir en el SSD M.2 principal.",
+      "queryES": "WD Blue Mobile 2.5 1TB 2TB 7mm",
+      "queryUS": "WD Blue 2TB Mobile Hard Disk Drive 5400 RPM 2.5 Inch"
+    },
+    {
+      "name": "Toshiba L200 2.5\" (1 TB / 2 TB)",
+      "badge": "Alternativa Resistente a Golpes",
+      "bestFor": "Portátiles que se transportan a diario y requieren sensor de choque interno",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5 pulgadas (7 mm en 1-2 TB Slim)",
+      "speedReadWrite": "135 / 128 MB/s secuenciales",
+      "priceRange": "54 € – 82 € / USD",
+      "keySpecs": [
+        "Sensor de impacto interno (Shock Sensor) y tecnología ramp-loading",
+        "Perfil de 7 mm en versiones Slim de 1 TB y 2 TB",
+        "Búfer de 128 MB a 5.400 RPM"
+      ],
+      "pros": [
+        "Suele ser ligeramente más económico que WD y Seagate en 1 TB",
+        "Buena protección física ante vibraciones durante desplazamientos",
+        "Bajo consumo energético para no penalizar la batería del portátil"
+      ],
+      "cons": [
+        "Revisa el código de modelo: existen versiones antiguas de 9,5 mm",
+        "Rendimiento modesto en archivos pequeños fragmentados"
+      ],
+      "analysis": "El Toshiba L200 es el tercer gran contendiente del formato 2,5 pulgadas y destaca por incorporar un sensor de choque interno que protege los platos magnéticos si el portátil sufre un golpe leve mientras está encendido. Las revisiones recientes de 1 TB y 2 TB (como HDWL110UZSVA y HDWL120UZSVA) emplean el factor de forma de 7 mm, lo que garantiza que entren en bahías modernas de laptops Acer Nitro, HP Pavilion o Lenovo IdeaPad sin presionar la tapa inferior. Al igual que sus rivales, emplea grabación SMR y 5.400 RPM, por lo que su papel ideal es el almacenamiento secundario de archivos multimedia, copias de seguridad y juegos clásicos poco exigentes.",
+      "queryES": "Toshiba L200 2.5 1TB 2TB 7mm",
+      "queryUS": "Toshiba L200 2TB Laptop Internal Hard Drive 2.5 Inch"
+    },
+    {
+      "name": "Crucial BX500 (1 TB / 2 TB)",
+      "badge": "Alternativa SSD Recomendada",
+      "bestFor": "Quienes dudan entre HDD 2.5\" o SSD SATA para tener 4x más velocidad y 0 ruido",
+      "interfaceSpec": "SATA III 6 Gbps · SSD 2.5 pulgadas (7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "62 € – 125 € / USD",
+      "keySpecs": [
+        "Memoria Micron 3D NAND sin partes móviles",
+        "Chasis estándar de 7 mm compatible con cualquier bahía 2.5\"",
+        "Cuadriplica la velocidad secuencial de cualquier HDD 2.5\""
+      ],
+      "pros": [
+        "Silencio absoluto, cero vibraciones e inmune a golpes mientras caminas con el portátil",
+        "Tiempos de carga hasta 10 veces más rápidos en juegos modernos instalados en D:\\",
+        "Consume menos batería en lecturas aleatorias que un motor mecánico"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada: en copias masivas de más de 100 GB seguidos baja la velocidad",
+        "En 2 TB cuesta algo más que un HDD BarraCuda de 2 TB"
+      ],
+      "analysis": "Incluimos el Crucial BX500 en esta comparativa por pura honestidad técnica: en capacidades de 500 GB y 1 TB, la diferencia de precio entre un disco duro mecánico de 2,5 pulgadas y un SSD SATA económico como el BX500 se ha reducido a apenas unos pocos euros o dólares. Al carecer de platos giratorios y cabezales, un SSD en la bahía secundaria hace que tu portátil pese menos, no vibre, consuma menos batería y cargue juegos pesados de Steam sin tirones de texturas. Solo si buscas 2 TB gastando lo mínimo posible para archivo frío (películas, fotos, backups), un HDD mecánico como el BarraCuda 2.5\" o WD Blue Mobile sigue teniendo sentido económico.",
+      "queryES": "Crucial BX500 1TB 2TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB 2TB 3D NAND SATA 2.5 Inch SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-tiene-sentido-hdd-2-5-hoy",
+      "heading": "Cuándo sigue teniendo sentido comprar un HDD 2.5\" en lugar de un SSD",
+      "level": 2,
+      "paragraphs": [
+        "La caída de precios de la memoria flash ha dejado a los discos duros mecánicos de 2,5 pulgadas en un nicho muy concreto. Para capacidades de 500 GB o 1 TB, comprar un HDD mecánico nuevo rara vez compensa: por casi el mismo importe puedes instalar un SSD SATA de 7 mm como el Crucial BX500, multiplicando por cuatro la velocidad secuencial y eliminando el riesgo de rotura por golpes al transportar el portátil en la mochila.",
+        "Donde el HDD 2.5\" todavía conserva utilidad práctica es en la franja de 2 TB con presupuesto muy ajustado como segundo disco de archivo frío (unidad D:\\), o al reparar consolas antiguas como PlayStation 4 y grabadores DVR/NVR compactos que no aprovechan la velocidad de un SSD."
+      ],
+      "bullets": [
+        "Úsalo únicamente si ya tienes un SSD NVMe o SATA como disco principal para el sistema operativo.",
+        "Ideal para guardar colecciones grandes de vídeo, música, copias de seguridad locales e instaladores sin gastar de más."
+      ]
+    },
+    {
+      "id": "peligro-grosor-7mm-vs-95mm-vs-15mm",
+      "heading": "Cuidado con el grosor: 7 mm frente a 9,5 mm y 15 mm",
+      "level": 2,
+      "paragraphs": [
+        "No todos los discos de 2,5 pulgadas miden lo mismo de alto. Aunque el ancho y el largo son idénticos, los fabricantes aumentan la altura del chasis cuando apilan más platos magnéticos en el interior. En portátiles modernos (gaming o multimedia de los últimos 8 años) y en Mini PCs con tapa SATA, la bahía acepta un máximo estricto de 7 mm.",
+        "Por encima de los 2 TB, casi todos los HDD de 2,5 pulgadas —como los Seagate BarraCuda de 3 TB, 4 TB y 5 TB— saltan a 15 mm de grosor. Esos modelos están pensados para cajas externas USB o servidores rack, jamás para la bahía interna de un portátil."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Compatibilidad",
+        "text": "Antes de pulsar Comprar, confirma que la ficha técnica del disco especifique exactamente 7 mm de altura. Un disco de 9,5 mm o 15 mm impedirá cerrar la tapa inferior de tu laptop."
+      }
+    },
+    {
+      "id": "por-que-no-instalar-windows-en-hdd-2-5",
+      "heading": "Por qué nunca debes instalar Windows 10 u 11 en un HDD de 5.400 RPM",
+      "level": 2,
+      "paragraphs": [
+        "Todos los discos duros internos 2.5\" actuales de 1 TB y 2 TB giran a 5.400 RPM y utilizan grabación magnética escalonada (SMR). Esta combinación ofrece unos 130 MB/s en archivos grandes secuenciales, pero cae por debajo de 1 a 2 MB/s en lecturas y escrituras aleatorias pequeñas.",
+        "Windows 10 y Windows 11 realizan miles de accesos aleatorios simultáneos en segundo plano (Windows Update, indexación, telemetría, antivirus y caché del navegador). Si instalas el sistema operativo en un HDD 2.5\" SMR, el uso del disco se quedará clavado al 100 % en el Administrador de tareas y el equipo tardará minutos en arrancar o abrir cualquier programa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al ampliar la bahía secundaria de tu portátil",
+    "paragraphs": [
+      "Antes de comprar el disco, abre tu portátil o busca el manual de servicio oficial para verificar dos detalles físicos clave: que la bahía de 2,5 pulgadas esté realmente libre y que el portátil incluya de fábrica el cable flex SATA y los tornillos o soporte de goma (caddy). Algunas marcas como Acer, ASUS o HP entregan el cable flex SATA dentro de una bolsita aparte en la caja original del portátil; si la perdiste, tendrás que pedir el repuesto específico de tu modelo.",
+      "Una vez confirmada la instalación física, decide por capacidad y tipo de archivo. Si necesitas 2 TB al menor precio posible para guardar películas, fotografías o copias de seguridad que rara vez modificas, elige el Seagate BarraCuda 2.5\" de 7 mm o el WD Blue Mobile 2.5\". Ambos ofrecen funcionamiento silencioso y consumo muy contenido.",
+      "Si en cambio piensas instalar juegos modernos en esa segunda unidad o trabajas moviendo el portátil a diario entre casa, oficina y universidad, da el salto al Crucial BX500 o a un SSD SATA equivalente: evitarás pantallas de carga eternas y protegerás tus datos frente a cualquier caída accidental."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un HDD de 2 TB y 7 mm en una PlayStation 4?",
+      "answer": "Sí. La PS4 original, PS4 Slim y PS4 Pro aceptan discos internos SATA de 2,5 pulgadas de hasta 9,5 mm de grosor, por lo que tanto el Seagate BarraCuda 2.5\" de 2 TB (7 mm) como el WD Blue Mobile de 2 TB encajan perfectamente."
+    },
+    {
+      "question": "¿Puedo usar estos discos 2.5\" dentro de una carcasa externa USB?",
+      "answer": "Sí. Cualquier disco SATA 2.5\" de 7 mm funciona alimentado directamente por el puerto USB (5V) dentro de una carcasa externa USB 3.0 o USB-C sin necesidad de fuente de alimentación adicional."
+    },
+    {
+      "question": "¿Afecta mucho a la batería del portátil añadir un segundo disco HDD?",
+      "answer": "Un HDD 2.5\" de 5.400 RPM consume entre 1,5 W y 2,2 W cuando está girando, frente a menos de 0,5 W en reposo de un SSD. Si pasas muchas horas con batería accediendo a archivos en el HDD notarás una ligera reducción de autonomía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "diferencia-discos-duros-cmr-y-smr-nas-raid",
+    "como-saber-si-disco-duro-wd-seagate-toshiba-es-cmr-o-smr"
+  ]
+}

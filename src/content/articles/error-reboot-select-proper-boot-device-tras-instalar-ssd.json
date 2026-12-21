@@ -1,0 +1,192 @@
+{
+  "id": 172,
+  "slug": "error-reboot-select-proper-boot-device-tras-instalar-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Error 'Reboot and Select Proper Boot Device' al Instalar SSD: 5 Soluciones",
+  "metaDescription": "Diagnóstico exacto cuando el PC no arranca tras cambiar o clonar tu disco: CSM vs UEFI, partición EFI faltante, cable flojo y prioridad BIOS.",
+  "primaryKeyword": "reboot and select proper boot device tras instalar ssd",
+  "secondaryKeywords": [
+    "reboot and select proper boot device tras instalar ssd paso a paso",
+    "reboot and select proper boot device tras instalar ssd espana latinoamerica",
+    "guia reboot and select proper"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\" / M.2 NVMe",
+    "interfaceBus": "UEFI (GPT) vs Legacy CSM (MBR)",
+    "compatibleSystems": "PC de escritorio y Laptops Windows",
+    "keyAlert": "El 80 % de los casos tras clonar un disco se deben a que faltó copiar la partición oculta EFI o a que la BIOS está en modo Legacy/UEFI incorrecto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mensaje 'Reboot and Select Proper Boot Device' aparece porque la placa base no encuentra un gestor de arranque válido tras instalar o clonar el SSD. Las causas más comunes son un cable SATA de datos o alimentación mal encajado, un orden de arranque incorrecto en la BIOS, una clonación incompleta sin la partición EFI/Sistema o una incompatibilidad entre modo UEFI (GPT) y Legacy/CSM (MBR).",
+  "products": [
+    {
+      "name": "Samsung 870 EVO (SATA 2.5\")",
+      "badge": "Estándar SATA",
+      "bestFor": "Equipos antiguos o portátiles donde se reemplaza un disco SATA",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 105 € / USD",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché LPDDR4",
+        "Compatible con Samsung Data Migration",
+        "Hasta 2.400 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Software oficial Samsung Magician facilita la clonación completa de particiones",
+        "Máxima compatibilidad con placas base Legacy y UEFI",
+        "Fiabilidad probada en millones de equipos"
+      ],
+      "cons": [
+        "Requiere cable de datos SATA y alimentación bien fijados",
+        "Limitado a ~560 MB/s por el bus SATA III"
+      ],
+      "analysis": "El Samsung 870 EVO es una de las unidades más utilizadas para reemplazar discos duros mecánicos. Su ventaja frente a errores de arranque reside en que incluye acceso gratuito a Samsung Data Migration, una herramienta que clona automáticamente la partición EFI oculta y el sector de arranque sin requerir ajustes manuales complejos.",
+      "queryES": "Samsung 870 EVO SSD SATA",
+      "queryUS": "Samsung 870 EVO SATA III SSD"
+    },
+    {
+      "name": "WD Blue SN580 (M.2 NVMe)",
+      "badge": "Estándar NVMe",
+      "bestFor": "PCs modernos y portátiles con ranura M.2 PCIe",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 120 € / USD",
+      "keySpecs": [
+        "Controladora eficiente sin DRAM (HMB)",
+        "Incluye licencia Acronis True Image for Western Digital",
+        "Bajas temperaturas en portátiles"
+      ],
+      "pros": [
+        "Acronis integrado gestiona bien el cambio de tamaño de particiones al clonar",
+        "Excelente relación rendimiento-consumo",
+        "Compatible con placas PCIe 3.0 y 4.0"
+      ],
+      "cons": [
+        "Requiere placa base con soporte UEFI para arrancar Windows",
+        "No compatible con ranuras M.2 exclusivamente SATA"
+      ],
+      "analysis": "El WD Blue SN580 es un candidato habitual al ampliar un PC moderno. Como todo SSD NVMe, exige que el arranque esté configurado en modo UEFI con tabla de particiones GPT; si vienes de un sistema antiguo clonado en MBR, será imprescindible convertir la tabla o activar los parámetros adecuados.",
+      "queryES": "WD Blue SN580 NVMe SSD",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-segun-tu-caso",
+      "heading": "Diagnóstico rápido: por qué aparece este mensaje justo tras cambiar el disco",
+      "level": 2,
+      "paragraphs": [
+        "Cuando enciendes el ordenador, el firmware de la placa base (BIOS o UEFI) revisa la lista de unidades conectadas buscando un archivo de arranque (como el Windows Boot Manager en sistemas UEFI o el código maestro MBR en sistemas antiguos). Si recorre todas las unidades disponibles y no encuentra ninguna instrucción válida, detiene el proceso y muestra en pantalla negra el aviso 'Reboot and Select Proper Boot Device or Insert Boot Media in selected Boot device and press a key'.",
+        "El origen del fallo cambia radicalmente según hayas instalado un SSD totalmente nuevo y vacío, o hayas clonado tu sistema anterior. En el primer caso, es completamente normal que salga el error si aún no has conectado el USB de instalación de Windows. En el segundo caso, significa que el equipo no ve el SSD o que el sistema operativo copiado carece de su sector de arranque."
+      ],
+      "table": {
+        "caption": "Mapa rápido de síntomas y solución probable al error de arranque",
+        "headers": [
+          "Situación Exacta",
+          "Causa Más Probable",
+          "Solución Directa"
+        ],
+        "rows": [
+          [
+            "El SSD no aparece en la BIOS",
+            "Cable flojo, M.2 mal encajado o puerto SATA desactivado",
+            "Revisar conexiones y cambiar de puerto SATA"
+          ],
+          [
+            "El SSD aparece en BIOS tras clonar",
+            "Falta partición EFI/Sistema o modo CSM/UEFI invertido",
+            "Alternar CSM/UEFI o reparar arranque con USB Windows"
+          ],
+          [
+            "SSD nuevo recién sacado de la caja",
+            "Disco sin sistema operativo instalado aún",
+            "Arrancar desde USB de instalación de Windows 10/11"
+          ],
+          [
+            "El disco antiguo sigue conectado",
+            "La BIOS intenta arrancar desde un disco secundario vacío",
+            "Cambiar Boot Priority o desconectar discos secundarios"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-1-y-2-conexion-fisica-y-orden-bios",
+      "heading": "Soluciones 1 y 2: Conexión física, puertos desactivados y prioridad en BIOS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar configuraciones avanzadas, entra en la BIOS pulsando Supr, F2 o F12 nada más encender el PC y verifica si el nuevo SSD figura en la lista de almacenamiento (Storage Information o SATA/NVMe Configuration). Si no aparece por ningún lado, apaga el equipo por completo y revisa la instalación física.",
+        "En SSD SATA de 2,5 pulgadas es muy habitual que el conector de datos o el cable de alimentación SATA de la fuente no hayan hecho clic hasta el fondo. Además, si has instalado un segundo SSD M.2 NVMe en una placa base de sobremesa, ten en cuenta que muchas placas desactivan automáticamente uno o dos puertos SATA (normalmente SATA 5 y SATA 6) para compartir líneas PCIe. Cambiar el cable SATA a los puertos 1 o 2 suele resolver el problema al instante.",
+        "Si el disco sí aparece en la BIOS, dirígete a la pestaña 'Boot' y revisa el 'Boot Option Priorities'. Asegúrate de que en la primera posición figure 'Windows Boot Manager' junto al nombre de tu nuevo SSD, y no una unidad secundaria, un lector de tarjetas o un pendrive olvidado."
+      ],
+      "bullets": [
+        "En SSD M.2, comprueba que el disco esté insertado hasta el fondo (sin que se vean los contactos dorados) y atornillado plano.",
+        "Desconecta temporalmente los discos duros secundarios antiguos hasta que Windows arranque bien desde el nuevo SSD."
+      ]
+    },
+    {
+      "id": "solucion-3-modo-uefi-vs-legacy-csm",
+      "heading": "Solución 3: Incompatibilidad entre modo UEFI (GPT) y Legacy/CSM (MBR)",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la causa oculta más frecuente cuando clonas un disco duro antiguo hacia un SSD nuevo o cambias de placa base. Windows moderno (10 y 11) utiliza habitualmente el estilo de partición GPT junto al arranque UEFI. Sin embargo, equipos de hace unos años arrancaban en modo Legacy (CSM) sobre particiones MBR.",
+        "Si clonaste un disco MBR a un SSD pero tu placa base tiene activado solo el modo UEFI (con CSM desactivado), el ordenador ignorará por completo el SSD aunque esté perfectamente clonado. A la inversa, los SSD NVMe no pueden arrancar en modo Legacy puro en la mayoría de placas modernas: exigen arranque UEFI y tabla GPT.",
+        "Entra en la BIOS, busca la sección 'Boot' o 'Advanced > CSM Configuration' y prueba a cambiar el estado de CSM (Compatibility Support Module). Si estaba en Disabled, actívalo (Enabled) y selecciona 'Legacy only' o 'UEFI and Legacy'. Si ya estaba activado y tu disco es GPT, desactiva el CSM para forzar el arranque UEFI puro."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si clonaste un Windows antiguo en formato MBR hacia un SSD NVMe nuevo y tu placa exige UEFI, no hace falta formatear: arranca desde un USB de instalación de Windows, abre Símbolo del sistema (Shift + F10) y ejecuta 'mbr2gpt /convert /allowFullOS' para convertirlo a GPT en segundos."
+      }
+    },
+    {
+      "id": "solucion-4-y-5-particion-efi-y-reparacion-arranque",
+      "heading": "Soluciones 4 y 5: Partición EFI faltante tras clonar y reparación con USB",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al usar programas de clonación gratuitos es seleccionar únicamente la partición C: (donde están tus archivos y la carpeta Windows) dejando atrás la pequeña partición oculta de 100 MB llamada EFI (o 'Reservado para el sistema' de 500 MB en MBR). Sin esa pequeña partición, la BIOS no sabe dónde está el sistema operativo.",
+        "Si todavía conservas intacto el disco duro antiguo, la solución más limpia y rápida es volver a conectarlo, verificar que arranca y repetir la clonación seleccionando el disco completo de origen (todas las particiones) hacia el SSD de destino.",
+        "Si ya borraste el disco original, puedes reconstruir el sector de arranque usando un USB de instalación de Windows 10 u 11. Arranca desde el USB, elige 'Reparar el equipo' > 'Solucionar problemas' > 'Símbolo del sistema' y utiliza la herramienta `diskpart` junto con `bcdboot C:\\Windows /s S: /f UEFI` (asignando la letra correspondiente a la partición del sistema) o ejecuta `bootrec /fixmbr` y `bootrec /rebuildbcd` en instalaciones Legacy."
+      ],
+      "bullets": [
+        "Si vas a instalar Windows desde cero en un SSD nuevo, desconecta antes cualquier otro disco duro para evitar que el instalador guarde la partición de arranque en el disco antiguo.",
+        "Verifica en la BIOS que el modo SATA esté configurado en AHCI y no en RAID/Intel RST si no estás usando un arreglo RAID."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo mis datos si cambio entre CSM y UEFI en la BIOS?",
+      "answer": "No, cambiar la opción de CSM o UEFI en la BIOS no borra ningún archivo del SSD. Únicamente modifica la forma en que la placa base busca el gestor de arranque al encender el PC. Si no funciona, puedes volver a dejar la opción exactamente como estaba."
+    },
+    {
+      "question": "¿Por qué me sale este error si acabo de montar un PC nuevo con un SSD recién comprado?",
+      "answer": "Un SSD nuevo de fábrica viene completamente vacío, sin tabla de particiones ni sistema operativo. El mensaje es normal en el primer encendido: simplemente debes conectar un pendrive USB booteable con el instalador de Windows o Linux y seleccionarlo en el menú de arranque (F8, F11 o F12 según la placa)."
+    },
+    {
+      "question": "¿La herramienta de reparación automática de Windows desde USB soluciona este fallo?",
+      "answer": "En ocasiones sí logra reconstruir el almacén de datos de arranque (BCD) si solo se corrompió el enlace, pero falla cuando clonaste únicamente la partición C: sin crear una partición EFI. En ese caso es necesario crear la partición con diskpart o repetir la clonación completa del disco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

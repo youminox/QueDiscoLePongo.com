@@ -1,0 +1,262 @@
+{
+  "id": 205,
+  "slug": "wd-elements-vs-seagate-expansion",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-y-discos-externos",
+  "title": "WD Elements vs Seagate Expansion: Mejor HDD Externo Barato",
+  "metaDescription": "Enfrentamos los dos discos duros externos portátiles superventas en fiabilidad, servicio de rescate de datos y compatibilidad con TV y consolas.",
+  "primaryKeyword": "wd elements vs seagate expansion",
+  "secondaryKeywords": [
+    "wd elements vs seagate expansion espana",
+    "wd elements vs seagate expansion latinoamerica",
+    "comparativa wd elements vs seagate amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "Seagate Expansion Portable",
+    "WD My Passport",
+    "Toshiba Canvio Basics"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD Externo 2.5\" (USB Micro-B)",
+    "interfaceBus": "USB 3.2 Gen 1 (5 Gbps)",
+    "compatibleSystems": "PC Windows, Mac, PS4/PS5, Xbox, Smart TV",
+    "keyAlert": "Ambos integran placa USB soldada en modelos recientes y tecnología SMR en ≥2 TB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "12 min de lectura",
+  "wordCount": 2334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Seagate Expansion Portable ofrece mejor valor añadido si priorizas la seguridad ante fallos mecánicos, ya que incluye el servicio oficial Rescue Data Recovery durante tres años en la mayoría de regiones. El WD Elements Portable gana por un margen mínimo en silencio operativo, menor consumo de arranque en televisores antiguos y estabilidad térmica en copias largas de archivo grande.",
+  "comparisonTable": {
+    "caption": "Comparativa directa de discos duros externos portátiles de 2.5 pulgadas",
+    "headers": [
+      "Modelo",
+      "Capacidades",
+      "Velocidad real",
+      "Rescate / Cifrado",
+      "Garantía estándar"
+    ],
+    "rows": [
+      [
+        "WD Elements Portable",
+        "1 TB – 5 TB",
+        "125 – 135 MB/s",
+        "No incluye rescate ni cifrado",
+        "2 años"
+      ],
+      [
+        "Seagate Expansion Portable",
+        "1 TB – 5 TB",
+        "125 – 140 MB/s",
+        "Rescue Data Recovery (3 años)",
+        "2 años (1-2 años según región)"
+      ],
+      [
+        "WD My Passport",
+        "1 TB – 6 TB",
+        "125 – 135 MB/s",
+        "Cifrado hardware AES 256-bit",
+        "3 años"
+      ],
+      [
+        "Toshiba Canvio Basics",
+        "1 TB – 4 TB",
+        "120 – 135 MB/s",
+        "Plug & Play puro sin software",
+        "2 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Elements Portable",
+      "badge": "Más Silencioso y Estable",
+      "bestFor": "Copias de seguridad sencillas, Smart TV y bibliotecas multimedia",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A)",
+      "speedReadWrite": "130 / 125 MB/s",
+      "priceRange": "55 € – 135 € / USD",
+      "keySpecs": [
+        "Formato 2.5 pulgadas sin alimentación externa",
+        "Preformateado en NTFS para Windows (reformateable a exFAT/APFS)",
+        "Controladora USB soldada directamente al PCB del disco"
+      ],
+      "pros": [
+        "Arranque eléctrico muy contenido, ideal para puertos USB de televisores con poca entrega de amperaje",
+        "Chasis compacto y sobrio que no acumula huellas con facilidad",
+        "Comportamiento térmico equilibrado tras más de una hora de escritura continua"
+      ],
+      "cons": [
+        "No incluye servicio de recuperación de datos ante fallos físicos",
+        "Conector propietario USB 3.0 Micro-B en lugar de USB-C nativo",
+        "Las versiones de 2 TB o más usan grabación SMR que cae de velocidad al sobrescribir mucho volumen"
+      ],
+      "analysis": "El WD Elements Portable es la definición de almacenamiento externo sin adornos. Al conectarlo a un PC con Windows, queda listo para arrastrar archivos al instante sin pedir instalaciones ni registros previos. En pruebas de transferencia secuencial con archivos de vídeo grandes, la versión de 2 TB mantiene picos cercanos a los 130 MB/s mientras la caché de grabación no se satura. Cuando se realizan copias masivas superiores a 40 GB seguidos en modelos SMR de 4 TB o 5 TB, la escritura puede descender temporalmente hasta los 45-60 MB/s mientras el disco reorganiza pistas en segundo plano. Frente a su rival directo de Seagate, destaca por vibrar ligeramente menos sobre escritorios rígidos y exigir un pico de corriente inicial más modesto, algo decisivo cuando lo enchufas a un televisor antiguo, un decodificador o un router con puerto USB 3.0 limitado a 900 mA. Su principal carencia es la ausencia total de cifrado por hardware y de cobertura oficial de recuperación en laboratorio.",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable external hard drive"
+    },
+    {
+      "name": "Seagate Expansion Portable",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Usuarios que buscan respaldo económico con red de seguridad ante fallos",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B a USB-A)",
+      "speedReadWrite": "135 / 130 MB/s",
+      "priceRange": "54 € – 130 € / USD",
+      "keySpecs": [
+        "Incluye Rescue Data Recovery Services (1 uso en laboratorio)",
+        "Formato 2.5 pulgadas alimentado por bus USB",
+        "Compatible con Windows y Mac (requiere exFAT o controlador NTFS en macOS)"
+      ],
+      "pros": [
+        "El servicio oficial Rescue Data Recovery aporta una tranquilidad real frente a caídas o fallos electrónicos",
+        "Velocidad secuencial ligeramente superior en lecturas de archivos grandes",
+        "Suele encontrarse en oferta por debajo del precio de WD en capacidades de 2 TB y 4 TB"
+      ],
+      "cons": [
+        "La carcasa plástica es algo más susceptible a rayarse si viaja en mochila sin funda",
+        "También recurre a grabación SMR en capacidades altas de 2.5 pulgadas",
+        "Mantiene el cable USB Micro-B en lugar de dar el salto a USB-C"
+      ],
+      "analysis": "El Seagate Expansion Portable compite codo con codo en precio y especificaciones brutas con el WD Elements, pero inclina la balanza a su favor gracias a un detalle práctico enorme: la inclusión de Seagate Rescue Data Recovery Services en la inmensa mayoría de sus referencias actuales. Si el disco sufre un golpe accidental o un fallo súbito de cabezales dentro del periodo cubierto, la marca ofrece un intento de recuperación en laboratorio sin el coste habitual de cientos de euros. En rendimiento puro, entrega entre 130 y 140 MB/s en lectura secuencial, suficiente para mover copias de Time Machine, catálogos de Lightroom o juegos archivados de PS5 y Xbox Series X/S. Al igual que su competidor, las variantes de 2 TB, 4 TB y 5 TB emplean platos con tecnología SMR (Shingled Magnetic Recording), lo que los hace excelentes para almacenar datos fríos o copias incrementales, aunque menos ágiles si editas vídeo directamente desde la unidad o borras y reescribes cientos de gigas cada día.",
+      "queryES": "Seagate Expansion Portable disco duro externo",
+      "queryUS": "Seagate Expansion Portable external hard drive"
+    },
+    {
+      "name": "WD My Passport",
+      "badge": "Mejor con Cifrado y Garantía",
+      "bestFor": "Portátiles de trabajo y copias confidenciales con contraseña",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B o USB-C según edición)",
+      "speedReadWrite": "130 / 125 MB/s",
+      "priceRange": "65 € – 155 € / USD",
+      "keySpecs": [
+        "Cifrado por hardware AES de 256 bits integrado",
+        "3 años de garantía limitada del fabricante",
+        "Incluye software WD Backup y gestión de contraseñas"
+      ],
+      "pros": [
+        "Protege tus documentos mediante contraseña sin penalizar el rendimiento del procesador",
+        "Un año adicional de garantía oficial frente al WD Elements",
+        "Existen versiones específicas para Mac con cable USB-C incluido"
+      ],
+      "cons": [
+        "Precio entre 10 y 20 euros/dólares superior a igualdad de capacidad",
+        "El cifrado bloquea el acceso si pierdes la contraseña, sin puerta trasera posible"
+      ],
+      "analysis": "Si dudas del WD Elements porque vas a transportar el disco fuera de casa con facturas, fotos personales o proyectos laborales, el WD My Passport es el escalón lógico superior dentro de la misma marca. Internamente comparte la base mecánica de 2.5 pulgadas y velocidades cercanas a los 130 MB/s, pero añade un chip puente con cifrado AES de 256 bits por hardware y eleva la garantía oficial a tres años. Ese chip permite bloquear la unidad con contraseña desde cualquier PC o Mac sin ralentizar la transferencia de datos. Conviene recordar un aspecto crítico antes de activarlo: si el conector USB se daña en el futuro, la placa integrada cifra el contenido incluso antes de enviarlo al plato, por lo que no basta con extraer el disco para leerlo en otro adaptador. Es la opción más sensata cuando la privacidad física pesa más que ahorrar unos pocos euros en la compra inicial.",
+      "queryES": "WD My Passport disco duro externo",
+      "queryUS": "WD My Passport external hard drive"
+    },
+    {
+      "name": "Toshiba Canvio Basics",
+      "badge": "Alternativa Plug & Play",
+      "bestFor": "Consolas PS4/PS5, grabadores TDT y usuarios que odian el software extra",
+      "interfaceSpec": "USB 3.2 Gen 1 (Micro-B)",
+      "speedReadWrite": "125 / 120 MB/s",
+      "priceRange": "52 € – 115 € / USD",
+      "keySpecs": [
+        "Acabado negro mate resistente a marcas",
+        "Cero software preinstalado en la unidad",
+        "Formatos de 1 TB, 2 TB y 4 TB (2.5 pulgadas)"
+      ],
+      "pros": [
+        "Suele ofrecer el precio por terabyte más bajo en 1 TB y 2 TB",
+        "Sensor de golpes interno y tecnología de carga de rampa para proteger los platos",
+        "Reconocimiento inmediato en televisores, PlayStation y Xbox"
+      ],
+      "cons": [
+        "No alcanza versiones de 5 TB o 6 TB en la gama Basics portátil",
+        "Sin servicio de rescate de datos ni cifrado integrado"
+      ],
+      "analysis": "El Toshiba Canvio Basics completa el podio clásico de los discos portátiles asequibles y sigue siendo una alternativa muy sólida si buscas una unidad sencilla para almacenar juegos antiguos de PS4 en una PS5 o grabar programas desde un televisor inteligente. Carece por completo de particiones virtuales o utilidades preinstaladas, lo que evita conflictos cuando una consola o un reproductor multimedia formatea la unidad por primera vez. En pruebas de velocidad sostenida se sitúa entre 120 y 130 MB/s, prácticamente empatado con WD y Seagate en uso cotidiano. Su carcasa mate disimula mejor el desgaste superficial que el plástico texturizado del Seagate Expansion, y su grosor contenido en las variantes de 1 TB y 2 TB facilita guardarlo en cualquier bolsillo lateral de mochila. Su único límite real es que se detiene en los 4 TB, mientras que WD y Seagate ofrecen variantes de 5 TB.",
+      "queryES": "Toshiba Canvio Basics disco duro externo",
+      "queryUS": "Toshiba Canvio Basics external hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-smr-y-placa-soldada",
+      "heading": "Arquitectura interna: grabación SMR y conector USB soldado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir entre un WD Elements o un Seagate Expansion, conviene entender qué hay realmente dentro de la carcasa de plástico. En las generaciones actuales de 2.5 pulgadas a partir de 2 TB, ambos fabricantes utilizan discos con tecnología SMR (Shingled Magnetic Recording). En lugar de escribir pistas magnéticas independientes, las pistas se solapan parcialmente como las tejas de un tejado para aumentar la densidad y abaratar el coste por terabyte.",
+        "Para guardar copias de seguridad, películas o archivos fotográficos que apenas se modifican, el SMR funciona sin problemas a unos 125-135 MB/s. Sin embargo, si borras y reescribes decenas de gigabytes de golpe, la unidad necesita reescribir pistas adyacentes y la tasa cae temporalmente. Además, en ambos modelos la controladora USB 3.0 Micro-B está soldada directamente a la placa electrónica del disco duro, por lo que ya no es posible abrir la carcasa para reutilizar un disco SATA convencional en un portátil."
+      ],
+      "bullets": [
+        "1 TB: mayor probabilidad de encontrar grabación CMR clásica, aunque depende de la revisión de lote.",
+        "2 TB a 5 TB: grosor mayor (hasta ~21 mm en modelos de 4 y 5 TB) por incluir más platos magnéticos apilados.",
+        "Puertos Micro-B: trata el cable con cuidado porque el conector no admite tirones laterales frecuentes."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Ni el WD Elements ni el Seagate Expansion actuales sirven como donantes de discos SATA de 2.5 pulgadas para consolas o laptops: su placa lleva el puerto USB soldado directamente al PCB."
+      }
+    },
+    {
+      "id": "fiabilidad-y-servicio-rescate",
+      "heading": "Fiabilidad real, temperaturas y el factor Rescue Data Recovery",
+      "level": 2,
+      "paragraphs": [
+        "En tasas de fallo mecánico a corto y medio plazo, las líneas básicas de Western Digital y Seagate ofrecen resultados muy parejos cuando se usan sobre una superficie estable. La inmensa mayoría de las averías prematuras en discos externos de 2.5 pulgadas no se deben a defectos de fábrica, sino a desconexiones bruscas sin expulsar la unidad o a microcaídas mientras el plato gira a 5.400 RPM.",
+        "Aquí es donde Seagate marca la diferencia práctica. Casi todas las unidades Seagate Expansion Portable fabricadas recientemente incluyen Rescue Data Recovery Services durante tres años. Si el cabezal queda atascado o la placa falla, enviar la unidad al laboratorio oficial no tiene coste adicional por el intento de recuperación. WD Elements no incluye este respaldo y exige acudir a empresas privadas de recuperación de datos si ocurre una avería física."
+      ]
+    },
+    {
+      "id": "compatibilidad-tv-mac-consolas",
+      "heading": "Compatibilidad con Mac, Smart TV, PS5 y Xbox",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, tanto el WD Elements como el Seagate Expansion vienen formateados en NTFS para funcionar al instante en Windows 10 y Windows 11. Si utilizas un Mac, macOS podrá leer los archivos existentes pero no escribir en el disco hasta que lo reformatees en exFAT (si lo alternas con Windows) o en APFS (si será exclusivo para copias de Time Machine).",
+        "En consolas PS5 y Xbox Series X/S, cualquiera de los dos permite almacenar y ejecutar juegos de PS4 y Xbox One directamente desde el USB, así como archivar juegos nativos de nueva generación para no volver a descargarlos. Para televisores Smart TV que graban emisiones o reproducen películas en 4K, el WD Elements suele ser ligeramente más tolerante con puertos USB de bajo amperaje, evitando desconexiones aleatorias."
+      ],
+      "bullets": [
+        "Windows: conectar y usar en NTFS sin pasos adicionales.",
+        "Windows + Mac compartido: reformatear a exFAT desde Utilidad de Discos o Administrador de discos.",
+        "PS5 / Xbox: formateo propietario obligatorio desde el menú de almacenamiento de la consola."
+      ]
+    },
+    {
+      "id": "veredicto-cuando-elegir-cada-uno",
+      "heading": "Veredicto final: cuándo comprar WD Elements y cuándo Seagate Expansion",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Seagate Expansion Portable si el precio es idéntico o inferior al de su rival y quieres la tranquilidad del servicio Rescue Data Recovery incluido para fotos familiares, documentos universitarios o copias maestras. Es la compra más inteligente para la mayoría de usuarios domésticos en España y Latinoamérica.",
+        "Elige el WD Elements Portable si vas a dejarlo conectado permanentemente a un televisor, un reproductor multimedia o un router, si valoras un funcionamiento un punto más silencioso en escritorio o si lo encuentras claramente más barato en oferta puntual en la capacidad de 2 TB o 4 TB."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre 1 TB, 2 TB, 4 TB y 5 TB en un HDD portátil",
+    "paragraphs": [
+      "El punto dulce de precio por terabyte rara vez está en el modelo de 1 TB. En Amazon España y Estados Unidos, saltar de 1 TB a 2 TB suele costar entre 12 y 18 euros o dólares adicionales, duplicando el espacio útil. Si vas a guardar bibliotecas de vídeo en 4K, copias completas de varios ordenadores o decenas de juegos pesados de consola, las variantes de 4 TB y 5 TB ofrecen la mejor rentabilidad a largo plazo.",
+      "Ten en cuenta el tamaño físico antes de comprar: los discos de 1 TB y 2 TB miden alrededor de 14 a 15 mm de grosor y caben en cualquier funda estándar. Los modelos de 4 TB y 5 TB aumentan hasta los 20-21 mm para alojar más platos en su interior, lo que los hace algo más pesados en el bolsillo. Si buscas resistencia a golpes o velocidades superiores a 1.000 MB/s para trabajar con edición de vídeo directa, descarta cualquier HDD mecánico y da el salto a un SSD externo USB-C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un WD Elements o Seagate Expansion para ejecutar juegos de PS5 directamente?",
+      "answer": "No. Tanto en PS5 como en Xbox Series X/S, un disco duro mecánico externo solo puede ejecutar directamente juegos de la generación anterior (PS4 o Xbox One). Los juegos nativos de PS5 se pueden guardar en el disco externo como archivo frío para liberar espacio interno, pero tendrás que copiarlos de vuelta al SSD NVMe de la consola para jugar."
+    },
+    {
+      "question": "¿Necesito un adaptador de corriente para estos discos duros portátiles?",
+      "answer": "No. Tanto el WD Elements Portable como el Seagate Expansion Portable son unidades de 2.5 pulgadas alimentadas íntegramente a través del cable USB incluido. Solo las versiones de escritorio de 3.5 pulgadas (como WD Elements Desktop o Seagate Expansion Desktop de 6 TB a 20 TB) requieren enchufe de pared."
+    },
+    {
+      "question": "¿Se pierde velocidad al usar un adaptador de USB-A a USB-C en un MacBook o portátil moderno?",
+      "answer": "No pierdes rendimiento. Un disco duro mecánico de 2.5 pulgadas alcanza como máximo unos 130-140 MB/s, muy por debajo del límite de 5 Gbps (unos 500 MB/s reales) de USB 3.2 Gen 1. Usar un adaptador USB-C certificado o un cable directo de Micro-B a USB-C mantiene exactamente la misma velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "guia-nombres-usb-3-0-3-1-3-2-gen-2x2-usb4-velocidades",
+    "por-que-ssd-externo-copia-lento-cuello-de-botella-cable-puerto"
+  ]
+}

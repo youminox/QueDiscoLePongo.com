@@ -1,0 +1,191 @@
+{
+  "id": 184,
+  "slug": "disco-externo-enciende-luz-pero-no-aparece-windows-mac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Mi Disco Externo Enciende el LED Pero No Aparece en Windows ni Mac",
+  "metaDescription": "Diagnóstico paso a paso en el Administrador de Discos y Utilidad de Discos: asignar letra de unidad, probar cable USB y detectar particiones ocultas.",
+  "primaryKeyword": "disco externo enciende luz pero no aparece pc",
+  "secondaryKeywords": [
+    "disco externo enciende luz pero no aparece pc paso a paso",
+    "disco externo enciende luz pero no aparece pc espana latinoamerica",
+    "guia disco externo enciende luz"
+  ],
+  "amazonBrandsModels": [
+    "Sabrent EC-SSHD",
+    "UGREEN Carcasa 2.5 USB 3.0"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD / SSD Externo 2.5\" y 3.5\" USB",
+    "interfaceBus": "USB 3.0 / USB 3.2 / USB-C",
+    "compatibleSystems": "Windows 10 / 11 y macOS",
+    "keyAlert": "Que encienda el LED solo confirma 5V de energía, no que haya comunicación de datos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1498,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que el LED de tu disco externo se encienda solo indica que recibe voltaje por USB, pero no garantiza que tenga suficiente amperaje para girar ni que el sistema reconozca sus particiones. En la mayoría de casos sin daño físico, el problema se resuelve cambiando el cable o puerto USB trasero, asignando una letra de unidad en el Administrador de Discos de Windows o montando el volumen desde Utilidad de Discos en Mac.",
+  "products": [
+    {
+      "name": "Sabrent EC-SSHD",
+      "badge": "Diagnóstico Rápido Sin Tornillos",
+      "bestFor": "Probar discos internos o rescatar un disco externo cuya carcasa USB original falló",
+      "interfaceSpec": "USB 3.0 (5 Gbps) con UASP · SATA 2.5\" y 3.5\"",
+      "speedReadWrite": "Hasta 450 MB/s (con SSD)",
+      "priceRange": "28 € – 38 € / USD",
+      "keySpecs": [
+        "Compatible con HDD/SSD de 2.5\" y 3.5\" SATA",
+        "Incluye fuente de alimentación dedicada de 12V",
+        "Soporte UASP y conexión Plug & Play"
+      ],
+      "pros": [
+        "Descarta al instante si la avería está en la placa puente USB de tu vieja carcasa",
+        "Al tener fuente 12V externa, evita fallos por falta de energía del puerto USB",
+        "Permite clonar o rescatar archivos en segundos sin atornillar nada"
+      ],
+      "cons": [
+        "No sirve para discos externos con conector USB soldado directo a la placa (como algunos WD Passport)",
+        "Diseño abierto de escritorio, no pensado para llevar en mochila"
+      ],
+      "analysis": "Cuando un disco duro externo dentro de una caja convencional enciende el LED pero no aparece ni gira con fuerza, muchas veces el culpable es la pequeña placa controladora SATA-a-USB de la propia carcasa. Una estación base como la Sabrent EC-SSHD te permite extraer el disco SATA interno, pincharlo verticalmente con alimentación propia de 12V y comprobar de inmediato en Windows o Mac si los datos siguen intactos.",
+      "queryES": "sabrent ec sshd base dock",
+      "queryUS": "sabrent ec sshd docking station"
+    },
+    {
+      "name": "UGREEN Carcasa 2.5 USB 3.0",
+      "badge": "Reemplazo Económico con UASP",
+      "bestFor": "Reemplazar una carcasa 2.5\" dañada o reutilizar el disco interno de un portátil",
+      "interfaceSpec": "USB 3.0 / USB-C (5 Gbps) · SATA 2.5\"",
+      "speedReadWrite": "Hasta 430 MB/s (con SSD)",
+      "priceRange": "12 € – 17 € / USD",
+      "keySpecs": [
+        "Chipset SATA a USB 3.0 con protocolo UASP",
+        "Montaje sin herramientas con tapa deslizante",
+        "Cable corto de alta sección incluido"
+      ],
+      "pros": [
+        "Cable incluido de calidad que evita caídas de voltaje al arrancar HDDs mecánicos",
+        "Compatible con discos de 7 mm y 9.5 mm de grosor",
+        "Modo de reposo automático tras minutos de inactividad"
+      ],
+      "cons": [
+        "Limitada únicamente a unidades de 2.5 pulgadas (no admite 3.5\")",
+        "Carcasa plástica básica sin protección contra golpes fuertes"
+      ],
+      "analysis": "Gran parte de los fallos de detección en discos portátiles económicos provienen de cables Micro-USB 3.0 holgados o placas puente baratas que cortan la conexión bajo carga. Esta carcasa UGREEN de 2.5 pulgadas integra un controlador estable con soporte UASP y un cable corto bien apantallado, convirtiéndose en la solución más económica para devolver a la vida un disco SATA que dejó de detectarse por culpa de su caja original.",
+      "queryES": "ugreen carcasa 2.5 usb 3.0",
+      "queryUS": "ugreen 2.5 hard drive enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "descartar-fallo-energia-cable-puerto",
+      "heading": "Primer paso obligatorio: descartar cable de solo carga y puertos USB con poca potencia",
+      "level": 2,
+      "paragraphs": [
+        "El error más común ocurre al usar un cable USB-C genérico diseñado únicamente para cargar teléfonos móviles: lleva los hilos de corriente de 5V (por eso la luz LED se enciende), pero carece de líneas de datos o solo soporta USB 2.0 inestable. Cambia siempre al cable original corto del disco o a un cable certificado de datos USB 3.0 / USB-C.",
+        "El segundo cuello de botella es la energía eléctrica. Un disco duro mecánico portátil de 2.5 pulgadas necesita un pico de hasta 900 mA para hacer girar los platos al arrancar. Si lo conectas a los puertos frontales de un PC de sobremesa (que van por un cable interno largo hasta la placa base) o a un hub USB sin alimentación externa, el disco puede encender el LED, emitir un leve zumbido o clic y apagarse antes de mostrarse en pantalla. Conéctalo siempre directamente a un puerto USB trasero de la placa base o a un puerto USB-C nativo del portátil."
+      ],
+      "table": {
+        "caption": "Guía rápida de diagnóstico según síntomas físicos del disco externo",
+        "headers": [
+          "Síntoma Observado",
+          "Causa Más Probable",
+          "Acción Recomendada",
+          "Riesgo de Pérdida"
+        ],
+        "rows": [
+          [
+            "LED encendido, disco gira suave, no sale en Explorador",
+            "Falta letra de unidad o formato incompatible (APFS/ext4/RAW)",
+            "Abrir Administrador de Discos (Windows) o Utilidad de Discos (Mac)",
+            "Bajo (datos intactos)"
+          ],
+          [
+            "LED parpadea + pitidos o clics rítmicos cada segundo",
+            "Falta de corriente USB o cabezal mecánico atascado",
+            "Probar puerto USB trasero con cable corto; si sigue, parar",
+            "Alto si es cabezal físico"
+          ],
+          [
+            "LED encendido pero el disco no vibra nada al tacto",
+            "Cable de solo carga, fuente 12V rota (en 3.5\") o PCB dañada",
+            "Cambiar cable o verificar adaptador de corriente 12V",
+            "Medio"
+          ],
+          [
+            "Aparece como 'No inicializado' / 'Sin asignar'",
+            "Tabla de particiones GPT/MBR dañada por desconexión brusca",
+            "No inicializar aún si hay datos; usar software de recuperación",
+            "Medio-Alto si sobrescribes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-en-windows-administrador-de-discos",
+      "heading": "Cómo hacerlo aparecer en Windows: Administrador de Discos y letra de unidad",
+      "level": 2,
+      "paragraphs": [
+        "Si Windows emite el sonido de conexión USB pero la unidad no figura en 'Este equipo', pulsa clic derecho sobre el botón Inicio y abre 'Administración de discos'. Busca el disco en la parte inferior por su capacidad total (por ejemplo, Disco 1 o Disco 2 de 931 GB).",
+        "Si ves una barra azul que dice 'Correcto (Partición básica de datos)' pero no tiene ninguna letra entre paréntesis como (E:) o (F:), el disco está sano y Windows simplemente olvidó asignarle ruta. Haz clic derecho sobre esa partición azul, selecciona 'Cambiar la letra y rutas de acceso de unidad', pulsa Agregar, elige una letra libre y acepta: aparecerá al instante con todos tus archivos sin borrar nada.",
+        "En caso de que la barra aparezca como 'RAW' o 'No asignado' cuando antes tenía datos, detente. No aceptes el mensaje emergente de Windows que te pide formatear o inicializar el disco, ya que crearías una tabla de particiones nueva encima y complicarías el rescate con herramientas como TestDisk o EaseUS Data Recovery."
+      ],
+      "callout": {
+        "label": "Precaución Crítica",
+        "text": "Si tu disco contiene archivos importantes y Windows te pide 'Formatear el disco antes de usarlo', pulsa Cancelar siempre. El formateo borra los índices de tus carpetas."
+      }
+    },
+    {
+      "id": "solucion-en-mac-utilidad-de-discos",
+      "heading": "Cómo montarlo y diagnosticarlo en Mac desde Utilidad de Discos",
+      "level": 2,
+      "paragraphs": [
+        "En macOS, abre Aplicaciones > Utilidades > Utilidad de Discos. Por defecto, Apple oculta los dispositivos físicos y muestra solo los volúmenes montados. Haz clic en el menú superior Visualización (o el icono junto al título) y elige 'Mostrar todos los dispositivos'.",
+        "Ahora verás el nombre físico del fabricante en la barra lateral izquierda. Si el volumen inferior aparece en gris claro, selecciónalo y pulsa el botón 'Montar' en la barra superior. Si da error al montar tras haberlo desconectado sin expulsar, ejecuta 'Primera Ayuda' (First Aid) para reparar el árbol de directorios. Recuerda también que si el disco fue formateado en exFAT desde Windows con tamaño de asignación incompatible o en ext4 de Linux, macOS no lo montará en el Finder de forma nativa."
+      ],
+      "bullets": [
+        "Si el disco usa formato NTFS de Windows, macOS lo leerá pero no te dejará copiar archivos nuevos dentro sin software de terceros.",
+        "Comprueba en Ajustes del Sistema > Privacidad y seguridad si macOS está pidiendo permiso para conectar accesorios USB-C/Thunderbolt."
+      ]
+    },
+    {
+      "id": "cuando-es-fallo-fisico-o-carcasa",
+      "heading": "Cómo saber si falló la carcasa USB o el disco duro interno",
+      "level": 2,
+      "paragraphs": [
+        "Si el disco ni siquiera aparece listado en el Administrador de Discos de Windows ni en 'Mostrar todos los dispositivos' de macOS tras probar en dos ordenadores distintos con otro cable, el fallo es de hardware. En discos que vienen dentro de una carcasa SATA desmontable, puedes abrirla con cuidado y probar el disco en una base dock como la Sabrent EC-SSHD.",
+        "Ten presente que muchos discos portátiles actuales de fábrica (como las series WD My Passport o Toshiba Canvio Basics) integran el conector USB soldado directamente en la placa electrónica del disco, sin interfaz SATA intermedia. Si uno de esos modelos emite chasquidos repetitivos o no aparece en ningún PC, evita golpearlo o meterlo al congelador: esos mitos dañan la superficie magnética y multiplican el coste si necesitas acudir a un servicio profesional de recuperación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi disco externo funciona en la TV o consola pero no aparece en Windows?",
+      "answer": "Muchos televisores Smart TV y consolas como PS4/PS5 formatean el disco con sistemas de archivos propietarios cifrados o en formato ext4 de Linux que Windows no sabe leer. Aparecerá en el Administrador de Discos como partición sin letra o desconocida; si lo formateas en el PC perderás las grabaciones de la TV."
+    },
+    {
+      "question": "¿Si inicializo el disco en el Administrador de Discos se borran mis datos?",
+      "answer": "Inicializar escribe una nueva tabla de particiones MBR o GPT en los primeros sectores del disco. Aunque no borra todo el contenido de golpe, sí oculta las particiones previas y hace que el sistema vea el disco vacío, por lo que nunca debes inicializar un disco con datos por recuperar."
+    },
+    {
+      "question": "¿Puedo arreglar un disco externo que hace ruido de 'clic-clic'?",
+      "answer": "No mediante software. Ese chasquido rítmico indica que el cabezal lector intenta calibrarse sin éxito o que el puerto USB no entrega suficiente corriente. Si tras probar en un puerto USB trasero con otro cable el ruido persiste, desconéctalo para no rayar los platos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": 3,
+  "slug": "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Mejores SSD SATA 2.5 Pulgadas para Revivir tu Laptop o PC",
+  "metaDescription": "Guía definitiva de los mejores SSD SATA III de 2.5 pulgadas (7 mm) en Amazon para acelerar portátiles y PCs viejos: Samsung 870 EVO, Crucial MX500 y BX500.",
+  "primaryKeyword": "mejores ssd sata 2 5 pulgadas",
+  "secondaryKeywords": [
+    "mejores ssd sata 2 5 pulgadas espana",
+    "mejores ssd sata 2 5 pulgadas latinoamerica",
+    "comparativa mejores ssd sata 2 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500",
+    "Crucial BX500",
+    "Kingston A400",
+    "WD Blue SA510"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas (7 mm de grosor)",
+    "interfaceBus": "SATA III 6 Gbps (retrocompatible SATA II)",
+    "compatibleSystems": "Laptops antiguos/medios, PC de escritorio, Mini PCs",
+    "keyAlert": "Para instalar Windows 10/11 en un PC antiguo, prioriza un SSD SATA con caché DRAM como el 870 EVO o MX500."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2453,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc.webp",
+  "imageAlt": "Mejores SSD SATA 2.5 Pulgadas para Revivir tu Laptop o PC",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Samsung 870 EVO es el mejor SSD SATA de 2.5 pulgadas para revivir una laptop o PC antiguo por su fiabilidad, caché DRAM integrada y velocidad sostenida real sin caídas al instalar Windows o programas. Como alternativa directa más económica con DRAM destaca el Crucial MX500, mientras que el Crucial BX500 sirve para presupuestos ajustados si buscas ampliar almacenamiento secundario.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD SATA III 2.5 pulgadas para actualizar laptops y PCs",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Caché DRAM",
+      "Tipo de NAND",
+      "TBW (1 TB)",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO",
+        "560 / 530 MB/s",
+        "Sí (1 GB LPDDR4)",
+        "Samsung V-NAND TLC 128L",
+        "600 TBW",
+        "Ganador absoluto para SO Windows"
+      ],
+      [
+        "Crucial MX500",
+        "560 / 510 MB/s",
+        "Sí (DDR3L)",
+        "Micron TLC 96L/176L",
+        "360 TBW",
+        "Mejor alternativa con DRAM"
+      ],
+      [
+        "Crucial BX500",
+        "540 / 500 MB/s",
+        "No",
+        "Micron TLC/QLC (según cap.)",
+        "360 TBW",
+        "Opción económica para ofimática"
+      ],
+      [
+        "Kingston A400",
+        "500 / 450 MB/s",
+        "No",
+        "3D TLC / QLC variable",
+        "300 TBW",
+        "Uso básico o rescate de PC muy viejo"
+      ],
+      [
+        "WD Blue SA510",
+        "560 / 520 MB/s",
+        "No",
+        "SanDisk BiCS5 TLC",
+        "400 TBW",
+        "Portátiles ligeros y clonación fácil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Ganador Global SATA",
+      "bestFor": "Disco principal del sistema operativo en laptops o sobremesas que aún tienen años de vida útil",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "75 € – 95 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX propia con caché DRAM LPDDR4 (1 GB en 1 TB)",
+        "Memoria V-NAND 3-bit MLC (TLC) de alta consistencia",
+        "600 TBW de durabilidad en 1 TB y 5 años de garantía oficial"
+      ],
+      "pros": [
+        "Satura el límite físico del puerto SATA III tanto en lectura como en escritura sostenida",
+        "No sufre desplomes de rendimiento al descargar actualizaciones pesadas de Windows",
+        "Incluye Samsung Magician con herramienta de clonación gratuita y diagnóstico fiable"
+      ],
+      "cons": [
+        "Es el modelo más caro de la comparativa en capacidades de 500 GB y 1 TB",
+        "En equipos muy antiguos con SATA II (3 Gbps) quedará limitado a unos 280 MB/s"
+      ],
+      "analysis": "El Samsung 870 EVO representa la cúspide tecnológica de los discos SSD SATA de 2.5 pulgadas. A diferencia de la mayoría de SSD SATA económicos modernos que han eliminado la memoria DRAM y cambiado sus celdas a QLC para abaratar costes, el 870 EVO mantiene una controladora Samsung MKX robusta acompañada de hasta 1 GB de DRAM dedicada y celdas TLC de alto aguante. Esto se nota de inmediato al usar Windows 10 o Windows 11 en un portátil con 6 o 10 años de antigüedad: arranca en menos de 15 segundos, abre navegadores con veinte pestañas sin congelamientos y mantiene velocidades reales de escritura por encima de 450 MB/s incluso cuando copias carpetas grandes de fotos o vídeos. Si no quieres arriesgarte con componentes variables y buscas un disco que dure más que el propio portátil, sigue siendo el estándar de oro.",
+      "queryES": "Samsung 870 EVO 500GB 1TB SATA",
+      "queryUS": "Samsung 870 EVO 500GB 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Mejor Calidad-Precio con DRAM",
+      "bestFor": "Usuarios que quieren la estabilidad de la caché DRAM pagando menos que por el modelo de Samsung",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "65 € – 82 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 con caché DRAM integrada",
+        "NAND TLC de Micron y protección contra cortes de energía parciales",
+        "360 TBW en 1 TB (5 años de garantía) + espaciador a 9.5 mm incluido"
+      ],
+      "pros": [
+        "Excelente equilibrio entre rendimiento estable en sistema operativo y precio",
+        "Incluye adaptador plástico de 7 mm a 9,5 mm en la caja para bahías de laptops antiguos",
+        "Protección integrada frente a apagones repentinos para datos en tránsito"
+      ],
+      "cons": [
+        "Carcasa metálica que puede estar ligeramente más tibia que el 870 EVO bajo copias largas",
+        "Stock ocasionalmente más ajustado en tiendas frente al BX500"
+      ],
+      "analysis": "Durante años el Crucial MX500 ha sido el gran rival del 870 EVO, y por buenas razones. Es uno de los pocos SSD SATA de 2.5 pulgadas que conserva memoria DRAM dedicada y celdas TLC de Micron a un precio sensiblemente más bajo que Samsung en Amazon. Un detalle muy práctico para quienes actualizan portátiles veteranos fabricados entre 2009 y 2014 es que Crucial suele incluir en la caja un marco espaciador de plástico que convierte sus 7 mm de grosor en 9,5 mm, asegurando que el disco no baile dentro de la bahía metálica original. Además, cuenta con soporte para cifrado por hardware AES-256 y acceso a Acronis True Image for Crucial para clonar tu disco duro mecánico sin tener que reinstalar Windows desde cero.",
+      "queryES": "Crucial MX500 500GB 1TB SATA",
+      "queryUS": "Crucial MX500 500GB 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Más Económico de Marca Fiable",
+      "bestFor": "Presupuestos ajustados, PCs de ofimática básica o segundo disco de almacenamiento en torres",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "35 € – 62 € / USD (500 GB / 1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion sin caché DRAM",
+        "NAND 3D TLC (500 GB) o QLC (versiones recientes de 1 TB/2 TB)",
+        "360 TBW en 1 TB y 3 años de garantía limitada"
+      ],
+      "pros": [
+        "Precio muy accesible para dar una segunda vida a equipos antiguos sin gastar mucho",
+        "Salto abismal frente a cualquier disco duro mecánico (HDD) de 5.400 rpm",
+        "Carcasa de plástico ligero que reduce peso en portátiles"
+      ],
+      "cons": [
+        "Sin DRAM y con escritura sostenida lenta (~80-120 MB/s) si llenas la caché SLC en versiones QLC",
+        "No incluye espaciador de 9,5 mm ni tornillos"
+      ],
+      "analysis": "El Crucial BX500 es uno de los discos más vendidos de Amazon por su precio agresivo, pero conviene entender exactamente qué compras. Al prescindir de DRAM dedicada y utilizar memoria QLC en varias revisiones recientes de 1 TB y 2 TB, no está pensado para mover archivos de 50 GB todos los días ni para edición de vídeo. Sin embargo, si tienes una laptop vieja que tarda tres minutos en encender con un HDD mecánico y la usas para navegar, ver clases online, usar Word o Excel, el cambio al BX500 multiplica la agilidad del equipo por cinco. Para uso ligero diario donde predominan las lecturas sobre las escrituras masivas, cumple con nota su cometido sin castigar el bolsillo.",
+      "queryES": "Crucial BX500 500GB 1TB SSD SATA",
+      "queryUS": "Crucial BX500 500GB 1TB SATA SSD"
+    },
+    {
+      "name": "Kingston A400",
+      "badge": "Clásico de Rescate",
+      "bestFor": "Ordenadores muy antiguos SATA II, TPVs o equipos secundarios de bajo coste",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "500 / 450 MB/s",
+      "priceRange": "32 € – 58 € / USD (480 GB / 960 GB)",
+      "keySpecs": [
+        "Controladora Phison S11 de 2 canales sin DRAM",
+        "Capacidades comerciales de 240 GB, 480 GB y 960 GB",
+        "Carcasa de aluminio resistente y 3 años de garantía"
+      ],
+      "pros": [
+        "Muy fácil de encontrar en oferta por debajo de 35 € / USD en 480 GB",
+        "Chasis metálico sólido y buena compatibilidad con controladoras SATA antiguas",
+        "Ideal para resucitar PCs con Windows 7/10 o distribuciones Linux ligeras"
+      ],
+      "cons": [
+        "Kingston cambia la controladora y la NAND interna según lote de fabricación",
+        "Menor resistencia (160 TBW en 480 GB) que Samsung 870 EVO o WD Blue SA510"
+      ],
+      "analysis": "El Kingston A400 lleva años siendo el salvavidas favorito en talleres de reparación para rescatar ordenadores de oficina o portátiles de entrada que ya no justifican una inversión elevada. Sus velocidades pico de 500 MB/s de lectura quedan ligeramente por debajo de otros rivales, pero en la práctica la diferencia frente a un HDD mecánico de 5.400 rpm sigue siendo nocturna y diaria. Su punto débil es que utiliza una arquitectura sin DRAM de dos canales con componentes variables según lote, por lo que si el equipo va a ejecutar multitarea intensa con Windows 11 o tienes presupuesto para estirar 12-15 € más hacia el Crucial MX500, merece la pena dar el salto.",
+      "queryES": "Kingston A400 480GB 960GB SSD SATA",
+      "queryUS": "Kingston A400 480GB 960GB SATA SSD"
+    },
+    {
+      "name": "WD Blue SA510",
+      "badge": "Alternativa Fiable para Portátiles",
+      "bestFor": "Usuarios de portátiles que valoran celdas TLC verificadas y software sencillo de clonación",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "55 € – 72 € / USD (500 GB / 1 TB)",
+      "keySpecs": [
+        "Controladora sin DRAM con soporte HMB/caché SLC dinámica",
+        "NAND 3D TLC BiCS5 de Western Digital",
+        "400 TBW en 1 TB y 5 años de garantía oficial WD"
+      ],
+      "pros": [
+        "Mantiene celdas TLC de fábrica y 5 años de garantía (superior al BX500 y A400)",
+        "Incluye licencia gratuita de Acronis True Image for Western Digital",
+        "Muy bajo consumo eléctrico en reposo, ayudando a ganar unos minutos extra de batería"
+      ],
+      "cons": [
+        "Al no llevar DRAM dedicada, baja el ritmo en copias continuas muy largas",
+        "A veces cuesta casi lo mismo que el Crucial MX500, que sí trae DRAM"
+      ],
+      "analysis": "El WD Blue SA510 ocupa un escalón intermedio muy interesante entre los discos económicos sin DRAM y los modelos con caché dedicada. Frente al Crucial BX500 y al Kingston A400, Western Digital ofrece memorias TLC más consistentes, 400 TBW en el modelo de 1 TB y 5 años completos de garantía. Es especialmente recomendable cuando encuentras una rebaja que lo sitúa claramente por debajo del Crucial MX500, o si te sientes más cómodo usando el ecosistema de software de Western Digital para clonar tu disco duro anterior mediante un cable adaptador SATA a USB.",
+      "queryES": "WD Blue SA510 500GB 1TB SATA",
+      "queryUS": "WD Blue SA510 500GB 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-ssd-sata-revive-tu-pc",
+      "heading": "Por qué cambiar un disco duro HDD por un SSD SATA transforma tu equipo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios creen que su portátil o PC de escritorio se ha vuelto lento por culpa del procesador o la falta de memoria RAM, cuando el verdadero culpable es el disco duro mecánico tradicional (HDD). Un HDD de portátil gira a 5.400 rpm y lee datos aleatorios a menos de 1 MB/s porque un brazo mecánico debe moverse físicamente sobre platos magnéticos.",
+        "Al instalar un SSD SATA de 2.5 pulgadas, la lectura aleatoria se multiplica por más de cuarenta veces y el tiempo de acceso cae de 14 milisegundos a menos de 0,1 milisegundos. Windows 10 u 11 deja de mantener el disco al 100 % en el Administrador de tareas, los programas abren al instante y el equipo trabaja en completo silencio y con menor temperatura."
+      ],
+      "bullets": [
+        "Arranque de Windows: pasa de 90-140 segundos en un HDD a 12-18 segundos con un SSD SATA.",
+        "Ahorro de batería en laptops: al no tener motor ni platos giratorios, consume menos energía en uso ligero.",
+        "Resistencia a golpes: un movimiento brusco con la laptop encendida ya no puede rayar platos ni dañar cabezales."
+      ]
+    },
+    {
+      "id": "grosor-7mm-vs-9-5mm-y-cables",
+      "heading": "Grosor de 7 mm vs 9,5 mm y qué necesitas para instalarlo",
+      "level": 2,
+      "paragraphs": [
+        "Todos los SSD SATA de 2.5 pulgadas actuales miden 7 milímetros de altura. Si tu portátil fue fabricado en los últimos diez años, encajará exacto. En cambio, algunos portátiles más antiguos (anteriores a 2013) tenían bahías diseñadas para discos HDD de 9,5 mm; en esos casos basta usar el marco espaciador adhesivo que incluye el Crucial MX500 o fijar bien los tornillos laterales del soporte metálico (caddy) del portátil.",
+        "Si vas a instalarlo en un PC de escritorio o torre, necesitarás un cable de datos SATA III (no suele venir en la caja del SSD) conectado a la placa base y un cable de alimentación SATA libre procedente de la fuente de poder. Si no tienes bahía de 2,5 pulgadas en la caja del PC, puedes usar un adaptador metálico de 2,5 a 3,5 pulgadas o fijarlo con cinta de doble cara, ya que un SSD no vibra ni tiene partes móviles."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si quieres pasar todos tus programas, archivos y Windows sin formatear, compra un cable adaptador SATA a USB 3.0 (cuesta unos 10 € / USD) y clona tu disco antiguo antes de abrir el portátil usando Macrium Reflect, Samsung Magician o Acronis for Crucial."
+      }
+    },
+    {
+      "id": "importancia-dram-en-sata",
+      "heading": "Por qué la caché DRAM importa más en SATA que en NVMe",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del protocolo NVMe, que puede tomar prestada una pequeña parte de la memoria RAM del ordenador mediante la función HMB, la interfaz SATA III no soporta HMB. Esto significa que cuando un SSD SATA barato prescinde del chip DRAM dedicado, tiene que guardar y consultar su mapa de archivos directamente en la memoria flash NAND, mucho más lenta.",
+        "En tareas ligeras de lectura casi no se percibe, pero cuando Windows descarga una actualización grande mientras tienes Chrome y Office abiertos, un SSD SATA con DRAM (Samsung 870 EVO o Crucial MX500) mantiene la fluidez intacta, mientras que un modelo sin DRAM (BX500 o A400) puede mostrar breves pausas de respuesta."
+      ]
+    },
+    {
+      "id": "capacidad-ideal-y-sata-ii",
+      "heading": "¿Funcionará en mi portátil viejo con SATA II? Qué capacidad elegir",
+      "level": 2,
+      "paragraphs": [
+        "El conector SATA III (6 Gbps) es física y eléctricamente idéntico al SATA II (3 Gbps) y SATA I (1,5 Gbps). Si tu ordenador tiene más de 12 años y solo dispone de puerto SATA II, el SSD funcionará sin necesidad de adaptadores; su velocidad máxima secuencial bajará de 550 MB/s a unos 280 MB/s, pero seguirás disfrutando de la misma respuesta instantánea en latencia y lectura aleatoria, que es lo que revive el sistema.",
+        "Respecto a la capacidad, evita comprar discos de 120 GB o 240 GB salvo para equipos muy concretos: Windows 11 con actualizaciones y cuatro programas básicos consume cerca de 80 GB, dejando el disco casi lleno y sin margen para su caché SLC. Hoy el punto dulce por precio y durabilidad empieza en 500 GB (480 GB) o, idealmente, 1 TB si guardas fotos y documentos locales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu SSD SATA de 2.5 pulgadas",
+    "paragraphs": [
+      "Antes de comprar, confirma que tu portátil no tenga ya una ranura M.2 libre, ya que en equipos fabricados desde 2017 suele ser posible añadir un SSD M.2 NVMe mucho más rápido manteniendo el disco SATA actual para datos. Si tu equipo solo cuenta con bahía SATA de 2.5 pulgadas —o quieres sustituir un HDD en un PC de sobremesa antiguo—, la elección se reduce a tu presupuesto y carga de uso.",
+      "Si el equipo es tu ordenador de trabajo diario o estudios y piensas conservarlo dos o tres años más, invierte en un Samsung 870 EVO o un Crucial MX500 de 500 GB o 1 TB: su caché DRAM y mayor resistencia TBW marcan la diferencia real en el día a día. Si simplemente quieres recuperar un portátil secundario para navegar, ver vídeos o instalar Linux gastando lo mínimo posible, un Crucial BX500 o un Kingston A400 cumplirán sobradamente por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un SSD SATA de 2.5 pulgadas y un M.2 NVMe?",
+      "answer": "El SSD SATA de 2.5 pulgadas tiene forma rectangular clásica, se conecta mediante cable o bahía SATA y alcanza hasta 560 MB/s. El M.2 NVMe tiene forma de pastilla pequeña similar a un chicle, se pincha directo en la placa base y supera los 3.500 a 7.400 MB/s. No son intercambiables físicamente sin adaptadores específicos."
+    },
+    {
+      "question": "¿Puedo clonar mi disco duro antiguo al nuevo SSD sin perder Windows ni mis archivos?",
+      "answer": "Sí. Conectando el nuevo SSD SATA por USB mediante un cable adaptador SATA-USB de 10 € / USD, puedes usar software gratuito como Samsung Data Migration (integrado en Magician) o Acronis True Image (para Crucial y WD) para copiar todo tu sistema operativo, licencia de Windows, programas y archivos exactamente como estaban."
+    },
+    {
+      "question": "¿Cuánta capacidad necesito para Windows 10 u 11 y uso diario?",
+      "answer": "El mínimo recomendable hoy es 480 GB o 500 GB. Con 240 GB te quedarás sin espacio libre rápidamente entre actualizaciones de Windows, caché del navegador y documentos, lo que además reduce el rendimiento del SSD al quedarse sin margen para caché SLC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla",
+    "diferencia-ssd-sata-7mm-y-hdd-9-5mm-espaciador"
+  ]
+}

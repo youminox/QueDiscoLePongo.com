@@ -1,0 +1,204 @@
+{
+  "id": 100,
+  "slug": "como-usar-ssd-externo-arrancable-imac-sin-abrir-pantalla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Instalar macOS en un SSD Externo Arrancable en tu iMac",
+  "metaDescription": "Resucita un iMac lento con Fusion Drive en 20 minutos arrancando desde un SSD externo Thunderbolt/USB-C sin tocar el cristal.",
+  "primaryKeyword": "instalar macos en ssd externo imac sin abrir",
+  "secondaryKeywords": [
+    "instalar macos en ssd externo imac sin abrir paso a paso",
+    "instalar macos en ssd externo imac sin abrir espana latinoamerica",
+    "guia instalar macos en ssd"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7",
+    "UGREEN Carcasa USB4 40Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C / Carcasa NVMe M.2 2280",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) o Thunderbolt 3 / USB4 (40 Gbps)",
+    "compatibleSystems": "iMac Intel (2014–2020) y iMac Apple Silicon (M1/M3/M4)",
+    "keyAlert": "Evita unidades con cifrado hardware propietario obligatorio y formatea siempre en APFS con mapa de particiones GUID."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1655,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acelerar un iMac con disco mecánico o Fusion Drive sin despegar la pantalla, conecta un SSD externo por USB-C o Thunderbolt, formatéalo en Utilidad de Discos como APFS con esquema Mapa de particiones GUID, descarga el instalador de macOS desde Recuperación o App Store y selecciona ese volumen externo como destino. Al reiniciar, fíjalo como disco de arranque predeterminado en Ajustes del Sistema.",
+  "products": [
+    {
+      "name": "Samsung T7 Portable SSD (1 TB / 2 TB)",
+      "badge": "Opción Plug & Play Fiable",
+      "bestFor": "iMacs con USB 3.0 o USB-C que buscan estabilidad térmica sin montar piezas",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora USB-NVMe integrada de bajo consumo",
+        "Chasis de aluminio con gestión térmica eThermal Guard",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A de fábrica"
+      ],
+      "pros": [
+        "Cero compatibilidad problemática al arrancar macOS desde USB en iMac Intel",
+        "No requiere herramientas ni montaje de disipadores adicionales",
+        "Multiplica por 8 la velocidad de un disco duro SATA interno de 5.400 rpm"
+      ],
+      "cons": [
+        "Limitado a ~1.000 MB/s frente a los ~2.800 MB/s de una carcasa Thunderbolt",
+        "No admite comando TRIM por USB en versiones antiguas de macOS"
+      ],
+      "analysis": "El Samsung T7 es la vía más directa para revivir un iMac de 2015 a 2020 sin complicaciones técnicas. Aunque no aprovecha el ancho de banda completo de Thunderbolt 3, su latencia de acceso de apenas décimas de milisegundo elimina los bloqueos de la pelota de playa de macOS. Incluye el cable USB-A necesario para iMacs anteriores a 2017 y mantiene temperaturas seguras en sesiones continuas como disco de sistema.",
+      "queryES": "Samsung T7 SSD externo 1TB",
+      "queryUS": "Samsung T7 Portable SSD 1TB"
+    },
+    {
+      "name": "UGREEN Carcasa M.2 NVMe USB4 40Gbps",
+      "badge": "Máxima Velocidad + TRIM",
+      "bestFor": "iMacs con Thunderbolt 3/4 (2017 en adelante) que buscan rendimiento de SSD interno",
+      "interfaceSpec": "USB4 / Thunderbolt 3 (40 Gbps)",
+      "speedReadWrite": "Hasta 3.800 / 3.200 MB/s (según SSD NVMe)",
+      "priceRange": "75 € – 95 € / USD (solo carcasa)",
+      "keySpecs": [
+        "Chipset ASMedia ASM2464PD compatible con Thunderbolt y USB4",
+        "Soporte nativo de protocolo PCIe tunneling y TRIM en macOS",
+        "Cuerpo de aluminio mecanizado con ventilador activo o almohadilla térmica"
+      ],
+      "pros": [
+        "Permite activar TRIM nativo en macOS para evitar degradación del SSD",
+        "Velocidades reales superiores a 2.800 MB/s en puertos Thunderbolt 3 del iMac",
+        "Puedes elegir el SSD NVMe PCIe 4.0 de 1 TB o 2 TB que prefieras"
+      ],
+      "cons": [
+        "Requiere comprar un SSD M.2 NVMe 2280 por separado",
+        "Más voluminosa y cálida bajo carga pesada que un SSD portátil sellado"
+      ],
+      "analysis": "Combinar la carcasa UGREEN USB4 de 40 Gbps con un SSD NVMe TLC con caché DRAM convierte cualquier puerto Thunderbolt 3 trasero del iMac en un bus PCIe externo real. La gran ventaja técnica frente a una unidad USB convencional es que macOS reconoce el dispositivo como almacenamiento PCIe, habilitando TRIM automático y evitando caídas de escritura tras meses de uso diario como sistema operativo principal.",
+      "queryES": "UGREEN carcasa SSD M.2 NVMe USB4 40Gbps",
+      "queryUS": "UGREEN 40Gbps M.2 NVMe SSD Enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-abrir-imac-y-elegir-puerto",
+      "heading": "Por qué evitar abrir la pantalla y qué puerto del iMac usar",
+      "level": 2,
+      "paragraphs": [
+        "Desde los modelos de finales de 2012, Apple sella el panel IPS o Retina de los iMac al chasis de aluminio con tiras adhesivas de alta resistencia. Despegar el cristal sin herramientas de corte específicas conlleva un riesgo real de fracturar el LCD o arrancar el cable flexible de la fuente de alimentación. Instalar macOS en un SSD externo elimina ese peligro físico por completo y conserva intacta la garantía o el valor de reventa del equipo.",
+        "El cuello de botella crítico está en el puerto trasero que elijas. Si tu iMac es de 2017 o posterior (incluidos los modelos con chip M1, M3 o M4), cuenta con puertos USB-C / Thunderbolt 3 o USB4. Conectar aquí una carcasa Thunderbolt/USB4 te dará entre 2.500 y 3.200 MB/s reales, superando incluso a muchos SSD internos de fábrica. Si tu iMac es de 2014 o 2015 con puertos USB 3.0 tipo A (5 Gbps), un SSD USB 3.2 Gen 2 funcionará a unos 420–450 MB/s reales: aunque no alcance el gigabyte por segundo, seguirá siendo cuatro veces más rápido en lectura secuencial y cincuenta veces superior en lecturas aleatorias 4K frente al Fusion Drive mecánico."
+      ],
+      "table": {
+        "caption": "Velocidad real esperada al arrancar macOS desde SSD externo según el puerto de tu iMac",
+        "headers": [
+          "Generación de iMac",
+          "Puerto trasero disponible",
+          "Tipo de SSD recomendado",
+          "Velocidad real en macOS",
+          "Soporte TRIM nativo"
+        ],
+        "rows": [
+          [
+            "iMac 2014 – 2015 (Intel)",
+            "USB 3.0 Tipo-A (5 Gbps)",
+            "SSD USB 3.2 Gen 2 (cable C a A)",
+            "410 – 450 MB/s",
+            "No (requiere Thunderbolt)"
+          ],
+          [
+            "iMac 2017 – 2020 (Intel)",
+            "Thunderbolt 3 / USB-C (40 Gbps)",
+            "Carcasa USB4/TB3 + NVMe TLC",
+            "2.600 – 2.950 MB/s",
+            "Sí (por túnel PCIe)"
+          ],
+          [
+            "iMac 2017 – 2020 (Intel)",
+            "USB-C a 10 Gbps (sin TB3)",
+            "SSD portátil USB 3.2 Gen 2",
+            "900 – 1.000 MB/s",
+            "No"
+          ],
+          [
+            "iMac M1 / M3 / M4 (Apple Silicon)",
+            "Thunderbolt / USB4 (40 Gbps)",
+            "Carcasa USB4 ASM2464PD + NVMe",
+            "2.900 – 3.400 MB/s",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-formato-apfs-guid",
+      "heading": "Paso 1: Formatear el SSD en APFS y Mapa de Particiones GUID",
+      "level": 2,
+      "paragraphs": [
+        "Antes de lanzar cualquier instalador, debes preparar la tabla de particiones correcta. Muchos SSD externos vienen de fábrica formateados en exFAT con esquema MBR (Registro de Arranque Maestro) para ser compatibles con Windows. macOS no puede arrancar desde exFAT ni desde MBR.",
+        "Conecta el SSD directamente a un puerto trasero del iMac (nunca a través de un hub USB sin alimentación o un teclado antiguo) y abre la aplicación Utilidad de Discos."
+      ],
+      "bullets": [
+        "En la esquina superior izquierda de Utilidad de Discos, haz clic en Visualización y selecciona «Mostrar todos los dispositivos».",
+        "Selecciona el dispositivo físico raíz en la barra lateral izquierda (por ejemplo, «Samsung PSSD T7 Media» o «UGREEN ASM2464»), no el volumen sangrado debajo.",
+        "Pulsa «Borrar» en la barra superior.",
+        "Configura Nombre: «Macintosh SSD» (o el que prefieras), Formato: «APFS» (para macOS High Sierra o superior) y Esquema: «Mapa de particiones GUID».",
+        "Confirma el borrado. Si el parámetro Esquema no aparece, es señal de que seleccionaste el volumen lógico en lugar del disco físico raíz."
+      ],
+      "callout": {
+        "label": "Advertencia en iMac con chip T2 (iMac Pro e iMac 2020)",
+        "text": "Los iMac de 2020 y los iMac Pro integran el chip de seguridad Apple T2, que bloquea de fábrica el arranque desde unidades externas. Antes de instalar, arranca en Modo Recuperación (mantén Cmd + R al encender), abre el menú Utilidades > Utilidad de Seguridad de Arranque y marca «Permitir el arranque desde soportes externos o extraíbles»."
+      }
+    },
+    {
+      "id": "instalar-macos-y-migrar-datos",
+      "heading": "Paso 2: Instalar macOS en el SSD externo y fijar el arranque",
+      "level": 2,
+      "paragraphs": [
+        "Una vez formateado el SSD en APFS y GUID, tienes dos caminos limpios para instalar el sistema operativo: descargar el instalador completo desde la App Store (ideal si el iMac actual aún arranca y quieres conservar la misma versión o actualizar a la última compatible) o usar Recuperación de macOS reiniciando con Opción + Cmd + R.",
+        "Si eliges descargar el instalador desde la App Store o mediante el comando `softwareupdate --fetch-full-installer` en Terminal, el archivo «Instalar macOS» aparecerá en tu carpeta Aplicaciones. Ejecútalo, acepta la licencia y, en la pantalla de selección de disco, pulsa «Mostrar todos los discos» para elegir tu nuevo SSD externo. El iMac se reiniciará un par de veces durante unos 20 a 30 minutos y arrancará directamente en el asistente de configuración inicial desde la unidad externa."
+      ],
+      "bullets": [
+        "Durante la configuración inicial, el Asistente de Migración te preguntará si deseas transferir información desde otro Mac o disco. Selecciona tu antiguo Fusion Drive interno para copiar aplicaciones, cuentas de usuario y archivos sin esfuerzo.",
+        "Cuando llegues al escritorio nuevo, entra en Ajustes del Sistema > General > Disco de arranque (o Preferencias del Sistema > Disco de arranque en versiones anteriores).",
+        "Haz clic en el candado si es necesario, selecciona tu SSD externo y pulsa «Reiniciar» para grabar esa ruta en la memoria NVRAM del Mac.",
+        "Desmonta o evita usar el antiguo Fusion Drive para tareas pesadas; puedes reformatearlo más adelante y dejarlo como almacén secundario de copias de seguridad Time Machine o bibliotecas de fotos."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-estabilidad-diaria",
+      "heading": "Cuidados esenciales para que el SSD no se desconecte al suspender",
+      "level": 2,
+      "paragraphs": [
+        "El problema más frecuente al usar un iMac con arranque externo es que una patada accidental al cable o un puerto USB flojo provoque una desconexión en caliente, congelando el sistema de inmediato. Para evitarlo, fija la carcasa o el SSD a la parte trasera del pie de aluminio del iMac usando cinta de doble cara removible o un soporte VESA específico, y usa cables cortos certificados (de 30 a 50 cm).",
+        "Además, en Ajustes del Sistema > Ahorro de energía (o Pantalla/Batería según versión), desactiva la casilla «Poner los discos duros en reposo cuando sea posible». Aunque está pensada para discos mecánicos, algunas controladoras puente USB-NVMe interpretan mal esa señal de suspensión profunda y tardan varios segundos en despertar al volver del modo reposo, generando errores de lectura o reinicios inesperados en el iMac."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el antiguo disco duro interno del iMac después de arrancar desde el SSD externo?",
+      "answer": "Sí. Una vez que hayas comprobado durante unos días que macOS funciona perfecto en el SSD externo y que todos tus archivos migraron bien, puedes abrir Utilidad de Discos, borrar el Fusion Drive o HDD interno en formato APFS y usarlo como disco secundario para copias de seguridad Time Machine o archivos multimedia pesados."
+    },
+    {
+      "question": "¿Funciona este método en un iMac con procesador Apple Silicon (M1, M3 o M4)?",
+      "answer": "Sí, aunque el proceso en Apple Silicon requiere mantener pulsado el botón de encendido hasta ver las opciones de arranque y autorizar explícitamente la política de seguridad reducida en la Utilidad de Seguridad de Arranque para el volumen externo. Aun así, en iMacs Apple Silicon el SSD interno soldado ya es muy rápido, por lo que suele hacerse solo para pruebas o ampliar espacio de trabajo."
+    },
+    {
+      "question": "¿Qué capacidad mínima de SSD externo necesito para instalar macOS en un iMac?",
+      "answer": "Como mínimo absoluto se recomiendan 500 GB, aunque 1 TB es el punto óptimo actual. macOS requiere unos 35–45 GB limpios entre sistema y datos de actualización, pero los SSD necesitan mantener al menos un 15 % o 20 % de espacio libre para que su caché SLC y nivelación de desgaste funcionen sin perder velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

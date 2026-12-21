@@ -1,0 +1,246 @@
+{
+  "id": 225,
+  "slug": "mejores-ssd-m2-sata-b-m-key-laptops-antiguas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Mejores SSD M.2 SATA (B+M Key NGFF) para Laptops 2015–2019",
+  "metaDescription": "Si tu portátil solo admite M.2 SATA y rechaza discos NVMe, aquí tienes los modelos B+M Key fiables aún disponibles en Amazon: WD Blue SA510 y Transcend.",
+  "primaryKeyword": "mejores ssd m2 sata b m key",
+  "secondaryKeywords": [
+    "mejores ssd m2 sata b m key espana",
+    "mejores ssd m2 sata b m key latinoamerica",
+    "comparativa mejores ssd m2 sata amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SA510 M.2 SATA",
+    "Transcend MTS830S",
+    "Kingston M.2 SATA",
+    "Crucial MX500 M.2"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (B+M Key / NGFF)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "Laptops 2015–2019, Mini PC, Placas base antiguas",
+    "keyAlert": "Un SSD M.2 NVMe (M Key) no funciona en ranuras exclusivas M.2 SATA aunque entre físicamente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 1949,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu portátil fabricado entre 2015 y 2019 solo acepta unidades M.2 SATA (conector B+M Key, dos muescas), la mejor compra actual en Amazon es el Transcend MTS830S si buscas memoria DRAM dedicada y máxima estabilidad, o el WD Blue SA510 M.2 SATA como opción económica y fácil de encontrar en 500 GB y 1 TB.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 SATA (B+M Key) disponibles para laptops 2015–2019",
+    "headers": [
+      "Modelo",
+      "Formato / Llave",
+      "Lectura / Escritura",
+      "Caché DRAM",
+      "Resistencia (1 TB)"
+    ],
+    "rows": [
+      [
+        "Transcend MTS830S",
+        "M.2 2280 B+M Key",
+        "560 / 510 MB/s",
+        "Sí (DDR3L)",
+        "560 TBW / 5 años"
+      ],
+      [
+        "WD Blue SA510 M.2 SATA",
+        "M.2 2280 B+M Key",
+        "560 / 520 MB/s",
+        "No (DRAM-less)",
+        "400 TBW / 5 años"
+      ],
+      [
+        "Crucial MX500 M.2",
+        "M.2 2280 B+M Key",
+        "560 / 510 MB/s",
+        "Sí (LPDDR3)",
+        "360 TBW / 5 años"
+      ],
+      [
+        "Kingston A400 M.2 SATA",
+        "M.2 2280 B+M Key",
+        "500 / 450 MB/s",
+        "No (DRAM-less)",
+        "300 TBW / 3 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Transcend MTS830S M.2 2280 SATA",
+      "badge": "Ganador Técnico",
+      "bestFor": "Usuarios que buscan durabilidad, caché DRAM dedicada y cero caídas de rendimiento",
+      "interfaceSpec": "SATA III 6 Gbps (M.2 2280 B+M Key)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "55 € – 105 € / USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2258 con caché DRAM DDR3L dedicada",
+        "Memoria NAND 3D TLC de alta fiabilidad",
+        "Hasta 560 TBW en versión de 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Incluye caché DRAM física, algo casi extinto en M.2 SATA actuales",
+        "Mantiene velocidades estables en copias largas y compilaciones",
+        "Amplia disponibilidad real en Amazon España, México y EE. UU."
+      ],
+      "cons": [
+        "Precio por gigabyte ligeramente superior frente a unidades DRAM-less",
+        "Estética básica con PCB verde en la mayoría de lotes"
+      ],
+      "analysis": "El Transcend MTS830S se ha convertido en el refugio técnico para quienes reparan o amplían portátiles profesionales de entre 2015 y 2019 (como ThinkPad T460/T470, Dell Latitude E7470 o HP EliteBook G3/G4). Mientras la mayoría de fabricantes han descatalogado sus M.2 SATA o recortado la memoria intermedia, Transcend mantiene una arquitectura clásica basada en memoria 3D TLC acompañada de un chip DRAM DDR3L dedicado. En la práctica, esto evita que el sistema operativo se congele cuando actualizas Windows, descomprimes archivos grandes o manejas bases de datos pesadas. Su resistencia alcanza los 560 TBW en la variante de 1 TB, superando la media del segmento, y sus temperaturas bajo carga rara vez superan los 55 °C dentro de chasis delgados sin disipador.",
+      "queryES": "Transcend MTS830S M.2 2280 SATA",
+      "queryUS": "Transcend MTS830S M.2 2280 SATA"
+    },
+    {
+      "name": "WD Blue SA510 M.2 2280 SATA",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Revivir portátiles domésticos y de oficina con presupuesto ajustado",
+      "interfaceSpec": "SATA III 6 Gbps (M.2 2280 B+M Key)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "42 € – 89 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk/WD DRAM-less optimizada para bajo consumo",
+        "NAND 3D TLC con caché SLC dinámica",
+        "400 TBW en 1 TB, software Acronis True Image incluido"
+      ],
+      "pros": [
+        "Excelente relación capacidad-precio en 500 GB y 1 TB",
+        "Consumo eléctrico mínimo en reposo, ideal para baterías envejecidas",
+        "Incluye licencia gratuita de Acronis para clonar el disco anterior"
+      ],
+      "cons": [
+        "Carece de caché DRAM dedicada frente al antiguo WD Blue 3D",
+        "La velocidad de escritura sostenida cae si llenas la caché SLC"
+      ],
+      "analysis": "El WD Blue SA510 es el sucesor directo del mítico WD Blue 3D NAND, aunque conviene conocer su cambio interno antes de comprar: elimina la memoria DRAM física para abaratar costes y reducir el consumo en milivatios. Aun así, para un portátil con procesador Intel Core de 6ª, 7ª u 8ª generación usado en ofimática, navegación, estudios o gestión diaria, la diferencia en tiempos de arranque y apertura de programas frente a un modelo con DRAM es prácticamente imperceptible. Satura el bus SATA III con lecturas de 560 MB/s, ofrece 400 TBW de resistencia en 1 TB y facilita muchísimo la migración gracias a su herramienta gratuita de clonación WD Dashboard y Acronis.",
+      "queryES": "WD Blue SA510 M.2 SATA 2280",
+      "queryUS": "WD Blue SA510 M.2 SATA 2280"
+    },
+    {
+      "name": "Crucial MX500 M.2 2280 SATA",
+      "badge": "Clásico Fiable (Stock Limitado)",
+      "bestFor": "Quienes lo encuentren a precio normal y valoren protección contra cortes de luz",
+      "interfaceSpec": "SATA III 6 Gbps (M.2 2280 B+M Key)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "65 € – 120 € / USD",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2258/SM2259 con caché LPDDR3",
+        "NAND Micron 3D TLC con inmunidad integrada ante cortes de energía",
+        "360 TBW en 1 TB y cifrado por hardware AES-256"
+      ],
+      "pros": [
+        "Rendimiento muy sólido tanto en lectura aleatoria como en multitarea",
+        "Condensadores parciales que protegen los datos en tránsito ante apagones",
+        "Compatibilidad probada con BIOS antiguas y sistemas Linux/Windows"
+      ],
+      "cons": [
+        "Stock cada vez más escaso en Amazon, con precios inflados por terceros",
+        "Alcanza temperaturas algo más altas que el WD SA510 en portátiles cerrados"
+      ],
+      "analysis": "Durante años, el Crucial MX500 M.2 ha sido el estándar de oro para actualizar laptops con ranura NGFF. Su arquitectura combina memoria TLC de Micron con DRAM dedicada y protección integrada frente a pérdidas repentinas de alimentación, una ventaja real en portátiles cuya batería ya no retiene carga. El único motivo por el que no ocupa el primer puesto hoy es la disponibilidad: Crucial ha ido retirando progresivamente las variantes M.2 SATA de su catálogo principal, por lo que en Amazon suele aparecer con precios fluctuantes de vendedores externos. Si lo localizas a un coste similar al del Transcend MTS830S, sigue siendo una compra sobresaliente.",
+      "queryES": "Crucial MX500 M.2 2280 SATA",
+      "queryUS": "Crucial MX500 M.2 2280 SATA"
+    },
+    {
+      "name": "Kingston A400 M.2 2280 SATA",
+      "badge": "Opción Básica Económica",
+      "bestFor": "Equipos secundarios de 240 GB o 480 GB con presupuesto mínimo",
+      "interfaceSpec": "SATA III 6 Gbps (M.2 2280 B+M Key)",
+      "speedReadWrite": "500 / 450 MB/s",
+      "priceRange": "25 € – 52 € / USD",
+      "keySpecs": [
+        "Controladora Phison S11 de doble canal sin DRAM",
+        "Capacidades habituales de 240 GB y 480 GB (raro en 960 GB)",
+        "3 años de garantía limitada y resistencia moderada"
+      ],
+      "pros": [
+        "El precio de entrada más bajo para sustituir un disco averiado",
+        "Compatible con prácticamente cualquier ranura B-Key o B+M Key",
+        "Fácil de conseguir en tiendas locales y Amazon"
+      ],
+      "cons": [
+        "No alcanza el techo de 550 MB/s del bus SATA III",
+        "Garantía más corta (3 años) y menor resistencia TBW que sus rivales"
+      ],
+      "analysis": "El Kingston A400 en formato M.2 2280 es la alternativa de rescate cuando necesitas gastar lo mínimo para devolverle la vida a un portátil antiguo o a un equipo de aula. Frente a un disco duro mecánico tradicional supone un salto abismal en fluidez, pero sus 500 MB/s de lectura y 450 MB/s de escritura quedan un peldaño por debajo de los 560 MB/s que ofrecen Transcend o WD. Además, su controladora Phison S11 sin DRAM acusa caídas de velocidad si trasladas carpetas de decenas de gigabytes de golpe. Merece la pena solo en 240 GB o 480 GB cuando cuesta claramente menos que el WD Blue SA510.",
+      "queryES": "Kingston A400 M.2 2280 SATA",
+      "queryUS": "Kingston A400 M.2 2280 SATA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tu-laptop-rechaza-discos-nvme",
+      "heading": "Por qué una laptop de 2015–2019 rechaza SSD M.2 NVMe",
+      "level": 2,
+      "paragraphs": [
+        "El formato físico M.2 2280 genera confusión porque comparte el mismo ancho (22 mm) y largo (80 mm) tanto en unidades SATA como en unidades PCIe NVMe. Sin embargo, el protocolo eléctrico que circula por los pines es completamente distinto. Muchos portátiles fabricados entre 2015 y 2019 —especialmente gamas de entrada y portátiles corporativos como los Acer Aspire E5, ASUS VivoBook antiguos, HP 250 G5/G6 o Lenovo IdeaPad 310/320— cablearon su ranura M.2 únicamente hacia el controlador SATA de la placa base, sin líneas PCIe activas.",
+        "Si insertas un SSD NVMe moderno (con una sola muesca, conocida como M Key) en una ranura exclusiva M.2 SATA, el equipo simplemente no lo detectará en la BIOS ni en el instalador de Windows. En el peor de los casos, si la ranura física tiene llave B-Key con el poste desplazado, el disco NVMe ni siquiera encajará."
+      ],
+      "bullets": [
+        "M.2 SATA (NGFF): lleva siempre dos muescas en el conector (B+M Key) y alcanza un máximo teórico de 600 MB/s.",
+        "M.2 NVMe (PCIe): lleva una sola muesca a la derecha (M Key) y supera los 1.500–7.000 MB/s.",
+        "Ranuras combo: algunos equipos de 2017–2019 aceptan ambos protocolos, pero debes verificarlo en el manual técnico oficial."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Compatibilidad",
+        "text": "Si tu disco actual tiene dos muescas (B+M Key) y aparece en Windows bajo el bus 'SATA' en CrystalDiskInfo, compra exclusivamente un SSD M.2 SATA. Nunca compres un NVMe dando por hecho que es retrocompatible."
+      }
+    },
+    {
+      "id": "diferencia-dram-vs-dramless-en-m2-sata",
+      "heading": "Caché DRAM frente a DRAM-less: qué cambia en el uso real",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los SSD NVMe modernos, que compensan la falta de memoria DRAM usando parte de la RAM del sistema mediante la tecnología HMB (Host Memory Buffer), el protocolo SATA III no soporta HMB. Esto significa que un SSD M.2 SATA sin caché DRAM dedicada (como el WD Blue SA510 o el Kingston A400) debe almacenar su tabla de asignación de bloques directamente en la memoria flash NAND, que es mucho más lenta.",
+        "Para tareas ligeras, navegación web o edición de documentos, un modelo DRAM-less responde con agilidad. Pero si acostumbras a compilar código, editar vídeo en 1080p, mover máquinas virtuales o trabajar con el disco por encima del 75 % de su capacidad, los modelos con DRAM dedicada como el Transcend MTS830S o el Crucial MX500 mantienen tiempos de respuesta constantes y sufren menos desgaste interno."
+      ]
+    },
+    {
+      "id": "como-confirmar-tamaño-2280-o-2242",
+      "heading": "Cuidado con el largo del SSD: M.2 2280 frente a 2242",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confirmar el pedido en Amazon, mide el espacio disponible dentro de tu portátil o revisa la etiqueta del SSD original. Aunque el 85 % de las laptops de 14 y 15,6 pulgadas utilizan el estándar M.2 2280 (80 mm de largo), algunos ultrabooks compactos y ciertos Lenovo ThinkPad de la época reservaban una ranura secundaria M.2 2242 (42 mm de largo) junto a la tarjeta Wi-Fi.",
+        "Un disco 2280 no cabe físicamente en un hueco 2242 porque chocaría con la batería o el chasis. En sentido inverso, un SSD 2242 sí puede instalarse en una bahía 2280 utilizando un extensor plástico económico de fijación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor SSD M.2 SATA para tu portátil sin equivocarte",
+    "paragraphs": [
+      "El primer paso es confirmar que tu ranura sea realmente M.2 SATA y no NVMe ni mSATA (un formato más ancho y cuadrado usado entre 2011 y 2014). Puedes comprobarlo buscando el código exacto de tu portátil junto a la palabra 'PSREF' o 'Service Manual' en Google, o extrayendo la tapa trasera para observar si el poste del zócalo coincide con un conector B+M Key. También recuerda revisar si tu equipo permite usar simultáneamente un disco SATA de 2,5 pulgadas y el M.2 SATA: en muchos modelos de HP y Dell, ocupar el puerto M.2 desactiva el conector SATA de 2,5 pulgadas por compartir líneas del chipset.",
+      "Una vez confirmada la compatibilidad con M.2 2280 SATA, elige la capacidad pensando en la vida útil restante del equipo. 500 GB es el punto dulce para Windows 10 u 11, suite ofimática y aplicaciones habituales; 1 TB resulta recomendable si guardas bibliotecas de fotos o juegos clásicos sin depender de discos externos. En cuanto a marca, prioriza el Transcend MTS830S si buscas la máxima estabilidad con DRAM dedicada, o el WD Blue SA510 si prefieres ahorrar entre 15 y 25 euros/dólares manteniendo 5 años de garantía y un consumo energético muy contenido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 SATA en una ranura M.2 NVMe moderna?",
+      "answer": "Depende de la placa base. Las ranuras modernas de portátiles actuales suelen venir cableadas exclusivamente para PCIe NVMe y carecen de líneas SATA activas, por lo que un M.2 SATA no será reconocido aunque encaje. Consulta siempre las especificaciones de la ranura M.2 del fabricante."
+    },
+    {
+      "question": "¿Por qué los SSD M.2 SATA cuestan igual o más que un NVMe?",
+      "answer": "Porque la mayoría de grandes fabricantes (como Samsung con el 860 EVO M.2) han dejado de producirlos para centrarse en PCIe 4.0 y 5.0. Al haber menos oferta y demanda específica para equipos de 2015–2019, su precio por gigabyte se ha mantenido estable o ligeramente superior."
+    },
+    {
+      "question": "¿Qué capacidad máxima soporta un portátil antiguo por M.2 SATA?",
+      "answer": "Con sistemas operativos de 64 bits y tabla de particiones GPT (UEFI), prácticamente cualquier portátil de 2015 a 2019 reconoce sin problemas unidades M.2 SATA de 1 TB y 2 TB. El límite antiguo de 2 TB solo afectaba a discos formateados en MBR con BIOS Legacy."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

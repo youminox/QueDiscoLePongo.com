@@ -1,0 +1,181 @@
+{
+  "id": 92,
+  "slug": "que-es-alineacion-4k-ssd-como-comprobarla-msinfo32",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Alineación de Particiones 4K en SSD: Cómo Comprobarla en 30 Segundos",
+  "metaDescription": "Verifica con `msinfo32` que el desplazamiento de inicio sea divisible entre 4096 tras clonar un disco antiguo para no frenar las escrituras.",
+  "primaryKeyword": "alineacion 4k ssd comprobar msinfo32",
+  "secondaryKeywords": [
+    "alineacion 4k ssd comprobar msinfo32 paso a paso",
+    "alineacion 4k ssd comprobar msinfo32 espana latinoamerica",
+    "guia alineacion 4k ssd comprobar"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\" / M.2 NVMe",
+    "interfaceBus": "SATA III 6 Gbps / PCIe NVMe",
+    "compatibleSystems": "Windows 10, Windows 11, Windows 7/8 (equipos clonados)",
+    "keyAlert": "Si el desplazamiento de inicio de partición en msinfo32 no es divisible exactamente entre 4096, tu SSD realiza el doble de escrituras por cada archivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar la alineación 4K de tu SSD en Windows, pulsa Windows + R, escribe msinfo32 y entra en Componentes > Almacenamiento > Discos. Busca la línea 'Desplazamiento de inicio de partición' de tu SSD y divide ese número en bytes entre 4096: si el resultado es un número entero exacto (sin decimales), tu SSD está correctamente alineado.",
+  "products": [
+    {
+      "name": "Samsung 870 EVO (500 GB - 4 TB)",
+      "badge": "Referente SATA 2.5\" con Software de Migración",
+      "bestFor": "Clonar discos duros antiguos de portátiles o PCs sin errores de alineación",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 290 € / USD",
+      "keySpecs": [
+        "Memoria V-NAND TLC con caché DRAM LPDDR4 dedicada",
+        "Compatible con Samsung Magician y Data Migration",
+        "Hasta 2.400 TBW en la versión de 4 TB"
+      ],
+      "pros": [
+        "Su asistente oficial alinea automáticamente las particiones 4K al clonar",
+        "Rendimiento SATA constante incluso en discos casi llenos",
+        "Excelente fiabilidad para revivir ordenadores de más de 5 años"
+      ],
+      "cons": [
+        "Precio superior al de modelos SATA económicos sin DRAM",
+        "Limitado al techo de 560 MB/s del bus SATA III"
+      ],
+      "analysis": "El Samsung 870 EVO es uno de los SSD más elegidos cuando se sustituye un disco duro mecánico antiguo de 2.5 pulgadas. Su gran ventaja práctica en este escenario es el ecosistema Samsung Magician (que ahora integra Data Migration): al clonar sistemas antiguos procedentes de Windows 7 o discos MBR con desplazamiento de 63 sectores, la herramienta recalcula y alinea automáticamente la partición destino en múltiplos de 4096 bytes para no degradar ni la velocidad ni las celdas NAND.",
+      "queryES": "Samsung 870 EVO SSD SATA",
+      "queryUS": "Samsung 870 EVO SATA SSD"
+    },
+    {
+      "name": "Crucial MX500 (500 GB - 4 TB)",
+      "badge": "Alternativa Fiable con DRAM",
+      "bestFor": "Actualizaciones de PC y portátiles buscando gran estabilidad SATA",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "50 € – 260 € / USD",
+      "keySpecs": [
+        "Memoria Micron 3D TLC + caché DRAM integrada",
+        "Protección frente a cortes de energía en escrituras en curso",
+        "Incluye acceso a Acronis True Image for Crucial"
+      ],
+      "pros": [
+        "Incluye software Acronis que respeta la alineación 4K durante la clonación",
+        "Memoria TLC con caché DRAM dedicada para mayor agilidad",
+        "Fácil de instalar en cualquier bahía de 2.5 pulgadas"
+      ],
+      "cons": [
+        "Stock más ajustado en algunas capacidades tras la llegada del BX500",
+        "Requiere cable adaptador USB-SATA si clonas desde un portátil"
+      ],
+      "analysis": "El Crucial MX500 comparte filosofía con el 870 EVO al ofrecer memoria TLC y caché DRAM dedicada, evitando las ralentizaciones de los SSD económicos DRAM-less. Además, incluye licencia de Acronis True Image for Crucial, una utilidad veterana que ajusta de forma automática los sectores de inicio al migrar un HDD mecánico antiguo a un SSD moderno.",
+      "queryES": "Crucial MX500 SSD SATA",
+      "queryUS": "Crucial MX500 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-alineacion-4k-por-que-importa",
+      "heading": "Qué es la alineación 4K y por qué frena tu SSD si falla",
+      "level": 2,
+      "paragraphs": [
+        "Los discos duros mecánicos antiguos (especialmente los formateados en Windows XP o primeras versiones de Vista) utilizaban sectores físicos de 512 bytes y empezaban la primera partición en el sector 63 (32.256 bytes). Sin embargo, los SSD modernos trabajan internamente con páginas NAND de 4 KB (4.096 bytes) o múltiplos de 4 KB.",
+        "Cuando clonas un disco antiguo mal alineado hacia un SSD sin corregir ese desplazamiento de inicio, cada bloque de 4 KB que Windows quiere escribir cae partido entre dos páginas físicas distintas del SSD. Esto obliga a la controladora a leer dos páginas, modificarlas y reescribir ambas: el resultado es un fenómeno conocido como amplificación de escritura que puede reducir la velocidad aleatoria 4K entre un 30% y un 50%, además de desgastar las celdas flash el doble de rápido."
+      ],
+      "bullets": [
+        "Instalaciones limpias desde Windows 7, 8, 10 y 11: Windows crea automáticamente la partición con un desplazamiento de 1.048.576 bytes (1 MB), que es divisible entre 4096.",
+        "Clonaciones antiguas o software básico: clonar sector a sector un HDD de hace más de 10 años puede arrastrar el desplazamiento erróneo de 32.256 bytes al nuevo SSD."
+      ]
+    },
+    {
+      "id": "como-comprobar-alineacion-msinfo32",
+      "heading": "Cómo comprobar la alineación 4K paso a paso con msinfo32",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas instalar ningún programa de terceros para saber si tu SSD está bien alineado. Windows incluye la herramienta Información del sistema (msinfo32), que muestra el desplazamiento exacto en bytes de cada partición."
+      ],
+      "bullets": [
+        "1. Pulsa la combinación de teclas Windows + R en tu teclado.",
+        "2. Escribe msinfo32 y pulsa Enter.",
+        "3. En el menú izquierdo, despliega Componentes > Almacenamiento > Discos.",
+        "4. Localiza tu SSD en la lista y busca el campo 'Desplazamiento de inicio de partición' para cada una de sus particiones.",
+        "5. Toma ese número (por ejemplo, 1048576 o 17408000) y divídelo entre 4096 con la calculadora de Windows. Si da un número entero sin decimales, está alineado."
+      ],
+      "table": {
+        "caption": "Ejemplos reales de desplazamiento de inicio en msinfo32",
+        "headers": [
+          "Desplazamiento en msinfo32",
+          "Cálculo (÷ 4096)",
+          "Estado",
+          "Qué significa"
+        ],
+        "rows": [
+          [
+            "1.048.576 bytes",
+            "256 (entero exacto)",
+            "Correcto (Alineado)",
+            "Estándar de 1 MB usado por Windows 10 y 11"
+          ],
+          [
+            "17.825.792 bytes",
+            "4.352 (entero exacto)",
+            "Correcto (Alineado)",
+            "Partición secundaria (ej. C: tras partición EFI/MSR)"
+          ],
+          [
+            "32.256 bytes",
+            "7,875 (con decimales)",
+            "Incorrecto (Desalineado)",
+            "Arrastrado de un disco antiguo MBR; frena el SSD"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-corregir-ssd-desalineado",
+      "heading": "Qué hacer si tu SSD aparece desalineado sin perder datos",
+      "level": 2,
+      "paragraphs": [
+        "Si al dividir entre 4096 obtienes decimales en alguna partición de tu SSD, no hace falta formatear ni reinstalar Windows desde cero. Existen utilidades gratuitas o de prueba de gestión de particiones como MiniTool Partition Wizard, AOMEI Partition Assistant o EaseUS Partition Master que incluyen la función 'Alinear partición 4K'.",
+        "El proceso consiste en mover ligeramente el inicio de la partición unos pocos kilobytes hasta el siguiente límite múltiplo de 4096. Como implica mover bloques de datos en la partición del sistema, el programa reiniciará el PC y realizará la operación antes de que arranque Windows, tardando entre 5 y 20 minutos según la cantidad de datos ocupados. Como precaución básica ante cualquier corte de luz, haz una copia de tus archivos personales importantes antes de iniciar el ajuste."
+      ],
+      "callout": {
+        "label": "Verificación Rápida Alternativa",
+        "text": "Si usas programas de benchmark como AS SSD Benchmark, en la esquina superior izquierda verás un texto verde que dice '1024 K - OK' o similar. Si aparece en rojo con 'BAD', la partición está desalineada."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los SSD M.2 NVMe modernos también necesitan alineación 4K?",
+      "answer": "Sí, exactamente igual que los SSD SATA. Aunque un NVMe PCIe 4.0 sea muchísimo más rápido, su memoria NAND sigue organizándose en páginas de 4 KB o 16 KB. Si instalas Windows 10 u 11 desde cero la alineación se crea bien automáticamente, pero conviene revisarla con msinfo32 si clonaste desde un disco antiguo."
+    },
+    {
+      "question": "¿Qué pasa si una partición oculta de recuperación de 500 MB sale desalineada pero C: sale bien?",
+      "answer": "No afecta al rendimiento diario ni al desgaste del SSD. La partición de recuperación apenas recibe escrituras salvo en actualizaciones mayores de Windows. Lo verdaderamente importante es que la partición principal donde está Windows (C:) y tus particiones de datos o juegos sean divisibles entre 4096."
+    },
+    {
+      "question": "¿Cómo evito que ocurra una desalineación al clonar un disco duro a SSD?",
+      "answer": "Utiliza herramientas modernas que ajustan la geometría 4K automáticamente, como Macrium Reflect, Acronis True Image (incluido con Crucial, WD y Sabrent) o Samsung Magician, y evita herramientas antiguas de clonación sector a sector (raw copy) cuando migres desde discos mecánicos viejos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 278,
+  "slug": "como-probar-sectores-disco-duro-nuevo-badblocks-surface-test",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Cómo Hacer un Test de Superficie a un Disco Duro Nuevo Antes de Usarlo",
+  "metaDescription": "Detecta unidades golpeadas en el transporte (DOA) durante la ventana de devolución de Amazon con CrystalDiskInfo y Victoria / Badblocks.",
+  "primaryKeyword": "como comprobar sectores disco duro nuevo",
+  "secondaryKeywords": [
+    "como comprobar sectores disco duro nuevo paso a paso",
+    "como comprobar sectores disco duro nuevo espana latinoamerica",
+    "guia como comprobar sectores disco"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Seagate IronWolf"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3,5\" / 2,5\" Internos y Externos",
+    "interfaceBus": "SATA III 6 Gbps / USB 3.0",
+    "compatibleSystems": "Windows (CrystalDiskInfo / Victoria), Linux / TrueNAS / Unraid (badblocks)",
+    "keyAlert": "Un disco duro nuevo de gran capacidad (12-20 TB) tarda entre 18 y 36 horas en completar un test destructivo completo; hazlo antes de copiar tus datos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar un disco duro nuevo antes de confiarle tus datos, primero revisa su estado SMART con CrystalDiskInfo (verificando 0 horas de uso y 0 sectores reasignados o pendientes). Después, ejecuta un test completo de escritura y lectura de superficie con Victoria HDD/SSD en Windows o con el comando badblocks -wsv en Linux para detectar sectores dañados por golpes de envío durante el plazo de devolución.",
+  "products": [
+    {
+      "name": "WD Red Plus (4 TB – 14 TB CMR)",
+      "badge": "Referencia NAS Silenciosa",
+      "bestFor": "Usuarios de Synology, QNAP o PC domésticos que buscan fiabilidad CMR y bajo nivel sonoro",
+      "interfaceSpec": "SATA III 6 Gbps · 3,5\" · CMR",
+      "speedReadWrite": "175 – 215 MB/s (según capacidad)",
+      "priceRange": "115 € – 290 € / USD",
+      "keySpecs": [
+        "Grabación magnética convencional (CMR) apta para RAID y ZFS",
+        "Carga nominal de 180 TB/año y 3 años de garantía oficial",
+        "Sensores de vibración NASware 3.0 para cabinas multibahía"
+      ],
+      "pros": [
+        "Funcionamiento muy silencioso y fresco en modelos de 5.400 RPM",
+        "Excelente compatibilidad con cualquier NAS doméstico"
+      ],
+      "cons": [
+        "A partir de 12 TB suele ser más caro por terabyte que un empresarial"
+      ],
+      "analysis": "El WD Red Plus es uno de los discos más comprados para ampliar NAS domésticos. Como cualquier disco mecánico de alta densidad, puede sufrir microgolpes en el embalaje durante el envío, por lo que pasarle un test de superficie antes de integrarlo en un RAID evita reconstrucciones fallidas semanas después.",
+      "queryES": "WD Red Plus CMR NAS SATA",
+      "queryUS": "WD Red Plus NAS Internal Hard Drive CMR"
+    },
+    {
+      "name": "Seagate IronWolf (4 TB – 16 TB CMR)",
+      "badge": "Alternativa con Recuperación de Datos",
+      "bestFor": "Servidores domésticos y oficinas que valoran el servicio Rescue Data Recovery incluido",
+      "interfaceSpec": "SATA III 6 Gbps · 3,5\" · CMR",
+      "speedReadWrite": "180 – 250 MB/s",
+      "priceRange": "110 € – 310 € / USD",
+      "keySpecs": [
+        "Tecnología CMR en toda la gama con sensores de vibración rotacional",
+        "Incluye 3 años de servicio Rescue Data Recovery Services en laboratorio",
+        "Integración IronWolf Health Management en NAS compatibles"
+      ],
+      "pros": [
+        "Buen rendimiento secuencial y servicio de rescate incluido",
+        "Amplia disponibilidad de capacidades en Amazon"
+      ],
+      "cons": [
+        "Ligeramente más audible en búsqueda que un Red Plus de 5.400 RPM"
+      ],
+      "analysis": "La serie Seagate IronWolf ofrece grabación CMR en todas sus capacidades y diagnósticos avanzados. Realizar una prueba completa de superficie recién sacado de la caja te garantiza que tanto el motor como los platos han sobrevivido al transporte sin sectores débiles.",
+      "queryES": "Seagate IronWolf NAS CMR SATA",
+      "queryUS": "Seagate IronWolf NAS Internal Hard Drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-probar-disco-nuevo-antes-de-usarlo",
+      "heading": "Por qué debes estresar un disco duro nuevo antes de guardar nada",
+      "level": 2,
+      "paragraphs": [
+        "Los discos duros mecánicos son piezas de precisión extrema: sus cabezales flotan a pocos nanómetros sobre platos que giran a 5.400 o 7.200 revoluciones por minuto. Un golpe seco durante el transporte en paquetería —sobre todo si el disco llega en un sobre acolchado fino o una caja sin suficiente espuma— puede causar daños latentes que no impiden que Windows lo formatee en dos segundos.",
+        "En electrónica de almacenamiento existe la llamada curva de la bañera: la mayoría de los fallos ocurren o bien en las primeras 48 horas de uso intenso (unidades DOA o defectuosas de fábrica) o bien tras varios años de desgaste. Si descubres un sector defectuoso durante la primera semana, puedes tramitar un reemplazo inmediato en Amazon en lugar de enfrentarte semanas después a un lento proceso de garantía RMA con el fabricante."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Un formateo rápido en Windows no comprueba la superficie del disco: solo escribe una tabla de particiones vacía en unos segundos. Un disco puede tener miles de sectores ilegibles en el gigabyte 500 y parecer perfecto tras un formateo rápido."
+      }
+    },
+    {
+      "id": "paso-1-inspeccion-smart-crystaldiskinfo",
+      "heading": "Paso 1: Inspección inicial de atributos SMART con CrystalDiskInfo",
+      "level": 2,
+      "paragraphs": [
+        "Conecta el disco nuevo por SATA directo a la placa base (o mediante una base USB 3.0 con alimentación externa de 12 V si es de 3,5 pulgadas) y abre CrystalDiskInfo en Windows o smartctl en Linux. Antes de lanzar ninguna prueba pesada, comprueba que la unidad sea realmente nueva a estrenar y no una devolución reempaquetada.",
+        "Fíjate en el contador de horas de encendido (Power-On Hours, ID 09): debe marcar entre 0 y 2 horas como máximo de pruebas de fábrica, y el número de encendidos (ID 0C) debería ser inferior a 5 o 10. Si marca cientos de horas, tramita la devolución de inmediato."
+      ],
+      "table": {
+        "caption": "Atributos SMART críticos que debes vigilar antes y después del test",
+        "headers": [
+          "ID SMART",
+          "Nombre del atributo",
+          "Valor sano en disco nuevo",
+          "Qué indica si sube tras el test"
+        ],
+        "rows": [
+          [
+            "05",
+            "Reallocated Sectors Count",
+            "0 (Raw value)",
+            "Sectores dañados sustituidos por reserva; señal de fallo físico"
+          ],
+          [
+            "C5",
+            "Current Pending Sector Count",
+            "0 (Raw value)",
+            "Sectores inestables esperando reasignación; riesgo alto de pérdida"
+          ],
+          [
+            "C6",
+            "Uncorrectable Sector Count",
+            "0 (Raw value)",
+            "Sectores irrecuperables durante lectura/escritura; devolver unidad"
+          ],
+          [
+            "C7",
+            "UltraDMA CRC Error Count",
+            "0 (estable)",
+            "Suele ser un cable SATA defectuoso o flojo, no el disco en sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-2-test-superficie-windows-victoria",
+      "heading": "Paso 2 en Windows: Test completo de superficie con Victoria HDD/SSD",
+      "level": 2,
+      "paragraphs": [
+        "En Windows, la herramienta gratuita más transparente para comprobar la salud real de los platos es Victoria HDD/SSD (versión 5.x). A diferencia de programas básicos que solo dicen si un sector responde o da error, Victoria mide el tiempo exacto en milisegundos que tarda en leer o escribir cada bloque de sectores.",
+        "Para probar un disco nuevo vacío, entra en la pestaña Test & Repair, selecciona la opción Write (escritura destructiva) o Read + Erase, y asegúrate de tener marcado el disco correcto mirando su modelo y número de serie. Al escribir ceros en cada sector de principio a fin y luego hacer una pasada de Read (Verify), obligas al firmware del disco a verificar toda la superficie magnética."
+      ],
+      "bullets": [
+        "Bloques grises (< 5–20 ms) y verdes (< 50 ms): superficie totalmente sana.",
+        "Bloques naranjas (> 200 ms) o rojos (> 600 ms): sectores lentos o debilitados que están a punto de fallar.",
+        "Bloques azules con X (Err / Timeout): sectores físicamente dañados. Si aparece aunque sea uno en un disco nuevo, devuélvelo."
+      ]
+    },
+    {
+      "id": "paso-2-linux-badblocks-nas",
+      "heading": "Paso 2 en Linux, TrueNAS o Unraid: El estándar badblocks",
+      "level": 2,
+      "paragraphs": [
+        "Si estás preparando discos para un servidor NAS con TrueNAS, Unraid o Debian/Ubuntu, no hace falta sacarlos a un PC con Windows. Puedes ejecutar la utilidad clásica badblocks dentro de una sesión de tmux o screen para que no se corte si cierras la terminal SSH.",
+        "El comando estándar para probar un disco nuevo y vacío de forma exhaustiva es: badblocks -b 4096 -wsv /dev/sdX (sustituyendo /dev/sdX por el identificador exacto de tu disco nuevo). El parámetro -w realiza cuatro pasadas destructivas escribiendo distintos patrones binarios (0xaa, 0x55, 0xff, 0x00) y leyéndolos después para confirmar la integridad bit a bit."
+      ],
+      "bullets": [
+        "Usa -b 4096 en discos modernos de más de 2 TB para evitar el límite de 32 bits de bloques de 512 bytes.",
+        "Si cuatro pasadas tardan demasiado en un disco de 18 TB o 20 TB (pueden superar las 48 horas), puedes hacer una sola pasada con el parámetro -t 0x00 junto a -wsv, o usar el script preclear en Unraid.",
+        "Al terminar, ejecuta smartctl -a /dev/sdX y comprueba que los contadores 05, C5 y C6 sigan en cero absoluto y que la temperatura máxima no haya superado los 50–55 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda un test de superficie completo en un disco duro de 8 TB o 16 TB?",
+      "answer": "Un disco duro escribe y lee a unos 180–250 MB/s de media. Una sola pasada completa en un disco de 8 TB tarda entre 9 y 12 horas; en un disco de 16 TB ronda las 18 a 22 horas por pasada. Si ejecutas badblocks con las 4 pasadas por defecto, puede durar entre 3 y 4 días."
+    },
+    {
+      "question": "¿Puedo hacer el test de superficie conectando el disco por USB 3.0?",
+      "answer": "Sí, pero asegúrate de usar una carcasa o dock USB 3.0 con alimentación propia de 12 V y buen flujo de aire para que el disco no supere los 50 °C durante horas de escritura continua. Algunos adaptadores USB económicos bloquean la lectura de datos SMART; en ese caso, conéctalo por SATA interno."
+    },
+    {
+      "question": "¿Sirve este mismo método de badblocks para probar un SSD NVMe o SATA nuevo?",
+      "answer": "No es recomendable hacer pruebas destructivas de escritura completa repetida en un SSD nuevo porque consumes ciclos de escritura innecesarios de sus celdas NAND sin aportar beneficio real. Para comprobar un SSD nuevo basta con leer sus atributos SMART en CrystalDiskInfo y pasar una prueba rápida de lectura secuencial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

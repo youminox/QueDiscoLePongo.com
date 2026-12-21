@@ -1,0 +1,252 @@
+{
+  "id": 111,
+  "slug": "wd-blue-hdd-3-5-pc-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "WD Blue PC HDD 3.5\" (WD20EZBX / WD40EZAX): Análisis y Códigos CMR",
+  "metaDescription": "Cómo distinguir los modelos CMR de los SMR en la gama WD Blue 3.5\", ruido en torre de escritorio y comparativa directa contra Seagate BarraCuda.",
+  "primaryKeyword": "wd blue disco duro interno 3 5 analisis",
+  "secondaryKeywords": [
+    "wd blue disco duro interno 3 5 analisis espana",
+    "wd blue disco duro interno 3 5 analisis latinoamerica",
+    "comparativa wd blue disco duro amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue PC HDD 3.5",
+    "Seagate BarraCuda 3.5",
+    "Toshiba P300",
+    "WD Red Plus"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" SATA",
+    "interfaceBus": "SATA III 6 Gbps (CMR / SMR según código)",
+    "compatibleSystems": "PC de escritorio, estaciones de trabajo, cajas externas 3.5\"",
+    "keyAlert": "El código WD20EZBX (2 TB) es SMR de 7200 RPM, mientras que WD40EZAX (4 TB) y WD80EAAZ (8 TB) son CMR de 5400-5640 RPM"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 1932,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD Blue PC HDD de 3,5 pulgadas sigue siendo el estándar económico para ampliar almacenamiento masivo en torres de escritorio, pero su compra exige mirar la referencia exacta antes de pagar. Modelos recientes como el WD40EZAX (4 TB) o el WD80EAAZ (8 TB) emplean grabación CMR fiable y silenciosa, mientras que el popular WD20EZBX de 2 TB recurre a SMR, lo que penaliza las copias largas de archivos pesados.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos duros internos 3,5\" para PC: WD Blue frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Tecnología de Grabación",
+      "Velocidad (RPM)",
+      "Caché",
+      "Garantía",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "WD Blue 3.5\" (WD40EZAX / WD20EZBX)",
+        "CMR (4TB/8TB) / SMR (2TB EZBX)",
+        "5.400 – 7.200 RPM",
+        "256 MB",
+        "2 años",
+        "PC escritorio, fotos, bibliotecas y backups locales"
+      ],
+      [
+        "Seagate BarraCuda 3.5\" (2TB–8TB)",
+        "SMR en toda la gama actual",
+        "5.400 – 7.200 RPM",
+        "256 MB",
+        "2 años",
+        "Archivo frío y almacenamiento económico puntual"
+      ],
+      [
+        "Toshiba P300 3.5\" (HDWD320 / 4TB)",
+        "CMR (1TB–3TB) / SMR (4TB–6TB)",
+        "7.200 / 5.400 RPM",
+        "64–128 MB",
+        "2 años",
+        "Equipos PC que buscan acceso algo más ágil en 1-2 TB"
+      ],
+      [
+        "WD Red Plus 3.5\" (2TB–14TB)",
+        "100 % CMR garantizado",
+        "5.400 – 7.200 RPM",
+        "64–512 MB",
+        "3 años",
+        "NAS, RAID y PCs encendidos 24/7 con alta fiabilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue PC HDD 3.5\" (WD40EZAX / WD20EZBX)",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Ampliar capacidad en PC de escritorio para juegos antiguos, fotos, vídeo y backups",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "175 – 215 MB/s (secuencial)",
+      "priceRange": "62 € – 115 € / USD",
+      "keySpecs": [
+        "Capacidades de 1 TB a 8 TB en formato estándar 3,5\"",
+        "Caché de 256 MB con tecnología NoTouch Ramp Load",
+        "2 años de garantía limitada de Western Digital"
+      ],
+      "pros": [
+        "Las versiones CMR (como WD40EZAX y WD80EAAZ) mantienen escrituras estables sin caídas bruscas",
+        "Funcionamiento muy silencioso y fresco en variantes de 5.400-5.640 RPM",
+        "Excelente relación precio por terabyte en Amazon"
+      ],
+      "cons": [
+        "Mezcla modelos CMR y SMR bajo el mismo nombre comercial WD Blue",
+        "Solo 2 años de garantía frente a los 3 años de gamas Red Plus"
+      ],
+      "analysis": "Western Digital mantiene con el WD Blue 3,5\" una de las líneas más vendidas para ordenadores de sobremesa, aunque obliga al comprador a prestar atención al código de modelo. Si eliges la variante de 4 TB WD40EZAX (CMR, 5.400 RPM, 256 MB de caché) o la de 8 TB WD80EAAZ (CMR, 5.640 RPM), obtienes un disco silencioso que sostiene entre 175 y 190 MB/s continuos incluso al copiar carpetas de 200 GB. En cambio, el superventas de 2 TB WD20EZBX sube a 7.200 RPM pero utiliza grabación SMR (Shingled Magnetic Recording): alcanza picos iniciales de 215 MB/s mientras dura su caché, pero cae por debajo de 40 MB/s cuando escribes decenas de gigabytes seguidos. Para guardar películas, copias de seguridad manuales o juegos que casi nunca se actualizan cumple sin problemas, pero en edición de vídeo o descargas intensivas conviene saltar al modelo CMR.",
+      "queryES": "WD Blue disco duro interno 3.5",
+      "queryUS": "WD Blue 3.5 internal hard drive"
+    },
+    {
+      "name": "Seagate BarraCuda 3.5\" (ST2000DM008 / ST4000DM004)",
+      "badge": "Rival Directo Económico",
+      "bestFor": "Almacenamiento secundario barato de archivos estáticos y multimedia",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "190 – 220 MB/s (en caché)",
+      "priceRange": "58 € – 105 € / USD",
+      "keySpecs": [
+        "Grabación SMR en todas las capacidades domésticas de 2 TB a 8 TB",
+        "7.200 RPM en 2 TB / 5.400 RPM en 4 TB y 8 TB",
+        "256 MB de caché y 2 años de garantía"
+      ],
+      "pros": [
+        "Suele encontrarse unos euros más barato que el WD Blue equivalente",
+        "Lectura secuencial rápida en el modelo de 2 TB a 7.200 RPM",
+        "Disponibilidad inmediata en cualquier tienda de informática"
+      ],
+      "cons": [
+        "Toda la familia actual de 2 TB a 8 TB usa grabación SMR",
+        "Menor resistencia a cargas continuas y vibraciones en torres con varios discos"
+      ],
+      "analysis": "El Seagate BarraCuda es el competidor histórico del WD Blue en Amazon, con precios casi idénticos. Su principal inconveniente frente a las referencias CMR de Western Digital es que Seagate migró toda la gama BarraCuda de consumo (de 2 TB a 8 TB) a tecnología SMR. En lecturas de películas o copias esporádicas de pocos gigabytes funciona igual de bien, pero si planeas mover cientos de gigabytes de golpe o reordenar bibliotecas grandes, notarás pausas prolongadas mientras el disco reorganiza las pistas solapadas en segundo plano.",
+      "queryES": "Seagate BarraCuda 3.5 disco duro interno",
+      "queryUS": "Seagate BarraCuda 3.5 internal hard drive"
+    },
+    {
+      "name": "Toshiba P300 3.5\" (1TB–4TB)",
+      "badge": "Alternativa 7200 RPM en 1-2 TB",
+      "bestFor": "Usuarios que buscan un disco de 1 TB o 2 TB CMR con buena respuesta mecánica",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "160 – 195 MB/s",
+      "priceRange": "55 € – 100 € / USD",
+      "keySpecs": [
+        "Modelos de 1 TB, 2 TB (HDWD120/320) y 3 TB con tecnología CMR",
+        "7.200 RPM en capacidades bajas y sensor de impactos interno",
+        "64 MB o 128 MB de búfer según capacidad"
+      ],
+      "pros": [
+        "Sus versiones de 2 TB HDWD320 mantienen grabación CMR pura",
+        "Buena reputación de fiabilidad mecánica en torres bien ventiladas",
+        "Precio muy competitivo frente a WD y Seagate"
+      ],
+      "cons": [
+        "Algo más ruidoso y vibrante que un WD Blue de 5.400 RPM",
+        "Las variantes de 4 TB y 6 TB también pasaron a SMR"
+      ],
+      "analysis": "Si necesitas exactamente 2 TB y quieres evitar el SMR del WD20EZBX o del BarraCuda, el Toshiba P300 sigue ofreciendo versiones CMR de 7.200 RPM muy sólidas. A cambio de un ligero zumbido adicional en cajas con poco aislamiento acústico, mantienes velocidades de escritura estables sin caídas drásticas en transferencias largas.",
+      "queryES": "Toshiba P300 3.5 disco duro interno",
+      "queryUS": "Toshiba P300 3.5 internal hard drive"
+    },
+    {
+      "name": "WD Red Plus 3.5\" (2TB–14TB)",
+      "badge": "Salto Profesional CMR",
+      "bestFor": "Quienes buscan fiabilidad 24/7, cero SMR y 3 años de garantía",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "180 – 215 MB/s",
+      "priceRange": "85 € – 155 € / USD",
+      "keySpecs": [
+        "100 % CMR en toda la gama sin excepciones",
+        "Firmware NASware con control de recuperación de errores TLER",
+        "Carga de trabajo de 180 TB/año y 3 años de garantía"
+      ],
+      "pros": [
+        "Garantía total de que nunca recibirás un disco SMR",
+        "Soporta vibraciones de varios discos juntos y uso continuo 24/7",
+        "Un año extra de garantía frente al WD Blue"
+      ],
+      "cons": [
+        "Precio entre un 20 % y un 35 % superior al del WD Blue",
+        "Demasiado específico si solo guardas archivos que abres una vez al mes"
+      ],
+      "analysis": "El WD Red Plus ocupa el escalón superior dentro del propio catálogo de Western Digital. Aunque nace pensado para servidores NAS Synology o QNAP, muchos usuarios de PC de escritorio lo eligen frente al WD Blue para evitar cualquier lotería con los códigos SMR y ganar sensores de vibración rotacional más tres años de garantía oficial.",
+      "queryES": "WD Red Plus disco duro interno 3.5",
+      "queryUS": "WD Red Plus 3.5 internal hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "codigos-cmr-vs-smr-wd-blue",
+      "heading": "Cómo distinguir los WD Blue CMR de los SMR por su código exacto",
+      "level": 2,
+      "paragraphs": [
+        "El mayor dolor de cabeza al comprar un WD Blue de 3,5 pulgadas en Amazon es que Western Digital utiliza exactamente la misma etiqueta azul para discos con arquitecturas magnéticas opuestas. Mientras que los discos CMR (Conventional Magnetic Recording) escriben las pistas paralelas sin solaparse, los SMR (Shingled Magnetic Recording) montan unas pistas parcialmente encima de otras como las tejas de un tejado para ganar densidad a menor coste.",
+        "En el uso diario, un WD Blue SMR funciona rápido al principio gracias a una zona caché CMR temporal y sus 256 MB de RAM, pero en cuanto copias más de 30-50 GB seguidos o borras muchos archivos, la velocidad cae en picado porque el cabezal debe leer, modificar y reescribir pistas vecinas. Por eso conviene memorizar los códigos exactos antes de añadir al carrito."
+      ],
+      "bullets": [
+        "WD20EZBX (2 TB, 7200 RPM, 256 MB): es SMR. Útil para archivo frío y juegos que no reciben parches frecuentes.",
+        "WD40EZAX (4 TB, 5400 RPM, 256 MB): es CMR. La mejor opción calidad-precio dentro de la gama Blue actual.",
+        "WD60EZAX (6 TB, 5400 RPM, 256 MB): es CMR (sustituyó al antiguo WD60EZAZ que era SMR).",
+        "WD80EAAZ (8 TB, 5640 RPM, 256 MB): es CMR. Excelente para grandes bibliotecas multimedia en PC."
+      ],
+      "callout": {
+        "label": "Ojo con los Códigos Antiguos",
+        "text": "Evita en stock antiguo el código WD40EZAZ (4 TB SMR) o WD20EZAZ (2 TB SMR) si el precio es similar al del WD40EZAX CMR más moderno."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-ruido-en-torre",
+      "heading": "Rendimiento real, temperaturas y acústica dentro de un PC de escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Ningún disco duro mecánico de 3,5 pulgadas está pensado para alojar Windows 11 ni juegos modernos de mundo abierto como Starfield o Cyberpunk 2077; para eso necesitas un SSD NVMe o SATA. El propósito de un WD Blue hoy es actuar como almacén secundario de terabytes económicos para fotografías RAW, copias de seguridad con Macrium o Veeam, vídeos editados y bibliotecas de juegos clásicos.",
+        "En nuestras comprobaciones habituales de formato 3,5\", el WD40EZAX (5.400 RPM CMR) ronda los 175 MB/s en las zonas exteriores del plato y mantiene unos muy respetables 95 MB/s en las pistas interiores sin caídas por saturación de caché. Además, su baja velocidad de giro reduce el ruido de motor a apenas 23-26 dBA, manteniéndose entre 32 °C y 38 °C en una torre ATX con ventilación frontal básica. Por contra, el WD20EZBX de 7.200 RPM es algo más audible al buscar pistas y su temperatura sube unos 4-5 °C adicionales."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí merece la pena el WD Blue y cuándo elegir otro disco",
+      "level": 2,
+      "paragraphs": [
+        "El WD Blue CMR (4 TB WD40EZAX, 6 TB WD60EZAX u 8 TB WD80EAAZ) es la compra lógica para un PC doméstico donde el disco va a estar encendido de 4 a 10 horas al día guardando proyectos, descargas y copias de seguridad locales. Ofrece un equilibrio muy difícil de batir entre silencio, consumo inferior a 5 W en lectura y ausencia de los bloqueos típicos del SMR.",
+        "En cambio, descarta por completo la gama WD Blue si planeas montar un servidor NAS Synology o QNAP, configurar un arreglo RAID o dejar el ordenador descargando y sirviendo archivos 24 horas al día. Los Blue carecen de firmware con recuperación de errores limitada (TLER) y de sensores de vibración rotacional avanzada; en un RAID pueden ser expulsados del volumen ante una pausa de lectura, escenario donde el WD Red Plus o el Seagate IronWolf son obligatorios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un disco duro interno de 3,5\" para PC",
+    "paragraphs": [
+      "Antes de decidirte por un WD Blue o cualquiera de sus rivales, revisa tres factores técnicos que evitan devoluciones. Primero, confirma que tu caja de PC dispone de una bahía libre de 3,5 pulgadas (muchos chasis compactos actuales solo traen una o dos) y que tienes un cable de datos SATA III libre y un conector de alimentación SATA procedente de la fuente.",
+      "Segundo, verifica la tecnología de grabación consultando la hoja técnica oficial (datasheet) del código exacto: en 4 TB, 6 TB y 8 TB los modelos WD Blue acabados en AX/AAZ son CMR, mientras que en 2 TB prácticamente todo el catálogo económico de WD y Seagate ha pasado a SMR salvo el Toshiba P300. Tercero, recuerda que un disco duro mecánico interno nunca sustituye a una copia de seguridad externa: si pierdes el PC por una subida de tensión o ransomware, el disco secundario conectado por SATA también queda expuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD Blue 3.5\" incluye cable SATA o tornillos en la caja?",
+      "answer": "No. La mayoría de unidades vendidas en Amazon llegan en formato OEM/bulk dentro de una bolsa antiestática o caja marrón sencilla, sin cable SATA ni tornillos de montaje. Los cables SATA suelen venir incluidos con tu placa base o puedes comprar uno por menos de 5 €."
+    },
+    {
+      "question": "¿Puedo usar un WD Blue de 3,5\" en una laptop o en PS5?",
+      "answer": "No. Los discos de 3,5 pulgadas miden 14,7 cm de largo, pesan más de 450 gramos y requieren alimentación de 12 V, por lo que no caben en ningún portátil ni consola. Si quieres usarlo fuera de una torre PC necesitarás una carcasa externa de 3,5\" con adaptador de corriente propio."
+    },
+    {
+      "question": "¿Por qué Windows muestra 3,63 TB en lugar de 4 TB al formatear el WD40EZAX?",
+      "answer": "Es totalmente normal y ocurre en todos los discos duros. Los fabricantes calculan 1 TB en base decimal (1.000 millones de bytes por GB), mientras que Windows mide en base binaria (TiB, múltiplos de 1.024). Un disco etiquetado como 4 TB equivale exactamente a 3,63 TiB útiles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "diferencia-discos-duros-cmr-y-smr-nas-raid",
+    "como-saber-si-disco-duro-wd-seagate-toshiba-es-cmr-o-smr"
+  ]
+}

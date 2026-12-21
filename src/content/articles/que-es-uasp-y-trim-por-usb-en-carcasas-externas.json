@@ -1,0 +1,191 @@
+{
+  "id": 56,
+  "slug": "que-es-uasp-y-trim-por-usb-en-carcasas-externas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Protocolo UASP y TRIM por USB en Carcasas Externas: Qué Aportan",
+  "metaDescription": "Cómo acelera UASP hasta un 70% las transferencias reales en Windows y Mac y cómo comprobar si tu caja externa tiene UASP activo.",
+  "primaryKeyword": "que es uasp trim usb carcasa ssd",
+  "secondaryKeywords": [
+    "que es uasp trim usb carcasa ssd paso a paso",
+    "que es uasp trim usb carcasa ssd espana latinoamerica",
+    "guia que es uasp trim"
+  ],
+  "amazonBrandsModels": [
+    "Sabrent EC-SSHD",
+    "UGREEN CM559 10Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Adaptadores USB-SATA y Carcasas M.2 NVMe / SATA",
+    "interfaceBus": "USB 3.0 / 3.2 (5 Gbps y 10 Gbps) sobre protocolo SCSI UAS",
+    "compatibleSystems": "Windows 10/11, macOS, Linux (kernel 3.15+)",
+    "keyAlert": "Sin UASP y TRIM activos, un SSD externo pierde hasta un 50 % de velocidad aleatoria y se degrada antes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "UASP (USB Attached SCSI Protocol) reemplaza al antiguo protocolo BOT permitiendo enviar múltiples comandos de lectura y escritura en paralelo por USB, lo que acelera hasta un 70 % las transferencias reales de archivos pequeños y reduce la carga del procesador. Por su parte, TRIM por USB (mediante comandos UNMAP) permite que Windows o macOS avisen al SSD externo qué bloques ya borraste para mantener su velocidad de escritura intacta con el paso del tiempo.",
+  "products": [
+    {
+      "name": "Sabrent EC-SSHD Cable Adaptador USB 3.2 a SATA 2.5\"",
+      "badge": "Adaptador SATA con UASP",
+      "bestFor": "Conectar SSD SATA de 2.5\" por USB con soporte UASP nativo para clonar o usar como disco externo rápido",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) a SATA III 6 Gbps con soporte UASP",
+      "speedReadWrite": "430 / 410 MB/s reales en SSD SATA",
+      "priceRange": "12 € – 17 € / USD",
+      "keySpecs": [
+        "Soporte oficial de protocolo UASP en Windows 10/11 y macOS",
+        "Diseño compacto sin fuente externa para discos de 2.5\"",
+        "LED indicador de alimentación y actividad"
+      ],
+      "pros": [
+        "Supera ampliamente los 300 MB/s del modo BOT clásico al trabajar con UASP",
+        "Ideal para clonar discos SATA de portátiles antiguos sin abrir carcasas",
+        "Reconocimiento inmediato plug-and-play sin drivers adicionales"
+      ],
+      "cons": [
+        "No incluye alimentación de 12V para discos mecánicos de 3.5\"",
+        "Al ser cable abierto, el SSD queda expuesto si se usa como unidad fija"
+      ],
+      "analysis": "El Sabrent EC-SSHD es uno de los ejemplos más claros de cuánto cambia un simple adaptador SATA cuando implementa UASP correctamente. En un puerto USB 3.0 convencional, un cable barato sin UASP se estanca en torno a 250–290 MB/s y sufre picos de latencia al mover miles de fotos. Con UASP activo, este adaptador supera los 420 MB/s sostenidos y responde con agilidad en tareas de clonación.",
+      "queryES": "Sabrent EC-SSHD adaptador USB SATA UASP",
+      "queryUS": "Sabrent EC-SSHD USB 3.2 SATA adapter UASP"
+    },
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe/SATA 10Gbps",
+      "badge": "Carcasa M.2 con UASP y TRIM",
+      "bestFor": "Usuarios que necesitan paso de comandos TRIM y UASP estable para ejecutar sistemas o juegos desde USB",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) con chip Realtek RTL9210B (UASP + UNMAP/TRIM)",
+      "speedReadWrite": "1.050 / 1.000 MB/s reales",
+      "priceRange": "22 € – 30 € / USD",
+      "keySpecs": [
+        "Soporte completo de UASP y traducción UNMAP a TRIM",
+        "Compatible con lectura S.M.A.R.T. para vigilar temperatura y salud",
+        "Chasis de aluminio para M.2 NVMe y M.2 SATA"
+      ],
+      "pros": [
+        "Mantiene la velocidad de escritura tras meses de borrados gracias a TRIM",
+        "Excelente rendimiento en operaciones aleatorias 4K (clave para juegos y apps)",
+        "Estable en puertos USB-C de Windows, Mac y Linux"
+      ],
+      "cons": [
+        "En macOS, TRIM por USB requiere que el sistema reconozca el puente sin restricciones de formato",
+        "Limitada al tope de 10 Gbps del bus USB 3.2 Gen 2"
+      ],
+      "analysis": "Gracias al controlador Realtek RTL9210B, la UGREEN CM559 no solo activa UASP de forma predeterminada en Windows 10/11 y macOS, sino que traduce las peticiones SCSI UNMAP del sistema operativo en comandos TRIM nativos para el SSD NVMe o SATA interior. Esto evita que el disco externo se vuelva lento cuando llenas y vacías la unidad repetidamente.",
+      "queryES": "UGREEN CM559 carcasa M2 UASP TRIM",
+      "queryUS": "UGREEN CM559 M2 enclosure UASP TRIM"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-uasp-y-diferencia-con-bot",
+      "heading": "Qué es UASP y por qué deja obsoleto al modo BOT",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparecieron los primeros pendrives y discos duros USB, todos utilizaban el protocolo BOT (Bulk-Only Transport). BOT funciona en fila india: el ordenador envía una petición de lectura o escritura, espera a que el disco responda y solo entonces puede enviar la siguiente orden. Eso funciona de forma aceptable en discos mecánicos lentos, pero estrangula por completo a cualquier SSD moderno.",
+        "UASP (USB Attached SCSI Protocol) soluciona ese cuello de botella aplicando colas de comandos en paralelo (Command Queuing), de forma similar a como trabaja un SSD conectado por SATA AHCI o NVMe dentro del PC. Al eliminar los tiempos muertos entre peticiones, la transferencia de miles de archivos pequeños —como proyectos de programación, catálogos de fotos o carpetas de juegos— mejora entre un 40 % y un 70 %, a la vez que reduce el uso de CPU."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre el protocolo clásico BOT y UASP en SSD externos",
+        "headers": [
+          "Característica",
+          "BOT (Bulk-Only Transport)",
+          "UASP (USB Attached SCSI)"
+        ],
+        "rows": [
+          [
+            "Cola de comandos",
+            "1 petición a la vez (secuencial)",
+            "Múltiples peticiones en paralelo"
+          ],
+          [
+            "Velocidad en SSD SATA por USB 3.0",
+            "240 – 300 MB/s típicos",
+            "410 – 450 MB/s reales"
+          ],
+          [
+            "Rendimiento en archivos pequeños (4K)",
+            "Muy lento, alta latencia",
+            "Hasta 70 % más rápido"
+          ],
+          [
+            "Consumo de procesador (CPU)",
+            "Mayor sobrecarga por interrupciones",
+            "Más eficiente y fluido"
+          ],
+          [
+            "Soporte de TRIM / UNMAP",
+            "No soportado de forma nativa",
+            "Soportado si el chip puente lo traduce"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-trim-por-usb-y-por-que-importa",
+      "heading": "Qué hace TRIM (UNMAP) por USB y qué ocurre si tu carcasa no lo soporta",
+      "level": 2,
+      "paragraphs": [
+        "En un SSD, borrar un archivo desde el Explorador de Windows o el Finder de Mac no vacía físicamente las celdas de memoria NAND; el sistema simplemente marca ese espacio como libre en su tabla de archivos. Cuando el disco necesita escribir datos nuevos encima, si las celdas no fueron limpiadas previamente, la controladora debe leer el bloque entero, borrarlo y volver a escribirlo, lo que provoca un desplome de velocidad.",
+        "El comando TRIM (que a través del bus USB UASP viaja encapsulado como instrucción SCSI UNMAP) permite que el sistema operativo avise al SSD en segundo plano qué bloques ya no sirven para que los limpie en sus ratos libres. Si usas una carcasa barata sin soporte TRIM, tras llenar el disco al 70 % y borrar datos varias veces, notarás que la escritura sostenida cae de 900 MB/s a menos de 100 MB/s."
+      ],
+      "callout": {
+        "label": "Nota sobre Sistemas de Archivos",
+        "text": "En Windows 10/11, TRIM por USB funciona de forma automática sobre unidades formateadas en NTFS. En discos formateados en exFAT, Windows no ejecuta TRIM automático, por lo que conviene usar NTFS si solo lo conectas a PC o confiar en la recolección de basura interna (Garbage Collection) del propio SSD si compartes el disco en exFAT entre Windows y Mac."
+      }
+    },
+    {
+      "id": "como-comprobar-uasp-y-trim-en-windows-y-mac",
+      "heading": "Cómo comprobar si UASP y TRIM están activos en tu equipo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas instalar programas de pago para verificar si tu carcasa externa está trabajando con UASP y aceptando comandos TRIM. Tanto Windows como macOS muestran esta información de serie:"
+      ],
+      "bullets": [
+        "En Windows (UASP): abre el Administrador de dispositivos, despliega 'Controladoras de almacenamiento' y busca tu unidad externa. Si aparece como 'Dispositivo de almacenamiento masivo USB', está usando BOT. Si aparece como 'Dispositivo SCSI conectado por USB (UAS)', UASP está activo.",
+        "En Windows (TRIM): abre PowerShell como administrador y ejecuta 'Optimize-Volume -DriveLetter X -ReTrim -Verbose' (cambiando X por la letra de tu SSD externo en NTFS). Si completa la operación sin error de 'not supported', el puente USB traduce TRIM correctamente.",
+        "En macOS (UASP): mantén pulsada la tecla Opción, haz clic en el menú Apple > Información del sistema > USB. Selecciona tu carcasa; si el controlador o protocolo asociado muestra 'IOUSBMassStorageDriverNub' o 'UAS', está operando bajo UASP.",
+        "En Linux: ejecuta 'lsusb -t' en la terminal y verifica que el controlador asignado al puerto del disco sea 'Driver=uas' en lugar de 'Driver=usb-storage'."
+      ]
+    },
+    {
+      "id": "cuando-falla-uasp-en-carcasas-externas",
+      "heading": "Por qué a veces UASP no se activa aunque la carcasa lo anuncie",
+      "level": 2,
+      "paragraphs": [
+        "Que la caja indique 'Soporta UASP' no garantiza que funcione en todos los puertos. Algunos hubs USB antiguos, cables USB-C dañados o controladoras USB 3.0 de placas base muy viejas fuerzan la negociación hacia el modo BOT por seguridad.",
+        "Además, ciertos chips puente económicos solo soportan UASP pero bloquean el paso de comandos UNMAP/TRIM en su firmware de fábrica. Por eso conviene elegir carcasas basadas en controladoras modernas como Realtek RTL9210B o ASMedia ASM2364/ASM2464PD, que mantienen tanto UASP como TRIM operativos de serie."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito instalar drivers para usar UASP en Windows 11 o macOS?",
+      "answer": "No. Tanto Windows (desde Windows 8 en adelante) como macOS y Linux incluyen controladores nativos para UASP de fábrica. Si tu carcasa no entra en modo UAS automáticamente, suele deberse a que el chip puente no lo soporta o a que estás usando un hub o puerto USB 2.0 incompatible."
+    },
+    {
+      "question": "¿Las carcasas USB4 / Thunderbolt de 40 Gbps usan UASP?",
+      "answer": "Cuando las conectas a un puerto USB4 o Thunderbolt 3/4, estas carcasas establecen un túnel PCIe directo, por lo que el sistema ve el SSD casi como una unidad NVMe interna sin necesitar UASP ni traducción SCSI. Solo recurren al protocolo UASP cuando las enchufas a un puerto USB 3.2 convencional de 10 Gbps."
+    },
+    {
+      "question": "¿Puedo dañar mi SSD externo si mi carcasa no soporta TRIM por USB?",
+      "answer": "No se rompe físicamente, pero sí perderá rendimiento de escritura conforme se llene y borre con el uso. Si tu carcasa no pasa comandos TRIM, los SSD modernos recurren a su recolección de basura interna cuando están conectados en reposo, aunque es un proceso más lento que el TRIM dirigido por el sistema operativo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol"
+  ]
+}

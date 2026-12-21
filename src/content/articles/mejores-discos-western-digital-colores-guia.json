@@ -1,0 +1,300 @@
+{
+  "id": 203,
+  "slug": "mejores-discos-western-digital-colores-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Mejores Discos Western Digital: Guía de Colores (Blue, BLACK, Red, Purple)",
+  "metaDescription": "Explicamos sin rodeos cada gama de WD en Amazon (Green, Blue, WD_BLACK, Red Plus/Pro y Purple) con el mejor modelo de cada color.",
+  "primaryKeyword": "discos western digital colores cual elegir",
+  "secondaryKeywords": [
+    "discos western digital colores cual elegir espana",
+    "discos western digital colores cual elegir latinoamerica",
+    "comparativa discos western digital colores amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X",
+    "WD Blue SN580",
+    "WD Red Plus",
+    "WD Purple",
+    "WD Elements Portable"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe / HDD 3.5\" CMR / HDD Externo 2.5\"",
+    "interfaceBus": "PCIe 4.0 x4 NVMe / SATA III 6 Gbps / USB 3.2",
+    "compatibleSystems": "PC Gaming, Portátiles, PS5, NAS Synology/QNAP, NVR CCTV",
+    "keyAlert": "En la gama NAS, evita el WD Red estándar (SMR) y compra siempre WD Red Plus o Red Pro (CMR) para no sufrir caídas críticas en RAID."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "12 min de lectura",
+  "wordCount": 2333,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Western Digital divide sus discos por colores según la carga de trabajo y la durabilidad del firmware: WD_BLACK (SN850X) es la gama de máximo rendimiento para gaming, PS5 y edición 4K; WD Blue (SN580) ofrece la mejor relación calidad-precio para PC y portátiles; WD Red Plus está diseñado para funcionar 24/7 en NAS RAID con grabación CMR; WD Purple optimiza la escritura continua de cámaras de vigilancia CCTV; y WD Elements cubre copias de seguridad externas económicas.",
+  "comparisonTable": {
+    "caption": "Guía comparativa de los mejores discos Western Digital por color en Amazon",
+    "headers": [
+      "Color y Modelo",
+      "Tipo y Formato",
+      "Velocidad / RPM",
+      "Tecnología clave",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN850X",
+        "SSD M.2 2280 NVMe",
+        "7.300 / 6.600 MB/s",
+        "PCIe 4.0 · TLC + DRAM",
+        "PC Gaming, PS5 y edición pesada"
+      ],
+      [
+        "WD Blue SN580",
+        "SSD M.2 2280 NVMe",
+        "4.150 / 4.150 MB/s",
+        "PCIe 4.0 · TLC + HMB",
+        "Portátiles, ofimática y gaming económico"
+      ],
+      [
+        "WD Red Plus",
+        "HDD 3.5\" SATA III",
+        "175–215 MB/s · 5400/7200 RPM",
+        "CMR · NASware 3.0",
+        "Servidores NAS Synology / QNAP 24/7"
+      ],
+      [
+        "WD Purple",
+        "HDD 3.5\" SATA III",
+        "150–180 MB/s · 5400 RPM",
+        "CMR · AllFrame AI",
+        "Grabadores CCTV NVR/DVR 24/7"
+      ],
+      [
+        "WD Elements Portable",
+        "HDD Externo 2.5\" USB",
+        "120–135 MB/s · USB 3.2",
+        "Plug & Play USB-A",
+        "Backups fríos y almacenamiento económico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Ganador Gaming y PS5",
+      "bestFor": "PC de alto rendimiento, PlayStation 5 (versión con disipador) y creación de contenido",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "95 € – 310 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Controladora propia WD con caché DRAM LPDDR4 dedicada",
+        "Memoria 3D TLC NAND BiCS5 y hasta 2.400 TBW (4 TB)",
+        "Modo Gaming 2.0 y variante oficial con disipador RGB para PS5/PC"
+      ],
+      "pros": [
+        "Uno de los SSD PCIe 4.0 más rápidos y consistentes en cargas reales de juegos",
+        "Excelente rendimiento sostenido incluso con el disco al 70–80 % de capacidad",
+        "Garantía limitada de 5 años y soporte en WD Dashboard"
+      ],
+      "cons": [
+        "Se calienta bajo carga intensa: obligatorio usar disipador en PC o PS5",
+        "Precio superior al WD Blue SN580 si solo haces uso ofimático"
+      ],
+      "analysis": "El WD_BLACK SN850X es el buque insignia PCIe 4.0 de Western Digital. Frente a alternativas sin DRAM, su arquitectura propia y la memoria TLC BiCS5 le permiten sostener velocidades de escritura de varios gigabytes por segundo sin desplomarse al instalar juegos pesados o exportar vídeo 4K. En PlayStation 5 (eligiendo la variante con disipador integrado) supera los 6.500 MB/s en la prueba del sistema y mantiene temperaturas seguras en sesiones largas.",
+      "queryES": "WD_BLACK SN850X 1TB 2TB NVMe",
+      "queryUS": "WD_BLACK SN850X NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Actualizar portátiles, PC de uso diario, estudiantes y segundo SSD para juegos",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 130 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Diseño DRAM-less con Host Memory Buffer (HMB) y nCache 4.0",
+        "Memoria 3D TLC NAND (no QLC) de alta durabilidad: 900 TBW en 2 TB",
+        "Placa de una sola cara con consumo eléctrico muy reducido"
+      ],
+      "pros": [
+        "Usa memoria TLC en lugar de QLC pese a su precio económico",
+        "Apenas se calienta: ideal para portátiles finos y carcasas USB-C externas",
+        "Excelente equilibrio entre velocidad real, fiabilidad y coste por TB"
+      ],
+      "cons": [
+        "No alcanza el techo de 7.000 MB/s del bus PCIe 4.0 (queda en ~4.150 MB/s)",
+        "No cumple el requisito recomendado de 5.500 MB/s de Sony para PS5"
+      ],
+      "analysis": "El WD Blue SN580 es probablemente la compra más inteligente dentro de todo el catálogo de Western Digital para el 85 % de los usuarios de ordenador. Aunque su ficha marca 4.150 MB/s en lugar de 7.000 MB/s, en tiempos de arranque de Windows, apertura de programas y carga de juegos la diferencia frente al SN850X es prácticamente imperceptible. Además, mantiene celdas TLC reales con 900 TBW en 2 TB y consume muy poca batería en portátiles.",
+      "queryES": "WD Blue SN580 1TB 2TB NVMe",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    },
+    {
+      "name": "WD Red Plus",
+      "badge": "Mejor para NAS 24/7",
+      "bestFor": "Servidores NAS Synology, QNAP, Asustor y arreglos RAID domésticos o de oficina",
+      "interfaceSpec": "HDD 3.5\" SATA III 6 Gbps",
+      "speedReadWrite": "175 – 215 MB/s (según capacidad)",
+      "priceRange": "115 € – 320 € / USD (4 TB – 12 TB)",
+      "keySpecs": [
+        "Grabación magnética convencional CMR (sin penalizaciones en RAID)",
+        "Firmware NASware 3.0 con control de recuperación de errores TLER",
+        "Clasificado para 180 TB/año de carga de trabajo 24/7 y sensores RV"
+      ],
+      "pros": [
+        "Tecnología CMR imprescindible para reconstruir volúmenes RAID sin errores",
+        "Muy silencioso y fresco en modelos de 5400 RPM (4 TB a 6 TB)",
+        "Sensores de vibración rotacional para bahías múltiples (hasta 8 bahías)"
+      ],
+      "cons": [
+        "Más caro por terabyte que un WD Blue de escritorio",
+        "Las versiones de 8 TB a 14 TB a 7200 RPM generan algo más de ruido acústico"
+      ],
+      "analysis": "Si montas un NAS Synology o QNAP, el WD Red Plus es la gama mínima obligatoria dentro de Western Digital. A diferencia del WD Red normal (que usa tecnología SMR en capacidades de 2 TB a 6 TB y puede provocar expulsiones del RAID durante reconstrucciones largas), toda la familia Red Plus emplea grabación CMR pura. Incluye además sensores contra vibraciones entre discos adyacentes y firmware NASware pensado para funcionar encendido todo el año.",
+      "queryES": "WD Red Plus NAS 4TB 8TB CMR",
+      "queryUS": "WD Red Plus NAS Internal Hard Drive"
+    },
+    {
+      "name": "WD Purple",
+      "badge": "Mejor para Videovigilancia",
+      "bestFor": "Grabadores NVR/DVR de cámaras de seguridad IP y sistemas CCTV 24/7",
+      "interfaceSpec": "HDD 3.5\" SATA III 6 Gbps",
+      "speedReadWrite": "150 – 180 MB/s",
+      "priceRange": "95 € – 260 € / USD (4 TB – 10 TB)",
+      "keySpecs": [
+        "Tecnología AllFrame para evitar pérdida de fotogramas en vídeo continuo",
+        "Soporta hasta 64 cámaras HD simultáneas (flujos de escritura constantes)",
+        "Carga de trabajo de 180 TB/año (hasta 360 TB/año en Purple Pro)"
+      ],
+      "pros": [
+        "Optimizado para 90 % escritura continua y 10 % lectura",
+        "Componentes resistentes al calor y deslustre dentro de grabadores cerrados",
+        "Grabación CMR fiable para vídeo de seguridad sin saltos"
+      ],
+      "cons": [
+        "No está pensado como disco de sistema operativo ni para edición rápida",
+        "Menor velocidad de lectura aleatoria frente a un disco de escritorio"
+      ],
+      "analysis": "Un disco duro de PC normal (como un WD Blue) acaba fallando prematuramente si lo metes en un grabador de cámaras de seguridad porque no está diseñado para escribir vídeo sin parar las 24 horas. El WD Purple ajusta su firmware mediante AllFrame para priorizar flujos de vídeo secuenciales de múltiples cámaras sin detenerse a corregir sectores menores en tiempo real, evitando que pierdas segundos críticos de grabación.",
+      "queryES": "WD Purple 4TB 8TB videovigilancia",
+      "queryUS": "WD Purple Surveillance Hard Drive"
+    },
+    {
+      "name": "WD Elements Portable",
+      "badge": "Mejor Externo Económico",
+      "bestFor": "Copias de seguridad frías, guardar fotos, películas y liberar espacio en PC/consolas",
+      "interfaceSpec": "HDD Externo 2.5\" USB 3.2 Gen 1 (5 Gbps)",
+      "speedReadWrite": "120 – 135 MB/s",
+      "priceRange": "65 € – 145 € / USD (2 TB – 5 TB)",
+      "keySpecs": [
+        "Alimentación directa por cable USB sin enchufe de pared",
+        "Carcasa compacta ligera formateada en NTFS (fácil reformateo exFAT)",
+        "Capacidades de hasta 5 TB en formato de bolsillo de 2,5 pulgadas"
+      ],
+      "pros": [
+        "Imbatible en coste por terabyte para almacenamiento masivo portátil",
+        "Sin software intrusivo obligatorio ni cifrado propietario que complique recuperaciones",
+        "Silencioso y compatible con PC, Mac, TV y consolas (para juegos antiguos)"
+      ],
+      "cons": [
+        "Frágil ante caídas mientras gira el plato mecánico interno",
+        "Velocidad de ~130 MB/s muy inferior a cualquier SSD externo"
+      ],
+      "analysis": "Para guardar copias de seguridad mensuales, bibliotecas de fotos RAW o archivos que no necesitas abrir cada cinco minutos, gastar el dinero en un SSD externo caro no tiene sentido. El WD Elements Portable ofrece hasta 5 TB en un formato pequeño alimentado por un único cable USB. Es la alternativa más limpia y económica frente al WD My Passport si no necesitas cifrado por hardware ni software de respaldo automático.",
+      "queryES": "WD Elements Portable 2TB 4TB 5TB",
+      "queryUS": "WD Elements Portable External Hard Drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "codigo-colores-western-digital",
+      "heading": "El código de colores de Western Digital explicado sin marketing",
+      "level": 2,
+      "paragraphs": [
+        "Western Digital lleva décadas organizando su catálogo por colores para evitar que los usuarios instalen un disco doméstico en un servidor 24/7 o paguen de más por prestaciones que no aprovecharán. Aunque hoy conviven SSD NVMe y discos duros mecánicos bajo los mismos nombres, la filosofía detrás de cada etiqueta sigue intacta.",
+        "Cada color define tres parámetros técnicos reales: el tipo de memoria o grabación (TLC vs QLC en SSD, CMR vs SMR en HDD), la resistencia térmica y de vibración del hardware, y el comportamiento del firmware ante errores o cargas continuas."
+      ],
+      "bullets": [
+        "WD Green: gama de entrada ultrabásica (SSD SATA o NVMe QLC de bajo TBW). Solo recomendable para revivir PC muy antiguos con presupuesto mínimo.",
+        "WD Blue: el todoterreno equilibrado para ordenadores de escritorio, portátiles y almacenamiento general.",
+        "WD_BLACK: máximo rendimiento bruto, cachés amplias, baja latencia y compatibilidad certificada con consolas.",
+        "WD Red (Plus y Pro): discos duros mecánicos preparados para funcionar 24/7 en NAS multi-bahía.",
+        "WD Purple: discos especializados en escritura continua de vídeo para sistemas de vigilancia CCTV.",
+        "WD Gold: gama empresarial para centros de datos de alta densidad (fuera del entorno doméstico habitual)."
+      ]
+    },
+    {
+      "id": "wd-black-vs-wd-blue-ssd-nvme",
+      "heading": "WD_BLACK vs WD Blue en SSD NVMe: diferencias reales más allá de los MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar un WD_BLACK SN850X con un WD Blue SN580, el marketing se centra en los 7.300 MB/s frente a los 4.150 MB/s. Sin embargo, para la mayoría de personas esa diferencia secuencial rara vez se nota en el día a día. Lo que realmente separa ambas gamas es la arquitectura de caché y el comportamiento bajo presión.",
+        "El WD_BLACK SN850X incorpora un chip DRAM dedicado y una controladora de 8 canales diseñada para mantener tasas altas cuando mueves carpetas de 150 GB o trabajas con líneas de tiempo de vídeo 4K/8K. Por su parte, el WD Blue SN580 prescinde de DRAM física para reducir costes, calor y consumo eléctrico, pero mantiene celdas TLC de calidad en lugar de recurrir a la memoria QLC más lenta (que WD reserva para los modelos Green SN350 o SN3000 de entrada)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Evita en lo posible los SSD WD Green SN350 si vas a instalar Windows y programas pesados: utilizan memoria QLC con cifras de durabilidad TBW muy bajas. Por apenas 8 o 12 euros más, el WD Blue SN580 te da memoria TLC, el doble de velocidad y mucha mayor vida útil."
+      }
+    },
+    {
+      "id": "wd-red-plus-vs-red-cmr-smr",
+      "heading": "WD Red Plus vs WD Red estándar: por qué importa tanto CMR frente a SMR",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos al montar un NAS doméstico es comprar un WD Red normal (etiqueta roja sin apellido) pensando que todos los discos rojos son iguales. En capacidades de 2 TB a 6 TB, el WD Red estándar utiliza grabación magnética solapada (SMR), donde las pistas de datos se superponen parcialmente para ahorrar costes de fabricación.",
+        "Mientras solo lees archivos, un disco SMR funciona bien. Pero en cuanto un NAS RAID necesita reconstruir un disco fallado o copiar terabytes de golpe, la escritura en pistas solapadas se desploma por debajo de los 20 MB/s y el controlador RAID puede dar el disco por muerto y expulsarlo del arreglo. Los WD Red Plus y WD Red Pro garantizan al 100 % grabación CMR tradicional, asegurando reconstrucciones rápidas y estables."
+      ]
+    },
+    {
+      "id": "wd-purple-y-wd-green-donde-encajan",
+      "heading": "WD Purple para cámaras de seguridad y el papel actual de WD Green",
+      "level": 2,
+      "paragraphs": [
+        "Un sistema de videovigilancia NVR o DVR somete al disco duro a un patrón opuesto al de un ordenador: escribe flujos continuos de vídeo las 24 horas del día y apenas lee datos salvo cuando revisas una grabación puntual. El WD Purple soporta cargas de 180 TB anuales (360 TB/año en Purple Pro) y utiliza tecnología AllFrame para reducir pixelaciones y cortes en grabaciones multicámara.",
+        "Por su parte, la antigua familia de discos duros mecánicos WD Green de 3,5 pulgadas desapareció hace años absorbida por la gama WD Blue de 5400 RPM. Hoy el nombre WD Green sobrevive únicamente en SSD SATA 2.5\" y NVMe económicos de entrada, útiles para dar una segunda vida a un portátil antiguo que solo navega por internet, pero poco recomendables como unidad principal de trabajo."
+      ]
+    },
+    {
+      "id": "discos-externos-wd-elements-vs-ssd",
+      "heading": "Discos externos WD Elements y My Passport: cuándo siguen compensando",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los SSD externos (como el WD_BLACK P40 o el My Passport SSD) son mucho más rápidos y resistentes a golpes, el precio por terabyte de los discos duros mecánicos externos sigue siendo imbatible. Un WD Elements Portable de 4 TB o 5 TB cuesta lo mismo que un SSD portátil de 1 TB.",
+        "Si tu objetivo es archivar copias de seguridad históricas, guardar colecciones de películas o tener un respaldo desconectado en un cajón (copia fría), el WD Elements sigue siendo la opción más sensata. Eso sí, nunca lo muevas mientras está leyendo o escribiendo para evitar que las cabezas lectoras dañen el plato magnético."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el color de Western Digital perfecto según tu necesidad",
+    "paragraphs": [
+      "Elegir bien dentro del ecosistema Western Digital consiste en no mezclar usos. Si estás montando o actualizando un PC de uso doméstico, estudios o trabajo de oficina, el WD Blue SN580 NVMe (en 1 TB o 2 TB) te ofrece la mejor relación entre precio, frescura y longevidad TLC. Da el salto al WD_BLACK SN850X únicamente si vas a ampliar una PlayStation 5, si editas vídeo 4K/RAW con frecuencia o si quieres el máximo rendimiento PCIe 4.0 con caché DRAM dedicada.",
+      "En almacenamiento mecánico de gran capacidad (HDD 3.5\"), la regla es igual de clara: para un PC de sobremesa encendido por horas bastará un WD Blue de 3,5 pulgadas (asegurándote de elegir versiones CMR si superan los 2 TB, o subiendo directamente a Red Plus); para un NAS Synology o QNAP encendido todo el día, compra obligatoriamente WD Red Plus (o Red Pro en cajas de más de 8 bahías); y para un grabador de cámaras de seguridad, instala siempre WD Purple. Por último, si necesitas copias de seguridad portátiles baratas de muchos terabytes, el WD Elements Portable cumple sin complicaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un WD Blue de 3,5 pulgadas en un NAS Synology o QNAP?",
+      "answer": "Técnicamente el NAS lo reconocerá, pero no es recomendable para uso 24/7 ni para configuraciones RAID. Los WD Blue carecen de firmware NASware (TLER) y sensores de vibración rotacional, lo que aumenta el riesgo de caídas del volumen RAID frente a un WD Red Plus."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre WD Red Plus y WD Red Pro?",
+      "answer": "Ambos usan grabación CMR fiable para NAS. El WD Red Plus está pensado para sistemas de hasta 8 bahías (180 TB/año y 3 años de garantía), mientras que el WD Red Pro soporta hasta 24 bahías en entornos empresariales (550 TB/año, 7200 RPM y 5 años de garantía)."
+    },
+    {
+      "question": "¿El WD_BLACK SN850X sin disipador sirve para PS5?",
+      "answer": "No debes instalarlo tal cual sin refrigeración. Sony exige disipador térmico en la bahía M.2 de PS5; si compras la versión estándar sin disipador, tendrás que añadirle un disipador M.2 de perfil bajo compatible aparte, o comprar directamente la versión WD_BLACK SN850X con disipador integrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "diferencia-discos-duros-cmr-y-smr-nas-raid",
+    "como-saber-si-disco-duro-wd-seagate-toshiba-es-cmr-o-smr"
+  ]
+}

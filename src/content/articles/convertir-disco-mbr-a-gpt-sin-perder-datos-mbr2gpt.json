@@ -1,0 +1,194 @@
+{
+  "id": 62,
+  "slug": "convertir-disco-mbr-a-gpt-sin-perder-datos-mbr2gpt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Convertir un Disco de MBR a GPT sin Borrar Datos (`mbr2gpt`)",
+  "metaDescription": "Usa la herramienta oficial integrada en Windows 10/11 para pasar de BIOS Legacy a UEFI y activar Secure Boot sin reinstalar nada.",
+  "primaryKeyword": "convertir mbr a gpt sin perder datos mbr2gpt",
+  "secondaryKeywords": [
+    "convertir mbr a gpt sin perder datos mbr2gpt paso a paso",
+    "convertir mbr a gpt sin perder datos mbr2gpt espana latinoamerica",
+    "guia convertir mbr a gpt"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\", M.2 NVMe y HDD",
+    "interfaceBus": "Windows 10 / 11 (MBR2GPT.exe)",
+    "compatibleSystems": "PC y laptops con BIOS UEFI",
+    "keyAlert": "Tras convertir el disco debes entrar a la BIOS y cambiar el arranque de Legacy/CSM a UEFI"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir el disco del sistema de MBR a GPT sin borrar archivos en Windows 10 u 11, abre el Símbolo del sistema como administrador y ejecuta primero 'mbr2gpt /validate /allowFullOS'. Si la validación pasa sin errores, ejecuta 'mbr2gpt /convert /allowFullOS'. Al finalizar, reinicia el equipo, entra en la BIOS y cambia el modo de arranque de Legacy (CSM) a UEFI antes de iniciar Windows.",
+  "products": [
+    {
+      "name": "WD Blue SN580 1TB (M.2 NVMe)",
+      "badge": "Ideal para Arranque UEFI / Windows 11",
+      "bestFor": "Usuarios que migran a Windows 11 en formato GPT nativo",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD",
+      "keySpecs": [
+        "Compatible de forma nativa con arranque UEFI y Secure Boot",
+        "Factor de forma M.2 2280 sin cables SATA",
+        "600 TBW de resistencia y 5 años de garantía"
+      ],
+      "pros": [
+        "Arranque de Windows 11 en pocos segundos bajo tabla GPT",
+        "Excelente relación entre precio y velocidad PCIe 4.0",
+        "Gestión térmica estable en laptops y PC de sobremesa"
+      ],
+      "cons": [
+        "Sin memoria DRAM dedicada (utiliza HMB del sistema)",
+        "Requiere ranura M.2 compatible con protocolo NVMe"
+      ],
+      "analysis": "Si estás convirtiendo tu instalación antigua a GPT para actualizar a Windows 11 o aprovechar un equipo nuevo, el WD Blue SN580 es una de las opciones más equilibradas para clonar o instalar el sistema operativo. Al trabajar sobre PCIe 4.0 x4 y tabla de particiones GPT bajo UEFI, reduce drásticamente los tiempos de carga y cumple sin problemas con todos los requisitos modernos de arranque seguro y cifrado.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Samsung 870 EVO 1TB (SSD SATA 2.5\")",
+      "badge": "Mejor SSD SATA para PC Veteranos",
+      "bestFor": "Equipos antiguos con BIOS UEFI temprana sin ranura M.2",
+      "interfaceSpec": "SATA III 6 Gbps",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 105 € / USD",
+      "keySpecs": [
+        "Formato 2,5 pulgadas con memoria V-NAND TLC y caché DRAM",
+        "600 TBW de resistencia en versión de 1 TB",
+        "Software Samsung Magician para clonación y estado SMART"
+      ],
+      "pros": [
+        "Rendimiento máximo constante gracias a su DRAM dedicada",
+        "Compatible con cualquier placa base que tenga puerto SATA",
+        "Fiabilidad contrastada para sistemas principales"
+      ],
+      "cons": [
+        "Velocidad limitada a 560 MB/s por el bus SATA III",
+        "Más caro por gigabyte que un NVMe equivalente"
+      ],
+      "analysis": "Muchos ordenadores que aún conservan particiones MBR utilizan discos duros mecánicos o SSD SATA de 2,5 pulgadas de primera generación. El Samsung 870 EVO sigue siendo el referente más sólido si buscas renovar un PC o portátil veterano que admite UEFI pero carece de puerto M.2. Su DRAM dedicada mantiene la fluidez de Windows 10 y Windows 11 incluso cuando la unidad supera el 75 % de ocupación.",
+      "queryES": "Samsung 870 EVO 1TB",
+      "queryUS": "Samsung 870 EVO 1TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pasar-de-mbr-a-gpt",
+      "heading": "Por qué necesitas convertir de MBR a GPT hoy en día",
+      "level": 2,
+      "paragraphs": [
+        "MBR (Master Boot Record) es un esquema de particiones heredado de los años ochenta que presenta dos limitaciones graves en hardware moderno: solo permite gestionar discos de hasta 2 TB (el resto del espacio queda inaccesible) y admite un máximo de cuatro particiones primarias. Además, obliga a arrancar el ordenador en modo BIOS Legacy o CSM.",
+        "GPT (GUID Partition Table) forma parte del estándar UEFI y elimina esos topes. Permite discos de varios petabytes, soporta hasta 128 particiones en Windows y protege la tabla de particiones mediante copias de respaldo y sumas de comprobación CRC. Más importante aún: Windows 11 exige obligatoriamente UEFI y Secure Boot activos, lo que resulta imposible mientras tu disco principal siga en MBR.",
+        "Hasta hace unos años, pasar de MBR a GPT obligaba a borrar todo el disco y reinstalar el sistema desde cero. Desde Windows 10 versión 1703, Microsoft incluye la utilidad oficial `mbr2gpt.exe`, capaz de convertir el disco del sistema en cuestión de segundos conservando programas, archivos y configuración."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre MBR (Legacy) y GPT (UEFI)",
+        "headers": [
+          "Característica",
+          "MBR (Master Boot Record)",
+          "GPT (GUID Partition Table)"
+        ],
+        "rows": [
+          [
+            "Tamaño máximo de disco",
+            "2 TB",
+            "Hasta 9,4 ZB (en la práctica, sin límite)"
+          ],
+          [
+            "Particiones primarias",
+            "Máximo 4",
+            "Hasta 128 en Windows"
+          ],
+          [
+            "Modo de BIOS requerido",
+            "Legacy / CSM",
+            "UEFI"
+          ],
+          [
+            "Compatibilidad Windows 11 / Secure Boot",
+            "No compatible",
+            "Obligatorio"
+          ],
+          [
+            "Redundancia de tabla de particiones",
+            "No (un fallo puede impedir el arranque)",
+            "Sí (copia primaria y secundaria con CRC)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "requisitos-previos-antes-de-usar-mbr2gpt",
+      "heading": "Requisitos previos y comprobación de seguridad antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque `mbr2gpt` no borra archivos de usuario, modifica la estructura de arranque del disco. Antes de tocar nada, conviene hacer una copia de seguridad de tus documentos importantes en un disco externo o en la nube, por si hubiera un corte eléctrico durante los diez segundos que dura la operación.",
+        "También debes verificar que tu placa base soporta arranque UEFI. Cualquier ordenador o portátil fabricado desde 2012 en adelante incluye UEFI, pero en modelos muy antiguos puede estar desactivado bajo el modo Legacy/CSM. Asimismo, la herramienta exige que el disco tenga un máximo de tres particiones primarias actuales (para dejar sitio a la nueva partición de sistema EFI que creará) y que no tenga particiones extendidas ni BitLocker activo."
+      ],
+      "bullets": [
+        "Si tienes BitLocker activado, suspéndelo temporalmente desde el Panel de control antes de convertir.",
+        "Abre Administración de discos (clic derecho en el botón Inicio) para comprobar cuántas particiones tiene tu Disco 0.",
+        "Si ves 4 particiones primarias (por ejemplo, una partición de recuperación antigua extra), deberás respaldar o eliminar la partición redundante antes de ejecutar el comando."
+      ]
+    },
+    {
+      "id": "pasos-convertir-mbr-a-gpt-con-mbr2gpt",
+      "heading": "Paso a paso para convertir el disco con mbr2gpt sin borrar datos",
+      "level": 2,
+      "paragraphs": [
+        "Primero comprueba qué número de disco corresponde a tu unidad principal de Windows. Pulsa Win + X, entra en Administración de discos y mira el número del disco donde está la unidad C: (normalmente es el Disco 0). Si solo tienes un disco con Windows instalado, `mbr2gpt` lo seleccionará automáticamente; si tienes varios, es mejor indicarlo explícitamente.",
+        "A continuación, abre el menú Inicio, escribe `cmd`, haz clic derecho sobre Símbolo del sistema y elige Ejecutar como administrador. Introduce el comando de validación sin modificar nada aún: `mbr2gpt /validate /disk:0 /allowFullOS` (cambia el 0 por tu número de disco si fuera distinto). Si devuelve el mensaje 'Validation completed successfully', el disco cumple todos los requisitos.",
+        "Ahora ejecuta la conversión real con el comando: `mbr2gpt /convert /disk:0 /allowFullOS`. En unos segundos, la herramienta reducirá ligeramente una partición existente para crear la partición EFI de 100 MB, instalará los archivos de arranque UEFI y convertirá la tabla de MBR a GPT. Es normal que muestre un aviso indicando que antes de reiniciar debes configurar el firmware para arrancar en modo UEFI."
+      ],
+      "callout": {
+        "label": "Paso Obligatorio Tras Convertir",
+        "text": "Si reinicias el PC sin entrar en la BIOS, Windows no arrancará porque la placa seguirá buscando un disco MBR en modo Legacy. Entra en la BIOS nada más reiniciar y activa el modo UEFI."
+      }
+    },
+    {
+      "id": "configurar-bios-uefi-y-solucionar-errores",
+      "heading": "Cómo cambiar la BIOS a UEFI y solucionar errores comunes de mbr2gpt",
+      "level": 2,
+      "paragraphs": [
+        "Nada más reiniciar el equipo tras la conversión, pulsa repetidamente la tecla de acceso a la BIOS (habitualmente Supr, F2, F10 o F12 según el fabricante). Dentro del menú Boot o Arranque, busca la opción CSM (Compatibility Support Module) o Boot Mode. Desactiva CSM o cambia de 'Legacy' a 'UEFI Only', guarda los cambios con F10 y reinicia. Windows arrancará normalmente manteniendo todos tus programas y archivos intactos.",
+        "Una vez dentro de Windows, puedes activar también Secure Boot y TPM 2.0 en la BIOS si planeas actualizar a Windows 11 o jugar a títulos que exigen sistemas antitrampas modernos como Valorant. Si durante el proceso te encontraste con el error 'Disk layout validation failed', las causas casi siempre son dos: tienes 4 particiones en el disco o intentaste validar un disco secundario que no contiene sistema operativo.",
+        "Recuerda que `mbr2gpt` está diseñado exclusivamente para discos que contienen una instalación de Windows 10 u 11. Si lo que quieres convertir a GPT es un disco duro secundario de solo datos sin perder archivos, no uses esta herramienta: en ese caso, la única forma nativa segura es mover temporalmente los datos a otra unidad, convertir el disco desde Administración de discos y devolver los archivos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borran mis programas o archivos personales al usar mbr2gpt?",
+      "answer": "No. La herramienta mbr2gpt está diseñada por Microsoft para convertir la tabla de particiones de MBR a GPT preservando intactos el sistema operativo, las aplicaciones instaladas y todos tus archivos de usuario. Aun así, siempre es recomendable tener una copia de seguridad previa por si ocurre un corte de luz."
+    },
+    {
+      "question": "¿Qué hago si mbr2gpt dice 'Cannot find OS partition'?",
+      "answer": "Ese error aparece cuando el disco seleccionado no tiene los archivos de arranque de Windows activos, o cuando la partición Reservada para el Sistema está en un disco físico diferente al de la unidad C:. Desconecta temporalmente los discos secundarios antes de intentarlo o verifica en Administración de discos qué unidad contiene la partición 'Sistema'."
+    },
+    {
+      "question": "¿Puedo usar mbr2gpt en Windows 7 o en un disco secundario de datos?",
+      "answer": "No directamente. En Windows 7 la herramienta no viene integrada (habría que arrancarla desde un USB de instalación de Windows 10/11). Tampoco funciona en discos secundarios que solo guardan archivos sin sistema operativo Windows instalado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

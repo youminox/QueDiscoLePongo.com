@@ -1,0 +1,254 @@
+{
+  "id": 175,
+  "slug": "samsung-870-evo-vs-crucial-mx500",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Samsung 870 EVO vs Crucial MX500: Duelo de los Mejores SATA",
+  "metaDescription": "Comparamos cara a cara los dos SSD SATA 2.5\" con DRAM más recomendados del mundo: TBW, garantía, software de clonación y precio.",
+  "primaryKeyword": "samsung 870 evo vs crucial mx500",
+  "secondaryKeywords": [
+    "samsung 870 evo vs crucial mx500 espana",
+    "samsung 870 evo vs crucial mx500 latinoamerica",
+    "comparativa samsung 870 evo vs amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500",
+    "Kingston KC600",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas SATA (7 mm)",
+    "interfaceBus": "SATA III 6 Gbps (AHCI)",
+    "compatibleSystems": "Laptops antiguas, PC de sobremesa, PS4, NAS SATA",
+    "keyAlert": "Ambos integran caché DRAM dedicada y memoria TLC; evita unidades sin DRAM para el sistema operativo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "11 min de lectura",
+  "wordCount": 2253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung 870 EVO gana por margen estrecho gracias a su mayor resistencia oficial (600 TBW frente a 360 TBW en el modelo de 1 TB), menor consumo en reposo y una velocidad sostenida ligeramente superior tras agotar la caché SLC. Sin embargo, el Crucial MX500 suele costar entre un 15 % y un 25 % menos en Amazon y ofrece una experiencia idéntica en uso real de Windows o Linux.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Samsung 870 EVO vs Crucial MX500 y alternativas SATA 2.5\"",
+    "headers": [
+      "Modelo",
+      "Controladora / DRAM",
+      "Lectura / Escritura",
+      "Resistencia (1 TB)",
+      "Garantía"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO",
+        "Samsung MKX / Sí (LPDDR4)",
+        "560 / 530 MB/s",
+        "600 TBW",
+        "5 años"
+      ],
+      [
+        "Crucial MX500",
+        "Silicon Motion SM2258-SM2259 / Sí",
+        "560 / 510 MB/s",
+        "360 TBW",
+        "5 años"
+      ],
+      [
+        "Kingston KC600",
+        "Silicon Motion SM2259 / Sí (DDR3L)",
+        "550 / 520 MB/s",
+        "600 TBW",
+        "5 años"
+      ],
+      [
+        "Crucial BX500",
+        "SM2259XT o Phison S11 / No (DRAM-less)",
+        "540 / 500 MB/s",
+        "360 TBW",
+        "3 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Ganador Absoluto SATA",
+      "bestFor": "Usuarios que buscan máxima durabilidad TBW, estabilidad sostenida y mejor software de clonación",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 120 € / $85 – $115 USD (1 TB)",
+      "keySpecs": [
+        "Controladora propietaria Samsung MKX de 8 canales",
+        "Memoria V-NAND 3-bit MLC (TLC) de 128 capas + 1 GB LPDDR4 DRAM (en 1 TB)",
+        "600 TBW en 1 TB (hasta 2.400 TBW en 4 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Mayor resistencia oficial de escritura (600 TBW en 1 TB) frente al MX500",
+        "Escritura sostenida estable en torno a 500 MB/s en versiones de 1 TB o más tras llenar la caché TurboWrite",
+        "Samsung Magician y Data Migration facilitan clonar Windows sin complicaciones"
+      ],
+      "cons": [
+        "Precio habitualmente superior al de sus rivales directos en Amazon",
+        "El bus SATA III limita cualquier mejora secuencial por encima de 560 MB/s"
+      ],
+      "analysis": "El Samsung 870 EVO representa el techo técnico del formato SATA de 2.5 pulgadas. A diferencia de modelos más baratos que recortan canales o eliminan la memoria caché, la controladora Samsung MKX trabaja junto a 1 GB de DRAM LPDDR4 en la versión de 1 TB (y hasta 4 GB en la de 4 TB) para mantener latencias aleatorias muy bajas incluso cuando el disco supera el 75 % de ocupación. En pruebas de transferencia continua de archivos grandes, su sistema Intelligent TurboWrite reserva hasta 42 GB en modo SLC en el modelo de 1 TB; una vez saturado ese búfer, la velocidad cae apenas a unos 480-500 MB/s en capacidades de 1 TB o superiores, evitando los desplomes drásticos de los SSD QLC. Además, su consumo en reposo con soporte DevSleep resulta ideal para alargar la batería en portátiles clásicos.",
+      "queryES": "Samsung 870 EVO 1TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial MX500",
+      "badge": "Mejor Calidad-Precio con DRAM",
+      "bestFor": "Revivir laptops antiguas o PC de escritorio con presupuesto ajustado sin sacrificar caché DRAM",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm, incluye espaciador a 9.5 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "68 € – 95 € / $68 – $92 USD (1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2258 / SM2259 de 4 canales",
+        "Memoria Micron 3D TLC NAND + caché DRAM dedicada (LPDDR3/DDR3L)",
+        "360 TBW en 1 TB, cifrado hardware AES-256 y 5 años de garantía"
+      ],
+      "pros": [
+        "Incluye caché DRAM dedicada y cifrado TCG Opal 2.0 a precio muy competitivo",
+        "Viene con adaptador plástico de 9.5 mm para bahías antiguas de portátil",
+        "Rendimiento aleatorio en lectura 4K prácticamente idéntico al 870 EVO en Windows"
+      ],
+      "cons": [
+        "Sus 360 TBW en 1 TB quedan por debajo de los 600 TBW del Samsung 870 EVO",
+        "Revisiones recientes redujeron el tamaño físico de la DRAM en ciertas capacidades manteniendo el rendimiento"
+      ],
+      "analysis": "El Crucial MX500 es el eterno rival del 870 EVO y el favorito cuando cada euro o dólar cuenta. Fabricado por Micron con memoria 3D TLC NAND propia y controladora Silicon Motion de cuatro canales respaldada por DRAM dedicada, ofrece arranques de Windows 10 u 11 en menos de 15 segundos y una fluidez impecable al abrir navegadores pesados o suites ofimáticas. Aunque sobre el papel su resistencia oficial en el modelo de 1 TB es de 360 TBW (equivalente a escribir casi 200 GB diarios durante cinco años sin fallar), para un usuario doméstico o de oficina esa cifra sobra por completo. Incluye además acceso gratuito a Acronis True Image for Crucial para clonar el disco duro mecánico anterior y un marco separador de 2.5 mm por si la bahía del portátil antiguo exige 9.5 mm de grosor.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB SATA SSD"
+    },
+    {
+      "name": "Kingston KC600",
+      "badge": "Alternativa Sólida con 600 TBW",
+      "bestFor": "Quienes buscan las cifras de resistencia del 870 EVO cuando el stock de Samsung sube de precio",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "75 € – 105 € / $78 – $102 USD (1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259",
+        "3D TLC NAND + DRAM dedicada y cifrado XTS-AES 256 bits",
+        "600 TBW en 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Iguala los 600 TBW del Samsung 870 EVO en capacidad de 1 TB",
+        "Soporte completo de seguridad empresarial (TCG Opal 2.0 y eDrive)",
+        "Excelente estabilidad térmica bajo cargas prolongadas"
+      ],
+      "cons": [
+        "Suele encontrarse con menor frecuencia en oferta flash que el Crucial MX500",
+        "Software Kingston SSD Manager más básico en funciones de clonación"
+      ],
+      "analysis": "El Kingston KC600 ocupa el punto medio exacto entre los dos protagonistas de esta comparativa. Comparte con el Crucial MX500 la fiable plataforma Silicon Motion SM2259 con memoria 3D TLC y caché DRAM dedicada, pero iguala al Samsung 870 EVO en resistencia oficial al certificar 600 TBW en su variante de 1 TB. Esto lo convierte en una opción muy atractiva para estaciones de trabajo antiguas, portátiles corporativos que requieren cifrado por hardware TCG Opal 2.0 o equipos donde el stock del Samsung 870 EVO esté inflado temporalmente. En escritura sostenida mantiene tasas muy estables tras agotar la caché SLC y conserva cinco años de garantía oficial del fabricante.",
+      "queryES": "Kingston KC600 1TB SSD SATA",
+      "queryUS": "Kingston KC600 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Opción Económica Secundaria",
+      "bestFor": "Almacenamiento secundario de juegos o archivos, no recomendado como disco principal intensivo",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "52 € – 70 € / $54 – $72 USD (1 TB)",
+      "keySpecs": [
+        "Controladora DRAM-less (Silicon Motion SM2259XT o similar)",
+        "Memoria 3D TLC o QLC según capacidad (2 TB+ suele usar QLC)",
+        "360 TBW en 1 TB y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio muy accesible para ampliar capacidad sin gastar de más",
+        "Silencioso, ligero y compatible con cualquier puerto SATA III o II"
+      ],
+      "cons": [
+        "Carece de caché DRAM dedicada, lo que penaliza la multitarea pesada",
+        "Velocidad de escritura cae por debajo de 100-150 MB/s al saturar su caché SLC en copias grandes"
+      ],
+      "analysis": "Incluimos el Crucial BX500 en esta comparativa para ilustrar por qué merece la pena pagar un poco más por el MX500 o el 870 EVO. Al prescindir de memoria DRAM dedicada, el BX500 debe almacenar la tabla de mapeo de datos en la propia memoria flash o depender de la caché SLC dinámica. Mientras se realizan lecturas cotidianas funciona con soltura frente a un disco duro mecánico, pero al instalar actualizaciones grandes de Windows mientras se navega o al copiar carpetas de 50 GB, la transferencia cae de golpe a velocidades propias de un HDD antiguo (alrededor de 80-120 MB/s). Además, sus variantes de 2 TB y 4 TB han migrado a memoria QLC con menor tolerancia a escrituras frecuentes, y su garantía se reduce a 3 años.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-controladora-y-dram",
+      "heading": "Arquitectura interna: controladora, memoria TLC y caché DRAM",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Samsung 870 EVO como el Crucial MX500 pertenecen a la élite de los SSD SATA de 2.5 pulgadas porque integran tres pilares que hoy escasean en la gama de entrada: memoria flash 3D TLC (tres bits por celda), caché SLC dinámica y un chip dedicado de memoria DRAM. La presencia de esa DRAM es fundamental en la interfaz SATA, ya que este bus no soporta el protocolo HMB (Host Memory Buffer) que usan algunos NVMe económicos para tomar prestada RAM del sistema.",
+        "Samsung apuesta por una integración vertical completa: fabrica su controladora MKX de ocho canales, su memoria V-NAND de 128 capas y su propio chip LPDDR4. Crucial, respaldada por Micron, combina memoria Micron 3D TLC con la probada controladora Silicon Motion SM2258 o SM2259 de cuatro canales y DRAM DDR3L/LPDDR3. En la práctica, los ocho canales del 870 EVO le otorgan una ligera ventaja en operaciones paralelas y escrituras sostenidas, mientras que la plataforma de Crucial destaca por su madurez y excelente eficiencia térmica."
+      ],
+      "bullets": [
+        "Samsung 870 EVO: 1 GB de DRAM en 1 TB, 2 GB en 2 TB y 4 GB en 4 TB.",
+        "Crucial MX500: DRAM integrada en toda la gama (500 MB a 1 GB según revisión) y firmware maduro.",
+        "Ambos evitan la memoria QLC, garantizando mayor retención de datos si el PC pasa semanas apagado."
+      ]
+    },
+    {
+      "id": "rendimiento-real-y-escritura-sostenida",
+      "heading": "Velocidad en uso real, IOPS y comportamiento tras llenar la caché",
+      "level": 2,
+      "paragraphs": [
+        "En lecturas y escrituras secuenciales rápidas dentro de la caché SLC, ambos discos saturan el límite físico del puerto SATA III (alrededor de 560 MB/s en lectura y 510–530 MB/s en escritura). Si vienes de un disco duro mecánico de 5400 o 7200 RPM, el salto de fluidez al abrir Windows, Photoshop o juegos será idéntico con cualquiera de los dos.",
+        "La diferencia aparece únicamente en copias continuas de decenas de gigabytes. Cuando el búfer SLC se llena, el Samsung 870 EVO de 1 TB o superior mantiene cerca de 480-500 MB/s constantes hasta llenar la unidad. El Crucial MX500, tras agotar su caché dinámica, suele estabilizarse entre 350 y 430 MB/s dependiendo de la capacidad y la revisión de memoria NAND, una cifra que sigue siendo muy superior a la de cualquier SSD DRAM-less como el BX500."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Si tu portátil tiene puerto SATA II (3 Gbps, equipos anteriores a 2011), ambos discos funcionarán sin problemas pero limitados a unos 280 MB/s reales. Aun así, el tiempo de acceso de 0,1 ms transformará por completo la agilidad del equipo."
+      }
+    },
+    {
+      "id": "durabilidad-tbw-garantia-y-software",
+      "heading": "Durabilidad TBW, garantía y software de clonación",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el Samsung 870 EVO marca la diferencia más clara sobre el papel. En la capacidad estrella de 1 TB, Samsung garantiza 600 TBW (Terabytes Escritos), mientras que Crucial fija el límite del MX500 en 360 TBW. En las versiones de 2 TB, la relación se mantiene con 1.200 TBW frente a 700 TBW, respectivamente. Ambos fabricantes cubren sus unidades con 5 años de garantía limitada.",
+        "En el apartado de software, Samsung Magician ofrece una interfaz más pulida para comprobar el estado SMART, actualizar firmware, activar el modo RAPID y gestionar el cifrado. Para migrar tu sistema actual, Samsung Data Migration funciona de forma directa sin registro previo, mientras que Crucial ofrece una licencia de Acronis True Image for Crucial que también resuelve la clonación en pocos clics si detecta una unidad Crucial conectada."
+      ]
+    },
+    {
+      "id": "veredicto-cuando-elegir-cada-uno",
+      "heading": "Veredicto: cuándo comprar el Samsung 870 EVO y cuándo el Crucial MX500",
+      "level": 2,
+      "paragraphs": [
+        "La decisión final depende casi por completo de la diferencia de precio en el momento de la compra. Si la diferencia entre ambos modelos en la misma capacidad es inferior a 10 € o $10 USD, el Samsung 870 EVO es la compra más inteligente por sus 600 TBW, su mejor escritura sostenida y la comodidad de Samsung Magician.",
+        "Por el contrario, si encuentras el Crucial MX500 con un descuento de 15 € / $15 USD o más respecto al Samsung —algo muy habitual en ofertas de Amazon España, México o Estados Unidos—, ve a por el MX500 sin dudarlo. En tareas cotidianas, gaming en SATA o revivir un portátil antiguo, no notarás diferencia alguna en velocidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor SSD SATA 2.5\" para tu equipo",
+    "paragraphs": [
+      "Antes de comprar un SSD SATA de 2.5 pulgadas, verifica dos aspectos físicos y lógicos. Primero, confirma el grosor de la bahía de tu portátil: prácticamente todos los SSD modernos miden 7 mm de alto. Si tu laptop antigua usaba un disco duro de 9.5 mm, el Crucial MX500 incluye el marco adaptador plástico en la caja, mientras que con el Samsung 870 EVO la mayoría de soportes metálicos atornillados lo sujetan igual sin necesidad de relleno.",
+      "Segundo, elige siempre la capacidad de 1 TB si tu presupuesto lo permite. No solo ofrece mejor relación precio por gigabyte que los modelos de 500 GB, sino que duplica la resistencia TBW y evita que la caché SLC se quede pequeña cuando el disco supera la mitad de su capacidad. Si vas a clonar tu disco actual hacia el nuevo SSD en un portátil con una sola bahía, recuerda añadir un cable adaptador USB 3.0 a SATA de unos 8-10 € / USD para realizar la copia antes de abrir el equipo y hacer el intercambio físico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 870 EVO o el Crucial MX500 sirven para una PS4 o PS4 Pro?",
+      "answer": "Sí, ambos son 100 % compatibles con PlayStation 4, PS4 Slim y PS4 Pro porque cumplen el formato de 2.5 pulgadas y grosor de 7 mm (encajan perfectamente en el caddy metálico de la consola). Reducen los tiempos de carga en juegos pesados y la navegación por los menús."
+    },
+    {
+      "question": "¿Qué necesito para clonar mi disco duro viejo al Samsung 870 EVO o Crucial MX500?",
+      "answer": "Si tienes un PC de sobremesa con puertos SATA libres, basta conectar el nuevo SSD por dentro y ejecutar Samsung Data Migration o Acronis True Image for Crucial. En un portátil con una sola bahía, necesitarás un cable adaptador USB a SATA temporal para conectar el SSD por fuera durante el proceso."
+    },
+    {
+      "question": "¿Es mejor un SSD SATA como el 870 EVO o un NVMe si mi placa base tiene ranura M.2?",
+      "answer": "Si tu placa base o portátil dispone de una ranura M.2 NVMe PCIe libre, conviene instalar un SSD NVMe antes que un SATA 2.5\". Los NVMe alcanzan entre 3.500 y 7.000 MB/s a un precio muy similar, reservando los SATA 2.5\" para equipos sin M.2 o para almacenamiento extra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

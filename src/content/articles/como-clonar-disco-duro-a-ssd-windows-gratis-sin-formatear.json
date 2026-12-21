@@ -1,0 +1,196 @@
+{
+  "id": 57,
+  "slug": "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Clonar un Disco Duro a un SSD en Windows 11 Gratis sin Formatear",
+  "metaDescription": "Tutorial completo paso a paso usando herramientas oficiales gratuitas (Acronis para WD/Crucial/Sabrent, Samsung Magician y Clonezilla/Rescuezilla).",
+  "primaryKeyword": "como clonar disco duro a ssd windows gratis",
+  "secondaryKeywords": [
+    "como clonar disco duro a ssd windows gratis paso a paso",
+    "como clonar disco duro a ssd windows gratis espana latinoamerica",
+    "guia como clonar disco duro"
+  ],
+  "amazonBrandsModels": [
+    "Sabrent EC-SSHD",
+    "UGREEN CM559 10Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD/SSD 2.5\" SATA o M.2 NVMe hacia SSD nuevo",
+    "interfaceBus": "Conexión directa interna o por adaptador USB 3.2 UASP",
+    "compatibleSystems": "PC de escritorio y Laptops con Windows 10 / Windows 11",
+    "keyAlert": "El espacio ocupado en el disco origen debe ser menor o igual a la capacidad real del SSD destino"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1392,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para clonar un disco duro o SSD a un SSD nuevo en Windows 11 gratis y sin formatear, conecta el nuevo SSD (por puerto interno o mediante una carcasa USB) y utiliza el software oficial gratuito de su fabricante: Samsung Magician para SSD Samsung, o Acronis True Image OEM para Crucial, Western Digital, Kingston y Sabrent. Si tu marca no ofrece utilidad propia, Rescuezilla ofrece una interfaz gráfica gratuita basada en Clonezilla.",
+  "products": [
+    {
+      "name": "Sabrent EC-SSHD Cable Adaptador USB 3.2 a SATA 2.5\"",
+      "badge": "Para Clonar SSD SATA 2.5\"",
+      "bestFor": "Clonar el disco de un portátil o PC hacia un SSD SATA de 2.5\" sin abrir el equipo dos veces",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps) a SATA III con protocolo UASP",
+      "speedReadWrite": "430 / 410 MB/s reales",
+      "priceRange": "12 € – 17 € / USD",
+      "keySpecs": [
+        "Compatible con cualquier SSD o HDD SATA de 2.5 pulgadas",
+        "Desbloquea además la edición gratuita de Acronis True Image for Sabrent",
+        "Alimentación directa desde el puerto USB del ordenador"
+      ],
+      "pros": [
+        "Permite clonar desde un portátil con una sola bahía interna",
+        "Velocidad estable gracias al soporte UASP",
+        "Después de clonar, te sirve para reutilizar el disco viejo como unidad externa"
+      ],
+      "cons": [
+        "No sirve para discos mecánicos de 3.5\" de sobremesa (requieren 12V)",
+        "No es compatible con unidades M.2 NVMe"
+      ],
+      "analysis": "Si vas a actualizar una laptop que solo tiene espacio para un disco SATA de 2.5\", necesitas conectar el SSD nuevo por fuera mientras Windows sigue arrancado desde el disco antiguo. El Sabrent EC-SSHD resuelve este paso en minutos con soporte UASP y, como extra muy útil, incluye acceso a Acronis True Image for Sabrent mientras el adaptador esté enchufado.",
+      "queryES": "Sabrent EC-SSHD cable USB SATA 2.5",
+      "queryUS": "Sabrent EC-SSHD USB 3.2 SATA cable"
+    },
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe/SATA 10Gbps",
+      "badge": "Para Clonar SSD M.2",
+      "bestFor": "Clonar el sistema Windows hacia un SSD M.2 NVMe o M.2 SATA en portátiles con una sola ranura M.2",
+      "interfaceSpec": "USB 3.2 Gen 2 Type-C (10 Gbps) con chip Realtek RTL9210B",
+      "speedReadWrite": "1.050 / 1.000 MB/s reales",
+      "priceRange": "22 € – 30 € / USD",
+      "keySpecs": [
+        "Admite M.2 NVMe PCIe y M.2 SATA en tamaños 2230, 2242, 2260 y 2280",
+        "Incluye cable USB-C a USB-C y USB-C a USB-A",
+        "Chasis de aluminio con thermal pad para evitar throttling durante la clonación"
+      ],
+      "pros": [
+        "Clona 250 GB en menos de 6 minutos a 1.000 MB/s reales",
+        "Montaje sin tornillos para intercambiar el SSD al terminar",
+        "Permite aprovechar el SSD M.2 antiguo como pendrive ultrarrápido"
+      ],
+      "cons": [
+        "No incluye software de clonación propio (usas el del fabricante del SSD)",
+        "El chip RTL9210B se limita a 10 Gbps en puertos Thunderbolt/USB4"
+      ],
+      "analysis": "La mayoría de laptops modernas solo traen una ranura M.2 interna. Con la UGREEN CM559 colocas tu nuevo SSD M.2 por USB-C, ejecutas la clonación en pocos minutos sin perder la estabilidad térmica gracias a su carcasa de aluminio, y luego intercambias los discos con un destornillador de precisión. Tu antiguo SSD queda convertido al instante en un disco externo de alta velocidad.",
+      "queryES": "UGREEN CM559 carcasa M2 NVMe SATA",
+      "queryUS": "UGREEN CM559 M2 NVMe SATA enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparativos-antes-de-clonar",
+      "heading": "Preparativos imprescindibles antes de empezar a clonar",
+      "level": 2,
+      "paragraphs": [
+        "Clonar un disco duro significa copiar bit a bit (o partición por partición) el sistema operativo Windows 11, el gestor de arranque EFI, la partición de recuperación, tus programas instalados y tus archivos personales hacia el nuevo SSD. No pierdes licencias, configuraciones ni accesos directos.",
+        "Antes de lanzar el programa de clonación, dedica cinco minutos a estas comprobaciones para evitar fallos de arranque al terminar:"
+      ],
+      "bullets": [
+        "Comprueba el espacio ocupado: si vienes de un HDD de 1 TB y compras un SSD de 500 GB, la clonación funcionará perfectamente siempre que tus datos ocupen menos de 430 GB reales. Si superas esa cifra, mueve películas o copias pesadas a otro sitio antes.",
+        "Desactiva BitLocker temporalmente si está activo: el cifrado de disco de Windows complica el redimensionado automático de particiones en algunos programas. Ve a 'Administrar BitLocker' y suspéndelo o descifra la unidad antes de clonar.",
+        "Conecta el SSD destino con cable fiable: en un PC de sobremesa puedes conectarlo directamente a una ranura M.2 o puerto SATA libre; en un portátil usa un adaptador USB 3.2 conectado directamente a la placa (nunca a través de un hub USB pasivo)."
+      ]
+    },
+    {
+      "id": "herramientas-gratuitas-para-clonar-windows",
+      "heading": "Mejores programas gratuitos y oficiales para clonar sin limitaciones",
+      "level": 2,
+      "paragraphs": [
+        "Muchas aplicaciones comerciales que aparecen en buscadores se anuncian como gratuitas pero bloquean la clonación del sistema operativo (SO) tras un muro de pago al llegar al último botón. Para clonar Windows 11 gratis de verdad sin marcas de agua ni versiones de prueba recortadas, recurre a las ediciones OEM que pagan los propios fabricantes de SSD o al software libre."
+      ],
+      "table": {
+        "caption": "Software gratuito fiable para clonar Windows 10/11 según la marca de tu SSD",
+        "headers": [
+          "Herramienta gratuita",
+          "Requisito de marca",
+          "Cómo funciona",
+          "Redimensiona particiones"
+        ],
+        "rows": [
+          [
+            "Samsung Magician (Data Migration)",
+            "SSD destino marca Samsung",
+            "Se ejecuta dentro de Windows sin reiniciar",
+            "Sí, automático"
+          ],
+          [
+            "Acronis True Image OEM",
+            "SSD WD, Crucial, Kingston (con clave) o Sabrent",
+            "Detecta un disco de la marca conectado",
+            "Sí, proporcional"
+          ],
+          [
+            "Rescuezilla (GUI de Clonezilla)",
+            "Cualquier marca y tamaño",
+            "Arranca desde un pendrive USB booteable",
+            "Manual o vía GParted incluido"
+          ],
+          [
+            "Macrium Reflect Free (v8 clásica)",
+            "Cualquier marca (ya discontinuada la v8 gratis)",
+            "En Windows; requiere buscar archivador v8",
+            "Sí, arrastrando particiones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-clonacion-en-windows",
+      "heading": "Paso a paso: clonar Windows 11 con utilidad oficial (Acronis / Samsung)",
+      "level": 2,
+      "paragraphs": [
+        "El flujo en herramientas oficiales como Acronis True Image para Crucial/WD o Samsung Magician sigue exactamente la misma lógica dentro de Windows:"
+      ],
+      "bullets": [
+        "1. Conecta el nuevo SSD por USB o internamente. Si Windows pregunta por inicializar el disco en 'Administración de discos', puedes elegir estilo de partición GPT (el estándar obligatorio para Windows 11 y UEFI), aunque el propio clonador suele sobrescribir la tabla.",
+        "2. Abre la herramienta gratuita (por ejemplo, Acronis True Image OEM > Herramientas > Clonar disco) y selecciona el modo 'Automático' para que ajuste el tamaño de la partición C: proporcionalmente al nuevo SSD.",
+        "3. Elige el disco de origen (tu HDD o SSD actual con Windows) y el disco de destino (el SSD nuevo). Verifica dos veces las capacidades para no equivocarte de unidad.",
+        "4. Inicia el proceso y no suspendas ni apagues el equipo. Una clonación de 250 GB por USB 3.2 a 10 Gbps tarda entre 5 y 10 minutos; desde un HDD mecánico lento puede llevar entre 35 y 90 minutos.",
+        "5. Al finalizar, apaga el ordenador por completo (no reinicies sin más), desconecta el disco antiguo o cámbialo físicamente por el SSD nuevo, y enciende el equipo."
+      ],
+      "callout": {
+        "label": "Paso Crítico al Terminar",
+        "text": "Si estás en un PC de sobremesa y dejas AMBOS discos conectados tras clonar, Windows puede confundirse al tener dos particiones EFI con la misma firma. Apaga el PC, desconecta el disco viejo, verifica que el SSD nuevo arranca Windows 11 sin problemas y solo entonces vuelve a conectar el disco viejo para formatearlo como almacenamiento secundario."
+      }
+    },
+    {
+      "id": "que-hacer-si-no-arranca-despues-de-clonar",
+      "heading": "Qué revisar si el PC no arranca tras cambiar el disco clonado",
+      "level": 2,
+      "paragraphs": [
+        "En el 95 % de los casos el equipo arranca directamente en menos de 15 segundos. Si aparece una pantalla azul de 'Inaccessible Boot Device' o 'No bootable device found', casi siempre se debe a dos detalles sencillos de resolver.",
+        "El primero es el orden de arranque en la BIOS/UEFI: entra pulsando F2, Supr o F12 al encender y asegúrate de que 'Windows Boot Manager' apunte al nuevo SSD. El segundo ocurre al clonar un disco viejo en formato MBR hacia un SSD NVMe que exige arranque UEFI/GPT; en ese escenario, ejecutar la herramienta integrada 'mbr2gpt /convert /allowFullOS' en Windows antes de clonar evita cualquier incompatibilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo la licencia original de Windows 11 al clonar el disco a un SSD?",
+      "answer": "No. La activación digital de Windows 10 y Windows 11 está vinculada al identificador de la placa base y a tu cuenta de Microsoft, no al número de serie del disco duro. Al clonar el sistema hacia un SSD nuevo, Windows mantendrá su estado de activación intacto."
+    },
+    {
+      "question": "¿Puedo seguir usando el ordenador mientras se clona el disco?",
+      "answer": "Las herramientas basadas en Volume Shadow Copy (como Samsung Magician o Acronis dentro de Windows) permiten seguir trabajando en tareas ligeras como navegar, pero lo más recomendable es cerrar navegadores, juegos y descargas para evitar bloqueos de archivos y reducir el tiempo total de copia."
+    },
+    {
+      "question": "¿Qué hago si mi nuevo SSD es de una marca genérica sin software gratis?",
+      "answer": "La mejor alternativa 100 % gratuita y sin restricciones es Rescuezilla. Creas un pendrive USB de arranque con Rufus o BalenaEtcher, inicias el PC desde ese USB, seleccionas el disco origen y el SSD destino, y en pocos minutos tendrás una clonación exacta sin pagar licencias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "clonar-windows-vs-instalacion-limpia-al-estrenar-ssd"
+  ]
+}

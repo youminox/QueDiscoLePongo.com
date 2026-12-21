@@ -1,0 +1,192 @@
+{
+  "id": 160,
+  "slug": "como-conectar-cable-datos-y-alimentacion-sata-pc-torre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Cómo Conectar un SSD SATA 2.5\" en un PC de Escritorio (Cables y Puertos)",
+  "metaDescription": "Identifica el cable plano de datos SATA III, el conector de corriente de la fuente y evita los puertos SATA desactivados al usar M.2.",
+  "primaryKeyword": "como conectar disco ssd sata pc escritorio",
+  "secondaryKeywords": [
+    "como conectar disco ssd sata pc escritorio paso a paso",
+    "como conectar disco ssd sata pc escritorio espana latinoamerica",
+    "guia como conectar disco ssd"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Cable SATA III",
+    "Sabrent Bandeja 2.5 a 3.5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD 2.5\" (7 mm)",
+    "interfaceBus": "SATA III 6 Gbps + Alimentación 15 pines",
+    "compatibleSystems": "PC de escritorio / Torre ATX, mATX, ITX",
+    "keyAlert": "Un SSD SATA necesita DOS cables obligatorios (datos y corriente) y algunas placas desactivan los puertos SATA 5 y 6 si usas un M.2."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1523,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un SSD SATA de 2.5 pulgadas en un PC de escritorio necesitas dos cables distintos: el cable plano de datos SATA III (7 pines, conectado del SSD a un puerto SATA de la placa base) y el cable de alimentación SATA (15 pines en forma de L ancha, que sale de la fuente de poder). Apaga el equipo, monta la unidad, conecta ambos cables haciendo tope firme y evita los puertos SATA compartidos con ranuras M.2.",
+  "products": [
+    {
+      "name": "UGREEN Cable SATA III 6 Gbps (con clip metálico)",
+      "badge": "Accesorio Esencial",
+      "bestFor": "Conectar el SSD SATA a la placa base con fijación firme que no se suelta por vibraciones.",
+      "interfaceSpec": "SATA III 6 Gbps (retrocompatible SATA II)",
+      "speedReadWrite": "Hasta 600 MB/s teóricos de bus",
+      "priceRange": "6 € – 10 € / USD",
+      "keySpecs": [
+        "Longitud de 45 a 50 cm ideal para torres ATX",
+        "Pestillo metálico de bloqueo en ambos extremos",
+        "Opciones con conector recto o a 90 grados"
+      ],
+      "pros": [
+        "El clip de seguridad evita desconexiones accidentales al mover cables",
+        "Blindaje estable para mantener la tasa completa de 6 Gbps",
+        "Disponible en versión acodada para gabinetes estrechos"
+      ],
+      "cons": [
+        "No incluye cable de alimentación (ese viene en la fuente de poder)"
+      ],
+      "analysis": "Muchas placas base incluyen solo dos cables SATA de datos en la caja y, si compras un SSD nuevo, te falta el tercero. El cable SATA III de UGREEN destaca frente a los cables genéricos sin pestillo porque incorpora un seguro metálico que encaja con un clic audible tanto en el disco como en la placa madre. Su versión con un extremo en ángulo de 90 grados resulta muy práctica cuando el SSD queda pegado a la tapa lateral del gabinete o junto a tarjetas gráficas largas.",
+      "queryES": "UGREEN Cable SATA III 6 Gbps",
+      "queryUS": "UGREEN SATA III 6Gbps Cable"
+    },
+    {
+      "name": "Sabrent Bandeja Adaptadora 2.5\" a 3.5\"",
+      "badge": "Montaje en Torres Antiguas",
+      "bestFor": "PC de escritorio y gabinetes antiguos que solo traen bahías grandes de 3.5 pulgadas.",
+      "interfaceSpec": "Soporte mecánico metálico (sin electrónica)",
+      "speedReadWrite": "No afecta a la velocidad",
+      "priceRange": "7 € – 11 € / USD",
+      "keySpecs": [
+        "Chasis de acero con orificios laterales e inferiores",
+        "Compatible con cualquier SSD o HDD de 2.5 pulgadas",
+        "Incluye tornillería M3 y #6-32"
+      ],
+      "pros": [
+        "Permite atornillar un SSD de 2.5\" en cualquier jaula de discos de 3.5\"",
+        "Disipa mejor el calor pasivo gracias a su estructura metálica",
+        "Alineación precisa para que los conectores queden accesibles"
+      ],
+      "cons": [
+        "Innecesaria en gabinetes modernos que ya tienen bandejas dedicadas de 2.5\""
+      ],
+      "analysis": "Aunque un SSD no tiene partes móviles y técnicamente no sufre por vibraciones como un disco duro mecánico, dejarlo suelto dentro de la torre puede provocar que los conectores SATA se doblen o hagan falso contacto al trasladar el equipo. El adaptador metálico de Sabrent resuelve este problema en torres clásicas con bahías de 3.5 pulgadas, aportando fijación sólida y un paquete completo de tornillos para que no tengas que improvisar con cinta adhesiva.",
+      "queryES": "Sabrent adaptador 2.5 a 3.5 SSD",
+      "queryUS": "Sabrent 2.5 to 3.5 SSD mounting bracket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-cables-sata-datos-y-corriente",
+      "heading": "Los dos cables obligatorios: datos SATA y alimentación",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al ampliar un PC de sobremesa por primera vez es pensar que el cable plano que viene en la caja de la placa base basta para que el SSD funcione. A diferencia de un módulo M.2 que toma energía y datos directamente de la ranura, un SSD SATA de 2.5 pulgadas necesita dos conexiones independientes en su borde trasero.",
+        "El conector más estrecho tiene 7 pines y una muesca en forma de L pequeña: ahí va el cable de datos SATA III (generalmente rojo, negro o azul, plano y de unos 12 mm de ancho), que une el SSD con la placa base. El conector más ancho tiene 15 pines y una L invertida más larga: ahí va el cable de alimentación SATA que sale directamente de la fuente de poder (PSU) en una tira con varios conectores en cadena."
+      ],
+      "bullets": [
+        "Cable de datos SATA (7 pines): transmite información entre el SSD y el chipset de la placa madre; nunca lleva corriente eléctrica.",
+        "Cable de alimentación SATA (15 pines): entrega voltajes de 3.3V, 5V y 12V desde la fuente de alimentación; es más ancho y suele tener cables negros, amarillos, rojos y naranjas (o todos negros en fuentes modernas).",
+        "Orden de conexión: enchufa primero los cables en el SSD antes de atornillarlo si el espacio en la bahía es muy reducido."
+      ],
+      "table": {
+        "caption": "Identificación rápida de conectores y cables SATA en un PC de escritorio",
+        "headers": [
+          "Elemento",
+          "Pines y forma",
+          "Dónde se conecta (extremo A)",
+          "Dónde se conecta (extremo B)",
+          "Error típico a evitar"
+        ],
+        "rows": [
+          [
+            "Cable de datos SATA III",
+            "7 pines, plano (~12 mm), muesca en L",
+            "Conector corto del SSD 2.5\"",
+            "Puerto SATA_1 a SATA_6 en placa base",
+            "Conectar un cable SATA viejo sin pestillo que se suelta"
+          ],
+          [
+            "Cable de corriente SATA",
+            "15 pines, ancho (~24 mm), muesca en L",
+            "Conector largo del SSD 2.5\"",
+            "Rama periférica de la fuente de poder",
+            "Olvidar conectarlo o forzarlo al revés rompiendo el plástico"
+          ],
+          [
+            "Adaptador Molex a SATA",
+            "4 pines grandes a 15 pines",
+            "Rama Molex antigua de la fuente",
+            "Conector largo del SSD 2.5\"",
+            "Usar adaptadores moldeados baratos que pueden sobrecalentarse"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-seguridad-y-montaje-fisico",
+      "heading": "Preparación segura y montaje dentro del gabinete",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la tapa lateral de la torre, apaga Windows por completo, coloca el interruptor trasero de la fuente de poder en posición O (apagado) y mantén pulsado el botón de encendido del gabinete durante 5 segundos para descargar los condensadores. Toca una parte metálica sin pintar del chasis para eliminar electricidad estática.",
+        "Busca un hueco dedicado de 2.5 pulgadas. En cajas modernas suele estar detrás de la bandeja de la placa base o sobre la cubierta de la fuente de poder. Si tu torre es antigua y solo tiene bahías de 3.5 pulgadas para discos duros grandes, utiliza una bandeja adaptadora metálica de 2.5 a 3.5 pulgadas y cuatro tornillos M3 de rosca fina (los mismos que sujetan unidades ópticas o placas)."
+      ],
+      "callout": {
+        "label": "Advertencia de Fuente",
+        "text": "Si tu fuente de poder no tiene ningún conector SATA libre y necesitas usar un adaptador de Molex (4 pines grandes) a SATA, elige modelos con cables engarzados (crimped) y evita los conectores de plástico moldeado barato, ya que históricamente presentan mayor riesgo de falso contacto y calentamiento."
+      }
+    },
+    {
+      "id": "puertos-sata-desactivados-por-m2",
+      "heading": "Cuidado con los puertos SATA desactivados al usar SSD M.2",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los sustos más habituales tras conectar todo correctamente es encender el PC y comprobar que la BIOS no detecta el SSD SATA nuevo. En la mayoría de placas base actuales (especialmente chipsets Intel B460/B560/B660 o AMD B450/B550), algunas líneas del controlador se comparten entre una ranura M.2 y dos puertos SATA físicos.",
+        "Cuando instalas un SSD M.2 (sobre todo en la segunda ranura M.2_2), la placa base desactiva automáticamente los puertos etiquetados como SATA5 y SATA6, o bien SATA3 y SATA4. La solución es inmediata: consulta el manual de tu placa base o cambia simplemente el cable de datos al puerto SATA_1 o SATA_2, que casi siempre permanecen activos y conectados al chipset principal."
+      ],
+      "bullets": [
+        "SATA_1 y SATA_2: prácticamente nunca se desactivan; úsalos como primera opción para el disco del sistema.",
+        "Puertos SATA de distinto color: en placas antiguas, los puertos grises o azul claro a veces pertenecen a controladoras secundarias (ASMedia o Marvell) más lentas; prioriza los puertos del chipset principal.",
+        "Modo AHCI en BIOS: verifica que el controlador SATA esté configurado en AHCI y nunca en IDE heredado para no perder velocidad ni funciones TRIM."
+      ]
+    },
+    {
+      "id": "inicializar-ssd-en-windows-paso-final",
+      "heading": "Qué hacer en Windows si el SSD conectado no aparece en Este Equipo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez encendida la torre, si el SSD es nuevo de fábrica y no estás instalando Windows en él sino añadiéndolo como almacenamiento secundario, es completamente normal que no aparezca en el Explorador de archivos. Esto ocurre porque viene sin tabla de particiones ni formato.",
+        "Haz clic derecho sobre el botón de Inicio de Windows y abre Administración de discos. Aparecerá una ventana emergente pidiendo inicializar el disco: selecciona el estilo de partición GPT (recomendado para cualquier equipo actual con UEFI y discos de más de 2 TB). Después haz clic derecho sobre la barra negra de 'Espacio no asignado', elige 'Nuevo volumen simple', asigna una letra de unidad y formatea en NTFS con formato rápido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Da igual qué extremo del cable SATA conecto al SSD y cuál a la placa base?",
+      "answer": "Sí, cuando ambos extremos del cable SATA III son rectos el cable es totalmente simétrico y bidireccional. Si compraste un cable con un extremo acodado a 90 grados, lo habitual es colocar el codo en el SSD para ahorrar espacio junto a la tapa del gabinete y el extremo recto en la placa madre."
+    },
+    {
+      "question": "¿Puedo conectar un SSD SATA con el ordenador encendido?",
+      "answer": "Aunque el estándar SATA soporta técnicamente conexión en caliente (hot-plug) si se activa en la BIOS, no es recomendable manipular cables dentro de un PC de escritorio encendido. Un tirón accidental o un roce con la placa base puede provocar un cortocircuito instantáneo. Apaga siempre el equipo antes de conectar."
+    },
+    {
+      "question": "¿Sirve un cable SATA II antiguo para un SSD SATA III moderno?",
+      "answer": "Físicamente son idénticos y funcionan, ya que todos los cables SATA cumplen las mismas especificaciones eléctricas y de impedancia en la mayoría de casos prácticos. No obstante, si el cable es muy viejo, está doblado o carece de pestillo de seguridad, conviene sustituirlo por un cable SATA III nuevo para evitar errores CRC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

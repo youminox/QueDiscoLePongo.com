@@ -1,0 +1,251 @@
+{
+  "id": 237,
+  "slug": "mejores-ssd-m2-pcie-5-0-am5-intel",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD M.2 PCIe 5.0 para Placas AM5 e Intel Core Ultra",
+  "metaDescription": "Comparamos los discos Gen5 de 12.000 a 14.500 MB/s (Crucial T705, T700, Corsair MP700 PRO, Seagate FireCuda 540) y sus requisitos térmicos.",
+  "primaryKeyword": "mejores ssd m2 pcie 5 0",
+  "secondaryKeywords": [
+    "mejores ssd m2 pcie 5 0 espana",
+    "mejores ssd m2 pcie 5 0 latinoamerica",
+    "comparativa mejores ssd m2 pcie amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial T705",
+    "Crucial T700",
+    "Corsair MP700 PRO",
+    "Seagate FireCuda 540"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (con y sin disipador)",
+    "interfaceBus": "PCIe 5.0 x4 NVMe 2.0",
+    "compatibleSystems": "Placas AMD AM5 (X670E/B650E/X870) e Intel LGA1700/1851",
+    "keyAlert": "Un SSD Gen5 sin disipador instalado sufrirá throttling térmico en segundos; usa siempre el bloque de la placa o versión con disipador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "11 min de lectura",
+  "wordCount": 2167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial T705 lidera el rendimiento bruto PCIe 5.0 alcanzando hasta 14.500 MB/s en lectura secuencial y sobresaliendo en cargas DirectStorage. Si buscas mejor equilibrio térmico o refrigeración activa integrada, el Corsair MP700 PRO es la alternativa más versátil, mientras que el Seagate FireCuda 540 destaca por su altísima resistencia de escritura (hasta 2.000 TBW en 2 TB) y servicio de recuperación de datos.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 PCIe 5.0 x4 para plataformas AMD AM5 e Intel",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura máx.",
+      "Controladora y NAND",
+      "Caché DRAM",
+      "Durabilidad (2 TB)",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Crucial T705",
+        "14.500 / 12.700 MB/s",
+        "Phison E26 + Micron 232L TLC",
+        "Sí (LPDDR4)",
+        "1.200 TBW",
+        "Máximo rendimiento absoluto en Gen5"
+      ],
+      [
+        "Crucial T700",
+        "12.400 / 11.800 MB/s",
+        "Phison E26 + Micron 232L TLC",
+        "Sí (LPDDR4)",
+        "1.200 TBW",
+        "Gen5 rápido a precio más contenido"
+      ],
+      [
+        "Corsair MP700 PRO",
+        "12.400 / 11.800 MB/s",
+        "Phison E26 + 3D TLC 232L",
+        "Sí (LPDDR4)",
+        "1.400 TBW",
+        "Opciones con disipador activo o bloque líquido"
+      ],
+      [
+        "Seagate FireCuda 540",
+        "10.000 / 10.000 MB/s",
+        "Phison E26 + 3D TLC 232L",
+        "Sí (DDR4)",
+        "2.000 TBW",
+        "Edición pesada y máxima resistencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial T705",
+      "badge": "Ganador en Velocidad Pura",
+      "bestFor": "Estaciones de trabajo, IA local, edición 8K y PCs entusiastas AM5/Intel",
+      "interfaceSpec": "M.2 2280 PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "14.500 / 12.700 MB/s (versión 2 TB)",
+      "priceRange": "210 € – 390 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5026-E26 optimizada con firmware de alto reloj",
+        "Memoria Micron B58R 232-layer 3D TLC NAND a 2400 MT/s",
+        "Caché DRAM LPDDR4 dedicada y 5 años de garantía (1.200 TBW en 2 TB)"
+      ],
+      "pros": [
+        "El SSD PCIe 5.0 más rápido en lecturas secuenciales y aleatorias 4K de su generación",
+        "Disponible sin disipador (para placas con bloque térmico propio) o con disipador pasivo negro/blanco",
+        "Excelente rendimiento en Microsoft DirectStorage y carga de datasets pesados"
+      ],
+      "cons": [
+        "Precio por terabyte elevado frente a unidades PCIe 4.0 de gama alta",
+        "Exige un flujo de aire decente en la caja para evitar que la controladora alcance 80 °C"
+      ],
+      "analysis": "El Crucial T705 lleva la arquitectura Phison E26 prácticamente al límite físico del bus PCIe 5.0 x4. Gracias al ajuste de su firmware y al uso de memoria Micron 232 capas de mayor frecuencia, escala hasta 14.500 MB/s de lectura secuencial y 12.700 MB/s de escritura en su variante de 2 TB. Más allá de los números en CrystalDiskMark, su ventaja real aparece en transferencias masivas sostenidas tras agotarse la caché SLC dinámica: mantiene tasas de escritura directa en TLC superiores a los 3.500-4.000 MB/s, duplicando a muchos SSD Gen4. Crucial lo comercializa tanto en versión desnuda —ideal si tu placa base X670E, X870 o Z890 ya trae un disipador M.2 robusto— como con un disipador pasivo de aluminio muy bien mecanizado que no requiere ventiladores ruidosos.",
+      "queryES": "Crucial T705 SSD 1TB 2TB PCIe 5.0",
+      "queryUS": "Crucial T705 1TB 2TB PCIe Gen5 NVMe SSD"
+    },
+    {
+      "name": "Crucial T700",
+      "badge": "Gen5 Más Accesible",
+      "bestFor": "Usuarios que quieren entrar en PCIe 5.0 ahorrando frente al T705",
+      "interfaceSpec": "M.2 2280 PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "12.400 / 11.800 MB/s (versión 2 TB)",
+      "priceRange": "165 € – 310 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E26 + memoria Micron 232-layer 3D TLC",
+        "Caché DRAM LPDDR4 (2 GB en el modelo de 2 TB)",
+        "600 TBW por cada terabyte de capacidad y soporte TCG Opal 2.01"
+      ],
+      "pros": [
+        "Suele encontrarse en oferta notablemente más barato que el T705",
+        "Comparte la misma memoria TLC de 232 capas y caché DRAM completa",
+        "Gran rendimiento sostenido en renderizado y compilación de proyectos grandes"
+      ],
+      "cons": [
+        "Consume ligeramente más energía por gigabyte transferido que las revisiones más nuevas",
+        "La versión sin disipador no debe instalarse jamás sin el thermal pad de la placa base"
+      ],
+      "analysis": "El Crucial T700 fue uno de los primeros discos en demostrar que los 12.000 MB/s eran posibles en formato M.2 2280 doméstico. Aunque el T705 lo superó posteriormente en velocidad pico, el T700 sigue siendo una compra muy inteligente cuando aparece rebajado en Amazon. Comparte exactamente la misma base de hardware: controladora Phison E26, memoria Micron TLC de 232 capas y caché DRAM LPDDR4 completa. En tareas reales de escritorio, juegos o edición de vídeo 4K, la diferencia entre 12.400 MB/s y 14.500 MB/s es prácticamente imperceptible, mientras que el ahorro económico puede destinarse a mayor capacidad. Como ocurre con todo Gen5 basado en E26, su versión sin disipador requiere obligatoriamente quedar prensada bajo la armadura térmica M.2 de tu placa AM5 o Intel.",
+      "queryES": "Crucial T700 SSD 1TB 2TB PCIe 5.0",
+      "queryUS": "Crucial T700 1TB 2TB PCIe Gen5 NVMe SSD"
+    },
+    {
+      "name": "Corsair MP700 PRO",
+      "badge": "Mejor Refrigeración",
+      "bestFor": "Cajas con poco flujo de aire o sistemas con refrigeración líquida custom",
+      "interfaceSpec": "M.2 2280 PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "12.400 / 11.800 MB/s",
+      "priceRange": "180 € – 340 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E26 con 3D TLC NAND de alta densidad",
+        "Disponible sin disipador, con Air Cooler (ventilador integrado) o Hydro X",
+        "Resistencia superior de 700 TBW (1 TB) y 1.400 TBW (2 TB)"
+      ],
+      "pros": [
+        "La versión Air Cooler mantiene temperaturas muy bajas incluso bajo carga prolongada",
+        "Mayor cifra de TBW garantizados (1.400 TBW en 2 TB) que los Crucial equivalentes",
+        "Software Corsair SSD Toolbox sólido para monitorización y borrado seguro"
+      ],
+      "cons": [
+        "El disipador Air Cooler requiere conectar un cable de alimentación SATA adicional y es bastante alto",
+        "El modelo sin disipador exige placa base con buena disipación térmica"
+      ],
+      "analysis": "Corsair atacó el punto débil de la primera oleada PCIe 5.0 —el calor— ofreciendo el MP700 PRO en tres variantes pensadas para distintos montajes. La edición estándar sin disipador rinde a la par que el Crucial T700 (12.400 MB/s de lectura y 11.800 MB/s de escritura), pero añade un margen superior de durabilidad oficial (1.400 TBW en 2 TB frente a 1.200 TBW). Donde realmente brilla es en su edición Air Cooler: incorpora un bloque de aluminio de gran altura con un pequeño ventilador lateral que evita cualquier estrangulamiento térmico aunque copies 500 GB seguidos junto a una tarjeta gráfica caliente. Eso sí, antes de comprar la versión con ventilador o bloque líquido Hydro X, verifica que no choque con el disipador por aire de tu procesador ni con el primer slot PCIe de la GPU.",
+      "queryES": "Corsair MP700 PRO SSD PCIe 5.0",
+      "queryUS": "Corsair MP700 PRO PCIe Gen5 NVMe SSD"
+    },
+    {
+      "name": "Seagate FireCuda 540",
+      "badge": "Máxima Durabilidad",
+      "bestFor": "Creadores de contenido, scratch disk de vídeo y escritura intensiva diaria",
+      "interfaceSpec": "M.2 2280 PCIe 5.0 x4 NVMe 2.0",
+      "speedReadWrite": "10.000 / 10.000 MB/s",
+      "priceRange": "175 € – 330 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E26 ajustada a 10.000 MB/s simétricos para menor estrés térmico",
+        "Resistencia extrema de 1.000 TBW en 1 TB y 2.000 TBW en 2 TB",
+        "Incluye 3 años de servicio Rescue Data Recovery de Seagate"
+      ],
+      "pros": [
+        "Casi duplica la resistencia TBW garantizada frente a la mayoría de competidores Gen5",
+        "Genera algo menos de calor pico que los modelos de 14.000 MB/s al ir más relajado",
+        "Plan de recuperación de datos en laboratorio incluido durante 3 años"
+      ],
+      "cons": [
+        "Sus 10.000 MB/s quedan por debajo del techo de 14.500 MB/s del Crucial T705",
+        "Se comercializa sin disipador de serie en la mayoría de tiendas"
+      ],
+      "analysis": "El Seagate FireCuda 540 adopta una filosofía distinta dentro del ecosistema PCIe 5.0: en lugar de exprimir las frecuencias hasta el último megabyte por segundo, fija su techo en unos equilibrados 10.000 MB/s simétricos de lectura y escritura. A cambio, ofrece dos argumentos muy serios para entornos profesionales: una durabilidad oficial impresionante de 1.000 TBW en el modelo de 1 TB y 2.000 TBW en el de 2 TB, y la inclusión de 3 años del servicio Rescue Data Recovery Services de Seagate ante fallos imprevistos. Al trabajar a una frecuencia ligeramente más contenida, resulta algo más dócil térmicamente bajo el disipador integrado de placas B650E, X670E o Intel Z790/Z890, convirtiéndose en un disco de caché (scratch disk) excelente para DaVinci Resolve o Premiere.",
+      "queryES": "Seagate FireCuda 540 SSD PCIe 5.0",
+      "queryUS": "Seagate FireCuda 540 PCIe Gen5 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-am5-e-intel-pcie-5",
+      "heading": "Qué placas base AM5 e Intel soportan realmente SSD M.2 PCIe 5.0",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un SSD PCIe 5.0 no sirve de nada si tu placa base solo tiene ranuras M.2 PCIe 4.0: el disco funcionará por retrocompatibilidad, pero quedará limitado a unos 7.400 MB/s. En AMD AM5, todas las placas con chipset X670E, B650E, X870 y X870E garantizan al menos una ranura M.2 PCIe 5.0 x4 conectada directamente al procesador Ryzen 7000, 8000 (ojo: los Ryzen 8000G recortan líneas) o Ryzen 9000. Algunas placas B650 estándar también la incluyen de forma opcional, por lo que conviene revisar el manual.",
+        "En Intel la situación exige aún más atención. Las placas LGA1700 (Z790/B760) y LGA1851 (Z890 para Intel Core Ultra 200S) soportan PCIe 5.0, pero en muchos modelos Z790 de primera hornada, usar la ranura M.2 Gen5 robaba 8 carriles PCIe de la tarjeta gráfica, bajando la GPU de x16 a x8. Las plataformas Intel Core Ultra (LGA1851 / Z890) y AMD AM5 corrigen esto dedicando carriles separados para el primer M.2 Gen5 sin afectar a la gráfica."
+      ],
+      "bullets": [
+        "AMD AM5 (X870E / X870 / X670E / B650E): carriles Gen5 dedicados sin recortar la ranura x16 de la GPU.",
+        "Intel Core Ultra (Z890): 4 carriles PCIe 5.0 dedicados específicamente al almacenamiento M.2 principal.",
+        "Intel LGA1700 (Z790): revisa el diagrama de carriles de tu placa base antes de instalar un Gen5 para saber si comparte ancho de banda con la GPU."
+      ],
+      "callout": {
+        "label": "Verificación Clave",
+        "text": "Instala siempre el SSD Gen5 en la ranura M2_1 más cercana al procesador; las ranuras inferiores suelen ir conectadas al chipset y están limitadas a PCIe 4.0."
+      }
+    },
+    {
+      "id": "requisitos-termicos-y-disipadores-gen5",
+      "heading": "El calor en PCIe 5.0: por qué la refrigeración es obligatoria",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que un buen SSD PCIe 4.0 consume entre 5 y 7 vatios bajo carga máxima, la primera generación de controladoras PCIe 5.0 (como la Phison E26) puede alcanzar picos de 10 a 12 vatios en formato M.2 2280. Sin un disipador adecuado, la temperatura supera los 80 °C en menos de treinta segundos de copia continua, provocando throttling térmico agresivo o incluso reinicios de seguridad.",
+        "Si tu placa base AM5 o Intel de gama media-alta ya incluye un disipador M.2 grueso con almohadilla térmica de doble cara, compra la versión sin disipador ('Bare' o 'Without Heatsink') del Crucial T705, T700 o FireCuda 540 y usa el de la placa. Si tu placa tiene una lámina metálica muy fina o carece de disipador en esa ranura, elige directamente un modelo con disipador incluido como el Crucial T705 con disipador o el Corsair MP700 PRO Air Cooler."
+      ]
+    },
+    {
+      "id": "pcie-5-vs-pcie-4-cuando-merece-la-pena",
+      "heading": "PCIe 5.0 frente a PCIe 4.0: cuándo se nota la diferencia real",
+      "level": 2,
+      "paragraphs": [
+        "Es importante ser honestos con las expectativas de uso. En tiempos de arranque de Windows 11 o pantallas de carga de videojuegos actuales, la diferencia entre un SSD PCIe 4.0 tope de gama (7.400 MB/s) y un PCIe 5.0 (14.500 MB/s) rara vez supera unas décimas de segundo, porque el cuello de botella está en la descompresión por CPU y la latencia aleatoria.",
+        "Donde el salto a PCIe 5.0 sí transforma el flujo de trabajo es en tareas secuenciales masivas: mover archivos RAW de vídeo 6K/8K, trabajar con grandes modelos de inteligencia artificial cargados desde disco hacia la VRAM, compilar bases de código enormes o manipular máquinas virtuales y bases de datos locales con múltiples flujos simultáneos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor SSD PCIe 5.0 para tu equipo",
+    "paragraphs": [
+      "Empieza comprobando la estructura de tu placa base antes de mirar velocidades. Abre la caja o consulta la ficha técnica del fabricante para confirmar dos cosas: primero, que la ranura M.2 principal es PCIe 5.0 x4 sin compartir carriles con la tarjeta gráfica (o asumiendo si es Z790); segundo, si esa ranura trae un disipador de aluminio macizo o no. Si ya tienes un bloque térmico potente en placa, ahorra dinero comprando la versión sin disipador; nunca intentes colocar un SSD con disipador de fábrica debajo de la armadura de la placa base.",
+      "Después, ajusta la elección a tu carga de trabajo. Si buscas el récord absoluto de velocidad y cargas DirectStorage, el Crucial T705 es la referencia indiscutible. Si prefieres optimizar presupuesto manteniendo más de 12.000 MB/s, el Crucial T700 suele tener mejor relación precio/rendimiento. Para equipos con poco flujo de aire interior donde el calor de la GPU sube directo al M.2, el Corsair MP700 PRO Air Cooler garantiza estabilidad térmica constante. Por último, si editas vídeo a diario y priorizas la longevidad de las celdas NAND por encima de la velocidad pico, los 2.000 TBW del Seagate FireCuda 540 de 2 TB ofrecen la mayor tranquilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD PCIe 5.0 en una placa base PCIe 4.0 o PCIe 3.0?",
+      "answer": "Sí, el estándar PCIe es totalmente retrocompatible. El SSD funcionará sin problemas en una ranura M.2 PCIe 4.0 o 3.0, pero su velocidad quedará limitada al techo de la ranura (~7.400 MB/s en Gen4 o ~3.500 MB/s en Gen3). No compensa pagar el sobreprecio de un Gen5 salvo que vayas a actualizar la placa pronto."
+    },
+    {
+      "question": "¿Cabe un SSD PCIe 5.0 con disipador en una PS5 o en una laptop?",
+      "answer": "No es recomendable en ninguno de los dos casos. La PlayStation 5 solo soporta velocidades PCIe 4.0 y los disipadores altos de los SSD Gen5 no caben bajo la tapa de expansión. En laptops, el consumo de 10-12 W y el grosor del disipador provocan sobrecalentamiento severo y reducen la batería."
+    },
+    {
+      "question": "¿Necesito 1 TB o 2 TB en un SSD PCIe 5.0?",
+      "answer": "Siempre que tu presupuesto lo permita, conviene elegir la versión de 2 TB. En casi todos los modelos Gen5 (como el Crucial T705 y T700), la variante de 2 TB alcanza velocidades secuenciales superiores, cuenta con el doble de caché DRAM y duplica la resistencia garantizada (TBW) frente al modelo de 1 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

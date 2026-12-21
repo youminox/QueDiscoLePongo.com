@@ -1,0 +1,237 @@
+{
+  "id": 243,
+  "slug": "que-ssd-ponerle-laptop-dell-inspiron-latitude-g15",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a un Dell (Inspiron 15, Latitude, XPS y G15)",
+  "metaDescription": "Cómo cambiar el mini SSD 2230 de fábrica por un M.2 2280 estándar en portátiles Dell, qué pasa con RAID ON y mejores SSD recomendados.",
+  "primaryKeyword": "que ssd ponerle dell inspiron latitude g15",
+  "secondaryKeywords": [
+    "que ssd ponerle dell inspiron latitude g15 espana",
+    "que ssd ponerle dell inspiron latitude g15 latinoamerica",
+    "comparativa que ssd ponerle dell amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Samsung 990 EVO Plus",
+    "Kingston KC3000",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (single-sided preferible) o M.2 2230 según chasis",
+    "interfaceBus": "PCIe 4.0 x4 / PCIe 3.0 x4 NVMe",
+    "compatibleSystems": "Dell Inspiron 15, Latitude 5430/5540, XPS 15/17, Dell G15/G16",
+    "keyAlert": "Dell suele activar 'RAID On' en BIOS de fábrica y montar SSD 2230 con adaptador: revisa el separador 2280 antes de cerrar la tapa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1688,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de portátiles Dell (Inspiron 15, Latitude, XPS 15/17 y G15), la mejor compra equilibrada es el Samsung 990 EVO Plus o el WD Blue SN580 por su formato de una sola cara (single-sided) y bajas temperaturas. Si buscas máximo rendimiento con DRAM para edición o gaming en Dell G15/XPS, elige el Crucial T500 o Kingston KC3000.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 2280 compatibles con portátiles Dell",
+    "headers": [
+      "Modelo",
+      "Diseño PCB / DRAM",
+      "Velocidad L/E",
+      "Eficiencia Térmica",
+      "Dell Recomendado"
+    ],
+    "rows": [
+      [
+        "Samsung 990 EVO Plus",
+        "Single-sided / HMB",
+        "7.250 / 6.300 MB/s",
+        "Excelente (5 nm)",
+        "Inspiron, Latitude y XPS modernos"
+      ],
+      [
+        "WD Blue SN580",
+        "Single-sided / HMB",
+        "4.150 / 4.150 MB/s",
+        "Muy frío",
+        "Inspiron 15 y Latitude de oficina"
+      ],
+      [
+        "Crucial T500",
+        "Single-sided (hasta 2 TB) / DRAM",
+        "7.400 / 7.000 MB/s",
+        "Muy buena",
+        "Dell G15, G16 y XPS 15/17 exigentes"
+      ],
+      [
+        "Kingston KC3000",
+        "Single-sided (1 TB) / DRAM",
+        "7.000 / 7.000 MB/s",
+        "Media-buena (requiere placa térmica)",
+        "Dell G15 / Precision con buen flujo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 990 EVO Plus",
+      "badge": "Ganador en Eficiencia",
+      "bestFor": "Dell Inspiron, Latitude y XPS que buscan velocidad Gen4 tope sin sacrificar batería",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe 2.0",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "85 € – 160 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Piccolo de 5 nm (muy bajo consumo)",
+        "PCB de una sola cara (single-sided) en 1 TB, 2 TB y 4 TB",
+        "Memoria V-NAND TLC de 8.ª generación con soporte HMB"
+      ],
+      "pros": [
+        "Diseño de una sola cara ideal para ranuras Dell con poca altura libre",
+        "Consumo eléctrico reducidísimo que alarga la autonomía en Latitude e Inspiron",
+        "Alcanza más de 7.200 MB/s sin necesitar disipadores voluminosos"
+      ],
+      "cons": [
+        "No incorpora caché DRAM física (usa HMB del sistema)",
+        "En Dell antiguos con PCIe 3.0 queda limitado a 3.500 MB/s (aunque sigue siendo muy fresco)"
+      ],
+      "analysis": "El Samsung 990 EVO Plus encaja como un guante en portátiles Dell modernos. Al fabricar su controladora en un nodo de 5 nm y prescindir de chips en la cara trasera del PCB, entra sin forzar la placa base de los XPS e Inspiron delgados y mantiene temperaturas muy contenidas incluso sin ventilación activa directa sobre la ranura M.2.",
+      "queryES": "Samsung 990 EVO Plus 1TB 2TB NVMe",
+      "queryUS": "Samsung 990 EVO Plus 1TB 2TB NVMe"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Ampliar Dell Inspiron 15, Vostro y Latitude corporativos con presupuesto equilibrado",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 125 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk/WD DRAM-less de bajo consumo con nCache 4.0",
+        "Memoria Kioxia/WD 3D TLC NAND en PCB de una sola cara",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Uno de los SSD M.2 2280 más fríos del mercado bajo carga continua",
+        "Excelente relación coste por gigabyte en 1 TB y 2 TB",
+        "Totalmente retrocompatible con Dell Inspiron/Latitude PCIe 3.0"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s secuenciales de la gama alta PCIe 4.0",
+        "Velocidad de escritura cae cuando se llena la caché SLC en copias de cientos de gigas"
+      ],
+      "analysis": "Para el 80 % de usuarios de Dell Inspiron 15 y Latitude que trabajan con ofimática, navegación, programación o virtualización ligera, pagar de más por un disco de 7.400 MB/s no aporta ventaja perceptible. El WD Blue SN580 ofrece memoria TLC fiable, formato single-sided sin riesgo de roce y temperaturas tan bajas que el ventilador del portátil apenas se inmuta.",
+      "queryES": "WD Blue SN580 1TB 2TB NVMe",
+      "queryUS": "WD Blue SN580 1TB 2TB NVMe"
+    },
+    {
+      "name": "Crucial T500",
+      "badge": "Mejor con DRAM",
+      "bestFor": "Dell G15, G16, XPS 15/17 y Precision para gaming pesado y edición de vídeo",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Phison E25 con caché DRAM LPDDR4 dedicada",
+        "Memoria Micron 3D TLC NAND de 232 capas",
+        "Diseño single-sided hasta 2 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Combina caché DRAM física con una eficiencia energética sorprendente",
+        "Rendimiento sostenido superior en cargas mixtas, compilación y edición 4K",
+        "Cabe en portátiles finos al mantener chips en una sola cara hasta 2 TB"
+      ],
+      "cons": [
+        "Algo más caro que el WD Blue SN580 o el 990 EVO Plus",
+        "En Dell G15 conviene colocarle la lámina de cobre original de Dell para largas sesiones"
+      ],
+      "analysis": "El Crucial T500 resuelve el clásico dilema de los portátiles gaming Dell G15 y estaciones XPS: antes, querer un SSD con DRAM física significaba lidiar con discos muy calientes o de doble cara. Gracias a la controladora Phison E25 y la NAND de 232 capas, el T500 entrega más de 7.000 MB/s con DRAM real manteniendo un perfil térmico apto para laptops.",
+      "queryES": "Crucial T500 1TB 2TB NVMe",
+      "queryUS": "Crucial T500 1TB 2TB NVMe"
+    },
+    {
+      "name": "Kingston KC3000",
+      "badge": "Alternativa Alto Rendimiento",
+      "bestFor": "Dell G15 y Precision con segunda ranura M.2 y buen disipador de placa",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.000 / 7.000 MB/s",
+      "priceRange": "85 € – 160 € / USD",
+      "keySpecs": [
+        "Controladora Phison E18 de 8 canales con caché DRAM DDR4",
+        "Memoria 3D TLC NAND con disipador de grafeno ultrafino",
+        "800 TBW (1 TB) / 1.600 TBW (2 TB)"
+      ],
+      "pros": [
+        "Resistencia TBW muy alta y rendimiento consistente con DRAM dedicada",
+        "La versión de 1 TB es single-sided y compatible sin problemas de grosor",
+        "Frecuente en ofertas muy competitivas en Amazon"
+      ],
+      "cons": [
+        "La versión de 2 TB y 4 TB es double-sided (chips por ambas caras): cuidado en XPS/Latitude",
+        "Consume más batería en reposo que el Samsung 990 EVO Plus"
+      ],
+      "analysis": "El Kingston KC3000 de 1 TB es una apuesta segura para la segunda ranura de un Dell G15 o un Precision portátil si encuentras buen precio frente al Crucial T500. Eso sí, ten muy en cuenta que las variantes de 2 TB y 4 TB llevan chips en ambas caras del circuito impreso, algo que puede doblar ligeramente el PCB en portátiles ultradelgados.",
+      "queryES": "Kingston KC3000 1TB NVMe",
+      "queryUS": "Kingston KC3000 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-dell-ssd-2230-a-2280",
+      "heading": "El detalle oculto de Dell: pasar del mini SSD 2230 de fábrica a un M.2 2280",
+      "level": 2,
+      "paragraphs": [
+        "Si abres un Dell Inspiron 15, un Latitude moderno o un Dell G15 por primera vez, es muy habitual encontrarte con un SSD diminuto de formato M.2 2230 (30 mm de largo) sujeto mediante una pequeña pletina metálica extensora que llega hasta el tornillo del poste 2280, o bien atornillado a un separador intermedio.",
+        "La buena noticia es que la inmensa mayoría de Dell Inspiron 15 (series 3511, 3520, 3530), Latitude 5430/5540, XPS 15/17 y Dell G15 tienen el orificio roscado para discos estándar M.2 2280 (80 mm). Solo tienes que desenroscar el extensor o mover el separador de latón a la posición de 80 mm para instalar cualquiera de los SSD recomendados arriba. Ojo: si tienes un Latitude 7320/7430 ultracompacto o un XPS 13 Plus muy específico, verifica antes en el manual de servicio de Dell si la bahía está limitada físicamente solo a 2230."
+      ],
+      "bullets": [
+        "Dell G15 / G16: incluyen dos ranuras M.2, pero en muchos modelos la segunda ranura viene sin el tornillo M2x3 ni la placa de cobre térmica; conviene pedir el soporte metálico compatible o asegurarte de tener el tornillo antes de abrirlo.",
+        "Single-sided obligatorio en gama delgada: elige SSD con chips en una sola cara (como 990 EVO Plus, SN580 o T500 de hasta 2 TB) para evitar presión contra la placa base.",
+        "Desconecta siempre el cable de la batería en la placa base antes de manipular la ranura M.2."
+      ]
+    },
+    {
+      "id": "problema-bios-raid-on-en-dell",
+      "heading": "Cuidado con 'RAID On' en la BIOS de Dell al cambiar o clonar el SSD",
+      "level": 2,
+      "paragraphs": [
+        "Todos los portátiles Dell recientes salen de fábrica con el controlador de almacenamiento configurado en modo 'RAID On' (Intel VMD / Rapid Storage) dentro de la BIOS, en lugar del estándar 'AHCI/NVMe'. Si instalas un SSD nuevo vacío y arrancas un USB de Windows 11 para hacer una instalación limpia, es muy probable que el instalador te diga que no encuentra ninguna unidad.",
+        "Tienes dos soluciones limpias: la primera es entrar en la BIOS (pulsando F2 al encender), ir a `Storage -> SATA/NVMe Operation` y cambiar de `RAID On` a `AHCI/NVMe`. La segunda, si vas a clonar tu Windows actual, es activar el arranque seguro (`bcdedit /set {current} safeboot minimal`) antes de cambiar a AHCI/NVMe para que Windows cargue el controlador nativo sin pantallazo azul, o bien descargar el driver Intel VMD en el USB de instalación."
+      ],
+      "callout": {
+        "label": "Advertencia Importante",
+        "text": "Si cambias de 'RAID On' a 'AHCI/NVMe' en la BIOS sin preparar antes tu instalación actual de Windows, el sistema mostrará un pantallazo azul 'Inaccessible Boot Device'. Volver a poner 'RAID On' lo revierte al instante sin pérdida de datos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD perfecto según tu familia de portátil Dell",
+    "paragraphs": [
+      "No todos los portátiles Dell tienen el mismo margen térmico ni las mismas líneas PCIe. En gamas de entrada y oficina como Inspiron 15 (series 3000 y 5000) o Vostro, muchos procesadores Intel de 11.ª generación o Ryzen 5000 trabajan en PCIe 3.0 x4, aunque los modelos más recientes ya incorporan PCIe 4.0 x4. Comprar un SSD PCIe 4.0 eficiente como el WD Blue SN580 o el Samsung 990 EVO Plus funciona perfectamente en ambos casos y evita sobrecalentamientos bajo el reposamanos.",
+      "Si tu equipo es un Dell G15, G16, XPS 15 o Precision orientado a gaming o creación de contenido, la segunda ranura M.2 es ideal para dejar el disco original para Windows y añadir un Crucial T500 o Kingston KC3000 de 1 TB o 2 TB dedicado a juegos y proyectos. Antes de comprar en Amazon, abre la tapa inferior o consulta el manual PDF oficial introduciendo tu Service Tag en la web de soporte de Dell para confirmar si necesitas comprar por separado un tornillo M2x3 y una lámina térmica para la bahía libre."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierdo la garantía de Dell si cambio el SSD o añado un segundo M.2?",
+      "answer": "No. Dell permite ampliar la memoria RAM y el almacenamiento SSD sin anular la garantía oficial, siempre que no dañes componentes internos durante la manipulación. Eso sí, si envías el portátil a reparación por garantía, es recomendable volver a colocar el SSD original de fábrica."
+    },
+    {
+      "question": "¿Puedo clonar el mini SSD 2230 original de mi Dell a un SSD 2280 nuevo?",
+      "answer": "Sí. Solo necesitas una carcasa externa USB-C NVMe económica (de unos 15-20 €) para conectar el SSD 2280 nuevo por USB, clonar todo el disco con Macrium Reflect o Hasleo Disk Clone, y luego intercambiar las unidades moviendo el separador de 2230 a 2280."
+    },
+    {
+      "question": "¿Qué tamaño de tornillo usa la ranura M.2 en los portátiles Dell?",
+      "answer": "Dell utiliza habitualmente tornillos métricos M2 x 3 mm (cabeza plana ancha). Si tu Dell G15 o Inspiron trae una segunda ranura M.2 vacía sin tornillo preinstalado, asegúrate de adquirir un kit de tornillos M2x3 junto con el SSD."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

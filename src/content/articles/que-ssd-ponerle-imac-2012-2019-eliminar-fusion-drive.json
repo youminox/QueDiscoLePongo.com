@@ -1,0 +1,250 @@
+{
+  "id": 273,
+  "slug": "que-ssd-ponerle-imac-2012-2019-eliminar-fusion-drive",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a un iMac (2012–2019) para Jubilar el Fusion Drive",
+  "metaDescription": "Comparamos los mejores SSD externos arrancables USB-C/Thunderbolt (sin despegar la pantalla) y los SSD SATA internos para resucitar tu iMac.",
+  "primaryKeyword": "que ssd ponerle imac 2012 2019 fusion drive",
+  "secondaryKeywords": [
+    "que ssd ponerle imac 2012 2019 fusion drive espana",
+    "que ssd ponerle imac 2012 2019 fusion drive latinoamerica",
+    "comparativa que ssd ponerle imac amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7",
+    "UGREEN Carcasa USB4 40Gbps",
+    "Samsung 870 EVO",
+    "Crucial MX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Externo USB-C / USB4 · Interno SATA 2,5\"",
+    "interfaceBus": "USB 3.0 / USB 3.2 Gen 2 / Thunderbolt 3 / SATA III",
+    "compatibleSystems": "iMac Intel 21,5\" y 27\" (finales 2012 a 2019)",
+    "keyAlert": "Los iMac 2012-2019 tienen la pantalla pegada con adhesivo; arrancar macOS desde un SSD externo USB-C o USB 3.0 da resultados espectaculares sin abrir el Mac."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "11 min de lectura",
+  "wordCount": 2106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para jubilar el lento Fusion Drive de un iMac (2012–2019) sin arriesgarte a romper la pantalla pegada, la mejor solución es instalar macOS en un SSD externo arrancable: el Samsung T7 es la opción Plug & Play más fiable y equilibrada (hasta 1.050 MB/s en iMac 2017–2019), mientras que la UGREEN Carcasa USB4 40Gbps junto a un NVMe alcanza ~3.000 MB/s vía Thunderbolt 3. Si prefieres abrir el iMac, monta internamente un Samsung 870 EVO o Crucial MX500.",
+  "comparisonTable": {
+    "caption": "Comparativa de opciones externas e internas para eliminar el Fusion Drive en iMac (2012–2019)",
+    "headers": [
+      "Producto",
+      "Tipo de Instalación",
+      "Puerto / Bus en iMac",
+      "Velocidad Real en iMac",
+      "Dificultad",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Samsung T7 (1 TB / 2 TB)",
+        "SSD Externo arrancable",
+        "USB-C (2017–2019) / USB-A (2012–2015)",
+        "~950 MB/s (USB-C) · ~430 MB/s (USB 3.0)",
+        "Muy fácil (sin abrir)",
+        "95 € – 175 €"
+      ],
+      [
+        "UGREEN Carcasa USB4 40Gbps + NVMe",
+        "SSD Externo máximo rendimiento",
+        "Thunderbolt 3 / USB-C (iMac 2017–2019)",
+        "~2.800 – 3.100 MB/s",
+        "Fácil (solo montar M.2)",
+        "75 € – 95 € (+ SSD)"
+      ],
+      [
+        "Samsung 870 EVO (2,5\" SATA)",
+        "SSD Interno (sustituye HDD)",
+        "SATA III 6 Gbps interno",
+        "~530 – 560 MB/s",
+        "Alta (despegar pantalla)",
+        "85 € – 165 €"
+      ],
+      [
+        "Crucial MX500 (2,5\" SATA)",
+        "SSD Interno económico",
+        "SATA III 6 Gbps interno",
+        "~520 – 550 MB/s",
+        "Alta (despegar pantalla)",
+        "75 € – 150 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung Portable SSD T7 (1 TB / 2 TB)",
+      "badge": "Ganador / Mejor Solución Sin Abrir el iMac",
+      "bestFor": "90 % de usuarios de iMac 2012–2019 que quieren resucitar su Mac en 20 minutos sin riesgos",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) · Incluye cables USB-C a C y USB-C a A",
+      "speedReadWrite": "1.050 / 1.000 MB/s (en iMac 2017–2019); ~430 MB/s (en 2012–2015)",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Chasis metálico ultracompacto con gestión térmica ePCM y Dynamic Thermal Guard",
+        "Incluye cable USB-C a USB-C y cable USB-C a USB-A en la caja",
+        "Totalmente compatible como disco de arranque APFS en macOS"
+      ],
+      "pros": [
+        "Instalación cero invasiva: se conecta por detrás del iMac y queda oculto",
+        "Trae ambos cables de serie para servir tanto en iMac antiguos (USB-A) como 2017–2019 (USB-C)",
+        "Estabilidad térmica sobresaliente para estar encendido 24/7 como disco de sistema"
+      ],
+      "cons": [
+        "En iMac 2012–2015 queda limitado a ~430 MB/s por el bus USB 3.0 (aun así 5x más rápido que el Fusion Drive)",
+        "No soporta TRIM nativo por USB estándar en macOS (usa recolección de basura interna)"
+      ],
+      "analysis": "El Samsung T7 es la recomendación número uno para el grueso de propietarios de un iMac Intel lento. La gran mayoría de iMacs entre 2012 y 2019 sufrían con un Fusion Drive compuesto por un diminuto SSD de 24 o 32 GB (en los modelos de 1 TB) emparejado con un disco mecánico de 5.400 rpm que se degrada con los años. Al instalar macOS en un Samsung T7 conectado a un puerto trasero USB-C (en iMac 2017–2019) o USB 3.0 (en 2012–2015), el ordenador pasa de tardar tres minutos en arrancar a encenderse en 18 segundos. Su chasis de aluminio disipa bien el calor de forma continua al usarlo como disco principal del sistema, y el hecho de incluir cables USB-C y USB-A evita gastos extra.",
+      "queryES": "Samsung T7 1TB SSD externo",
+      "queryUS": "Samsung T7 Portable SSD 1TB"
+    },
+    {
+      "name": "UGREEN Carcasa USB4 40Gbps (para SSD M.2 NVMe)",
+      "badge": "Máxima Velocidad en iMac 2017–2019 (Thunderbolt 3)",
+      "bestFor": "iMac Retina 2017–2019 con puertos Thunderbolt 3 que buscan 3.000 MB/s y soporte TRIM",
+      "interfaceSpec": "USB4 / Thunderbolt 3 (40 Gbps · Chip ASM2464PD)",
+      "speedReadWrite": "Hasta 3.100 MB/s reales en Thunderbolt 3 de iMac",
+      "priceRange": "75 € – 95 € / USD (solo carcasa)",
+      "keySpecs": [
+        "Compatible con puertos Thunderbolt 3 de iMac 2017, 2019 y iMac Pro",
+        "Permite elegir tu propio SSD NVMe (ej. WD Blue SN580 o Samsung 990 EVO Plus)",
+        "Chasis de aluminio con microventilador activo para evitar cortes por calor"
+      ],
+      "pros": [
+        "Triplica la velocidad de un Samsung T7 en iMacs con Thunderbolt 3 (~3.000 MB/s)",
+        "Al negociar enlace PCIe/Thunderbolt, macOS puede activar TRIM nativo en el SSD",
+        "Excelente inversión reutilizable si más adelante compras un Mac mini o MacBook con Apple Silicon"
+      ],
+      "cons": [
+        "No funciona a 40 Gbps en iMacs 2012–2015 (requiere puerto Thunderbolt 3 USB-C)",
+        "El coste sumado de carcasa + SSD NVMe es superior al de un Samsung T7"
+      ],
+      "analysis": "Si tienes un iMac de 2017 o 2019 (los que incorporan dos puertos USB-C Thunderbolt 3 en la parte trasera) y trabajas con edición de vídeo, fotografía o archivos pesados, la UGREEN Carcasa USB4 40Gbps equipada con un buen SSD NVMe de 1 TB o 2 TB convierte tu viejo iMac en un equipo prácticamente tan rápido en disco como un Mac actual. Frente a los ~950 MB/s de un disco USB 3.2, el chip ASM2464PD negocia túnel PCIe directo sobre Thunderbolt 3 alcanzando entre 2.800 y 3.100 MB/s reales de lectura y escritura, y permite habilitar el comando TRIM mediante 'sudo trimforce enable' en Terminal.",
+      "queryES": "UGREEN carcasa M2 USB4 40Gbps",
+      "queryUS": "UGREEN USB4 M2 NVMe enclosure 40Gbps"
+    },
+    {
+      "name": "Samsung 870 EVO (SSD Interno SATA 2,5\")",
+      "badge": "Mejor Opción Interna (Sin Cables Externos)",
+      "bestFor": "Quienes van a abrir el iMac (o llevarlo a servicio técnico) para cambiar el disco interno",
+      "interfaceSpec": "SATA III 6 Gbps (2,5 pulgadas)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 165 € / USD",
+      "keySpecs": [
+        "Memoria V-NAND TLC con caché DRAM LPDDR4 dedicada",
+        "Resistencia de 600 TBW (1 TB) a 1.200 TBW (2 TB) y 5 años de garantía",
+        "Soporte TRIM nativo en SATA interno (requiere trimforce en macOS)"
+      ],
+      "pros": [
+        "Deja el escritorio completamente limpio sin unidades externas colgadas",
+        "Caché DRAM dedicada ideal para mantener agilidad en macOS APFS",
+        "Rendimiento muy estable incluso tras años de uso intensivo"
+      ],
+      "cons": [
+        "Abrir un iMac 2012–2019 exige despegar la pantalla y volver a sellarla con tiras adhesivas",
+        "Los iMac de 27\" requieren adaptador de 2,5\" a 3,5\" y control de sensor térmico"
+      ],
+      "analysis": "Si no quieres ver ningún cable ni disco externo detrás de tu iMac y te animas a abrir el chasis (o encargarlo a un taller), el Samsung 870 EVO es el sustituto interno SATA más fiable que puedes montar. Su caché DRAM dedicada y su memoria TLC manejan con soltura el sistema de archivos APFS de macOS, ofreciendo unos sólidos 530-550 MB/s constantes con soporte TRIM completo. Recuerda que en los iMac de 21,5 pulgadas encaja directamente en la bahía de 2,5 pulgadas, mientras que en los de 27 pulgadas necesitarás un adaptador metálico de 2,5\" a 3,5\".",
+      "queryES": "Samsung 870 EVO 1TB SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA 2.5 SSD"
+    },
+    {
+      "name": "Crucial MX500 (SSD Interno SATA 2,5\")",
+      "badge": "Alternativa Interna Económica con DRAM",
+      "bestFor": "Sustitución interna con presupuesto ajustado manteniendo caché DRAM",
+      "interfaceSpec": "SATA III 6 Gbps (2,5 pulgadas)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "75 € – 150 € / USD",
+      "keySpecs": [
+        "Memoria Micron TLC con caché DRAM integrada",
+        "Protección frente a cortes de corriente integrada",
+        "Incluye marco separador de 7 mm a 9,5 mm"
+      ],
+      "pros": [
+        "Rendimiento prácticamente calcado al 870 EVO a menor precio",
+        "Incluye caché DRAM real, fundamental en discos de sistema operativo",
+        "Muy probado en actualizaciones de iMac y MacBook antiguos"
+      ],
+      "cons": [
+        "Misma complejidad física de apertura de pantalla en iMacs delgados",
+        "Stock cada vez más escaso frente a modelos más recientes de Crucial"
+      ],
+      "analysis": "El Crucial MX500 es el gran clásico paralelo al Samsung 870 EVO para revitalizar ordenadores Apple mediante puerto SATA interno. A diferencia de los SSD SATA baratos sin DRAM (como el Crucial BX500 o Kingston A400), el MX500 sí integra memoria caché DRAM dedicada, evitando bloqueos y tirones cuando macOS indexa Spotlight o realiza copias de Time Machine mientras trabajas. Si lo encuentras en oferta por debajo del precio del 870 EVO, ofrece la misma velocidad tope de la interfaz SATA III (unos 540 MB/s reales) con una fiabilidad contrastada.",
+      "queryES": "Crucial MX500 1TB SATA",
+      "queryUS": "Crucial MX500 1TB 2.5 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fusion-drive-frena-imac",
+      "heading": "Por qué el Fusion Drive vuelve desesperantemente lento tu iMac",
+      "level": 2,
+      "paragraphs": [
+        "A partir de finales de 2012, Apple popularizó el Fusion Drive: una unidad lógica que combina un pequeño SSD PCIe propietario (que en los modelos de 1 TB se redujo a solo 24 GB o 32 GB) con un disco duro mecánico tradicional de 5.400 o 7.200 rpm. En teoría, macOS mueve automáticamente los archivos más usados al SSD rápido y deja el resto en el disco duro lento.",
+        "El problema es que las versiones modernas de macOS (Catalina, Big Sur, Monterey, Ventura y Sequoia con sistema de archivos APFS) generan mucho más tráfico aleatorio y pesan bastante más que hace diez años. En cuanto esos 24 GB de caché se llenan, el iMac pasa a leer y escribir directamente sobre el disco mecánico envejecido, provocando la temida pelota de playa giratoria al abrir Safari, Fotos o cualquier aplicación."
+      ]
+    },
+    {
+      "id": "externo-vs-interno-cual-conviene",
+      "heading": "SSD Externo arrancable vs SSD Interno: qué método te conviene según tu año de iMac",
+      "level": 2,
+      "paragraphs": [
+        "Todos los iMac fabricados entre finales de 2012 y 2019 tienen el cristal frontal pegado al chasis de aluminio con cinta adhesiva de doble cara. A diferencia de los modelos de 2009-2011 (que llevaban imanes y se abrían con dos ventosas en dos minutos), abrir un iMac delgado requiere cortar el adhesivo con una cuchilla rotatoria específica, desconectar los cables planos de la pantalla con mucho tacto y comprar un kit de tiras adhesivas nuevas para cerrarlo.",
+        "Por suerte, macOS permite arrancar el sistema operativo de forma nativa desde cualquier puerto USB o Thunderbolt trasero sin penalización de estabilidad. Si tienes un iMac 2012–2015 (sin USB-C), un Samsung T7 por USB 3.0 te dará ~430 MB/s (casi cinco veces más rápido que el disco duro interno). Y si tienes un iMac 2017–2019 con puertos Thunderbolt 3, un Samsung T7 llega a ~950 MB/s y la UGREEN USB4 40Gbps supera los 2.800 MB/s."
+      ],
+      "callout": {
+        "label": "Ojo al Sensor Térmico Interno",
+        "text": "Si decides abrir un iMac de 27 pulgadas (2012–2019) para cambiar el HDD de 3,5\" por un SSD SATA interno, ten en cuenta que el ventilador principal puede acelerarse al máximo al no detectar el sensor propietario del disco original. Necesitarás un cable sensor térmico (OWC In-line) o instalar la app gratuita Macs Fan Control."
+      }
+    },
+    {
+      "id": "pasos-clonar-o-instalar-macos-en-ssd-externo",
+      "heading": "Cómo pasar tu sistema al SSD externo en 4 pasos sin perder datos",
+      "level": 2,
+      "paragraphs": [
+        "El proceso completo no requiere conocimientos avanzados y te permite probar la mejora antes de borrar nada de tu viejo Fusion Drive:",
+        "1. Conecta el nuevo SSD externo (como el Samsung T7) al puerto trasero más rápido de tu iMac (el puerto con el icono de rayo Thunderbolt/USB-C en modelos 2017–2019, o cualquier USB 3.0 azul/trasero en 2012–2015). 2. Abre 'Utilidad de Discos', pulsa 'Visualización -> Mostrar todos los dispositivos', selecciona la raíz física del SSD externo y bórralo con formato 'APFS' y esquema 'Mapa de particiones GUID'."
+      ],
+      "bullets": [
+        "3. Instala macOS limpio descargando el instalador desde la App Store o utiliza una herramienta como Carbon Copy Cloner para clonar tu Fusion Drive actual al SSD externo.",
+        "4. Ve a 'Ajustes del Sistema -> General -> Disco de arranque', selecciona tu nuevo SSD externo y reinicia. A partir de ese momento el iMac arrancará siempre desde el SSD rápido y podrás usar el antiguo Fusion Drive interno como almacén secundario o copias de Time Machine."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de decisión rápida según tu modelo de iMac (2012–2019)",
+    "paragraphs": [
+      "Elegir bien depende del año de tu iMac y de si estás dispuesto a abrir la pantalla o no. Para el 90 % de los usuarios, desmontar un iMac pegado añade un riesgo innecesario de dañar el cable de la pantalla o el panel Retina 4K/5K cuando el rendimiento por USB-C o USB 3.0 es excelente.",
+      "Si tu iMac es de 2012, 2013, 2014 o 2015, compra directamente el Samsung Portable SSD T7 de 1 TB o 2 TB y conéctalo al puerto USB 3.0 trasero con el cable USB-A incluido: multiplicarás por cinco la velocidad del Fusion Drive por menos de 100 euros. Si tu iMac es de 2017 o 2019 y tiene puertos Thunderbolt 3 (USB-C), el Samsung T7 ya te dará ~950 MB/s plug & play, pero si editas vídeo o quieres el máximo rendimiento posible, combina la UGREEN Carcasa USB4 40Gbps con un SSD M.2 NVMe PCIe 4.0 económico para rozar los 3.000 MB/s. Reserva los internos Samsung 870 EVO o Crucial MX500 únicamente si ya vas a llevar el equipo a un servicio técnico para limpieza interna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia al arrancar macOS desde un SSD externo USB?",
+      "answer": "La diferencia es abismal. Un Fusion Drive degradado lee a 60-90 MB/s con latencias altísimas de disco mecánico. Un Samsung T7 alcanza ~430 MB/s en iMacs USB 3.0 y ~950 MB/s en iMacs USB-C (2017–2019) con latencia casi instantánea, haciendo que el Mac vuele."
+    },
+    {
+      "question": "¿Qué hago con el Fusion Drive interno una vez arranco desde el SSD externo?",
+      "answer": "Puedes dejarlo formateado como disco secundario para guardar descargas, música, películas o copias de seguridad de Time Machine, o simplemente desmontarlo para que no haga ruido ni consuma energía innecesariamente."
+    },
+    {
+      "question": "¿Puedo usar un SSD NVMe interno en lugar de SATA dentro del iMac?",
+      "answer": "Sí, los iMac 2013–2019 tienen una ranura PCIe propietaria de Apple en la parte trasera de la placa base (donde va el pequeño SSD del Fusion Drive). Sin embargo, cambiarlo requiere desmontar prácticamente todo el ordenador, incluida la placa lógica, y usar un adaptador Sintech para NVMe estándar, por lo que no compensa frente a la vía externa USB4/Thunderbolt."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

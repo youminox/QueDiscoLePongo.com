@@ -1,0 +1,186 @@
+{
+  "id": 178,
+  "slug": "instalar-ssd-m2-2230-o-2242-en-ranura-2280-extensor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "¿Se Puede Poner un SSD M.2 2230 o 2242 en una Ranura 2280?",
+  "metaDescription": "Cómo mover el poste separador de la placa o usar un adaptador extensor de PCB económico para aprovechar discos cortos en PCs estándar.",
+  "primaryKeyword": "instalar ssd m2 2230 en ranura 2280 adaptador",
+  "secondaryKeywords": [
+    "instalar ssd m2 2230 en ranura 2280 adaptador paso a paso",
+    "instalar ssd m2 2230 en ranura 2280 adaptador espana latinoamerica",
+    "guia instalar ssd m2 2230"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "Kit Tornillos M.2 ASUS MSI Gigabyte"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 / 2242 a 2280 (Clave M)",
+    "interfaceBus": "PCIe NVMe x4 o SATA M.2 (según ranura)",
+    "compatibleSystems": "PC de sobremesa, Laptops con ranura 2280, PS5, Carcasas USB",
+    "keyAlert": "La conexión eléctrica del conector M.2 es idéntica; solo cambia la longitud física del PCB y el punto donde atornillar el extremo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1385,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, se puede instalar un SSD M.2 2230 o 2242 en una ranura 2280 sin perder ni un megabyte de velocidad. Eléctricamente usan exactamente el mismo conector de 22 mm de ancho; solo necesitas mover el poste separador de la placa base a un agujero más cercano o colocar un extensor mecánico de PCB de menos de 6 € que alarga el disco hasta los 80 mm.",
+  "products": [
+    {
+      "name": "Kit Tornillos M.2 ASUS MSI Gigabyte",
+      "badge": "Solución Esencial de Montaje",
+      "bestFor": "Placas base de escritorio o laptops que perdieron el poste separador (standoff) o el tornillo M2x3",
+      "interfaceSpec": "Separadores hexagonales + tornillos M2/M2.5 + destornillador imantado",
+      "speedReadWrite": "Fijación mecánica segura sin holguras",
+      "priceRange": "6 € – 10 € / $6 – $10 USD",
+      "keySpecs": [
+        "Incluye postes separadores compatibles con placas ASUS, MSI, Gigabyte y ASRock",
+        "Tornillos de cabeza plana M2x3 y arandelas aislantes",
+        "Ideal para reubicar el anclaje en agujeros 2242 o 2260"
+      ],
+      "pros": [
+        "Evita improvisar con cinta aislante o dejar el SSD levantado haciendo fuerza",
+        "Incluye varios tamaños de rosca por si tu placa usa paso fino o grueso"
+      ],
+      "cons": [
+        "No sirve si la placa carece de agujeros intermedios para 2230/2242 (en ese caso necesitas extensor PCB)"
+      ],
+      "analysis": "Uno de los contratiempos más frecuentes al reciclar un SSD M.2 corto procedente de una Steam Deck o un portátil compacto es descubrir que la caja de la placa base se extravió hace años y no tienes el poste separador ni el tornillo diminuto M2. Un kit universal de tornillería M.2 resuelve el problema en minutos e incluye separadores de distintas alturas para placas ASUS, Gigabyte o MSI, además de un pequeño destornillador de precisión.",
+      "queryES": "kit tornillos M.2 separador placa base",
+      "queryUS": "M.2 SSD mounting screw kit standoff"
+    },
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "SSD 2230 Reutilizable de Alto Nivel",
+      "bestFor": "Quienes buscan un SSD 2230 que rinda como un 2280 PCIe 4.0 al migrarlo a un PC o carcasa externa",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "105 € – 135 € / $99 – $129 USD (1 TB)",
+      "keySpecs": [
+        "Memoria 3D TLC con 600 TBW de resistencia en 1 TB",
+        "Compatible con cualquier extensor mecánico a 2242, 2260 o 2280",
+        "Excelente opción para reciclar tras ampliar una Steam Deck a 2 TB"
+      ],
+      "pros": [
+        "No pierde rendimiento respecto a un SSD 2280 de gama media-alta en PC",
+        "Su formato corto permite instalarlo con extensor o en carcasas USB ultracompactas"
+      ],
+      "cons": [
+        "Más caro por gigabyte que un SSD 2280 equivalente si no lo posees ya"
+      ],
+      "analysis": "Si acabas de actualizar tu consola portátil a un disco mayor y te ha sobrado un SSD M.2 2230 como el WD_BLACK SN770M (o el disco original de 256/512 GB de tu Steam Deck o ROG Ally), reutilizarlo en una ranura 2280 secundaria de tu PC de sobremesa es una forma brillante de aprovecharlo sin gastar en almacenamiento nuevo.",
+      "queryES": "adaptador extensor M.2 2230 a 2280",
+      "queryUS": "M.2 2230 to 2280 extender bracket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-numeros-m2-2230-2242-2280",
+      "heading": "Qué significan 2230, 2242 y 2280 y por qué son compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Los cuatro dígitos que acompañan a todo SSD M.2 indican simplemente sus dimensiones físicas en milímetros. Las dos primeras cifras ('22') señalan que todos miden 22 milímetros de ancho y comparten exactamente el mismo conector frontal de pines. Las dos últimas cifras ('30', '42', '60' u '80') indican el largo total del circuito impreso en milímetros.",
+        "Esto significa que no existe ninguna barrera eléctrica ni de protocolo entre un M.2 2230, un 2242 y un 2280, siempre que coincida el bus de datos (NVMe PCIe frente a SATA). El único motivo por el que un disco corto no encaja directamente al sacarlo de la caja en una ranura 2280 es mecánico: el extremo trasero queda flotando en el aire porque el tornillo de sujeción está a 80 mm de distancia."
+      ],
+      "table": {
+        "caption": "Equivalencia física y compatibilidad de formatos M.2 más comunes",
+        "headers": [
+          "Formato M.2",
+          "Dimensiones",
+          "Uso habitual",
+          "Cómo fijarlo en ranura 2280"
+        ],
+        "rows": [
+          [
+            "M.2 2230",
+            "22 x 30 mm",
+            "Steam Deck, ROG Ally, Surface, mini PC",
+            "Extensor PCB a 2280 (raramente hay agujero 2230 en placas ATX)"
+          ],
+          [
+            "M.2 2242",
+            "22 x 42 mm",
+            "Laptops Lenovo, ThinkPad, Legion Go",
+            "Mover el poste separador o usar extensor a 2280"
+          ],
+          [
+            "M.2 2260",
+            "22 x 60 mm",
+            "Algunos portátiles y equipos industriales",
+            "Mover el poste separador al agujero intermedio 2260"
+          ],
+          [
+            "M.2 2280",
+            "22 x 80 mm",
+            "PC de escritorio, PS5, laptops estándar",
+            "Encaje directo en el poste de serie a 80 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-1-mover-poste-separador",
+      "heading": "Método 1: mover el poste separador de la placa base (gratis)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar nada, abre tu PC o portátil y observa el canal metálico donde se asienta el SSD. La mayoría de placas base de escritorio (ATX y micro-ATX) y bastantes laptops modernas incluyen dos o tres agujeros roscados intermedios marcados con serigrafía blanca como '2242', '2260' y '2280'. Algunos portátiles incluso incorporan un pequeño riel plástico donde encaja el extremo del disco.",
+        "Si tu placa tiene el agujero correspondiente a 2242 o 2230, apaga y desenchufa el equipo, desenrosca con cuidado el poste separador (standoff) de la posición 2280 usando una llave de vaso pequeña o alicates de punta fina sin rayar la placa, y atorníllalo en el agujero más corto. En placas modernas con cierres rápidos sin tornillos (como Q-Latch de ASUS o EZ-Latch de Gigabyte), comprueba si el pestillo plástico puede reubicarse en el agujero inferior."
+      ],
+      "bullets": [
+        "Nunca atornilles el SSD directamente contra la placa base sin el poste separador debajo: doblarás el circuito impreso y podrías partir las pistas internas.",
+        "Si la placa lleva un disipador 2280 integrado, asegúrate de que el pad térmico llegue hasta la zona donde queda el SSD corto (puedes añadir un trozo de thermal pad adicional si hace falta)."
+      ]
+    },
+    {
+      "id": "metodo-2-adaptador-extensor-pcb",
+      "heading": "Método 2: usar un adaptador extensor mecánico de 2230/2242 a 2280",
+      "level": 2,
+      "paragraphs": [
+        "Muchas laptops de consumo y prácticamente todas las placas base económicas solo traen el agujero final de 2280 (y a lo sumo el de 2260), dejando los SSD 2230 sin punto de apoyo. En ese caso, la solución más limpia y barata es un adaptador extensor pasivo de PCB o aluminio, que cuesta entre 4 € y 8 € en Amazon.",
+        "Este accesorio no lleva chips ni electrónica alguna: es simplemente una pequeña placa rígida con líneas de corte (para ajustarlo a 2242, 2260 o 2280) donde atornillas tu SSD 2230 en un extremo y, al llegar a los 80 mm, lo sujetas con el tornillo normal de tu ranura 2280. Al ser una extensión puramente mecánica, no introduce latencia ni altera la señal PCIe 4.0 o 5.0."
+      ],
+      "callout": {
+        "label": "Precaución en Laptops Ultrafinas",
+        "text": "Si vas a instalar un extensor con un SSD 2230 dentro de un portátil muy delgado, comprueba que la cabeza del tornillo intermedio que une el SSD al extensor no choque con la tapa inferior ni con el teclado al cerrar el chasis."
+      }
+    },
+    {
+      "id": "errores-que-debes-evitar",
+      "heading": "Errores peligrosos que debes evitar al improvisar un montaje",
+      "level": 2,
+      "paragraphs": [
+        "Jamás dejes un SSD M.2 2230 conectado en ángulo de 30 grados o sujeto únicamente con cinta adhesiva doméstica (celo) o cinta aislante. Con el calor interno del PC —que supera fácilmente los 55 °C— el pegamento de la cinta convencional se ablanda, se despega y deja caer el disco o provoca falsos contactos en los pines PCIe mientras el sistema está encendido, arriesgándote a corromper la tabla de particiones.",
+        "Asimismo, antes de insertar cualquier SSD corto reutilizado, verifica si es M.2 NVMe (un solo corte en el conector, clave M) o M.2 SATA (dos cortes, clave B+M). Muchas ranuras M.2 modernas en placas base Intel de 12ª a 14ª generación o AMD AM5 solo aceptan señal NVMe PCIe y no detectarán un viejo M.2 2242 SATA."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierde velocidad un SSD M.2 2230 al usarlo con un adaptador extensor a 2280?",
+      "answer": "No, no pierde absolutamente nada de velocidad porque el conector M.2 frontal del SSD se inserta directamente en la ranura de la placa base. El extensor solo prolonga físicamente la cola de la tarjeta para poder atornillarla en el punto 2280."
+    },
+    {
+      "question": "¿Puedo poner un SSD M.2 2230 con extensor dentro de una PlayStation 5?",
+      "answer": "Sí, aunque Sony recomienda el tamaño 2280, un SSD 2230 PCIe 4.0 con un extensor mecánico a 2280 y un disipador compatible funciona en PS5 siempre que supere los 5.500 MB/s recomendados. Aun así, suele salir más barato comprar directamente un SSD 2280 nativo."
+    },
+    {
+      "question": "¿Qué hago si mi placa base tiene un cierre sin tornillos (Q-Latch) y no encaja con el extensor?",
+      "answer": "Los extensores de PCB estándar tienen en su extremo trasero la misma muesca semicircular que un SSD M.2 2280 normal, por lo que encajan perfectamente bajo los cierres rápidos Q-Latch de ASUS, EZ-Latch de Gigabyte o M.2 Shield Frozr de MSI."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

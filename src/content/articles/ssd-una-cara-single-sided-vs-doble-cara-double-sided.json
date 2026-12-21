@@ -1,0 +1,176 @@
+{
+  "id": 94,
+  "slug": "ssd-una-cara-single-sided-vs-doble-cara-double-sided",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "SSD de Una Cara (Single-Sided) vs Doble Cara: Por Qué Importa",
+  "metaDescription": "Por qué muchos SSD M.2 de 2 TB y 4 TB de doble cara chocan contra componentes de portátiles finos y cómo elegir discos planos seguros.",
+  "primaryKeyword": "ssd single sided vs double sided",
+  "secondaryKeywords": [
+    "ssd single sided vs double sided paso a paso",
+    "ssd single sided vs double sided espana latinoamerica",
+    "guia ssd single sided vs"
+  ],
+  "amazonBrandsModels": [
+    "Lexar NM790",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (S2/S3 una cara vs D2/D5 doble cara)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "Laptops ultrabooks, Mini PCs, Steam Deck, PS5, PC de sobremesa",
+    "keyAlert": "Un SSD double-sided mide hasta 3,8 mm de grosor y puede doblarse o no caber en portátiles finos que traen componentes soldados bajo la ranura M.2"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1394,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un SSD M.2 de una sola cara (single-sided) monta la controladora y todos los chips de memoria NAND en la parte superior del PCB (unos 2,3 mm de grosor), mientras que uno de doble cara (double-sided) lleva chips en ambos lados (hasta 3,8 mm). En portátiles ultrabooks, mini PCs y muchas consolas es clave elegir modelos single-sided para que el disco no choque con chips de la placa base, no se doble al atornillarlo ni pierda contacto térmico.",
+  "products": [
+    {
+      "name": "Lexar NM790 (1 TB / 2 TB / 4 TB)",
+      "badge": "Single-Sided Incluso en 4 TB",
+      "bestFor": "Ultrabooks finos, Mini PCs y PS5 que necesitan 2 TB o 4 TB sin grosor extra",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 260 € / USD",
+      "keySpecs": [
+        "Diseño de una sola cara en todas sus capacidades (hasta 4 TB)",
+        "Controladora Maxio MAP1602 + NAND YMTC 232 capas TLC",
+        "Sin DRAM (HMB), muy fresco y eficiente en batería"
+      ],
+      "pros": [
+        "Incluso la versión de 4 TB es completamente plana por detrás (single-sided)",
+        "Excelente eficiencia energética y bajas temperaturas en portátiles sin ventilación directa",
+        "Relación precio/rendimiento sobresaliente frente a marcas tradicionales"
+      ],
+      "cons": [
+        "Sin caché DRAM física (aunque su HMB es muy capaz para uso general y gaming)",
+        "La versión sin disipador requiere usar el pad térmico del portátil o PS5"
+      ],
+      "analysis": "El Lexar NM790 se ha convertido en el salvavidas para quienes quieren instalar 4 TB dentro de un portátil fino o un mini PC con altura limitada. Mientras la mayoría de fabricantes recurren a placas de doble cara al llegar a los 4 TB, Lexar logra empaquetar 4 TB completos en una sola cara gracias a la alta densidad de las memorias TLC de 232 capas. Además, al carecer de chips en la cara inferior y prescindir de DRAM dedicada, consume menos vatios y se calienta menos que los buques insignia tradicionales.",
+      "queryES": "Lexar NM790 SSD NVMe",
+      "queryUS": "Lexar NM790 NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO (1 TB / 2 TB / 4 TB)",
+      "badge": "Tope de Gama Single-Sided",
+      "bestFor": "Estaciones de trabajo portátiles y PCs exigentes que buscan DRAM y una sola cara",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 325 € / USD",
+      "keySpecs": [
+        "Diseño single-sided incluso en la versión de 4 TB",
+        "Controladora Samsung Pascal + V-NAND TLC + caché DRAM LPDDR4",
+        "Hasta 2.400 TBW en la variante de 4 TB"
+      ],
+      "pros": [
+        "Mantiene PCB de una sola cara hasta 4 TB incluyendo memoria DRAM dedicada",
+        "Rendimiento aleatorio y sostenido líder en edición de vídeo y cargas pesadas",
+        "Compatible con la mayoría de portátiles profesionales (ThinkPad, XPS, ROG Zephyrus)"
+      ],
+      "cons": [
+        "Precio notablemente más alto que opciones sin DRAM como el NM790",
+        "Bajo escritura intensiva necesita un buen thermal pad contra la tapa del portátil"
+      ],
+      "analysis": "Con el 990 PRO de 4 TB, Samsung rompió la barrera histórica que obligaba a usar PCB de doble cara para ofrecer máxima capacidad con caché DRAM. Todas las variantes sin disipador (1 TB, 2 TB y 4 TB) tienen la parte trasera completamente lisa, evitando tensiones mecánicas al apretar el tornillo M.2 en portátiles delgados como Dell XPS, Lenovo ThinkPad o ASUS Zenbook.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-grosor-s2-d2",
+      "heading": "Diferencia física real: códigos de altura M.2 (S2 vs D2) y milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todos los SSD M.2 2280 miden exactamente 22 milímetros de ancho y 80 milímetros de largo, el estándar M.2 define distintos grosores en el eje vertical según si llevan componentes en una cara (prefijo S, de Single-Sided) o en ambas caras (prefijo D, de Double-Sided).",
+        "Un SSD single-sided típico (como S2 o S3) mide entre 2,15 mm y 2,38 mm de grosor total y tiene la parte trasera completamente plana y libre de chips. Por el contrario, un SSD double-sided (D2 o D5) coloca módulos NAND o chips DRAM en la cara inferior, elevando el grosor total hasta 3,5 mm o 3,85 mm. Ese milímetro y medio adicional parece insignificante en la mano, pero es crítico dentro de un chasis de portátil moderno."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre SSD M.2 de una cara y de doble cara",
+        "headers": [
+          "Característica",
+          "Una cara (Single-Sided)",
+          "Doble cara (Double-Sided)"
+        ],
+        "rows": [
+          [
+            "Grosor habitual (sin disipador)",
+            "~2,15 – 2,38 mm (S2 / S3)",
+            "~3,50 – 3,85 mm (D2 / D5)"
+          ],
+          [
+            "Cara inferior del PCB",
+            "Totalmente lisa (solo pistas/etiqueta)",
+            "Chips NAND y/o DRAM soldados debajo"
+          ],
+          [
+            "Compatibilidad en ultrabooks",
+            "Universal (encaja sin forzar el conector)",
+            "Riesgo alto de choque con la placa base"
+          ],
+          [
+            "Refrigeración en PS5 / Sobremesa",
+            "Más fácil de refrigerar con disipador superior",
+            "Requiere disipador de doble cara con pad inferior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-en-portatiles-y-ps5",
+      "heading": "Por qué un SSD de doble cara puede dañar un portátil fino",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de placas base de PC de escritorio, el conector M.2 está elevado unos milímetros y debajo solo hay PCB vacío, por lo que un SSD de doble cara entra sin problema. Sin embargo, en laptops finos (ultrabooks, convertibles y portátiles gaming delgados), los ingenieros aprovechan el espacio justo debajo de la ranura M.2 para soldar condensadores, inductores o incluso el conector de la batería.",
+        "Si intentas atornillar un SSD double-sided en una ranura diseñada solo para single-sided, los chips traseros chocarán contra esos componentes antes de llegar al poste del tornillo. Al apretar el tornillo M.2, la placa del SSD se combará como un arco, generando tensión mecánica constante sobre las soldaduras BGA de la controladora y pudiendo provocar fallos de lectura, desconexiones aleatorias o cortocircuitos con el tiempo."
+      ],
+      "bullets": [
+        "Portátiles afectados con frecuencia: Lenovo ThinkPad X1 Carbon, ASUS Zenbook, Dell XPS 13/15 antiguos, HP Spectre y ranuras secundarias de portátiles gaming finos.",
+        "PlayStation 5: Sony admite oficialmente SSD M.2 tanto de una cara como de doble cara (hasta 11,25 mm de grosor total con disipador), aunque los modelos de doble cara necesitan un disipador tipo sándwich con almohadilla térmica también en la parte inferior."
+      ]
+    },
+    {
+      "id": "como-saber-si-un-ssd-es-single-sided",
+      "heading": "Cómo comprobar antes de comprar si un SSD de 2 TB o 4 TB es de una cara",
+      "level": 2,
+      "paragraphs": [
+        "Históricamente, casi todos los SSD de 2 TB y 4 TB eran de doble cara porque se necesitaban cuatro u ocho paquetes NAND para sumar esa capacidad. Hoy en día, gracias a las memorias 3D NAND de 176 y 232 capas (que apilan hasta 1 TB o 2 TB en un solo chip negro), la mayoría de modelos modernos de 2 TB —y varios de 4 TB— ya son single-sided.",
+        "Como las fichas de Amazon rara vez especifican 'single-sided' en el título, la forma más fiable de confirmarlo antes de comprar es revisar la hoja técnica oficial (datasheet PDF) del fabricante buscando la medida de altura ('Thickness' o 'Height'): si indica 2,3 mm o 2,38 mm es de una sola cara; si indica 3,5 mm o 3,8 mm es de doble cara. También puedes buscar fotos de la parte trasera del modelo exacto y capacidad, ya que dentro de una misma gama (por ejemplo, WD_BLACK SN850X o Crucial T500) las versiones de 1 TB y 2 TB suelen ser de una cara mientras que la de 4 TB pasa a ser de doble cara."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si vas a ampliar un portátil y quieres ir sobre seguro en 4 TB sin arriesgarte a que choque con la placa base, el Lexar NM790 de 4 TB y el Samsung 990 PRO de 4 TB están verificados como diseño de una sola cara."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un SSD de doble cara es más rápido que uno de una sola cara?",
+      "answer": "No necesariamente. Aunque hace años tener más chips permitía usar más canales en paralelo, los SSD single-sided modernos como el Samsung 990 PRO o el Lexar NM790 saturan por completo los 7.400 MB/s del bus PCIe 4.0 x4 con solo dos paquetes NAND de alta densidad en la cara superior."
+    },
+    {
+      "question": "¿Puedo poner un SSD single-sided en una ranura que venía con uno de doble cara?",
+      "answer": "Sí, sin ningún problema. Un SSD de una sola cara es más delgado y siempre encaja en ranuras compatibles con doble cara. El único detalle a vigilar es que, si tu portátil o disipador traía una almohadilla térmica debajo del SSD antiguo, esta no hará contacto con el nuevo disco plano, algo que en un modelo fresco de una cara no suele ser problema."
+    },
+    {
+      "question": "¿El WD_BLACK SN850X de 2 TB y 4 TB es de una cara o doble cara?",
+      "answer": "Depende de la capacidad: el WD_BLACK SN850X de 1 TB y 2 TB tiene diseño de una sola cara (single-sided), perfecto para portátiles finos, mientras que la versión de 4 TB pasa a ser de doble cara (double-sided) al incorporar chips en la parte trasera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

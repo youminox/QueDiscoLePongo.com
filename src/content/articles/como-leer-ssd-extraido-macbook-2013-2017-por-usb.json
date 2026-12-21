@@ -1,0 +1,193 @@
+{
+  "id": 154,
+  "slug": "como-leer-ssd-extraido-macbook-2013-2017-por-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Cómo Leer por USB el SSD Extraído de un MacBook (2013–2017)",
+  "metaDescription": "Qué carcasa propietaria de 12+16 pines necesitas para recuperar archivos de un MacBook Air o Pro averiado en otro ordenador.",
+  "primaryKeyword": "leer ssd macbook antiguo por usb adaptador",
+  "secondaryKeywords": [
+    "leer ssd macbook antiguo por usb adaptador paso a paso",
+    "leer ssd macbook antiguo por usb adaptador espana latinoamerica",
+    "guia leer ssd macbook antiguo"
+  ],
+  "amazonBrandsModels": [
+    "Sintech Adaptador MacBook",
+    "UGREEN CM559 10Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Apple Blade Propietario 12+16 pines (28 pines)",
+    "interfaceBus": "PCIe AHCI (2013–2014) / PCIe NVMe (2015–2017)",
+    "compatibleSystems": "MacBook Air A1465/A1466 (2013–2017) y Pro Retina A1398/A1502 (Late 2013–2015)",
+    "keyAlert": "Un adaptador M.2 NVMe estándar NO sirve directamente; necesitas conector 12+16 pines y comprobar si tu SSD es AHCI o NVMe"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1442,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los MacBook Air y Pro de 2013 a 2017 usan un SSD propietario de 12+16 pines que no encaja en carcasas M.2 NVMe normales. Para leerlo por USB necesitas una carcasa específica para Apple 12+16 pines (o un adaptador de 12+16 pines a PCIe/M.2) y conectarlo preferiblemente a otro Mac para leer el formato APFS o FileVault sin bloqueos.",
+  "products": [
+    {
+      "name": "Sintech Adaptador / Carcasa MacBook 12+16 pines",
+      "badge": "Adaptador Propietario",
+      "bestFor": "Leer SSDs extraídos de MacBook 2013–2017 en otro ordenador o torre PC",
+      "interfaceSpec": "Apple 12+16 pines a USB 3.0 / PCIe x4",
+      "speedReadWrite": "350 – 1.400 MB/s (según versión USB o PCIe)",
+      "priceRange": "15 € – 45 € / USD",
+      "keySpecs": [
+        "Conector físico exacto de 12+16 pines (28 pines) compatible con SSDs Apple",
+        "Disponible en versión carcasa USB externa y en tarjeta PCIe x4 para sobremesa",
+        "Soporta módulos Apple de 2013–2017 (verificando compatibilidad AHCI/NVMe)"
+      ],
+      "pros": [
+        "Solución económica frente a carcasas oficiales de más de 80 euros",
+        "La versión PCIe x4 permite leer tanto modelos AHCI (2013–2014) como NVMe (2015–2017)",
+        "No requiere soldaduras ni modificaciones en el SSD original"
+      ],
+      "cons": [
+        "Acabado sencillo; muchas variantes USB económicas no soportan SSDs AHCI de 2013–2014",
+        "No sirve para MacBook Pro 2016–2017 sin Touch Bar (A1708), que usan 22+34 pines"
+      ],
+      "analysis": "Sintech es la marca de referencia cuando toca lidiar con los conectores propietarios de Apple. Sus adaptadores permiten rescatar la información de un MacBook Air o Pro con la placa base averiada sin pagar precios desorbitados. Si tu MacBook es de 2013 o 2014, presta especial atención a la ficha del adaptador: esos SSD funcionan bajo protocolo PCIe AHCI y requieren una carcasa específica para Apple o una tarjeta adaptadora PCIe x4 en un PC de sobremesa.",
+      "queryES": "Sintech adaptador SSD MacBook 2013 2017 USB",
+      "queryUS": "Sintech MacBook 2013 2017 SSD USB adapter"
+    },
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe/SATA 10 Gbps",
+      "badge": "Para SSDs Estándar / Segundo Uso",
+      "bestFor": "Reutilizar unidades M.2 estándar o combinarla con un adaptador pasivo NVMe (2015–2017)",
+      "interfaceSpec": "USB-C 3.2 Gen 2 (10 Gbps) · Chipset RTL9210B",
+      "speedReadWrite": "Hasta 1.000 MB/s",
+      "priceRange": "20 € – 28 € / USD",
+      "keySpecs": [
+        "Compatible con SSDs M.2 NVMe (M-Key) y M.2 SATA (B+M Key) estándar",
+        "Chasis de aluminio con almohadilla térmica para disipar calor",
+        "Cable USB-C a USB-C y adaptador USB-A incluidos"
+      ],
+      "pros": [
+        "Muy rápida y fiable para unidades M.2 estándar tras terminar la recuperación",
+        "Montaje sin herramientas y excelente disipación pasiva",
+        "Compatible con Windows, macOS, Linux y iPadOS"
+      ],
+      "cons": [
+        "NO acepta el SSD Apple de 12+16 pines de forma directa sin adaptador intermedio",
+        "Su controladora RTL9210B no lee SSDs Apple AHCI antiguos de 2013–2014"
+      ],
+      "analysis": "Muchos usuarios compran por error la UGREEN CM559 pensando que el SSD de su MacBook antiguo es un M.2 normal. Aunque no encaja directamente por la muesca propietaria de Apple, es una excelente carcasa todoterreno para tener en el cajón o para aprovechar el SSD estándar si alguna vez actualizaste tu MacBook con un adaptador.",
+      "queryES": "UGREEN CM559 carcasa M.2 NVMe",
+      "queryUS": "UGREEN CM559 M.2 NVMe enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-cabe-en-carcasa-nvme-normal",
+      "heading": "Por qué el SSD de tu MacBook (2013–2017) no entra en una carcasa M.2 normal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista el SSD extraído de un MacBook Air o MacBook Pro Retina parece una placa M.2 alargada, Apple utilizó un conector propietario de 12+16 pines (28 pines en total) y un ancho ligeramente distinto al estándar M.2 2280. Si intentas forzarlo dentro de una carcasa USB-C M.2 convencional como la UGREEN CM559, las muescas no coincidirán y podrías dañar los contactos eléctricos del disco.",
+        "Además, dentro de esa misma generación de 2013 a 2017 existe una trampa técnica menos visible: el protocolo de comunicación. Los MacBook fabricados entre mediados de 2013 y 2014 montaban unidades PCIe bajo protocolo AHCI (habitualmente fabricadas por Samsung o SanDisk), mientras que los modelos de 2015 a 2017 ya empleaban PCIe NVMe. Muchas carcasas USB económicas pensadas para SSDs modernos solo hablan NVMe y dejan el SSD de un MacBook 2013/2014 completamente invisible aunque encaje físicamente."
+      ],
+      "bullets": [
+        "MacBook Air 2013, 2014, 2015 y 2017 (A1465, A1466): usan 12+16 pines.",
+        "MacBook Pro Retina finales de 2013, 2014 y 2015 (A1398, A1502): usan 12+16 pines.",
+        "Excepción importante — MacBook Pro 2016 y 2017 sin Touch Bar (A1708): usan un conector exclusivo más corto de 22+34 pines; no compres un adaptador 12+16 para este modelo."
+      ]
+    },
+    {
+      "id": "tabla-identificar-ssd-y-adaptador",
+      "heading": "Tabla de compatibilidad: qué adaptador necesitas según el año de tu MacBook",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un adaptador en Amazon, verifica el identificador del modelo (empieza por 'A' seguido de cuatro números en la tapa inferior del portátil) para evitar devoluciones."
+      ],
+      "table": {
+        "caption": "Identificación de SSDs Apple extraíbles (2012–2017) y adaptador correcto",
+        "headers": [
+          "Modelo y Año",
+          "Código Chasis",
+          "Conector y Protocolo",
+          "Adaptador USB / PCIe necesario"
+        ],
+        "rows": [
+          [
+            "MacBook Air / Pro Retina (2012 – Inicios 2013)",
+            "A1465 / A1466 / A1425 / A1398",
+            "7+17 pines (SATA)",
+            "Carcasa USB específica 7+17 pines SATA"
+          ],
+          [
+            "MacBook Air / Pro Retina (Med. 2013 – 2014)",
+            "A1465 / A1466 / A1502 / A1398",
+            "12+16 pines (PCIe AHCI)",
+            "Carcasa Apple 12+16 con soporte AHCI o tarjeta PCIe x4"
+          ],
+          [
+            "MacBook Air (2015–2017) / Pro Retina (2015)",
+            "A1465 / A1466 / A1502 / A1398",
+            "12+16 pines (PCIe NVMe)",
+            "Carcasa USB 12+16 pines (ej. OWC Envoy Pro / Sintech)"
+          ],
+          [
+            "MacBook Pro 13\" sin Touch Bar (2016–2017)",
+            "A1708",
+            "22+34 pines (NVMe propietario)",
+            "Adaptador exclusivo para A1708 (22+34 pines)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-recuperar-datos-en-mac-y-windows",
+      "heading": "Cómo leer el disco y recuperar tus archivos en otro Mac o en PC Windows",
+      "level": 2,
+      "paragraphs": [
+        "Una vez insertado el SSD en la carcasa USB de 12+16 pines (con el ordenador apagado o la carcasa desconectada para evitar chispazos), la forma más sencilla y limpia de sacar tus archivos es conectarlo a otro Mac. Si el SSD usaba macOS High Sierra o posterior, estará formateado en APFS; si tenía una versión anterior, estará en Mac OS Plus (HFS+). En ambos casos, el otro Mac lo montará automáticamente en el escritorio o en Finder. Si tenías FileVault activado en el MacBook averiado, te pedirá la contraseña de usuario de aquel portátil para desbloquear el volumen.",
+        "Si solo tienes un ordenador con Windows a mano, el disco aparecerá en el Administrador de discos de Windows pero no tendrá letra de unidad en el Explorador de archivos porque Windows no lee APFS ni HFS+ de forma nativa. No aceptes ningún mensaje de Windows que te pida 'Inicializar' o 'Formatear' el disco, ya que borrarías tus datos. En su lugar, instala una versión de prueba de Paragon APFS for Windows (o HFS+ for Windows si es un sistema antiguo) para copiar tus carpetas a otro disco, o arranca el PC desde un pendrive Live de Linux utilizando la utilidad gratuita apfs-fuse."
+      ],
+      "callout": {
+        "label": "Regla de oro al conectar en Windows",
+        "text": "Si Windows muestra una ventana emergente diciendo 'Necesita formatear el disco antes de usarlo', pulsa CANCELAR inmediatamente. El SSD está sano; simplemente Windows no entiende el sistema de archivos de Apple."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-macbook-era-de-empresa-o-tenia-dano-liquido",
+      "heading": "Qué comprobar si el SSD no aparece tras conectarlo por USB",
+      "level": 2,
+      "paragraphs": [
+        "Si al conectar la carcasa USB escuchas que Windows o macOS detectan un dispositivo pero el volumen no se monta, abre Utilidad de Discos (en Mac, activando 'Visualización > Mostrar todos los dispositivos') o el Administrador de discos (en Windows). Si el disco físico ni siquiera aparece con su capacidad real (por ejemplo, 128 GB, 256 GB o 512 GB), las causas más habituales son dos: estás intentando leer un SSD AHCI de 2013–2014 en un adaptador USB que solo soporta NVMe, o la carcasa USB no entrega suficiente amperaje desde un puerto USB 2.0 antiguo (conéctala siempre a un puerto USB 3.0/USB-C directo de la placa base, sin concentradores pasivos)."
+      ],
+      "bullets": [
+        "Limpia suavemente los contactos dorados del SSD Apple con alcohol isopropílico antes de insertarlo si el MacBook sufrió derrame de líquidos.",
+        "Si el SSD de 2013–2014 sigue sin detectarse por USB, una tarjeta adaptadora pasiva de 12+16 pines a ranura PCIe x4 dentro de un PC de sobremesa suele leerlo directamente sin chip puente USB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una carcasa M.2 NVMe normal para el SSD de un MacBook Air 2015?",
+      "answer": "No directamente. El SSD del MacBook Air 2015 tiene un conector propietario de Apple de 12+16 pines que no encaja en una ranura M.2 estándar. Necesitas una carcasa USB específica para SSDs Apple 2013–2017 de 12+16 pines."
+    },
+    {
+      "question": "¿Puedo leer el SSD de mi MacBook si tenía contraseña de inicio (FileVault)?",
+      "answer": "Sí, siempre que recuerdes la contraseña de usuario del MacBook original o su clave de recuperación de FileVault. Al conectar el disco por USB a otro Mac, aparecerá un aviso pidiendo esa contraseña para desbloquear y montar tus carpetas."
+    },
+    {
+      "question": "¿Por qué no aparece mi SSD de MacBook Pro 2014 en una carcasa USB de 12+16 pines?",
+      "answer": "Los MacBook de 2013 y 2014 utilizan unidades PCIe con protocolo AHCI en lugar de NVMe. Muchas carcasas USB económicas de 12+16 pines solo son compatibles con discos NVMe de 2015 a 2017. Para discos AHCI necesitas una carcasa específica compatible con AHCI (como la OWC Envoy Pro para 2013–2017) o un adaptador a ranura PCIe x4 de PC de sobremesa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

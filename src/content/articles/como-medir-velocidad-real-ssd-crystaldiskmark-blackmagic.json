@@ -1,0 +1,214 @@
+{
+  "id": 280,
+  "slug": "como-medir-velocidad-real-ssd-crystaldiskmark-blackmagic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Medir la Velocidad Real de tu SSD en Windows y Mac",
+  "metaDescription": "Aprende a interpretar SEQ1M Q8T1 y RND4K Q1T1 en CrystalDiskMark y Blackmagic Disk Speed Test sin dejarte engañar por cifras de caja.",
+  "primaryKeyword": "como medir velocidad real ssd crystaldiskmark blackmagic",
+  "secondaryKeywords": [
+    "como medir velocidad real ssd crystaldiskmark blackmagic paso a paso",
+    "como medir velocidad real ssd crystaldiskmark blackmagic espana latinoamerica",
+    "guia como medir velocidad real"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD NVMe M.2, SATA 2.5\" y Externos USB-C",
+    "interfaceBus": "PCIe 3.0/4.0/5.0, SATA III y USB 3.2 / USB4",
+    "compatibleSystems": "Windows 10/11 (CrystalDiskMark) y macOS (Blackmagic / AmorphousDiskMark)",
+    "keyAlert": "La cifra de la caja (7.000 MB/s) solo mide lectura secuencial en cola alta (SEQ1M Q8T1); la fluidez del sistema depende del RND4K Q1T1."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1802,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la velocidad real de tu SSD, usa CrystalDiskMark (perfil NVMe o Default, tamaño 1 GiB) en Windows o Blackmagic Disk Speed Test junto a AmorphousDiskMark en Mac. No te fijes únicamente en la primera fila (SEQ1M Q8T1), que refleja la cifra publicitaria de la caja; la rapidez real al abrir programas y arrancar el sistema operativo la determina la fila inferior (RND4K Q1T1).",
+  "products": [
+    {
+      "name": "Samsung 990 PRO 1 TB NVMe PCIe 4.0",
+      "badge": "Referencia en Velocidad Real",
+      "bestFor": "PC de sobremesa, portátiles exigentes y PS5 que buscan máximo rendimiento en RND4K y secuencial",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 125 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal con 1 GB de caché DRAM LPDDR4",
+        "Hasta 95 MB/s en lectura aleatoria RND4K Q1T1 real",
+        "600 TBW de resistencia y 5 años de garantía"
+      ],
+      "pros": [
+        "Brilla tanto en picos secuenciales como en lectura aleatoria 4K de baja cola",
+        "Mantiene velocidades altas incluso con el disco al 70 % de capacidad",
+        "Excelente eficiencia térmica frente a modelos Gen4 de primera hornada"
+      ],
+      "cons": [
+        "Precio superior al de alternativas DRAM-less con HMB",
+        "En ranuras PCIe 3.0 queda limitado a unos 3.500 MB/s"
+      ],
+      "analysis": "El Samsung 990 PRO es un ejemplo perfecto de por qué mirar solo la caja no basta: además de clavar los 7.450 MB/s en CrystalDiskMark SEQ1M Q8T1, supera los 85-95 MB/s en RND4K Q1T1, lo que se traduce en cargas instantáneas en Windows y edición fluida en proyectos pesados.",
+      "queryES": "Samsung 990 PRO 1TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB NVMe SSD"
+    },
+    {
+      "name": "Crucial X9 Pro 1 TB SSD Externo USB-C",
+      "badge": "Estabilidad Sostenida USB-C",
+      "bestFor": "Usuarios de Mac y Windows que prueban discos externos en Blackmagic Disk Speed Test",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) con conector USB-C",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "85 € – 105 € / USD",
+      "keySpecs": [
+        "Arquitectura Micron sin puente USB-SATA lento, rendimiento nativo 10 Gbps",
+        "Escritura sostenida superior a 900 MB/s sin desplomes prematuros",
+        "Certificación IP55 contra agua y polvo, cuerpo de aluminio"
+      ],
+      "pros": [
+        "Mantiene más de 950 MB/s reales en Blackmagic Disk Speed Test con archivos de 5 GB",
+        "No sufre caídas drásticas a 100 MB/s tras llenar la caché SLC como ocurre en modelos baratos",
+        "Compatible directo con Mac, Windows, iPadOS y iPhone ProRes"
+      ],
+      "cons": [
+        "No alcanza los 2.000 MB/s de unidades USB 3.2 Gen 2x2 (que Mac tampoco soporta)",
+        "El cable incluido es corto, pensado para portátil"
+      ],
+      "analysis": "Al pasar Blackmagic Disk Speed Test con el ajuste de 5 GB en macOS, muchos SSD externos económicos se hunden tras agotar su caché SLC. El Crucial X9 Pro mantiene lecturas y escrituras cercanas a 1.000 MB/s de forma constante, ideal para editar vídeo 4K directamente desde la unidad externa.",
+      "queryES": "Crucial X9 Pro 1TB SSD externo",
+      "queryUS": "Crucial X9 Pro 1TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-cifra-de-la-caja-engana",
+      "heading": "Por qué la velocidad anunciada en la caja no refleja el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un SSD NVMe que promete 7.400 MB/s o un disco externo que anuncia 1.050 MB/s, esa cifra corresponde casi siempre al escenario más favorable posible: lectura secuencial de bloques grandes (1 MB) con múltiples peticiones en paralelo (cola Q8T1). Ese patrón ocurre cuando copias un archivo de vídeo gigante de 40 GB de un SSD rápido a otro igual de rápido.",
+        "Sin embargo, al encender Windows o macOS, abrir el navegador, compilar código o cargar texturas en un videojuego, el sistema operativo lee y escribe miles de archivos diminutos de 4 KB repartidos por toda la memoria flash, casi siempre de uno en uno (cola Q1T1). Por eso un SSD PCIe 4.0 de 7.000 MB/s y un SSD PCIe 3.0 de 3.500 MB/s se sienten prácticamente idénticos abriendo carpetas si ambos tienen una latencia 4K similar."
+      ],
+      "bullets": [
+        "Lectura y escritura secuencial (SEQ1M): relevante para copiar vídeos, copias de seguridad de máquinas virtuales o mover carpetas pesadas.",
+        "Lectura y escritura aleatoria 4K (RND4K): determinante para el arranque del sistema, apertura de aplicaciones, fluidez de bases de datos y tiempos de carga en juegos.",
+        "Efecto de la caché SLC: casi todos los SSD modernos reservan una zona rápida en modo SLC; si el test dura pocos segundos, verás la velocidad de esa caché y no la velocidad real de la memoria TLC o QLC cuando se satura."
+      ]
+    },
+    {
+      "id": "como-interpretar-crystaldiskmark-windows",
+      "heading": "Cómo usar e interpretar CrystalDiskMark en Windows paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "CrystalDiskMark es el estándar gratuito en Windows para medir unidades internas y externas. Antes de pulsar 'All', asegúrate de configurar correctamente tres parámetros básicos: elige 5 pasadas (o 3 si solo quieres un chequeo rápido para no generar desgaste innecesario), selecciona un tamaño de prueba de 1 GiB para pruebas generales —o 16 GiB / 32 GiB si quieres comprobar si la caché SLC de un SSD se agota— y selecciona la letra de unidad correcta en el desplegable superior.",
+        "Un detalle importante es el menú 'Settings > NVMe SSD'. Si estás midiendo un disco M.2 NVMe, activa el perfil NVMe para que el programa use colas y tamaños de bloque acordes al protocolo PCIe. En SSD SATA 2.5\" o pendrives USB, deja el perfil 'Default'. Cierra navegadores, descargas y antivirus en segundo plano antes de iniciar el test para no contaminar los resultados."
+      ],
+      "table": {
+        "caption": "Guía rápida para leer cada fila de CrystalDiskMark",
+        "headers": [
+          "Fila en CrystalDiskMark",
+          "Qué mide exactamente",
+          "Valor sano en SATA III",
+          "Valor sano en NVMe PCIe 4.0",
+          "Impacto en uso real"
+        ],
+        "rows": [
+          [
+            "SEQ1M Q8T1",
+            "Transferencia secuencial de 1 MB con 8 peticiones en cola",
+            "520 – 560 MB/s",
+            "5.000 – 7.450 MB/s",
+            "Cifra de marketing; copias grandes entre discos rápidos"
+          ],
+          [
+            "SEQ1M Q1T1",
+            "Transferencia secuencial con 1 sola petición (sin cola)",
+            "450 – 520 MB/s",
+            "2.800 – 5.200 MB/s",
+            "Copias normales desde el Explorador de Windows"
+          ],
+          [
+            "RND4K Q32T1",
+            "Lectura/escritura aleatoria 4 KB con cola profunda",
+            "200 – 400 MB/s",
+            "500 – 1.400 MB/s",
+            "Multitarea intensa, servidores, descompresión pesada"
+          ],
+          [
+            "RND4K Q1T1",
+            "Lectura/escritura aleatoria 4 KB de una en una",
+            "25 – 45 MB/s",
+            "60 – 95 MB/s",
+            "Fluidez real de Windows, arranque y apertura de apps"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu SSD NVMe PCIe 4.0 marca alrededor de 3.500 MB/s en SEQ1M Q8T1, no está defectuoso: probablemente está montado en una ranura M.2 limitada a PCIe 3.0 x4 o conectado mediante una carcasa USB4/Thunderbolt."
+      }
+    },
+    {
+      "id": "como-medir-ssd-en-mac-blackmagic",
+      "heading": "Cómo medir tu SSD en Mac con Blackmagic Disk Speed Test y AmorphousDiskMark",
+      "level": 2,
+      "paragraphs": [
+        "En macOS, la herramienta más popular y gratuita en la App Store es Blackmagic Disk Speed Test. Su interfaz muestra dos grandes diales (Write y Read) junto a una matriz inferior que indica si tu disco soporta flujos de vídeo ProRes, H.265 o RAW en 4K, 8K y 12K. Para obtener una lectura fiable, haz clic en el engranaje, selecciona tu disco en 'Select Target Drive' y ajusta el parámetro 'Stress' a 5 GB en lugar de 1 GB.",
+        "¿Por qué subirlo a 5 GB? Porque en 1 GB muchos SSD externos USB-C económicos engañan al marcar 1.000 MB/s dentro de su pequeña caché SLC. Con archivos de 5 GB en bucle verás si la aguja de escritura cae bruscamente tras el primer ciclo. Ten en cuenta además que Blackmagic solo mide rendimiento secuencial; si en Mac quieres ver también la velocidad aleatoria 4K (RND4K) equivalente a CrystalDiskMark, instala AmorphousDiskMark (gratuito en la Mac App Store)."
+      ],
+      "bullets": [
+        "En Mac con chip Apple Silicon (M1/M2/M3/M4), las unidades USB 3.2 Gen 2x2 (20 Gbps) no funcionan a 2.000 MB/s sino a 10 Gbps (~950 MB/s) por falta de soporte del estándar 2x2 en macOS.",
+        "Si necesitas más de 1.000 MB/s reales en un Mac, debes usar un SSD o carcasa Thunderbolt 3/4 o USB4 (ASM2464PD), que alcanzan entre 2.800 y 3.800 MB/s reales en Blackmagic."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-cuellos-de-botella",
+      "heading": "Por qué tu SSD da menos velocidad de la esperada: 5 culpables habituales",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tramitar una garantía pensando que el disco vino lento de fábrica, revisa si alguno de estos cuellos de botella está frenando el test. La mayoría de las caídas de rendimiento en pruebas sintéticas tienen una explicación física o de configuración muy sencilla.",
+        "El primer culpable suele ser la temperatura (thermal throttling): si ejecutas varios benchmarks seguidos en un SSD NVMe sin disipador dentro de un portátil delgado o debajo de una tarjeta gráfica, la controladora puede superar los 75-80 °C y recortar la velocidad a la mitad para protegerse. El segundo culpable clásico es tener el SSD por encima del 85-90 % de ocupación, ya que apenas queda espacio libre para operar en modo caché SLC rápida."
+      ],
+      "bullets": [
+        "Ranura M.2 compartida o PCIe inferior: en muchas placas base, el segundo puerto M.2 funciona a PCIe 3.0 x4 (tope 3.500 MB/s) o incluso PCIe 3.0 x2 (tope 1.750 MB/s).",
+        "Cable USB-C inadecuado: usar el cable de carga del móvil (limitado a USB 2.0) hunde cualquier SSD externo a unos tristes 35-40 MB/s.",
+        "Cifrado o modo de energía: en laptops Windows desconectados de la corriente, el plan de ahorro energético puede reducir las frecuencias PCIe y bajar el RND4K Q1T1."
+      ]
+    },
+    {
+      "id": "prueba-practica-copia-real-windows-mac",
+      "heading": "La prueba definitiva fuera de los benchmarks: copiar una carpeta real",
+      "level": 2,
+      "paragraphs": [
+        "Los programas sintéticos son excelentes para detectar fallos de bus o verificar que un puerto entrega 10 Gbps en lugar de 5 Gbps, pero no sustituyen a una prueba real con tus propios archivos. Selecciona un archivo ISO o un vídeo de entre 20 GB y 40 GB y cópialo hacia el SSD que quieres evaluar desde otra unidad igual o más rápida.",
+        "Observa el gráfico de transferencia de Windows o el tiempo de reloj en macOS durante los primeros 10 segundos y después de superar los 15 GB copiados. Un SSD de buena calidad con memoria TLC y buena gestión térmica mantendrá un flujo estable (o una caída moderada y predecible al salir de la caché SLC), mientras que los modelos QLC muy baratos pueden desplomarse por debajo de 100 MB/s —más lento que un disco duro mecánico— a mitad de la transferencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas veces es seguro pasar CrystalDiskMark sin desgastar mi SSD?",
+      "answer": "Ejecutar una prueba estándar de 1 GiB con 3 o 5 pasadas escribe apenas entre 15 y 30 GB de datos en total. Dado que un SSD moderno de 1 TB suele tener una resistencia de 600 TBW (600.000 GB), pasar el test unas pocas veces al año para comprobar la salud o tras instalar el disco tiene un impacto prácticamente nulo en su vida útil."
+    },
+    {
+      "question": "¿Por qué mi SSD de 7.000 MB/s solo marca 3.500 MB/s en CrystalDiskMark?",
+      "answer": "Lo más probable es que tu placa base o portátil tenga esa ranura M.2 limitada a PCIe 3.0 x4 (cuyo límite físico ronda los 3.500 MB/s) en lugar de PCIe 4.0 x4. Comprueba el manual de tu placa base o usa HWiNFO64 para verificar si el enlace actual marca PCIe 3.0 x4 o PCIe 4.0 x4."
+    },
+    {
+      "question": "¿Sirve Blackmagic Disk Speed Test para medir el disco interno del Mac?",
+      "answer": "Sí, aunque por defecto apunta a la carpeta del usuario si tienes permisos de escritura en el volumen Macintosh HD. Solo asegúrate de tener al menos 20 GB libres antes de lanzar el modo Stress de 5 GB y recuerda que Blackmagic mide velocidades secuenciales, no lectura aleatoria 4K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

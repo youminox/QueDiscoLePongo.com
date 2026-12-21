@@ -1,0 +1,184 @@
+{
+  "id": 264,
+  "slug": "reparar-disco-externo-formato-raw-pide-formatear-sin-perder-datos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Disco Externo en Formato RAW ('Necesita Formatear'): Cómo Salvar Datos",
+  "metaDescription": "Qué NO hacer cuando Windows te pide formatear, cómo comprobar con `chkdsk` seguro y cuándo clonar primero los sectores antes de reparar.",
+  "primaryKeyword": "disco externo formato raw pide formatear solucion",
+  "secondaryKeywords": [
+    "disco externo formato raw pide formatear solucion paso a paso",
+    "disco externo formato raw pide formatear solucion espana latinoamerica",
+    "guia disco externo formato raw"
+  ],
+  "amazonBrandsModels": [
+    "WD Elements Portable",
+    "Sabrent EC-HD2B"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD / SSD Externo en Formato RAW",
+    "interfaceBus": "USB 3.0 / USB-C / SATA interno",
+    "compatibleSystems": "Windows 10 / Windows 11 / Recuperación Linux",
+    "keyAlert": "NUNCA pulses 'Formatear disco' si quieres recuperar tus archivos; tampoco ejecutes chkdsk /f si el disco tiene sectores dañados o hace ruidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando Windows muestra tu disco externo en formato RAW y pide formatearlo, significa que la tabla de particiones o el sistema de archivos (NTFS/exFAT) está dañado, pero tus archivos suelen seguir intactos en el disco. No aceptes formatear bajo ningún concepto: primero revisa la salud física S.M.A.R.T., extrae los datos o clona el disco a otra unidad limpia y solo entonces repara o formatea.",
+  "products": [
+    {
+      "name": "WD Elements Portable (2 TB – 5 TB)",
+      "badge": "Disco Destino para Salvar Archivos",
+      "bestFor": "Volcar los datos recuperados de un disco RAW antes de intentar repararlo",
+      "interfaceSpec": "USB 3.2 Gen 1 (5 Gbps)",
+      "speedReadWrite": "120 – 130 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Capacidad portátil suficiente para recibir una copia completa de rescate",
+        "Plug & Play en Windows y Mac (reformateable)",
+        "Bajo consumo por USB sin necesidad de enchufe adicional"
+      ],
+      "pros": [
+        "Económico por terabyte para tener una unidad destino limpia de emergencia",
+        "Fiable para guardar el volcado de archivos recuperados",
+        "Compacto para conservar una segunda copia de seguridad después del susto"
+      ],
+      "cons": [
+        "Usa grabación SMR en 4–5 TB (más lento en escrituras masivas continuas)",
+        "No incluye cifrado por hardware"
+      ],
+      "analysis": "La regla número uno ante un disco en formato RAW es no escribir nunca en el disco averiado. Necesitarás una unidad secundaria limpia con igual o mayor capacidad, como un WD Elements Portable, para volcar ahí todos los archivos rescatados antes de tocar las particiones.",
+      "queryES": "WD Elements Portable disco duro externo",
+      "queryUS": "WD Elements Portable external hard drive"
+    },
+    {
+      "name": "Sabrent EC-HD2B (Base Dual Clonadora)",
+      "badge": "Clonación Sector a Sector",
+      "bestFor": "Clonar discos internos o extraídos con sectores dañados sin pasar por Windows",
+      "interfaceSpec": "SATA III 2.5\"/3.5\" a USB 3.0 + Clonación offline",
+      "speedReadWrite": "Hasta 240 MB/s (según HDD/SSD)",
+      "priceRange": "38 € – 48 € / USD",
+      "keySpecs": [
+        "Permite clonar disco a disco sin ordenador o conectar dos unidades a la vez",
+        "Compatible con discos SATA de 2.5\" y 3.5\" de gran capacidad",
+        "Fuente de alimentación 12V incluida para máxima estabilidad eléctrica"
+      ],
+      "pros": [
+        "Evita que Windows bloquee la lectura al intentar montar un sistema de archivos corrupto",
+        "Útil después como base diaria de copias de seguridad",
+        "Sencilla de usar con LEDs de progreso de clonado"
+      ],
+      "cons": [
+        "Si un disco externo tiene el puerto USB soldado a la placa (como muchos 2.5\"), no podrás sacarlo a SATA",
+        "La clonación offline requiere que el disco destino sea igual o mayor que el origen"
+      ],
+      "analysis": "Si el disco que ha pasado a RAW es un HDD o SSD SATA montado en una carcasa desmontable, sacarlo de su caja y trabajar desde una base estable con fuente propia como la Sabrent EC-HD2B elimina fallos de cableado USB y facilita hacer un clon previo seguro.",
+      "queryES": "Sabrent EC-HD2B base clonadora",
+      "queryUS": "Sabrent EC-HD2B dual docking station"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-no-hacer-disco-raw",
+      "heading": "Qué NO debes hacer jamás cuando Windows te pide formatear",
+      "level": 2,
+      "paragraphs": [
+        "El mensaje 'Necesita formatear el disco en la unidad X: antes de poder usarlo' genera pánico y provoca el mayor error posible: hacer clic en 'Formatear disco'. Aunque un formateo rápido no borra físicamente todos los archivos de inmediato, sí sobrescribe metadatos clave del sistema de archivos y dificulta enormemente la recuperación de nombres de carpetas y estructura original.",
+        "El segundo error clásico es lanzar directamente el comando `chkdsk X: /f /r` sin comprobar antes el estado físico del disco. Si tu disco pasó a RAW por una simple desconexión brusca de USB, `chkdsk` puede arreglarlo; pero si pasó a RAW porque tiene sectores dañados o cabezales débiles, `chkdsk /f` forzará cientos de escrituras agresivas sobre una superficie dañada y puede rematar el disco por completo."
+      ],
+      "bullets": [
+        "NO pulses 'Formatear disco' bajo ninguna circunstancia.",
+        "NO ejecutes chkdsk /f si escuchas clics repetitivos, zumbidos raros o si CrystalDiskInfo marca 'Riesgo' o 'Malo'.",
+        "NO sigas guardando archivos ni instales programas de recuperación dentro del propio disco dañado."
+      ]
+    },
+    {
+      "id": "diagnostico-rapido-raw",
+      "heading": "Paso 1: Diagnóstico físico antes de tocar ningún archivo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de intentar reparar la partición o pasar un programa de recuperación, necesitas saber si el problema es puramente lógico (corrupción de software por desenchufar sin expulsar) o físico (sectores defectuosos o fallo mecánico). Descarga una herramienta gratuita de lectura S.M.A.R.T. como CrystalDiskInfo en tu PC y conecta el disco."
+      ],
+      "table": {
+        "caption": "Guía de actuación según los síntomas y el estado S.M.A.R.T. del disco RAW",
+        "headers": [
+          "Síntoma / Estado S.M.A.R.T.",
+          "Causa probable",
+          "Acción recomendada",
+          "Riesgo si usas chkdsk /f"
+        ],
+        "rows": [
+          [
+            "Estado 'Bueno' (Azul), sin ruidos",
+            "Desconexión USB brusca o fallo de Windows",
+            "Recuperar datos primero o probar chkdsk solo tras backup",
+            "Bajo-Medio (puede mover archivos a carpeta FOUND.000)"
+          ],
+          [
+            "Estado 'Riesgo' (Amarillo) con sectores reasignados/pendientes",
+            "Degradación física de platos o celdas NAND",
+            "Clonar sector a sector (ddrescue/HDDSuperClone) a disco nuevo",
+            "Alto: puede colgar el disco y perder carpetas enteras"
+          ],
+          [
+            "Clics mecánicos, no detecta capacidad real (0 MB)",
+            "Fallo de cabezales o firmware interno",
+            "Apagar de inmediato y acudir a laboratorio profesional",
+            "Crítico: destruye la superficie magnética"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "recuperar-datos-y-clonar",
+      "heading": "Paso 2: Cómo salvar tus archivos (y cuándo clonar primero)",
+      "level": 2,
+      "paragraphs": [
+        "Si el disco aparece con su capacidad correcta en el Administrador de discos de Windows (por ejemplo, 1.863 GB RAW) y no hace ruidos extraños, tus archivos siguen ahí. El camino más seguro es leer el disco en modo de solo lectura y volcar todo a otra unidad limpia (como un WD Elements Portable o el disco interno de tu PC si tienes espacio suficiente).",
+        "Programas especializados como TestDisk (gratuito, excelente para reconstruir tablas de particiones perdidas), DMDE, R-Studio o EaseUS/Disk Drill permiten escanear el disco RAW y copiar tus carpetas intactas al disco destino sin escribir ni un solo bit en el disco origen. Si CrystalDiskInfo mostró sectores pendientes en amarillo, no escanees directamente con software comercial en Windows: crea primero una imagen o clon sector a sector con `ddrescue` en Linux o HDDSuperClone saltando los bloques defectuosos."
+      ],
+      "callout": {
+        "label": "Truco del cable y puerto USB",
+        "text": "A veces un disco sano aparece como RAW simplemente por un cable USB defectuoso o un puerto frontal de torre con poco amperaje. Antes de entrar en pánico, prueba el disco en un puerto USB trasero conectado directamente a la placa base y, si es posible, con otro cable USB de calidad."
+      }
+    },
+    {
+      "id": "cuando-usar-chkdsk-y-reparar",
+      "heading": "Paso 3: Reparar la unidad una vez que tus datos están a salvo",
+      "level": 2,
+      "paragraphs": [
+        "Solo cuando ya hayas copiado tus fotos, documentos y proyectos importantes a un segundo disco seguro, puedes intentar reparar el sistema de archivos original. Si el formato anterior era NTFS y el estado S.M.A.R.T. es 'Bueno', abre el Símbolo del sistema (CMD) como Administrador y ejecuta primero una comprobación en solo lectura escribiendo `chkdsk X: /scan` (sustituyendo X por la letra de tu disco).",
+        "Si el sistema encuentra errores menores en el sector de arranque NTFS o en la tabla MFT, puedes probar `chkdsk X: /f` o directamente realizar un formateo completo (no rápido, si quieres que marque sectores dudosos) en NTFS o exFAT según uses Windows o Mac. Eso sí, si el disco tuvo sectores pendientes en amarillo, no vuelvas a confiarle información importante: úsalo únicamente para datos prescindibles o retíralo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué chkdsk dice 'El tipo de sistema de archivos es RAW. CHKDSK no está disponible para unidades RAW'?",
+      "answer": "Ese mensaje aparece cuando el daño en el sector de arranque de la partición es tan grave que Windows ni siquiera identifica si el disco era NTFS o FAT32/exFAT. En ese caso `chkdsk` no puede actuar; debes usar software de recuperación como TestDisk, DMDE o R-Studio para extraer los archivos a otro disco."
+    },
+    {
+      "question": "¿Si formateo por accidente un disco que estaba en RAW pierdo todo para siempre?",
+      "answer": "Si hiciste un formateo rápido y no copiaste archivos nuevos encima, todavía es posible recuperar gran parte de los datos mediante escaneo profundo (raw recovery) con herramientas como PhotoRec, DMDE o R-Studio. En cambio, un formateo completo en Windows sobrescribe los sectores con ceros y hace la recuperación imposible."
+    },
+    {
+      "question": "¿Por qué un disco externo pasa a formato RAW tan a menudo?",
+      "answer": "La causa número uno es desenchufar el cable USB o apagar una carcasa sin usar 'Quitar hardware de forma segura' mientras Windows tenía caché de escritura pendiente. La segunda causa es usar formato exFAT en discos muy grandes sin journaling, ya que exFAT es mucho más frágil ante cortes de luz que NTFS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

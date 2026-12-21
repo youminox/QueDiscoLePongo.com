@@ -1,0 +1,198 @@
+{
+  "id": 156,
+  "slug": "como-liberar-espacio-seguro-ssd-pequeno-windows-11",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Liberar de 20 a 60 GB Seguros en un SSD Principal Lleno",
+  "metaDescription": "Reduce o elimina `hiberfil.sys`, limpia `Windows.old`, ajusta puntos de restauración y depura WinSxS sin instalar programas limpiadores basura.",
+  "primaryKeyword": "como liberar espacio ssd lleno windows 11",
+  "secondaryKeywords": [
+    "como liberar espacio ssd lleno windows 11 paso a paso",
+    "como liberar espacio ssd lleno windows 11 espana latinoamerica",
+    "guia como liberar espacio ssd"
+  ],
+  "amazonBrandsModels": [
+    "Kingston NV3",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD NVMe M.2 / SATA 2.5\" (128 GB – 512 GB)",
+    "interfaceBus": "Windows 11 / Windows 10 (Nativo sin apps de terceros)",
+    "compatibleSystems": "PC de escritorio y laptops con unidad C: al límite",
+    "keyAlert": "Mantén siempre al menos un 15-20% de espacio libre en tu SSD para evitar caídas drásticas de escritura y desgaste prematuro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para recuperar entre 20 y 60 GB de forma segura en Windows 11 sin instalar limpiadores de terceros, actúa en cuatro puntos nativos: borra instalaciones previas (Windows.old) desde Configuración > Almacenamiento, reduce o desactiva el archivo de hibernación hiberfil.sys con powercfg, limita el espacio de Protección del sistema y depura la carpeta WinSxS mediante DISM.",
+  "products": [
+    {
+      "name": "Kingston NV3 PCIe 4.0 NVMe 1 TB",
+      "badge": "Actualización Económica Recomendada",
+      "bestFor": "Reemplazar SSD pequeños de 256 GB en laptops y PC modernos",
+      "interfaceSpec": "M.2 2280 · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "6.000 / 4.000 MB/s",
+      "priceRange": "58 € – 72 € / USD (1 TB)",
+      "keySpecs": [
+        "Formato M.2 2280 de una sola cara compatible con portátiles finos",
+        "Controladora eficiente de bajo consumo térmico y HMB",
+        "320 TBW de resistencia en el modelo de 1 TB y 3 años de garantía"
+      ],
+      "pros": [
+        "Solución definitiva cuando 256 GB ya no dan margen ni tras limpiar Windows",
+        "Precio muy ajustado para cuadruplicar la capacidad de un equipo básico"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada (usa HMB de la RAM del sistema)",
+        "Caché SLC dinámica más ajustada cuando supera el 75% de llenado"
+      ],
+      "analysis": "Si tu unidad C: es de 128 GB o 256 GB y necesitas limpiar espacio cada dos semanas, ninguna optimización de software sustituirá a un salto de capacidad. El Kingston NV3 de 1 TB es una de las opciones más equilibradas para clonar tu sistema actual y olvidarte de los avisos de disco lleno durante años, ofreciendo velocidades PCIe 4.0 sólidas y bajas temperaturas.",
+      "queryES": "Kingston NV3 1TB SSD M2",
+      "queryUS": "Kingston NV3 1TB NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580 1 TB",
+      "badge": "Alternativa de Alta Fiabilidad",
+      "bestFor": "Equipos de trabajo y laptops PCIe 3.0/4.0 que buscan consistencia",
+      "interfaceSpec": "M.2 2280 · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD (1 TB)",
+      "keySpecs": [
+        "Memoria NAND TLC de Western Digital con caché nCache 4.0",
+        "600 TBW de durabilidad en la versión de 1 TB y 5 años de garantía",
+        "Retrocompatible al 100% con ranuras M.2 PCIe 3.0 de portátiles antiguos"
+      ],
+      "pros": [
+        "Resistencia TBW muy alta (600 TBW) y 5 años de garantía oficial",
+        "Rendimiento muy estable en escrituras sostenidas sin calentarse"
+      ],
+      "cons": [
+        "No alcanza los 6.000–7.000 MB/s de modelos tope de gama",
+        "Suele costar unos euros más que el Kingston NV3"
+      ],
+      "analysis": "El WD Blue SN580 es un clásico para ampliar SSD pequeños en sobremesas y portátiles con Windows 11. Frente a alternativas más económicas, destaca por emplear memoria TLC duradera, ofrecer 600 TBW en 1 TB y mantener una respuesta ágil incluso cuando se copian archivos pesados de varias decenas de gigabytes.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-llenar-ssd",
+      "heading": "Por qué un SSD casi lleno se vuelve lento y se degrada antes",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro mecánico, un SSD necesita celdas libres para gestionar la nivelación de desgaste (wear leveling), la recolección de basura (garbage collection) y el comando TRIM. Cuando una unidad principal de 256 GB baja del 10% de espacio libre, la controladora se queda sin margen para usar parte de la memoria como caché rápida SLC.",
+        "El resultado práctico es inmediato: las actualizaciones de Windows 11 fallan por falta de espacio temporal, los programas tardan más en abrirse y la velocidad de escritura secuencial puede caer de 3.000 MB/s a menos de 150 MB/s. Recuperar entre 20 y 60 GB devuelve al SSD su fluidez original, pero conviene hacerlo usando exclusivamente herramientas integradas de Windows para no borrar archivos críticos ni romper el registro."
+      ],
+      "table": {
+        "caption": "Espacio recuperable estimado según cada limpieza segura en Windows 11",
+        "headers": [
+          "Elemento / Carpeta",
+          "Ubicación o Herramienta",
+          "Ahorro típico",
+          "Riesgo si se hace bien"
+        ],
+        "rows": [
+          [
+            "Windows.old y actualizaciones",
+            "Configuración > Almacenamiento > Recomendaciones",
+            "15 GB – 30 GB",
+            "Ninguno (pierdes vuelta a versión previa)"
+          ],
+          [
+            "Archivo hiberfil.sys",
+            "CMD Admin: powercfg /h off o /h /type reduced",
+            "6 GB – 24 GB",
+            "Ninguno en PC de escritorio"
+          ],
+          [
+            "Puntos de restauración",
+            "Propiedades del sistema > Protección del sistema",
+            "5 GB – 20 GB",
+            "Bajo (conservando el último punto)"
+          ],
+          [
+            "Almacén WinSxS",
+            "CMD Admin: dism /online /cleanup-image /startcomponentcleanup",
+            "3 GB – 10 GB",
+            "Ninguno (solo limpia copias obsoletas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpiar-windows-old-y-temporales",
+      "heading": "1. Elimina Windows.old y restos de Windows Update desde Configuración",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que Windows 11 instala una actualización anual importante (como el salto de 23H2 a 24H2), guarda una copia completa del sistema anterior en la carpeta C:\\Windows.old por si decides revertir el cambio en los primeros 10 días. Esa única carpeta suele ocupar entre 18 y 28 GB y nunca debe borrarse pulsando Suprimir en el Explorador de archivos.",
+        "Para eliminarla de forma limpia y segura, abre Configuración > Sistema > Almacenamiento > Recomendaciones de limpieza. Marca 'Instalaciones anteriores de Windows' y 'Limpieza de Windows Update', y pulsa Limpiar archivos. En pocos minutos recuperarás el bloque más grande de espacio sin tocar tus documentos ni aplicaciones."
+      ]
+    },
+    {
+      "id": "reducir-o-eliminar-hiberfil",
+      "heading": "2. Reduce o desactiva hiberfil.sys para liberar hasta 24 GB al instante",
+      "level": 2,
+      "paragraphs": [
+        "Windows reserva un archivo oculto en la raíz del disco llamado hiberfil.sys cuyo tamaño equivale aproximadamente al 40% o 75% de tu memoria RAM instalada. En un equipo con 16 GB o 32 GB de RAM, este archivo consume silenciosamente entre 6,4 GB y 24 GB de tu SSD aunque nunca uses el modo hibernar.",
+        "Si utilizas una PC de escritorio que apagas o suspendes normalmente, puedes desactivarlo por completo sin consecuencias. Abre el Símbolo del sistema (CMD) como administrador y ejecuta el comando correspondiente según tu tipo de equipo:"
+      ],
+      "bullets": [
+        "Para PC de escritorio (elimina el archivo al 100%): escribe `powercfg /h off` y pulsa Enter.",
+        "Para laptops donde usas Inicio rápido (reduce el archivo a la mitad sin perder arranque rápido): escribe `powercfg /h /type reduced` y pulsa Enter.",
+        "Si algún día quieres volver a activar la hibernación completa, basta con ejecutar `powercfg /h on`."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Desactivar la hibernación también desactiva el 'Inicio rápido' de Windows. En un SSD NVMe moderno la diferencia al encender es de apenas 1 o 2 segundos, y a cambio evitas estados de energía bloqueados tras actualizaciones."
+      }
+    },
+    {
+      "id": "puntos-restauracion-y-winsxs",
+      "heading": "3. Ajusta los puntos de restauración y depura el almacén WinSxS",
+      "level": 2,
+      "paragraphs": [
+        "La Protección del sistema puede acaparar sin que lo notes hasta el 10% o 15% de tu unidad C: almacenando instantáneas antiguas. Escribe 'Crear un punto de restauración' en el menú Inicio, selecciona tu disco C: y entra en Configurar. Reduce el slider de Uso máximo a un rango sensato de entre el 3% y el 5% (unos 8 a 12 GB en un SSD de 256 GB), o pulsa Eliminar y crea inmediatamente un único punto limpio nuevo.",
+        "Por último, la carpeta C:\\Windows\\WinSxS acumula versiones reemplazadas de bibliotecas del sistema. Nunca la borres manualmente. Abre CMD como administrador y ejecuta `dism.exe /Online /Cleanup-Image /StartComponentCleanup`. Si quieres ir un paso más allá y no planeas desinstalar actualizaciones pasadas, añade `/ResetBase` al final del comando para compactar varios gigabytes adicionales de forma oficial."
+      ]
+    },
+    {
+      "id": "trasladar-carpetas-y-limpiar-apps",
+      "heading": "4. Mueve descargas, caché de juegos y carpetas pesadas sin romper rutas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu PC tiene un segundo disco duro o un segundo SSD, no arrastres las carpetas de usuario a mano. Haz clic derecho sobre Descargas, Documentos o Vídeos, entra en Propiedades > Ubicación > Mover y apunta a tu unidad secundaria. Windows actualizará todas las referencias del sistema automáticamente.",
+        "También conviene revisar la caché de herramientas que crecen sin límite: la carpeta de descargas de Steam o Epic Games, los archivos temporales de renderizado de DaVinci Resolve o Premiere, y las imágenes antiguas de Docker o máquinas virtuales en WSL2 (ext4.vhdx), que a menudo ocupan más de 30 GB olvidados en AppData."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro usar programas como CCleaner o limpiadores gratuitos en un SSD con Windows 11?",
+      "answer": "No es recomendable. La mayoría de limpiadores gratuitos muestran publicidad agresiva, instalan procesos en segundo plano innecesarios y a veces borran entradas del registro o cachés útiles que obligan a Windows a regenerar archivos, consumiendo escrituras innecesarias en el SSD. Sensor de almacenamiento y DISM hacen mejor trabajo de forma nativa."
+    },
+    {
+      "question": "¿Debo desfragmentar mi SSD si está muy lleno para ganar velocidad?",
+      "answer": "Jamás desfragmentes un SSD como si fuera un disco duro mecánico, ya que genera miles de escrituras inútiles que reducen la vida útil de las celdas NAND. Windows 11 detecta automáticamente los SSD y, en la herramienta 'Optimizar unidades', ejecuta únicamente el comando TRIM una vez por semana."
+    },
+    {
+      "question": "¿Qué hago si tras limpiar todo mi SSD de 128 GB o 256 GB sigue por encima del 85%?",
+      "answer": "A ese nivel de ocupación te estás quedando sin margen físico real para aplicaciones modernas y actualizaciones de Windows. La solución más práctica y definitiva es adquirir un SSD M.2 NVMe o SATA de 1 TB y clonar tu sistema actual sin reinstalar nada ni perder archivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

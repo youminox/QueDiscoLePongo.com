@@ -1,0 +1,191 @@
+{
+  "id": 234,
+  "slug": "reutilizar-ssd-m2-2230-sobrante-steam-deck-como-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Cómo Reutilizar el SSD 2230 que Sobró de tu Steam Deck o ROG Ally",
+  "metaDescription": "Convierte el antiguo disco de 256 GB o 512 GB en un super-pendrive USB-C de 1.000 MB/s con una mini carcasa 2230.",
+  "primaryKeyword": "reutilizar ssd 2230 steam deck carcasa usb",
+  "secondaryKeywords": [
+    "reutilizar ssd 2230 steam deck carcasa usb paso a paso",
+    "reutilizar ssd 2230 steam deck carcasa usb espana latinoamerica",
+    "guia reutilizar ssd 2230 steam"
+  ],
+  "amazonBrandsModels": [
+    "Sharge Disk M.2 2230",
+    "UGREEN CM559 10Gbps"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 NVMe (22 × 30 mm)",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) a NVMe",
+    "compatibleSystems": "PC Windows, Mac, Linux, Android, Steam Deck",
+    "keyAlert": "El SSD de Steam Deck trae 8 particiones Linux invisibles en Windows; usa 'diskpart clean' o Utilidad de Discos para recuperar el 100 % del espacio."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reutilizar el SSD M.2 2230 que sobró tras ampliar tu Steam Deck o ROG Ally, introdúcelo en una carcasa externa USB-C NVMe de 10 Gbps (como una mini carcasa 2230 dedicada o una universal UGREEN CM559), coloca su almohadilla térmica y borra por completo las particiones originales de SteamOS o Windows para formatearlo en exFAT como un pendrive ultrarrápido de hasta 1.000 MB/s.",
+  "products": [
+    {
+      "name": "Sharge Disk M.2 2230",
+      "badge": "Mini Carcasa 2230",
+      "bestFor": "Llevar el SSD 2230 como un auténtico llavero o super-pendrive compacto",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) · Solo M.2 2230 NVMe",
+      "speedReadWrite": "1.000 / 950 MB/s",
+      "priceRange": "45 € – 55 € / USD",
+      "keySpecs": [
+        "Tamaño diminuto diseñado exclusivamente para discos cortos 2230",
+        "Ventilador activo integrado de 13.000 RPM para evitar sobrecalentamientos",
+        "Conector USB-C directo (según versión) y funda de silicona protectora"
+      ],
+      "pros": [
+        "Aprovecha el formato miniatura 2230 sin abultar en el bolsillo",
+        "Mantiene temperaturas estables al copiar decenas de gigabytes seguidos",
+        "Ideal también para usar el disco reciclado con móviles Android o iPhone"
+      ],
+      "cons": [
+        "Precio más alto que una carcasa de aluminio estándar",
+        "No admite discos largos 2280 si en el futuro cambias de SSD"
+      ],
+      "analysis": "La Sharge Disk está pensada específicamente para no desperdiciar la mayor virtud del SSD que sacaste de tu Steam Deck o ROG Ally: su tamaño minúsculo de 22 × 30 mm. En lugar de meter una placa diminuta dentro de una carcasa larga de 10 centímetros medio vacía, aquí obtienes una unidad del tamaño de una caja de cerillas con ventilador activo y funda protectora. En pruebas por USB 3.2 Gen 2 alcanza los 1.000 MB/s reales de forma sostenida.",
+      "queryES": "Sharge Disk M.2 2230",
+      "queryUS": "Sharge Disk M.2 2230 NVMe enclosure"
+    },
+    {
+      "name": "UGREEN CM559 10Gbps",
+      "badge": "Económica y Universal",
+      "bestFor": "Quienes buscan gastar lo mínimo con soporte futuro para cualquier M.2",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) · NVMe y SATA (2230/2242/2260/2280)",
+      "speedReadWrite": "1.000 / 950 MB/s",
+      "priceRange": "19 € – 26 € / USD",
+      "keySpecs": [
+        "Compatible con todos los largos M.2 (2230, 2242, 2260 y 2280)",
+        "Cuerpo de aluminio con disipación pasiva y fijación sin herramientas",
+        "Controladora Realtek RTL9210B compatible con discos NVMe y SATA"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que las carcasas dedicadas 2230",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A de buena calidad",
+        "Te servirá mañana si quieres reciclar un SSD 2280 de portátil o PC"
+      ],
+      "cons": [
+        "Es más larga (12 cm) de lo necesario para un SSD 2230, quedando espacio vacío dentro",
+        "El cierre de goma de fijación debe encajar bien en el orificio 2230"
+      ],
+      "analysis": "Si tu objetivo es gastar poco para darle una segunda vida al SSD de 256 GB o 512 GB de tu consola portátil, la UGREEN CM559 es una apuesta segura. Aunque está diseñada para alojar hasta discos largos 2280, su bandeja interior tiene el anclaje específico para el formato 2230 y el chasis de aluminio actúa como disipador pasivo junto con la almohadilla térmica incluida. Por unos 20 euros conviertes un componente olvidado en un disco externo fiable y diez veces más rápido que un pendrive convencional.",
+      "queryES": "UGREEN carcasa M.2 NVMe CM559",
+      "queryUS": "UGREEN M.2 NVMe SSD enclosure CM559"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-tipo-de-ssd-sale-de-steam-deck-y-rog-ally",
+      "heading": "Qué disco sale exactamente de tu Steam Deck, ROG Ally o Surface",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar la carcasa equivocada conviene saber qué módulo tienes en la mano. Tanto la Steam Deck LCD/OLED (en versiones de 256 GB, 512 GB y 1 TB) como la ASUS ROG Ally (modelo Z1 / Z1 Extreme) y las Microsoft Surface utilizan unidades SSD M.2 2230 con protocolo NVMe PCIe 3.0 o 4.0 y conector tipo M-Key. Su tamaño es de apenas 22 milímetros de ancho por 30 de largo.",
+        "¿Y qué pasa si tu Steam Deck era la versión LCD original de 64 GB? Aunque Valve comercializaba ese modelo como almacenamiento eMMC, físicamente también viene montado en una tarjetita M.2 2230 con protocolo PCIe NVMe de una sola línea. Eso significa que funciona igualmente dentro de cualquier carcasa USB-C NVMe (no compres una carcasa exclusiva para M.2 SATA), aunque sus velocidades reales rondarán los 250–300 MB/s en lugar de los 1.000 MB/s de los modelos de 256 GB o 512 GB."
+      ],
+      "bullets": [
+        "Protocolo correcto: busca siempre carcasas que indiquen 'M.2 NVMe' o 'Dual NVMe/SATA'.",
+        "Las carcasas exclusivas 'M.2 SATA (B+M Key)' NO reconocerán el SSD de tu Steam Deck ni de tu ROG Ally.",
+        "La ASUS ROG Ally X (modelo negro de batería grande) usa tamaño 2280 estándar, no 2230."
+      ]
+    },
+    {
+      "id": "carcasa-mini-2230-vs-universal-2280",
+      "heading": "Carcasa dedicada 2230 frente a carcasa universal 2280: cuál te conviene",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de elegir carcasa en Amazon tienes dos caminos claros. El primero es comprar una mini carcasa exclusiva para 2230 (como la Sharge Disk o modelos compactos de Sabrent y Dockcase). Son diminutas, caben en el bolsillo pequeño del pantalón y ofrecen un aspecto de super-pendrive USB-C muy limpio. A cambio, suelen costar entre 35 y 55 euros y no te servirán si algún día quieres aprovechar un SSD largo de PC.",
+        "El segundo camino es elegir una carcasa universal compatible con los cuatro largos estándar (2230, 2242, 2260 y 2280), como la UGREEN CM559. Cuestan alrededor de 20 euros, disipan muy bien gracias a su cuerpo largo de aluminio y admiten tanto NVMe como SATA. Aunque por dentro quede medio espacio vacío al usar un 2230, en rendimiento real funcionan exactamente igual a 10 Gbps (unos 1.000 MB/s)."
+      ],
+      "table": {
+        "caption": "Comparativa entre mini carcasas 2230 y carcasas universales M.2",
+        "headers": [
+          "Característica",
+          "Mini Carcasa 2230 (ej. Sharge Disk)",
+          "Carcasa Universal 2230–2280 (ej. UGREEN CM559)"
+        ],
+        "rows": [
+          [
+            "Tamaño aproximado",
+            "Ultracompacto (~4–5 cm)",
+            "Estándar (~11–12 cm)"
+          ],
+          [
+            "Precio habitual",
+            "35 € – 55 € / USD",
+            "18 € – 28 € / USD"
+          ],
+          [
+            "Velocidad máxima USB 3.2 Gen 2",
+            "~1.000 MB/s",
+            "~1.000 MB/s"
+          ],
+          [
+            "Reutilizable con SSDs de PC (2280)",
+            "No",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-montaje-y-como-borrar-particiones-steamos",
+      "heading": "Montaje paso a paso y cómo limpiar las 8 particiones ocultas de SteamOS",
+      "level": 2,
+      "paragraphs": [
+        "Montar el SSD en la carcasa lleva menos de dos minutos: abre la tapa, inserta la placa 2230 en ángulo de 20 grados dentro de la ranura M.2 hasta que no se vean los contactos dorados, presiona suavemente hacia abajo y fíjala con el tope de goma o tornillo en el agujero marcado como '2230'. Pega la almohadilla térmica de silicona encima del chip controlador y de la memoria NAND para que haga contacto con la tapa metálica de la carcasa.",
+        "Al enchufarlo por primera vez a tu PC con Windows notarás algo desconcertante: en 'Este equipo' pueden aparecer varias unidades pequeñas o incluso no aparecer ninguna letra de unidad con el tamaño completo. Esto ocurre porque SteamOS crea alrededor de ocho particiones Linux (EFI, rootfs A/B, var, home en ext4/btrfs) que Windows no sabe leer. La forma más limpia de recuperar el 100 % de la capacidad es borrar la tabla de particiones por completo."
+      ],
+      "bullets": [
+        "En Windows: abre el símbolo del sistema (CMD) como administrador, escribe 'diskpart', luego 'list disk', selecciona tu disco externo con 'select disk X' (¡verifica el tamaño para no equivocarte de disco!) y ejecuta 'clean'. Después crea un volumen nuevo en exFAT desde Administración de discos.",
+        "En Mac: abre Utilidad de Discos, pulsa 'Visualización > Mostrar todos los dispositivos', selecciona la raíz física del disco externo (no solo una partición) y pulsa 'Borrar' eligiendo formato exFAT o APFS.",
+        "En Linux o SteamOS: usa GParted o KDE Partition Manager para crear una nueva tabla de particiones GPT y formatear en exFAT."
+      ],
+      "callout": {
+        "label": "Precaución con Diskpart",
+        "text": "Antes de ejecutar el comando 'clean' en diskpart, comprueba dos veces el número de disco comparando su tamaño (256 GB o 512 GB) con 'list disk'. El comando borra todo al instante sin pedir confirmación."
+      }
+    },
+    {
+      "id": "mejores-usos-para-tu-nuevo-super-pendrive",
+      "heading": "4 usos prácticos para tu nuevo SSD USB-C de 1.000 MB/s",
+      "level": 2,
+      "paragraphs": [
+        "Un pendrive USB tradicional barato suele copiar archivos grandes a apenas 20 o 40 MB/s tras los primeros segundos. Tu antiguo SSD 2230 de 256 GB o 512 GB en una carcasa de 10 Gbps multiplica por veinte esa velocidad y ofrece una resistencia a escrituras muy superior.",
+        "Puedes aprovecharlo como unidad portátil de intercambio entre PC y Mac (en exFAT), como disco de caché temporal (scratch disk) para editar vídeo 4K en DaVinci Resolve o Premiere en un portátil con poco espacio, o incluso instalar en él Ventoy con múltiples imágenes ISO de Windows, Linux y herramientas de rescate técnico que arrancan en cuestión de segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar el SSD 2230 en la propia Steam Deck como disco de juegos externo?",
+      "answer": "Sí. Si lo formateas en ext4 desde el Modo Escritorio de la Steam Deck (con KDE Partition Manager) o en exFAT, puedes conectarlo al dock USB-C de la consola y usarlo como biblioteca secundaria de juegos, con tiempos de carga casi idénticos a los del almacenamiento interno."
+    },
+    {
+      "question": "¿El SSD 2230 se calienta mucho dentro de una carcasa USB?",
+      "answer": "Los chips NVMe generan calor al copiar archivos de decenas de gigabytes seguidos. Si la carcasa es de aluminio (como la UGREEN CM559) y colocaste bien la almohadilla térmica incluida, es normal que la carcasa exterior se note tibia o caliente al tacto: eso indica que está evacuando el calor correctamente."
+    },
+    {
+      "question": "¿Sirve el SSD de 256 GB de una Steam Deck para grabar ProRes en iPhone 15 o 16 Pro?",
+      "answer": "Técnicamente funciona si lo formateas en exFAT y usas una carcasa eficiente por debajo de 4,5 W, pero con 256 GB de capacidad apenas tendrás espacio para unos 15–20 minutos de ProRes 4K 60 fps, y los modelos de 256 GB de fábrica suelen tener memorias más lentas en escritura sostenida que los de 1 TB o 2 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

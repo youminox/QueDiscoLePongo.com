@@ -1,0 +1,193 @@
+{
+  "id": 176,
+  "slug": "que-es-thermal-throttling-ssd-m2-temperatura-segura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Temperatura Normal de un SSD M.2 NVMe y Cómo Evitar Throttling",
+  "metaDescription": "Rangos térmicos seguros en reposo y carga (40–65 °C), a partir de qué temperatura se frena el controlador y soluciones prácticas.",
+  "primaryKeyword": "temperatura normal ssd nvme thermal throttling",
+  "secondaryKeywords": [
+    "temperatura normal ssd nvme thermal throttling paso a paso",
+    "temperatura normal ssd nvme thermal throttling espana latinoamerica",
+    "guia temperatura normal ssd nvme"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "Thermalright HR-09 2280"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / 2230 NVMe",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 x4 NVMe",
+    "compatibleSystems": "PC de escritorio, Laptops, PS5, Carcasas USB4",
+    "keyAlert": "La mayoría de controladoras NVMe aplican thermal throttling entre los 70 °C y 80 °C; la memoria NAND prefiere operar entre 40 °C y 65 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura normal de un SSD M.2 NVMe oscila entre 35 °C y 50 °C en reposo y entre 50 °C y 68 °C bajo carga de juegos o transferencias. Cuando la controladora alcanza su umbral crítico —habitualmente entre 70 °C y 80 °C según el modelo— activa el thermal throttling, reduciendo drásticamente las velocidades de lectura y escritura para evitar daños físicos.",
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Disipador Perfil Bajo con Heatpipe",
+      "bestFor": "PC de escritorio sin disipador en placa base y ranura de expansión M.2 de PlayStation 5",
+      "interfaceSpec": "Aluminio anodizado negro + 1 heatpipe de cobre + pads térmicos",
+      "speedReadWrite": "Reduce entre 12 °C y 22 °C en carga sostenida",
+      "priceRange": "14 € – 19 € / $15 – $20 USD",
+      "keySpecs": [
+        "Compatible con SSD M.2 2280 de una cara y doble cara",
+        "Altura total de 10 mm apta para bahía PS5 y debajo de tarjetas gráficas",
+        "Incluye dos almohadillas térmicas de conductividad equilibrada"
+      ],
+      "pros": [
+        "Cabe dentro de la PlayStation 5 permitiendo cerrar la tapa metálica sin problemas",
+        "El tubo de calor (heatpipe) reparte mejor la temperatura del controlador hacia las aletas"
+      ],
+      "cons": [
+        "No es compatible con laptops ultradelgadas por su grosor de 10 mm",
+        "Requiere retirar pegatinas gruesas si bloquean el contacto del pad"
+      ],
+      "analysis": "El be quiet! MC1 Pro es una solución económica y sumamente efectiva cuando tu placa base carece de escudo térmico M.2 o cuando instalas un SSD PCIe 4.0 de alto rendimiento en una PS5. Su diseño de doble cara sujeta el SSD mediante cuatro tornillos laterales, asegurando presión uniforme sobre el controlador sin doblar el PCB. En pruebas de copia continua de 100 GB, logra recortar la temperatura pico de la controladora entre 15 °C y 22 °C frente a un disco desnudo, evitando que entre en thermal throttling.",
+      "queryES": "be quiet MC1 Pro disipador M.2",
+      "queryUS": "be quiet MC1 Pro M.2 heatsink"
+    },
+    {
+      "name": "Thermalright HR-09 2280",
+      "badge": "Disipador Torre Máxima Refrigeración",
+      "bestFor": "SSD PCIe 4.0 muy calurosos o PCIe 5.0 en PC de sobremesa con espacio libre sobre la ranura M.2",
+      "interfaceSpec": "Bloque de aletas de aluminio + heatpipe de 6 mm + pads de 14.8 W/mK",
+      "speedReadWrite": "Reduce entre 20 °C y 30 °C bajo estrés continuo",
+      "priceRange": "16 € – 24 € / $14 – $22 USD",
+      "keySpecs": [
+        "Altura de 45 mm (versión estándar) o 74 mm (versión Pro) para máxima disipación pasiva",
+        "Compatible con SSD M.2 2280 de una y doble cara",
+        "Almohadillas térmicas de alta conductividad térmica incluidas"
+      ],
+      "pros": [
+        "Capacidad térmica muy superior a los disipadores planos integrados en placas base medias",
+        "Ideal para exprimir SSD PCIe 5.0 de 12.000+ MB/s sin ventiladores ruidosos"
+      ],
+      "cons": [
+        "Por su altura (45 mm), no cabe debajo de una tarjeta gráfica ni en una PS5",
+        "Verifica siempre la altura libre respecto al disipador del procesador"
+      ],
+      "analysis": "Si utilizas la ranura M.2 superior de tu placa base —la que queda por encima de la tarjeta gráfica— y trabajas con edición de vídeo 4K/8K o SSD PCIe 5.0, el Thermalright HR-09 2280 ofrece un rendimiento térmico sobresaliente. Al contar con un radiador vertical de aletas atravesado por un heatpipe de cobre niquelado, aprovecha el flujo de aire de los ventiladores de la caja para mantener el controlador por debajo de los 55 °C incluso tras minutos de escritura secuencial al máximo.",
+      "queryES": "Thermalright HR-09 2280 disipador SSD",
+      "queryUS": "Thermalright HR-09 2280 M.2 heatsink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-thermal-throttling-ssd",
+      "heading": "Qué es el thermal throttling en un SSD M.2 NVMe y cómo funciona",
+      "level": 2,
+      "paragraphs": [
+        "El thermal throttling (estrangulamiento térmico) es un mecanismo de autoprotección integrado en el firmware de todo SSD NVMe moderno. Al igual que ocurre con un procesador o una tarjeta gráfica, la pequeña controladora de silicio que gestiona el tráfico PCIe consume varios vatios de energía concentrados en apenas un centímetro cuadrado. Cuando esa pieza supera cierto límite térmico, el firmware reduce deliberadamente las frecuencias y el número de operaciones por segundo para bajar el consumo y enfriar el chip.",
+        "Cuando el throttling se activa, un SSD PCIe 4.0 capaz de leer a 7.000 MB/s puede caer bruscamente a 1.500 MB/s o incluso a 400 MB/s en escrituras prolongadas. En un juego normal rara vez dura lo suficiente como para notarse, pero durante la descarga de parches pesados en Steam con internet de fibra, al descomprimir archivos gigantes o al renderizar vídeo, esos bajones se traducen en pausas repentinas y tiempos de espera frustrantes."
+      ]
+    },
+    {
+      "id": "rangos-temperatura-seguros",
+      "heading": "Tabla de temperaturas normales según la generación PCIe y el uso",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sensores que muestran programas como CrystalDiskInfo o HWiNFO64 miden lo mismo. La mayoría de SSD NVMe modernos reportan dos o tres lecturas: Temperatura Compuesta (una media ponderada), Temperatura de la Controladora (la más alta y crítica) y Temperatura de la Memoria NAND. Curiosamente, la memoria NAND flash tolera mal el frío extremo cuando está inactiva, y retiene mejor los electrones si opera tibia (entre 40 °C y 55 °C), mientras que la controladora es la que sufre si pasa de 70–75 °C."
+      ],
+      "table": {
+        "caption": "Rangos térmicos de referencia para SSD M.2 NVMe (Controladora / Sensor principal)",
+        "headers": [
+          "Generación / Tipo",
+          "Reposo normal",
+          "Carga típica (Gaming)",
+          "Inicio de Throttling",
+          "Zona de riesgo"
+        ],
+        "rows": [
+          [
+            "NVMe PCIe 3.0 x4",
+            "32 °C – 45 °C",
+            "45 °C – 62 °C",
+            "70 °C – 75 °C",
+            "> 80 °C"
+          ],
+          [
+            "NVMe PCIe 4.0 x4",
+            "38 °C – 52 °C",
+            "52 °C – 68 °C",
+            "72 °C – 80 °C",
+            "> 83 °C"
+          ],
+          [
+            "NVMe PCIe 5.0 x4",
+            "45 °C – 60 °C",
+            "60 °C – 75 °C",
+            "78 °C – 83 °C",
+            "> 85 °C"
+          ],
+          [
+            "M.2 en Laptop / Carcasa USB",
+            "40 °C – 54 °C",
+            "58 °C – 72 °C",
+            "70 °C – 78 °C",
+            "> 82 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-temperatura-paso-a-paso",
+      "heading": "Cómo comprobar si tu SSD sufre estrangulamiento térmico",
+      "level": 2,
+      "paragraphs": [
+        "Para salir de dudas en menos de cinco minutos, descarga una herramienta gratuita de monitorización como HWiNFO64 o CrystalDiskInfo en Windows (o smartmontools en Linux). Abre la sección de sensores de la unidad y fíjate especialmente en el valor 'Drive Temperature 2' o 'ASIC/Controller Temperature' si tu modelo desglosa sensores, ya que el sensor principal suele mostrar una cifra varios grados inferior al pico real del controlador.",
+        "A continuación, inicia una transferencia continua de un archivo de 40 GB o ejecuta una prueba secuencial repetida en CrystalDiskMark. Si observas que la temperatura trepa rápidamente por encima de 72–78 °C y, en ese preciso instante, la gráfica de velocidad en el Administrador de Tareas cae en picado en forma de dientes de sierra, tu unidad está entrando en thermal throttling."
+      ],
+      "bullets": [
+        "En CrystalDiskInfo, el icono cambia a amarillo o rojo al superar el umbral de advertencia del fabricante (normalmente 70 °C).",
+        "En PS5 no puedes ver la temperatura en pantalla, pero un SSD PCIe 4.0 sin disipador puede provocar cierres o caídas de rendimiento tras sesiones largas.",
+        "En carcasas externas USB 3.2 Gen 2x2 o USB4, es normal notar la carcasa de aluminio muy caliente al tacto (45–50 °C externos): significa que está transfiriendo el calor hacia afuera correctamente."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-evitar-calor",
+      "heading": "Soluciones prácticas para bajar la temperatura en PC, laptop y PS5",
+      "level": 2,
+      "paragraphs": [
+        "En un PC de escritorio, el primer paso es comprobar si el disipador metálico que incluye tu placa base tiene instalado su film protector plástico azul o transparente. Es uno de los errores de montaje más comunes: dejar ese plástico aislante atrapa el calor y empeora las temperaturas respecto a tener el disco al aire. Si tu placa no trae disipador, instalar uno dedicado de aluminio de 10 a 20 € como el be quiet! MC1 Pro reduce el pico térmico de inmediato.",
+        "En laptops y consolas portátiles como Steam Deck o ROG Ally, el espacio vertical impide usar disipadores altos. En esos casos, la mejor estrategia es aplicar una lámina térmica (thermal pad) fina de 0,5 mm o 1 mm que haga contacto suave entre el SSD y la tapa inferior metálica o el blindaje de cobre del equipo, o bien optar por unidades de bajo consumo con controladoras eficientes en 12 nm o 6 nm sin DRAM."
+      ],
+      "callout": {
+        "label": "Advertencia sobre las pegatinas",
+        "text": "Nunca arranques la etiqueta metálica del SSD si indica que anula la garantía, a menos que sea una pegatina de papel grueso. La mayoría de etiquetas modernas de marcas como Samsung o WD integran una fina lámina de cobre que ayuda a repartir el calor hacia el pad térmico."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso que mi SSD M.2 NVMe llegue a 65 °C jugando?",
+      "answer": "No, 65 °C bajo carga de juegos o transferencias está completamente dentro del rango seguro de operación para un SSD NVMe PCIe 3.0 o 4.0. Solo debes preocuparte y mejorar la refrigeración si supera de forma habitual los 75 °C y notas caídas de velocidad."
+    },
+    {
+      "question": "¿Puedo usar un SSD NVMe sin disipador en la ranura de expansión de PS5?",
+      "answer": "Sony exige oficialmente un mecanismo de refrigeración (disipador) en cualquier SSD M.2 instalado en la PlayStation 5. Aunque funcione sin él durante unos minutos, el espacio cerrado sin flujo de aire provocará thermal throttling y posibles errores de lectura en sesiones largas."
+    },
+    {
+      "question": "¿Sirve la pasta térmica normal de procesador para enfriar un SSD M.2?",
+      "answer": "No es recomendable usar pasta térmica líquida en un SSD M.2 porque los chips tienen distintas alturas (controladora, DRAM y NAND) y la pasta puede desbordarse sobre componentes expuestos. Usa siempre almohadillas térmicas (thermal pads) de silicona de 0,5 mm a 1,5 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

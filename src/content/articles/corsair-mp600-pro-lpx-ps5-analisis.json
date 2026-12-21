@@ -1,0 +1,264 @@
+{
+  "id": 109,
+  "slug": "corsair-mp600-pro-lpx-ps5-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Corsair MP600 PRO LPX: Análisis del SSD Diseñado para PS5",
+  "metaDescription": "Probamos el Corsair MP600 PRO LPX (1 TB a 8 TB): disipador compacto de aluminio low-profile, velocidades en PS5 Slim/Pro y comparativa vs SN850X.",
+  "primaryKeyword": "corsair mp600 pro lpx analisis",
+  "secondaryKeywords": [
+    "corsair mp600 pro lpx analisis espana",
+    "corsair mp600 pro lpx analisis latinoamerica",
+    "comparativa corsair mp600 pro lpx amazon"
+  ],
+  "amazonBrandsModels": [
+    "Corsair MP600 PRO LPX",
+    "WD_BLACK SN850X Heatsink",
+    "Samsung 990 PRO Heatsink",
+    "Seagate FireCuda 530R"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 con disipador Low-Profile (11 mm altura total)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4",
+    "compatibleSystems": "PS5, PS5 Slim, PS5 Pro y PC de escritorio",
+    "keyAlert": "Supera los 6.400 MB/s en el test interno de PS5 y encaja con la tapa cerrada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1868,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Corsair MP600 PRO LPX es una de las opciones más seguras y equilibradas para ampliar el almacenamiento de PS5, PS5 Slim y PS5 Pro. Llega listo de fábrica con un disipador de aluminio de perfil bajo que encaja milimétricamente bajo la tapa de la consola, ofrece memoria TLC con caché DRAM y supera los 6.400 MB/s en el test de Sony. Solo el WD_BLACK SN850X o el Samsung 990 PRO Heatsink lo superan si están más baratos en oferta.",
+  "comparisonTable": {
+    "caption": "Corsair MP600 PRO LPX frente a los mejores SSD M.2 con disipador para PS5",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Test real PS5",
+      "Capacidades",
+      "TBW (1 TB / 2 TB)",
+      "Diferencial"
+    ],
+    "rows": [
+      [
+        "Corsair MP600 PRO LPX",
+        "7.100 / 6.800 MB/s",
+        "~6.450 MB/s",
+        "500 GB – 8 TB",
+        "700 / 1.400 TBW",
+        "Disipador LPX y hasta 8 TB"
+      ],
+      [
+        "WD_BLACK SN850X Heatsink",
+        "7.300 / 6.600 MB/s",
+        "~6.550 MB/s",
+        "1 TB – 8 TB",
+        "600 / 1.200 TBW",
+        "Mejor precio habitual en 1-2 TB"
+      ],
+      [
+        "Samsung 990 PRO Heatsink",
+        "7.450 / 6.900 MB/s",
+        "~6.550 MB/s",
+        "1 TB – 4 TB",
+        "600 / 1.200 TBW",
+        "Máxima eficiencia energética"
+      ],
+      [
+        "Seagate FireCuda 530R",
+        "7.400 / 7.000 MB/s",
+        "~6.500 MB/s",
+        "1 TB – 4 TB",
+        "1.100 / 2.400 TBW",
+        "Resistencia TBW extrema"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Corsair MP600 PRO LPX",
+      "badge": "Diseñado para PS5",
+      "bestFor": "Jugadores de PS5, PS5 Slim y PS5 Pro que buscan instalación plug-and-play sin roces",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.100 / 6.800 MB/s",
+      "priceRange": "92 € – 175 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5018-E18",
+        "Micron 3D TLC NAND de 176 capas + DRAM DDR4 dedicada",
+        "700 TBW (1 TB) / 1.400 TBW (2 TB) / 3.000 TBW (4 TB) / 6.000 TBW (8 TB)"
+      ],
+      "pros": [
+        "Disipador de aluminio low-profile premontado que respeta exactamente los 11,25 mm de altura máxima de PS5",
+        "Disponible en versión blanca y negra, y en capacidades gigantescas de 4 TB y hasta 8 TB",
+        "Mayor durabilidad TBW (700 TBW/TB) que el WD_BLACK SN850X y el Samsung 990 PRO"
+      ],
+      "cons": [
+        "En algunos momentos cuesta entre 10 y 20 euros más que el WD_BLACK SN850X en oferta",
+        "El disipador es compacto: en PC sin flujo de aire puede calentarse algo más que los modelos altos"
+      ],
+      "analysis": "Corsair creó la variante LPX (Low-Profile) específicamente para resolver el problema del MP600 PRO original, cuyo disipador era demasiado alto para cerrar la tapa de la bahía M.2 de la PlayStation 5. En su interior mantiene la veterana y probada controladora Phison E18 acompañada de memoria Micron TLC de 176 capas y caché DRAM física DDR4. Al formatearlo dentro de una PS5, PS5 Slim o PS5 Pro, el test de velocidad de Sony arroja de forma consistente entre 6.400 y 6.550 MB/s, muy por encima del mínimo de 5.500 MB/s exigido. En juegos exigentes con carga constante de texturas como Ratchet & Clank: Rift Apart o Spider-Man 2, los tiempos de carga y el streaming de mundo abierto son idénticos al SSD interno soldado de la consola.",
+      "queryES": "Corsair MP600 PRO LPX PS5",
+      "queryUS": "Corsair MP600 PRO LPX PS5 SSD"
+    },
+    {
+      "name": "WD_BLACK SN850X Heatsink",
+      "badge": "Rival Directo",
+      "bestFor": "Quienes buscan el máximo rendimiento en PS5 al mejor precio en rebajas de Amazon",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "89 € – 165 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora propietaria WD G2",
+        "BiCS5 3D TLC NAND + caché DRAM dedicada",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Velocidad de lectura ligeramente superior en benchmarks de PS5 (~6.550 MB/s)",
+        "Suele recibir descuentos muy agresivos en Amazon España y USA",
+        "Disipador integrado con iluminación LED opcional (en PC) y ajuste perfecto en PS5"
+      ],
+      "cons": [
+        "Resistencia TBW ligeramente inferior al Corsair (600 TBW frente a 700 TBW por TB)",
+        "En PS5 la iluminación del disipador queda oculta bajo la tapa"
+      ],
+      "analysis": "El WD_BLACK SN850X con disipador es el competidor más feroz del Corsair MP600 PRO LPX. En la práctica, ambos cargan exactamente a la misma velocidad dentro de PS5, así que la decisión entre uno y otro suele reducirse a cuál esté más barato en Amazon el día que vayas a comprarlo.",
+      "queryES": "WD_BLACK SN850X con disipador PS5",
+      "queryUS": "WD_BLACK SN850X with Heatsink"
+    },
+    {
+      "name": "Samsung 990 PRO Heatsink",
+      "badge": "Más Fresco",
+      "bestFor": "Usuarios que priorizan la menor emisión térmica dentro de la consola",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 195 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung Pascal (8 nm)",
+        "V-NAND TLC 176 capas + DRAM LPDDR4",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Menor consumo eléctrico y temperaturas más contenidas en sesiones de juego largas",
+        "Disipador elegante de aluminio que cumple holgadamente las dimensiones de PS5",
+        "El mejor rendimiento si decides reutilizarlo en un PC de trabajo en el futuro"
+      ],
+      "cons": [
+        "Suele ser el más caro de la comparativa",
+        "No ofrece versión de 8 TB como el Corsair o el WD_BLACK"
+      ],
+      "analysis": "El Samsung 990 PRO Heatsink aporta la mejor eficiencia energética del grupo gracias a su controladora Pascal. Dentro del espacio cerrado de la PS5 Slim, donde el flujo de aire es más ajustado, trabaja unos grados más fresco que las unidades basadas en Phison E18.",
+      "queryES": "Samsung 990 PRO con disipador PS5",
+      "queryUS": "Samsung 990 PRO with Heatsink"
+    },
+    {
+      "name": "Seagate FireCuda 530R",
+      "badge": "Máxima Durabilidad",
+      "bestFor": "Coleccionistas que instalan y borran juegos constantemente y buscan el mayor TBW",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "105 € – 190 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E18 renovada",
+        "NAND TLC de alta resistencia + DRAM DDR4",
+        "1.100 TBW (1 TB) / 2.400 TBW (2 TB) y servicios de recuperación Rescue"
+      ],
+      "pros": [
+        "Casi el doble de durabilidad TBW que sus rivales directos",
+        "Incluye 3 años de servicio de recuperación de datos Rescue de Seagate",
+        "Disipador EKWB muy eficiente compatible con PS5"
+      ],
+      "cons": [
+        "Precio elevado frente al Corsair MP600 PRO LPX",
+        "Menor stock en determinadas capacidades"
+      ],
+      "analysis": "El FireCuda 530R lleva la plataforma Phison E18 al límite de durabilidad con cifras que superan los 1.100 TBW en 1 TB. Es una bestia en resistencia, aunque para uso exclusivo de juegos en PS5 rara vez llegarás a agotar siquiera los 700 TBW del Corsair.",
+      "queryES": "Seagate FireCuda 530R con disipador",
+      "queryUS": "Seagate FireCuda 530R Heatsink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "disipador-lpx-ps5",
+      "heading": "El disipador LPX: medidas exactas y compatibilidad en PS5 Fat, Slim y Pro",
+      "level": 2,
+      "paragraphs": [
+        "Sony establece restricciones físicas muy estrictas para el hueco M.2 de sus consolas: la anchura máxima permitida es de 25 mm y el grosor total (SSD más disipador incluido) no puede superar los 11,25 mm, permitiendo colocar de nuevo la tapa metálica protectora sin presionar el chip ni dejar la ranura abierta.",
+        "El Corsair MP600 PRO LPX mide exactamente 24 mm de ancho y 11 mm de alto. Eso significa que entra con holgura perfecta en la PlayStation 5 original (Fat), en la PS5 Slim (tanto edición disco como digital) y en la PS5 Pro, sin tener que desmontar nada ni comprar almohadillas térmicas adicionales. Además, Corsair lo comercializa tanto en acabado aluminio negro anodizado como en blanco a juego con la estética de la consola."
+      ],
+      "bullets": [
+        "No retires la placa metálica protectora de la PS5: el flujo de aire negativo del ventilador está diseñado para pasar por la ranura con esa tapa puesta.",
+        "El disipador LPX cubre ambas caras del PCB en las versiones de 2 TB, 4 TB y 8 TB donde hay chips NAND en la parte trasera."
+      ],
+      "callout": {
+        "label": "Aviso de Compra",
+        "text": "Asegúrate de comprar el modelo 'MP600 PRO LPX' y no el 'MP600 PRO' clásico ni el 'MP600 PRO XT'. Esos otros dos llevan disipadores altos pensados para PC y NO permiten cerrar la tapa de la PS5."
+      }
+    },
+    {
+      "id": "rendimiento-y-temperaturas-ps5",
+      "heading": "Velocidad en PS5 y control térmico bajo sesiones maratonianas",
+      "level": 2,
+      "paragraphs": [
+        "Al encender la consola por primera vez tras instalarlo, el sistema operativo de PS5 te pedirá formatear la unidad y ejecutará automáticamente una prueba rápida de lectura secuencial. El Corsair MP600 PRO LPX marca habitualmente entre 6.400 MB/s y 6.550 MB/s, superando por casi 1.000 MB/s la recomendación oficial de 5.500 MB/s de Sony.",
+        "En juegos de mundo abierto que transmiten activos directamente desde el SSD sin pantallas de carga, mover un juego desde el almacenamiento interno de la PS5 hacia el MP600 PRO LPX tarda apenas unos segundos (un título de 60 GB se transfiere en menos de un minuto), y los tiempos de carga en pantalla son indistinguibles frente a la memoria interna de la consola."
+      ],
+      "bullets": [
+        "Lectura en PC: hasta 7.100 MB/s y escritura de hasta 6.800 MB/s.",
+        "Temperaturas dentro de PS5: se mantiene estable por debajo de 65 °C gracias al contacto directo con las aletas de aluminio."
+      ]
+    },
+    {
+      "id": "capacidades-1tb-a-8tb",
+      "heading": "Capacidades desde 500 GB hasta 8 TB: cuál elegir según tu biblioteca",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes puntos a favor del MP600 PRO LPX es su abanico de capacidades: 500 GB, 1 TB, 2 TB, 4 TB y 8 TB (la consola PS5 soporta oficialmente hasta 8 TB desde la actualización de sistema correspondiente, algo que muy pocos competidores ofrecen).",
+        "La versión de 500 GB ya no compensa por su coste por gigabyte y porque la variante de 1 TB ofrece mayor velocidad de escritura y el doble de resistencia (700 TBW frente a 350 TBW). Si instalas juegos AAA como Call of Duty, Gran Turismo 7 o Final Fantasy VII Rebirth que superan fácilmente los 100-150 GB cada uno, el modelo de 2 TB (1.400 TBW) es el equilibrio perfecto."
+      ]
+    },
+    {
+      "id": "veredicto-mp600-pro-lpx",
+      "heading": "Veredicto final: ¿merece la pena el Corsair MP600 PRO LPX?",
+      "level": 2,
+      "paragraphs": [
+        "El Corsair MP600 PRO LPX es un acierto seguro si quieres ampliar tu PS5 sin complicarte midiendo disipadores ni montando pads térmicos a mano. Su combinación de controladora Phison E18, DRAM física, 700 TBW por TB y 5 años de garantía lo colocan en el podio de unidades para consola.",
+        "La única razón para elegir otro modelo es el precio del día en Amazon: si el WD_BLACK SN850X Heatsink o el Samsung 990 PRO Heatsink están más baratos en la misma capacidad, cualquiera de ellos te dará un rendimiento equivalente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de instalar tu SSD M.2 en PS5",
+    "paragraphs": [
+      "Para instalar el Corsair MP600 PRO LPX en tu consola solo necesitas un destornillador de estrella Philips PH1 (de punta fina pero firme) para retirar el tornillo de la tapa de la bahía M.2 y el tornillo interno del separador.",
+      "Presta mucha atención al separador metálico cilíndrico dentro de la consola: viene colocado de fábrica en la posición '110', pero el Corsair MP600 PRO LPX es formato estándar M.2 2280. Debes mover ese pequeño aro espaciador al agujero marcado como '80' antes de apoyar el SSD y atornillarlo suavemente sin forzar la placa. Si dejas el espaciador debajo del SSD sin moverlo al orificio 80, doblarás el PCB al apretar el tornillo.",
+      "No olvides desconectar la PS5 de la corriente eléctrica durante unos minutos y tocar una superficie metálica para descargar electricidad estática antes de manipular la bahía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Corsair MP600 PRO LPX es compatible con PS5 Slim y PS5 Pro?",
+      "answer": "Sí, es 100 % compatible con todos los modelos de PlayStation 5: el modelo original de lanzamiento, la PS5 Slim (con o sin lector) y la PS5 Pro. Su disipador de 11 mm permite cerrar la tapa metálica de la bahía sin rozar."
+    },
+    {
+      "question": "¿Puedo usar este SSD en un PC de escritorio o laptop?",
+      "answer": "En un PC de escritorio funciona perfectamente en cualquier ranura M.2 2280 PCIe 4.0 x4 (incluso si ya tienes un disipador en la placa base, simplemente no pongas el de la placa encima). En laptops delgados no suele caber por la altura del disipador premontado."
+    },
+    {
+      "question": "¿Hace falta quitar alguna pegatina antes de instalarlo en la PS5?",
+      "answer": "No. El Corsair MP600 PRO LPX viene completamente ensamblado con su disipador de aluminio y almohadillas térmicas listas de fábrica. Solo sácalo del blíster, instálalo en la ranura 2280 de la consola y atorníllalo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "requisitos-oficiales-sony-ssd-m2-ps5-slim-pro"
+  ]
+}

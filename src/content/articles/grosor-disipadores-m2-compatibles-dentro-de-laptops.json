@@ -1,0 +1,192 @@
+{
+  "id": 228,
+  "slug": "grosor-disipadores-m2-compatibles-dentro-de-laptops",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Grosor Máximo de Disipadores M.2 en Laptops (Cobre y Grafeno)",
+  "metaDescription": "Por qué un disipador de PC de escritorio impide cerrar tu portátil y cómo funcionan las láminas ultrafinas de cobre de 0.5 mm y grafeno.",
+  "primaryKeyword": "disipador ssd m2 para laptop grosor maximo",
+  "secondaryKeywords": [
+    "disipador ssd m2 para laptop grosor maximo paso a paso",
+    "disipador ssd m2 para laptop grosor maximo espana latinoamerica",
+    "guia disipador ssd m2 para"
+  ],
+  "amazonBrandsModels": [
+    "Arctic TP-3 Thermal Pad",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 Ultrafino (Laptop)",
+    "interfaceBus": "PCIe 3.0 / 4.0 x4 NVMe",
+    "compatibleSystems": "Laptops delgadas, Portátiles Gaming, Mini PC",
+    "keyAlert": "La holgura libre bajo la tapa de un portátil suele ser de apenas 1,5 mm a 2,5 mm sobre el SSD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la gran mayoría de portátiles el espacio libre sobre el SSD M.2 es de entre 1,5 mm y 2,5 mm, por lo que cualquier disipador de aluminio con aletas pensado para PC de escritorio o PS5 (6 a 12 mm) impedirá cerrar la tapa trasera o doblará la placa. Para laptops debes usar únicamente láminas ultrafinas de cobre de 0,5 mm a 1,0 mm o almohadillas térmicas (thermal pads) de 1,0 mm a 1,5 mm que transfieran el calor hacia la carcasa.",
+  "products": [
+    {
+      "name": "Arctic TP-3 Thermal Pad (1.0 mm / 1.5 mm)",
+      "badge": "Solución Segura para Portátiles",
+      "bestFor": "Acoplar térmicamente el SSD M.2 con la tapa inferior metálica de la laptop",
+      "interfaceSpec": "Almohadilla térmica de silicona blanda (no conductiva)",
+      "speedReadWrite": "N/A (accesorio térmico)",
+      "priceRange": "8 € – 14 € / USD",
+      "keySpecs": [
+        "Muy blanda y compresible para no ejercer presión sobre el PCB del SSD",
+        "Aislante eléctrico total: cero riesgo de cortocircuito en componentes cercanos",
+        "Fácil de recortar a medida exacta (22 × 70 mm)"
+      ],
+      "pros": [
+        "Evita que el SSD se doble cuando atornillas la tapa trasera",
+        "Transfiere el calor directamente a la cubierta inferior si es de aluminio"
+      ],
+      "cons": [
+        "Si la tapa trasera del portátil es de plástico grueso, disipa menos que una lámina de cobre"
+      ],
+      "analysis": "El Arctic TP-3 destaca frente a las almohadillas rígidas genéricas por su altísima compresibilidad. En portátiles donde la tolerancia mecánica es milimétrica, un pad duro puede arquear el SSD M.2 al cerrar la carcasa. Al ser completamente no conductivo, puedes colocarlo sobre la controladora y los chips NAND sin miedo a provocar cortocircuitos con las resistencias SMD.",
+      "queryES": "Arctic TP-3 Thermal Pad 1.0mm",
+      "queryUS": "Arctic TP-3 Thermal Pad 1.0mm"
+    },
+    {
+      "name": "Lexar NM790 1 TB / 2 TB (Sin disipador)",
+      "badge": "SSD Fresco para Laptops",
+      "bestFor": "Ampliar portátiles con poca ventilación sin sufrir estrangulamiento térmico",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Diseño de una sola cara (single-sided) de apenas 2,45 mm de grosor total",
+        "Controladora Maxiotech MAP1602 de 12 nm muy eficiente térmicamente",
+        "Consumo máximo bajo carga muy inferior a modelos PCIe 4.0 con DRAM"
+      ],
+      "pros": [
+        "Apenas se calienta incluso sin disipador de aluminio",
+        "Cabe sin problemas en ultrabooks que no admiten SSD de doble cara"
+      ],
+      "cons": [
+        "Su versión con disipador incluido es exclusiva para PC/PS5 y no cabe en laptops"
+      ],
+      "analysis": "La mejor estrategia térmica en un portátil empieza por elegir un SSD eficiente que genere poco calor. El Lexar NM790 sin disipador utiliza una controladora de 12 nm sin DRAM física que consume cerca de un 40 % menos de energía que los primeros PCIe 4.0, manteniéndose fresco con una simple lámina de grafeno o cobre fino.",
+      "queryES": "Lexar NM790 2TB sin disipador",
+      "queryUS": "Lexar NM790 2TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-caben-disipadores-pc-en-laptop",
+      "heading": "Por qué un disipador de PC o PS5 no cabe dentro de una laptop",
+      "level": 2,
+      "paragraphs": [
+        "Un SSD M.2 2280 estándar de una sola cara mide aproximadamente 2,2 a 2,5 mm de grosor, y uno de doble cara alcanza los 3,5 mm. Los disipadores de aluminio con aletas que incluyen muchos SSD orientados a PC de escritorio o PlayStation 5 añaden entre 6 y 12 mm adicionales de altura.",
+        "Dentro de un portátil, la tapa inferior suele quedar a apenas 1,5 o 2,5 mm por encima de la superficie de los chips del SSD. Intentar cerrar el chasis con un disipador grueso provoca que la carcasa quede abombada, impida encajar las pestañas plásticas o, peor aún, doble la placa del SSD hasta fracturar las soldaduras BGA de la controladora."
+      ],
+      "callout": {
+        "label": "Advertencia con Láminas Metálicas",
+        "text": "Si instalas un disipador de cobre de 0,5 mm o 1,0 mm, asegúrate de aislar la parte inferior o usar un thermal pad que cubra toda la superficie de contacto, evitando que el cobre toque condensadores o pines expuestos de la placa base."
+      }
+    },
+    {
+      "id": "tabla-grosores-disipadores-m2-laptop",
+      "heading": "Grosor real y compatibilidad de cada tipo de disipador M.2",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sistemas de refrigeración pasiva sirven para cualquier chasis. La siguiente tabla detalla el grosor añadido real de cada solución y en qué tipo de equipo encaja de forma segura:"
+      ],
+      "table": {
+        "caption": "Guía de grosores de disipadores M.2 para portátiles y consolas",
+        "headers": [
+          "Tipo de Disipador",
+          "Grosor Añadido",
+          "Compatibilidad en Laptops",
+          "Reducción Térmica Estimada"
+        ],
+        "rows": [
+          [
+            "Pegatina de grafeno + cobre ultrafina",
+            "0,15 – 0,30 mm",
+            "Universal (ultrabooks, Mac, gaming)",
+            "3 °C a 6 °C (reparte puntos calientes)"
+          ],
+          [
+            "Lámina plana de cobre + thermal pad 0,5 mm",
+            "1,0 – 1,5 mm",
+            "Casi todas las laptops gaming y estándar",
+            "7 °C a 12 °C"
+          ],
+          [
+            "Thermal pad blando hacia tapa metálica",
+            "1,0 – 1,5 mm (compresible)",
+            "Laptops con tapa inferior de aluminio",
+            "8 °C a 15 °C (usa el chasis como disipador)"
+          ],
+          [
+            "Disipador de aluminio perfil bajo (sin aletas)",
+            "3,0 – 4,5 mm",
+            "Solo portátiles gaming gruesos (verificar)",
+            "10 °C a 16 °C"
+          ],
+          [
+            "Disipador con aletas tipo PS5 / PC",
+            "6,0 – 12,0 mm",
+            "Incompatible con portátiles",
+            "15 °C a 25 °C (uso en PC / PS5)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cobre-vs-grafeno-cual-elegir",
+      "heading": "Lámina de cobre de 0,5 mm frente a pegatina de grafeno",
+      "level": 2,
+      "paragraphs": [
+        "Las láminas de grafeno de apenas 0,15 a 0,25 mm vienen adheridas de fábrica en algunos SSD (como el Samsung 990 EVO Plus o ciertos Kingston) y también se venden en kits. Su ventaja es que caben literalmente en cualquier portátil, incluso en ultrabooks finísimos donde no sobra ni un milímetro. Su función no es absorber grandes picos de calor, sino repartir la temperatura desde la controladora —que suele ser el punto más caliente— hacia el resto del cuerpo del SSD.",
+        "Por su parte, las láminas de cobre puro de 0,5 mm o 1,0 mm acompañadas de una almohadilla térmica de 0,5 mm ofrecen mayor masa térmica. Resultan ideales en portátiles gaming (como Acer Nitro 5, Lenovo LOQ o ASUS TUF) cuando realizas transferencias pesadas o cargas de juegos prolongadas, siempre que confirmes que al cerrar la tapa no hay roce."
+      ],
+      "bullets": [
+        "Nunca retires la etiqueta metálica original del SSD si dice 'Warranty Void if Removed': suele actuar ya como lámina difusora.",
+        "Si el portátil trae una placa metálica OEM sobre el zócalo M.2 (muy común en Lenovo Legion o HP Victus), reutilízala cambiando solo el pad térmico si está seco.",
+        "Evita sujetar disipadores con gomas elásticas que toquen componentes calientes; con el tiempo se resecan y se rompen."
+      ]
+    },
+    {
+      "id": "como-medir-espacio-libre-antes-de-comprar",
+      "heading": "Cómo comprobar la holgura exacta de tu portátil en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un disipador de cobre de 1,5 mm, puedes hacer una prueba física sencilla sin arriesgar el equipo. Instala primero el SSD M.2 desnudo, coloca una bolita muy pequeña de plastilina o masilla blanda sobre la controladora, cierra la tapa trasera sin forzar los tornillos y vuelve a abrirla.",
+        "El grosor al que quede aplastada la masilla te indicará exactamente el espacio libre disponible entre el chip del SSD y la tapa del portátil. Si mide 1,2 mm, sabes que una lámina de cobre de 0,5 mm con un pad de 0,5 mm (1,0 mm total) entrará con margen de seguridad; si mide menos de 0,6 mm, limítate a una lámina de grafeno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio ponerle disipador a un SSD M.2 NVMe dentro de una laptop?",
+      "answer": "No siempre es obligatorio en unidades PCIe 3.0 o PCIe 4.0 eficientes de una sola cara para uso diario. Sin embargo, en portátiles gaming con poca ventilación interna o si editas vídeo 4K y transfieres decenas de gigabytes seguidos, una lámina de cobre de 0,5 mm o un thermal pad hacia la tapa evita que el SSD supere los 75–80 °C y reduzca su velocidad."
+    },
+    {
+      "question": "¿Qué pasa si pongo un thermal pad y la tapa inferior de mi portátil es de plástico?",
+      "answer": "El plástico es un mal conductor térmico, por lo que apoyar un thermal pad contra una tapa plástica apenas reducirá la temperatura y solo calentará el plástico en un punto concreto. En portátiles con carcasa inferior de plástico conviene más usar una lámina de cobre de 0,5 mm o grafeno sobre el SSD para que el flujo de aire interno la enfríe."
+    },
+    {
+      "question": "¿Puedo usar un SSD M.2 de doble cara (chips arriba y abajo) en cualquier portátil?",
+      "answer": "No. Muchos portátiles delgados tienen componentes soldados en la placa base justo debajo de la ranura M.2 o una altura de poste muy justa diseñada solo para SSD de una sola cara (single-sided). Forzar un SSD de doble cara puede doblar la unidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 270,
+  "slug": "consumo-electrico-ssd-nvme-bateria-laptop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "Consumo Eléctrico de SSD NVMe (Gen3 vs Gen4 vs Gen5) en Portátiles",
+  "metaDescription": "Cuántos vatios consume un SSD en reposo y bajo carga, qué es el estado ASPM L1.2 y cómo afecta realmente a las horas de batería de tu laptop.",
+  "primaryKeyword": "consumo ssd nvme bateria laptop",
+  "secondaryKeywords": [
+    "consumo ssd nvme bateria laptop paso a paso",
+    "consumo ssd nvme bateria laptop espana latinoamerica",
+    "guia consumo ssd nvme bateria"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 EVO Plus",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / M.2 2230 NVMe",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 x4 NVMe",
+    "compatibleSystems": "Laptops Windows, MacBook, Ultrabooks y PCs portátiles",
+    "keyAlert": "El consumo en reposo (ASPM L1.2) importa más para la batería que los vatios pico; un SSD PCIe 5.0 o sin L1.2 activo puede restar hasta 60-90 minutos de autonomía."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1749,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un SSD NVMe eficiente en un portátil consume entre 2 y 5 milivatios (0,002-0,005 W) en reposo profundo (ASPM L1.2) y entre 3,5 y 5,5 W bajo carga intensa. En uso cotidiano de oficina, la diferencia entre un buen PCIe 3.0 y un PCIe 4.0 eficiente apenas supera los 5-10 minutos de batería, pero un SSD PCIe 5.0 o un fallo en el estado L1.2 puede drenar entre 45 y 90 minutos de autonomía.",
+  "products": [
+    {
+      "name": "Samsung 990 EVO Plus 1 TB / 2 TB",
+      "badge": "Máxima Eficiencia PCIe 4.0",
+      "bestFor": "Portátiles modernos que buscan alto rendimiento con consumo muy contenido",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe 2.0 (sin DRAM, HMB)",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Piccolo de 5 nm de ultra bajo consumo",
+        "Consumo en reposo L1.2 inferior a 5 mW y picos activos en torno a 4,6 W",
+        "NAND V-NAND TLC de 8.ª generación y garantía de 5 años (600 TBW por TB)"
+      ],
+      "pros": [
+        "Eficiencia energética sobresaliente gracias a su litografía de 5 nm",
+        "Se mantiene fresco en chasis delgados sin necesidad de disipador grueso",
+        "Soporte completo de estados de ahorro ASPM L1.2 y Modern Standby"
+      ],
+      "cons": [
+        "No incorpora caché DRAM dedicada (usa HMB del sistema)",
+        "Su modo PCIe 5.0 x2 no aporta ventaja real frente a PCIe 4.0 x4"
+      ],
+      "analysis": "El Samsung 990 EVO Plus sustituye con solvencia a las antiguas unidades de gama alta en portátiles gracias a su controladora fabricada en nodo de 5 nm. Al prescindir de un chip DRAM físico y gestionar las tablas de mapeo mediante HMB, elimina una fuente constante de consumo eléctrico y calor en reposo, convirtiéndose en una opción ideal para ultrabooks.",
+      "queryES": "Samsung 990 EVO Plus 1TB NVMe",
+      "queryUS": "Samsung 990 EVO Plus 1TB NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580 1 TB / 2 TB",
+      "badge": "Mejor Calidad-Precio en Bajo Consumo",
+      "bestFor": "Ampliar laptops Windows con excelente relación vatios/rendimiento",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (sin DRAM, HMB)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "60 € – 120 € / USD",
+      "keySpecs": [
+        "Consumo medio en reposo de ~3,3 mW en estado PS4 / L1.2",
+        "Memoria BiCS5 TLC fiable con caché nCache 4.0",
+        "Diseño de una sola cara (single-sided) compatible con cualquier laptop"
+      ],
+      "pros": [
+        "Consumo activo moderado (~4,0 a 4,5 W pico) que evita el estrangulamiento térmico",
+        "Excelente precio por gigabyte en capacidades de 1 TB y 2 TB",
+        "Totalmente compatible con ranuras M.2 estrechas de portátiles finos"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s de los modelos flagship PCIe 4.0",
+        "En escrituras sostenidas muy largas tras agotar la caché SLC baja a ~600 MB/s"
+      ],
+      "analysis": "El WD Blue SN580 es uno de los discos más equilibrados para actualizar un portátil sin castigar la batería ni el sistema de refrigeración. Sus 4.150 MB/s superan ampliamente lo que cualquier aplicación diaria o juego necesita, manteniendo temperaturas contenidas y un consumo en reposo mínimo que protege las horas de autonomía.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vatios-reales-reposo-y-carga-nvme",
+      "heading": "Cuántos vatios consume realmente un SSD NVMe en reposo y bajo carga",
+      "level": 2,
+      "paragraphs": [
+        "Cuando revisamos las fichas técnicas de un SSD M.2 NVMe, los fabricantes suelen destacar los megabytes por segundo, pero rara vez explican qué ocurre con la batería de una laptop. Un portátil moderno en tareas ligeras de navegación web, ofimática o reproducción de vídeo consume en total entre 6 y 11 vatios contando pantalla, procesador, memoria RAM y tarjeta Wi-Fi. Dentro de ese presupuesto energético reducido, el consumo del almacenamiento se divide en dos escenarios muy distintos: el estado activo y el estado de reposo.",
+        "Durante una transferencia pesada de archivos, una compilación de código o la carga de un juego, un SSD PCIe 3.0 económico demanda entre 3 y 4 vatios, un PCIe 4.0 sin DRAM eficiente ronda los 4 a 5 vatios, un PCIe 4.0 de gama alta con DRAM como el WD_BLACK SN850X puede alcanzar picos de 6,5 a 8 vatios, y un SSD PCIe 5.0 con controladora Phison E26 dispara el gasto hasta los 10 o 12 vatios. Sin embargo, un ordenador portátil pasa más del 90 % del tiempo con el disco prácticamente inactivo esperando instrucciones del usuario.",
+        "Por esa razón, la cifra decisiva para la autonomía no es el pico máximo durante un benchmark secuencial, sino la rapidez con la que la controladora vuelve a dormirse y cuántos milivatios gasta mientras espera. Un SSD bien optimizado cae a menos de 5 milivatios (0,005 W) milisegundos después de terminar una lectura."
+      ],
+      "table": {
+        "caption": "Consumo eléctrico típico de SSD NVMe según generación y arquitectura",
+        "headers": [
+          "Categoría de SSD NVMe",
+          "Consumo en Reposo (L1.2 / PS4)",
+          "Pico Activo (Lectura / Escritura)",
+          "Impacto en Batería (Laptop 55 Wh)"
+        ],
+        "rows": [
+          [
+            "PCIe 3.0 x4 (sin DRAM / eficiente)",
+            "2 mW – 5 mW",
+            "3,0 W – 4,2 W",
+            "Mínimo (referencia base)"
+          ],
+          [
+            "PCIe 4.0 x4 (sin DRAM, HMB moderno)",
+            "3 mW – 5 mW",
+            "3,8 W – 5,2 W",
+            "Prácticamente idéntico a Gen3 (-5 min)"
+          ],
+          [
+            "PCIe 4.0 x4 Flagship (con DRAM)",
+            "5 mW – 15 mW",
+            "6,0 W – 8,5 W",
+            "Moderado bajo carga (-15 a -25 min)"
+          ],
+          [
+            "PCIe 5.0 x4 (12.000–14.000 MB/s)",
+            "15 mW – 50 mW+",
+            "10,0 W – 12,5 W",
+            "Alto y muy caliente (-45 a -90 min)"
+          ],
+          [
+            "Cualquier NVMe con ASPM L1.2 roto",
+            "600 mW – 1.500 mW",
+            "4,0 W – 8,0 W",
+            "Crítico (-60 a -120 min en reposo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-aspm-l12-y-por-que-importa",
+      "heading": "Qué es el estado ASPM L1.2 y por qué decide la autonomía de tu laptop",
+      "level": 2,
+      "paragraphs": [
+        "ASPM son las siglas de Active State Power Management, un mecanismo de ahorro de energía del bus PCI Express. Dentro de este protocolo existen varios niveles de suspensión, pero el más importante en portátiles es el subestado L1.2 (junto con los estados de energía propios de NVMe denominados PS3 y PS4). Cuando L1.2 funciona correctamente, el enlace PCIe apaga casi por completo los circuitos transmisores y receptores del SSD, reduciendo el consumo de más de un vatio a apenas 2 o 5 milivatios.",
+        "El problema surge cuando cambias el disco original de fábrica por un modelo incompatible con la gestión energética de la placa base, o cuando instalas Linux o modificas el plan de energía de Windows desactivando la administración de energía del estado de vínculo PCI Express. Si el SSD se queda atascado en estado L0 o L1.0, consumirá entre 0,7 y 1,5 vatios de forma constante aunque no estés tocando el teclado. En una batería estándar de 55 Wh, perder 1,2 vatios permanentes equivale a desperdiciar alrededor del 15 % de la autonomía total.",
+        "Además del ahorro de batería, el estado L1.2 evita que el chasis del portátil se caliente en reposo. Muchos usuarios notan que el reposamuñecas o la zona inferior del portátil queman ligeramente después de ampliar el SSD precisamente porque la unidad no entra en suspensión profunda."
+      ],
+      "callout": {
+        "label": "Dato Clave en Windows y Linux",
+        "text": "En Windows 11, asegúrate de que en 'Opciones de energía avanzadas -> PCI Express -> Administración de energía del estado de vínculo' esté seleccionado 'Ahorro máximo de energía' cuando usas batería. En Linux, herramientas como powertop permiten verificar si el dispositivo NVMe entra en L1.2."
+      }
+    },
+    {
+      "id": "gen3-vs-gen4-vs-gen5-en-portatiles",
+      "heading": "Gen3 vs Gen4 vs Gen5: cuál conviene montar en un ordenador portátil",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito muy extendido de que pasar de un SSD PCIe 3.0 a un PCIe 4.0 reduce drásticamente las horas de batería. Eso solo era cierto en la primera generación de controladoras PCIe 4.0 de 12 nanómetros (como las primeras Phison E16), que consumían mucha energía y generaban bastante calor incluso en tareas simples. Hoy en día, las controladoras modernas de 5 nm y 6 nm (como la del Samsung 990 EVO Plus o los diseños Phison E27T y Maxio MAP1602) ofrecen una eficiencia por gigabyte transferido incluso superior a la de viejos discos Gen3.",
+        "Lo que sí debes evitar en cualquier portátil delgado o ultrabook son los SSD PCIe 5.0 de primera y segunda hornada que superan los 12.000 MB/s. Estas unidades requieren disipadores metálicos altos o ventilación activa porque alcanzan 10 a 12 vatios bajo carga sostenida. Dentro de un chasis portátil sin flujo de aire directo en la ranura M.2, un SSD Gen5 sufre estrangulamiento térmico en cuestión de segundos y dispara el consumo del sistema."
+      ],
+      "bullets": [
+        "Elige SSD sin DRAM con soporte HMB (Host Memory Buffer): eliminan el chip de memoria DDR4 externo, ahorrando entre 150 y 400 mW continuos en estados intermedios y reduciendo el calor.",
+        "Prioriza unidades de una sola cara (single-sided): tienen todos los chips en el lado superior, disipan mejor contra la almohadilla térmica del portátil y caben en cualquier ranura.",
+        "Si tu laptop solo soporta PCIe 3.0, puedes montar un SSD PCIe 4.0 eficiente sin problemas: funcionará a velocidad Gen3 consumiendo incluso menos que modelos antiguos."
+      ]
+    },
+    {
+      "id": "como-comprobar-y-reducir-consumo-ssd",
+      "heading": "Cómo comprobar si tu SSD está gastando batería de más y cómo optimizarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de cambiar el disco de tu laptop y notas que la batería dura menos o el ventilador salta con más frecuencia, conviene revisar tres aspectos técnicos básicos antes de culpar al hardware. El primero es actualizar tanto la BIOS del portátil como el firmware del SSD mediante la herramienta oficial del fabricante (Samsung Magician o Western Digital Dashboard), ya que muchas actualizaciones corrigen fallos de negociación del estado L1.2.",
+        "En segundo lugar, comprueba si tu sistema usa Modern Standby (S0ix) correctamente. Un SSD que no completa la transición al estado PS4 impide que el procesador de Intel o AMD entre en sus estados de reposo profundo (C10 / Package C-State), multiplicando el drenaje de batería incluso con la tapa cerrada en la mochila. Desactivar el inicio rápido o verificar con el comando 'powercfg /sleepstudy' en Windows te mostrará exactamente si el controlador de almacenamiento está manteniendo despierto el equipo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Consume más batería un SSD NVMe de 2 TB que uno de 1 TB?",
+      "answer": "La diferencia es prácticamente imperceptible en el uso diario. Un modelo de 2 TB tiene más chips NAND que alimentarse durante escrituras paralelas intensas (apenas 0,2 a 0,5 W extra bajo carga máxima), pero en reposo L1.2 ambos consumen los mismos 2 a 5 milivatios."
+    },
+    {
+      "question": "¿Gasta menos batería un SSD SATA M.2 que un SSD NVMe?",
+      "answer": "No necesariamente. De hecho, los SSD NVMe modernos terminan las tareas mucho más rápido y vuelven al estado de reposo L1.2 de ~3 mW antes que un SATA, cuyo protocolo AHCI antiguo suele consumir entre 30 y 80 mW en reposo activo si no tiene DevSleep bien configurado."
+    },
+    {
+      "question": "¿Puedo instalar un SSD con DRAM (como Samsung 990 PRO) en mi portátil?",
+      "answer": "Sí puedes, especialmente en portátiles gaming o estaciones de trabajo donde buscas máximo rendimiento sostenido en edición de vídeo. En ultrabooks enfocados exclusivamente en autonomía, un modelo eficiente sin DRAM como el Samsung 990 EVO Plus o WD Blue SN580 ofrece mejor equilibrio térmico y energético."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

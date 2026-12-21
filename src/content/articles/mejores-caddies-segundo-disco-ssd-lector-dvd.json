@@ -1,0 +1,249 @@
+{
+  "id": 269,
+  "slug": "mejores-caddies-segundo-disco-ssd-lector-dvd",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Mejores Caddies Adaptadores de Segundo Disco SSD en Lector DVD",
+  "metaDescription": "Cómo elegir entre Caddy de 9.5 mm y 12.7 mm para poner un segundo disco en tu portátil antiguo y los modelos mejor valorados en Amazon.",
+  "primaryKeyword": "mejores caddy segundo disco laptop dvd",
+  "secondaryKeywords": [
+    "mejores caddy segundo disco laptop dvd espana",
+    "mejores caddy segundo disco laptop dvd latinoamerica",
+    "comparativa mejores caddy segundo disco amazon"
+  ],
+  "amazonBrandsModels": [
+    "Salcar Caddy 9.5mm",
+    "OImaster Caddy 12.7mm",
+    "UGREEN Caddy SATA",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Bahía óptica 9,5 mm o 12,7 mm para SSD/HDD 2,5\"",
+    "interfaceBus": "Slimline SATA a SATA III (6 Gbps) / SATA II",
+    "compatibleSystems": "Laptops antiguos con unidad DVD/CD grabadora",
+    "keyAlert": "Mide el grosor exacto de tu lector DVD antes de comprar: 9,5 mm y 12,7 mm no son intercambiables."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "11 min de lectura",
+  "wordCount": 2133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un segundo disco duro o SSD sustituyendo el lector de DVD de un portátil antiguo, el Salcar Caddy 9.5mm es la opción más versátil en laptops delgados gracias a su selector de compatibilidad de canales para evitar errores de apagado en Lenovo, HP o Dell. Si tu portátil es más grueso y usa bahía de 12,7 mm, el OImaster Caddy 12.7mm ofrece la mejor rigidez metálica, mientras que el UGREEN Caddy SATA destaca por la calidad de sus conectores y el Crucial BX500 es el SSD económico ideal para completar la ampliación.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores caddies adaptadores SATA y SSD recomendado para bahía DVD",
+    "headers": [
+      "Modelo",
+      "Tipo / Grosor",
+      "Material principal",
+      "Interruptor de canal",
+      "Compatibilidad",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Salcar Caddy 9.5mm",
+        "Adaptador 9,5 mm",
+        "Aluminio ligero",
+        "Sí (3 posiciones)",
+        "Discos 2,5\" hasta 9,5 mm",
+        "10 € – 14 € / USD"
+      ],
+      [
+        "OImaster Caddy 12.7mm",
+        "Adaptador 12,7 mm",
+        "Aluminio + plástico rígido",
+        "Sí (según revisión)",
+        "Discos 2,5\" de 7 y 9,5 mm",
+        "11 € – 16 € / USD"
+      ],
+      [
+        "UGREEN Caddy SATA",
+        "Adaptador 9,5 mm / 12,7 mm",
+        "Aleación aluminio + ABS",
+        "No (estándar universal)",
+        "Discos 2,5\" SATA I/II/III",
+        "12 € – 17 € / USD"
+      ],
+      [
+        "Crucial BX500",
+        "SSD SATA 2,5\" (7 mm)",
+        "Carcasa polímero/compacta",
+        "N/A (Unidad SSD)",
+        "Bahía principal o Caddy",
+        "35 € – 75 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Salcar Caddy 9.5mm",
+      "badge": "Mejor Caddy 9.5 mm",
+      "bestFor": "Portátiles fabricados entre 2012 y 2018 (Lenovo, HP, Acer, Asus) con grabadora DVD delgada",
+      "interfaceSpec": "Slimline SATA (13 pines) a SATA 22 pines (6 Gbps)",
+      "speedReadWrite": "Soporta velocidad completa SATA III (hasta 560 MB/s)",
+      "priceRange": "10 € – 14 € / USD",
+      "keySpecs": [
+        "Grosor exacto de 9,5 mm con cuerpo de aluminio disipador",
+        "Interruptor físico de 3 posiciones para ajustar la señal de encendido",
+        "Incluye mini destornillador, 4 tornillos de fijación y embellecedor plano"
+      ],
+      "pros": [
+        "El selector de canales resuelve el clásico fallo en portátiles HP y Lenovo donde el PC no se apaga del todo",
+        "Muy ligero y con buena transferencia térmica hacia el chasis del portátil",
+        "Permite acoplar el frontal plástico original de tu lector DVD para mantener la estética"
+      ],
+      "cons": [
+        "No encaja en portátiles antiguos más gruesos de 12,7 mm (quedaría flojo)",
+        "El frontal plástico genérico incluido rara vez coincide con las curvas del portátil; conviene traspasar el original"
+      ],
+      "analysis": "El Salcar Caddy 9.5mm es un veterano superventas en Amazon porque soluciona el mayor dolor de cabeza técnico de estos adaptadores: la compatibilidad eléctrica con placas base de distintos fabricantes. Muchos portátiles Dell, HP o Lenovo envían una señal específica por uno de los pines de diagnóstico de la bahía óptica; si el caddy no la gestiona bien, Windows se apaga pero los ventiladores y LEDs siguen girando. El pequeño interruptor integrado en la placa del Salcar permite cambiar de modo en segundos hasta lograr un apagado limpio. Además, su bandeja de aluminio sostiene con firmeza discos de 7 mm y 9,5 mm mediante cuatro tornillos laterales, eliminando holguras al mover el portátil.",
+      "queryES": "Salcar Caddy 9.5mm adaptador segundo disco",
+      "queryUS": "Salcar 9.5mm optical bay caddy"
+    },
+    {
+      "name": "OImaster Caddy 12.7mm",
+      "badge": "Mejor Caddy 12.7 mm",
+      "bestFor": "Laptops clásicos más gruesos (2008–2014) con unidad óptica estándar de 12,7 mm",
+      "interfaceSpec": "Slimline SATA a SATA III 6 Gbps",
+      "speedReadWrite": "Hasta 550 MB/s según el puerto óptico del portátil",
+      "priceRange": "11 € – 16 € / USD",
+      "keySpecs": [
+        "Altura estándar de 12,7 mm para bahías ópticas gruesas",
+        "Estructura reforzada con patillas metálicas y amortiguación interna",
+        "Compatible con SSDs de 7 mm y discos duros mecánicos de 9,5 mm"
+      ],
+      "pros": [
+        "Encaje sólido en bahías de 12,7 mm sin vibraciones al instalar un HDD mecánico",
+        "Incluye soportes de goma/tornillos que sujetan bien el disco secundario",
+        "Buena calidad de soldadura en el conector Slimline SATA"
+      ],
+      "cons": [
+        "Incompatible con portátiles modernos de bahía fina (9,5 mm)",
+        "Algunos modelos requieren retirar el pequeño soporte metálico trasero del DVD original y atornillarlo al caddy"
+      ],
+      "analysis": "Los portátiles antiguos de 15,6 y 17 pulgadas solían montar unidades grabadoras gruesas de 12,7 mm. Si metes un caddy de 9,5 mm en uno de estos equipos, quedará un hueco antiestético y el conector trasero puede quedar forzado. El OImaster Caddy 12.7mm está diseñado exactamente para esas bahías robustas. Destaca por su rigidez estructural y sus tornillos de fijación con arandelas amortiguadoras, un detalle muy útil porque en la bahía del DVD casi siempre acabamos colocando el antiguo disco duro mecánico de 5.400 RPM como almacén de fotos y archivos mientras reservamos la bahía principal para un SSD nuevo.",
+      "queryES": "OImaster Caddy 12.7mm SATA",
+      "queryUS": "OImaster 12.7mm SATA HDD caddy"
+    },
+    {
+      "name": "UGREEN Caddy SATA",
+      "badge": "Mejor Acabado PCB",
+      "bestFor": "Usuarios que priorizan calidad de conectores y estabilidad de señal SATA",
+      "interfaceSpec": "Slimline SATA a SATA III (disponible en 9,5 mm y 12,7 mm)",
+      "speedReadWrite": "Hasta 550 MB/s reales en puertos SATA III",
+      "priceRange": "12 € – 17 € / USD",
+      "keySpecs": [
+        "Placa PCB limpia con condensadores de filtrado estables",
+        "Chasis mixto de aleación de aluminio y ABS resistente",
+        "Disponible en versiones específicas de 9,5 mm y 12,7 mm"
+      ],
+      "pros": [
+        "Conectores SATA firmes que evitan desconexiones intermitentes al mover la laptop",
+        "Excelente control de calidad habitual de la marca UGREEN",
+        "Fácil montaje sin herramientas complejas"
+      ],
+      "cons": [
+        "Precio ligeramente superior al de caddies genéricos sin marca",
+        "Asegúrate de elegir la variante correcta (9,5 mm o 12,7 mm) en la ficha de compra"
+      ],
+      "analysis": "En adaptadores tan sencillos como un caddy, la diferencia entre un modelo barato de 6 euros y uno de marca reconocida está en el grosor de las pistas de cobre de la placa puente y en la tolerancia del conector SATA. El UGREEN Caddy SATA evita el fallo típico de discos que desaparecen de 'Este equipo' cuando apoyas las muñecas sobre el reposabrazos o llevas el portátil en la mochila. Su placa interna ofrece una conexión limpia sin caídas de enlace SATA, funcionando tanto con SSDs de 2,5 pulgadas como con discos duros tradicionales de 500 GB o 1 TB.",
+      "queryES": "UGREEN Caddy adaptador disco duro SSD",
+      "queryUS": "UGREEN 2nd HDD SSD caddy"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "SSD Ideal para Revivir Portátil",
+      "bestFor": "Sustituir el disco principal lento y trasladar el HDD viejo al caddy como almacén",
+      "interfaceSpec": "SSD SATA III 6 Gbps (2,5 pulgadas / 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "35 € – 75 € / USD (500 GB / 1 TB)",
+      "keySpecs": [
+        "Formato universal 2,5\" de 7 mm compatible con bahía principal y caddy",
+        "Velocidades de hasta 540 MB/s en lectura secuencial",
+        "Consumo energético reducido que mejora la autonomía de la batería"
+      ],
+      "pros": [
+        "Excelente precio para actualizar portátiles antiguos sin gastar de más",
+        "Incluye acceso a software de clonación Acronis True Image for Crucial",
+        "Mucho más rápido y silencioso que cualquier disco duro mecánico"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada; perfecto para sistema operativo básico o segundo disco, aunque inferior al MX500 en cargas muy pesadas"
+      ],
+      "analysis": "Aunque este artículo se centra en los caddies adaptadores, el Crucial BX500 es el compañero natural de la operación. La estrategia más inteligente al comprar un caddy no es meter el SSD nuevo dentro del lector DVD, sino instalar el Crucial BX500 en la bahía principal del portátil (donde el puerto SATA suele ser más rápido y fiable para el arranque) y mover el disco duro mecánico original al caddy como almacén secundario de fotos, películas y documentos. Con el BX500 de 500 GB o 1 TB, un portátil de hace diez años vuelve a arrancar Windows 10 o Linux en menos de 15 segundos por una inversión mínima.",
+      "queryES": "Crucial BX500 SSD SATA",
+      "queryUS": "Crucial BX500 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-9-5mm-vs-12-7mm",
+      "heading": "9,5 mm frente a 12,7 mm: cómo saber qué medida usa tu portátil sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al comprar un caddy es pedir la medida a ojo. En el mercado de portátiles con lector de DVD existen únicamente dos grosores estándar para las unidades ópticas SATA: 12,7 mm (habitual en equipos fabricados aproximadamente entre 2007 y 2013) y 9,5 mm (estándar en equipos algo más finos desde 2013 en adelante).",
+        "Para estar 100 % seguro antes de hacer el pedido, retira el único tornillo inferior que suele sujetar el lector DVD (a menudo marcado con un pequeño icono de disco óptico), desliza la grabadora hacia fuera y mídela con una regla en milímetros. Si no quieres desmontarla todavía, pulsa el botón de expulsión de la bandeja del DVD y mide el grosor del frontal plástico visible en el lateral del portátil: casi siempre coincide con los 9,5 mm o 12,7 mm de la carcasa metálica interior."
+      ],
+      "bullets": [
+        "Portátiles muy antiguos (anteriores a 2008): algunos usaban conector IDE/PATA en el lector DVD en lugar de Slimline SATA; comprueba que el conector trasero sea en forma de 'L' pequeña (SATA).",
+        "Soporte trasero: guarda la pequeña chapita metálica atornillada al fondo de tu lector DVD original, porque tendrás que traspasarla a la parte trasera del caddy para que vuelva a quedar fijado con el tornillo de la carcasa."
+      ]
+    },
+    {
+      "id": "donde-poner-ssd-bahia-principal-o-caddy",
+      "heading": "¿Dónde conviene montar el SSD nuevo: en la bahía principal o en el caddy?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran el caddy, meten ahí el SSD nuevo y dejan su viejo disco duro mecánico con Windows en la bahía interna para no desmontar la tapa principal. Técnicamente funciona, pero es un error de rendimiento. En bastantes portátiles antiguos, el puerto SATA de la placa base destinado al disco principal funciona a SATA III (6 Gbps, hasta 560 MB/s), mientras que el puerto del lector óptico está recortado a SATA II (3 Gbps, máximo ~280 MB/s) o incluso SATA I (1,5 Gbps).",
+        "Además, algunas BIOS antiguas no permiten seleccionar la bahía óptica como unidad de arranque principal o sufren retrasos al despertar de la suspensión. La regla de oro es colocar siempre el SSD (donde irá el sistema operativo) en la bahía principal interna del portátil, y reubicar el disco duro HDD antiguo dentro del caddy como segundo disco para descargas, copias de seguridad o archivos multimedia."
+      ]
+    },
+    {
+      "id": "traspasar-embellecedor-frontal-y-solucionar-apagado",
+      "heading": "Cómo dejar el lateral estético y evitar el fallo de apagado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los caddies de Salcar, OImaster o UGREEN incluyen una tapa frontal negra genérica, casi nunca encaja a ras con la línea curva del chasis de tu portátil. La solución es muy limpia: abre la bandeja de tu lector DVD original (metiendo un clip en el agujerito de expulsión manual), presiona las dos o tres pestañas plásticas internas que sujetan el embellecedor frontal y encájalo a presión en el frente del caddy. Tu portátil seguirá pareciendo totalmente de fábrica por fuera.",
+        "Por último, si al instalar el caddy notas que Windows se apaga pero la luz de encendido queda fija o el ventilador sigue girando, mueve el pequeño interruptor de 3 posiciones situado en la placa del caddy (en modelos como el Salcar) hasta encontrar la posición correcta para tu marca de portátil."
+      ],
+      "callout": {
+        "label": "Consejo de montaje seguro",
+        "text": "Retira siempre la batería del portátil (o desconéctala si es interna) y desenchufa el cargador antes de extraer el lector DVD o insertar el caddy. Aunque SATA soporta teóricamente conexión en caliente, hacerlo con el equipo encendido puede provocar cortocircuitos en los pines de alimentación de la bahía óptica."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el caddy adecuado para tu portátil",
+    "paragraphs": [
+      "El proceso de compra se resume en tres comprobaciones rápidas: confirma que tu unidad óptica sea SATA (prácticamente todas desde 2009 lo son), mide si su grosor es de 9,5 mm o 12,7 mm y verifica si tu portátil es de una marca propensa a incompatibilidades de pines de apagado (especialmente Lenovo IdeaPad/ThinkPad, HP Pavilion/ProBook y algunos Dell Latitude).",
+      "Si tu bahía es de 9,5 mm y quieres ir sobre seguro ante posibles fallos de suspensión o apagado, el Salcar Caddy 9.5mm con su interruptor de tres posiciones es la apuesta más práctica. Si tu equipo es un clásico robusto de 12,7 mm, el OImaster Caddy 12.7mm ofrece la mejor sujeción mecánica para discos duros tradicionales. Para quienes buscan la máxima fiabilidad en la placa puente SATA, el UGREEN Caddy SATA (eligiendo bien el grosor) garantiza cero desconexiones, y combinarlo con un Crucial BX500 en la bahía principal transformará por completo la velocidad de un equipo veterano por muy poco dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El caddy reduce la velocidad de mi SSD?",
+      "answer": "El caddy es un adaptador pasivo directo de pines SATA, por lo que por sí mismo no reduce la velocidad. Sin embargo, en algunos portátiles antiguos el puerto interno donde iba el lector DVD está limitado por la placa base a SATA II (3 Gbps, unos 280 MB/s reales) en lugar de SATA III (550 MB/s). Por eso conviene poner el SSD en la bahía principal y el HDD viejo en el caddy."
+    },
+    {
+      "question": "¿Qué hago si el portátil no reconoce el segundo disco puesto en el caddy?",
+      "answer": "Primero comprueba en la BIOS si el puerto ODD (Optical Disk Drive) está habilitado y verifica que el disco esté bien encajado en el conector interno del caddy. Si el disco gira pero no aparece en 'Este equipo' de Windows, abre el 'Administrador de discos' (clic derecho en el menú Inicio) para asignarle una letra de unidad o inicializarlo."
+    },
+    {
+      "question": "¿Puedo usar un SSD de 7 mm en un caddy de 9,5 mm o 12,7 mm?",
+      "answer": "Sí, sin ningún problema. La altura de 9,5 mm o 12,7 mm se refiere al grosor exterior del caddy para encajar en el hueco del lector DVD del portátil. Por dentro, todos los caddies están diseñados para aceptar cualquier disco duro o SSD SATA de 2,5 pulgadas con alturas de 7 mm o 9,5 mm, fijándolo con los tornillos laterales incluidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

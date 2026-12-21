@@ -1,0 +1,201 @@
+{
+  "id": 242,
+  "slug": "comprobar-velocidad-pcie-real-ssd-crystaldiskinfo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Comprobar a Qué Modo PCIe Real Funciona tu SSD (Gen4 x4 vs x2)",
+  "metaDescription": "Usa CrystalDiskInfo para detectar si tu SSD NVMe está limitado a PCIe 3.0 x2 por una ranura equivocada y cómo solucionarlo.",
+  "primaryKeyword": "como saber a que pcie funciona mi ssd",
+  "secondaryKeywords": [
+    "como saber a que pcie funciona mi ssd paso a paso",
+    "como saber a que pcie funciona mi ssd espana latinoamerica",
+    "guia como saber a que"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD_BLACK SN850X"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / M.2 2230 / Tarjetas PCIe",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 (x1, x2, x4 carriles)",
+    "compatibleSystems": "PC de escritorio Windows, Laptops",
+    "keyAlert": "El campo 'Modo de transferencia' de CrystalDiskInfo muestra a la izquierda el enlace activo real y a la derecha el máximo del SSD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Abre CrystalDiskInfo, selecciona tu unidad NVMe en la barra superior y revisa el apartado 'Modo de transferencia'. Verás dos valores separados por una barra vertical (ejemplo: PCIe 4.0 x4 | PCIe 4.0 x4). El de la izquierda indica la velocidad y carriles reales activos en tu placa base; el de la derecha, el máximo que soporta el SSD.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Referencia PCIe 4.0 x4",
+      "bestFor": "Comprobar y aprovechar ranuras M.2 PCIe 4.0 x4 directas al procesador",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "100 € – 185 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm con DRAM LPDDR4",
+        "Ancho de banda teórico de 8 GB/s en PCIe 4.0 x4",
+        "Hasta 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura por completo los 4 carriles PCIe 4.0 en placas compatibles",
+        "Software Samsung Magician detecta también el estado del enlace PCIe",
+        "Excelente eficiencia energética frente a otros Gen4 tope de gama"
+      ],
+      "cons": [
+        "Si lo instalas en una ranura PCIe 3.0 x2 quedará capado a ~1.700 MB/s",
+        "Precio superior frente a modelos PCIe 4.0 de gama media"
+      ],
+      "analysis": "El Samsung 990 PRO es un excelente termómetro para detectar cuellos de botella en tu placa base. Mientras en una ranura PCIe 4.0 x4 supera los 7.400 MB/s de lectura secuencial, si lo conectas por error a un zócalo secundario PCIe 3.0 x4 bajará a ~3.500 MB/s, y si la ranura solo entrega x2 carriles caerá a unos 1.750 MB/s.",
+      "queryES": "Samsung 990 PRO 1TB 2TB NVMe",
+      "queryUS": "Samsung 990 PRO 1TB 2TB NVMe"
+    },
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Alto Rendimiento Gaming",
+      "bestFor": "PC de escritorio y portátiles gaming con ranura principal Gen4 x4",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora propia WD/SanDisk + caché DRAM",
+        "Compatible con WD_BLACK Dashboard para ver enlace y temperatura",
+        "Hasta 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento sobresaliente en cargas de juegos y DirectStorage",
+        "Disponible con y sin disipador de fábrica",
+        "Estabilidad muy sólida en pruebas de CrystalDiskMark"
+      ],
+      "cons": [
+        "Desperdicia potencial en ranuras secundarias limitadas a PCIe 3.0 x2",
+        "Algo más cálido que diseños DRAM-less en laptops delgadas"
+      ],
+      "analysis": "Al igual que el 990 PRO, el WD_BLACK SN850X permite verificar al instante si tu equipo está entregando los 4 carriles PCIe 4.0 prometidos. Su utilidad oficial WD Dashboard muestra tanto la velocidad negociada como la versión del bus sin necesidad de herramientas de terceros.",
+      "queryES": "WD_BLACK SN850X 1TB 2TB NVMe",
+      "queryUS": "WD_BLACK SN850X 1TB 2TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leer-modo-transferencia-crystaldiskinfo",
+      "heading": "Cómo interpretar el 'Modo de transferencia' en CrystalDiskInfo paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "CrystalDiskInfo es una herramienta gratuita y ligera (con versión portátil que no requiere instalación) que lee los registros SMART y de interfaz PCIe de cualquier unidad conectada. Tras descargar e iniciar la edición estándar en Windows, selecciona en la fila superior la letra o nombre de tu SSD NVMe.",
+        "Justo en la columna derecha de la mitad superior verás la línea llamada 'Modo de transferencia' (Transfer Mode). Siempre aparece dividida en dos mitades: `Enlace Actual | Máximo Soportado por el SSD`. Por ejemplo, si lees `PCIe 3.0 x4 | PCIe 4.0 x4`, significa que compraste un SSD Gen4 capaz de ir a 7.000 MB/s, pero tu placa base o ranura actual lo está limitando a Gen3 x4 (máximo ~3.500 MB/s reales)."
+      ],
+      "bullets": [
+        "PCIe 4.0 x4 | PCIe 4.0 x4: funcionamiento óptimo a máxima velocidad.",
+        "PCIe 4.0 x2 | PCIe 4.0 x4: estás perdiendo la mitad de carriles; la velocidad se recorta a la mitad (~3.500 MB/s).",
+        "PCIe 3.0 x2 | PCIe 4.0 x4: cuello de botella severo (~1.750 MB/s), muy frecuente en ranuras M.2 secundarias de laptops económicas."
+      ]
+    },
+    {
+      "id": "tabla-velocidades-reales-pcie",
+      "heading": "Tabla de velocidades reales según generación y número de carriles (x2 vs x4)",
+      "level": 2,
+      "paragraphs": [
+        "Cada generación PCIe duplica el ancho de banda por carril (lane) respecto a la anterior. Aunque en especificaciones teóricas se hable de gigabytes por segundo en bruto, el protocolo de codificación y la sobrecarga de NVMe dejan un techo práctico ligeramente inferior en pruebas como CrystalDiskMark."
+      ],
+      "table": {
+        "caption": "Ancho de banda máximo real en lectura secuencial según el modo PCIe detectado",
+        "headers": [
+          "Modo en CrystalDiskInfo",
+          "Carriles Activos",
+          "Velocidad Real Máxima (aprox.)",
+          "Equivalencia Práctica"
+        ],
+        "rows": [
+          [
+            "PCIe 3.0 x2",
+            "2 carriles Gen3",
+            "1.700 – 1.850 MB/s",
+            "Ranura secundaria básica o adaptador USB-C lento"
+          ],
+          [
+            "PCIe 3.0 x4",
+            "4 carriles Gen3",
+            "3.400 – 3.550 MB/s",
+            "Estándar en portátiles 2019-2021 y chipsets B450/B550 secundarios"
+          ],
+          [
+            "PCIe 4.0 x2",
+            "2 carriles Gen4",
+            "3.400 – 3.600 MB/s",
+            "Misma velocidad que Gen3 x4; común en laptops con carriles recortados"
+          ],
+          [
+            "PCIe 4.0 x4",
+            "4 carriles Gen4",
+            "7.000 – 7.500 MB/s",
+            "Óptimo para SSD NVMe Gen4 modernos"
+          ],
+          [
+            "PCIe 5.0 x4",
+            "4 carriles Gen5",
+            "13.500 – 14.500 MB/s",
+            "Placas base AM5 / Z790-Z890 con ranura Gen5 directa a CPU"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nota sobre Ahorro de Energía",
+        "text": "En algunos portátiles modernos con Windows, si el SSD está en reposo absoluto puede mostrar temporalmente 'PCIe 1.0 x4' o 'PCIe 2.0 x4' por ahorro energético (ASPM). Pulsa F5 en CrystalDiskInfo mientras ejecutas una copia de archivos o CrystalDiskMark para ver la velocidad real bajo carga."
+      }
+    },
+    {
+      "id": "por-que-cae-a-x2-y-como-solucionarlo",
+      "heading": "Por qué tu SSD aparece en modo x2 o Gen3 y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno en PC de escritorio es haber instalado el SSD en una ranura M.2 conectada al chipset en lugar de la ranura principal M2_1 que va directa al procesador. Además, en muchas placas base Intel y AMD, ciertas ranuras M.2 comparten carriles con puertos SATA concretos o con el segundo zócalo PCIe x16 de la tarjeta gráfica: si conectas un disco SATA o una tarjeta de captura, la placa reduce automáticamente el M.2 de x4 a x2.",
+        "En portátiles (laptops), muchos modelos económicos o de gama media ofrecen dos ranuras M.2, pero solo la principal viene cableada a x4 mientras la secundaria queda limitada físicamente a PCIe 3.0 x2. Si ves x2 en CrystalDiskInfo, revisa el manual de tu placa base o portátil, mueve el SSD a la ranura M2_1 superior (la más cercana a la CPU), verifica en la BIOS que el modo 'PCIe Speed' esté en Auto o Gen4 (no forzado a Gen3) y limpia suavemente los contactos dorados si el equipo sufrió golpes."
+      ],
+      "bullets": [
+        "Cambia el SSD al zócalo M2_1 superior conectado directamente a la CPU.",
+        "Revisa en la BIOS la configuración de bifurcación PCIe o si un puerto SATA está compartiendo ancho de banda.",
+        "Verifica en CrystalDiskMark que la lectura secuencial Q8T1 coincida con el modo reportado."
+      ]
+    },
+    {
+      "id": "comprobacion-final-con-crystaldiskmark",
+      "heading": "Confirmación rápida con CrystalDiskMark sin desgastar tu SSD",
+      "level": 2,
+      "paragraphs": [
+        "CrystalDiskInfo te dice cómo está negociado el enlace eléctrico, pero siempre conviene hacer una pasada rápida con CrystalDiskMark para verificar que no hay estrangulamiento térmico ni cuellos de botella de firmware. Configura el tamaño de prueba en 1 GiB y reduce el número de pasadas a 1 o 2 para no escribir gigabytes innecesarios.",
+        "Si la primera fila (`SEQ1M Q8T1`) marca alrededor de 7.000 MB/s en un disco Gen4, tu enlace PCIe 4.0 x4 está sano. Si se clava cerca de 3.500 MB/s, estás corriendo en Gen3 x4 o Gen4 x2; y si no pasa de 1.750 MB/s, estás en Gen3 x2."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué CrystalDiskInfo dice PCIe 4.0 x4 pero mi SSD solo da 3.500 MB/s en las pruebas?",
+      "answer": "Puede deberse a que tu modelo de SSD es un Gen4 de gama de entrada cuya velocidad máxima de fábrica ronda los 3.500-5.000 MB/s, a que el portátil está en modo ahorro de energía con batería, o a que la unidad está sufriendo estrangulamiento térmico por superar los 75-80 °C."
+    },
+    {
+      "question": "¿Se nota mucha diferencia jugando si mi SSD funciona en PCIe 3.0 x2 en lugar de 4.0 x4?",
+      "answer": "En tiempos de carga de juegos actuales, la diferencia entre 1.750 MB/s y 7.000 MB/s suele ser de apenas 1 a 3 segundos, porque los videojuegos dependen más de la lectura aleatoria 4K. Donde sí notarás un recorte enorme es al transferir archivos grandes, editar vídeo 4K o clonar el sistema."
+    },
+    {
+      "question": "¿Funciona CrystalDiskInfo con SSD externos conectados por USB-C o Thunderbolt?",
+      "answer": "Sí, detecta la mayoría de carcasas NVMe por USB y Thunderbolt mostrando su temperatura y salud SMART, aunque en carcasas USB estándar el campo de modo de transferencia suele indicar UASP (Serial ATA) o el puente USB en lugar de los carriles PCIe nativos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

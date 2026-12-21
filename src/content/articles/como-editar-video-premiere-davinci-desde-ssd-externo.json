@@ -1,0 +1,198 @@
+{
+  "id": 120,
+  "slug": "como-editar-video-premiere-davinci-desde-ssd-externo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Cómo Editar Vídeo 4K en Premiere y DaVinci desde un SSD Externo",
+  "metaDescription": "Flujo de trabajo óptimo para proxies, ubicación de Media Cache y velocidad sostenida necesaria para líneas de tiempo multicámara sin tirones.",
+  "primaryKeyword": "editar video premiere davinci desde ssd externo",
+  "secondaryKeywords": [
+    "editar video premiere davinci desde ssd externo paso a paso",
+    "editar video premiere davinci desde ssd externo espana latinoamerica",
+    "guia editar video premiere davinci"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7 Shield",
+    "Samsung T9"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo Portátil USB-C (IP65 / NVMe)",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) / USB 3.2 Gen 2x2 (20 Gbps)",
+    "compatibleSystems": "Windows 11/10, macOS (Apple Silicon e Intel), iPadOS",
+    "keyAlert": "La velocidad pico en caja importa menos que la escritura sostenida tras llenar la caché SLC; para 4K multicámara necesitas al menos 800-1.000 MB/s constantes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1601,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes editar vídeo 4K sin tirones en Premiere Pro o DaVinci Resolve directamente desde un SSD externo, siempre que use interfaz USB 3.2 Gen 2 (10 Gbps) o superior, mantenga al menos 800 MB/s de lectura sostenida y separes los archivos de medios del caché de previsualización. Para proyectos multicámara en ProRes o RAW, un SSD con buena disipación evita caídas térmicas a mitad del montaje.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Estándar Fiable 10 Gbps",
+      "bestFor": "Editores 4K H.264/H.265 y usuarios de MacBook o portátil Windows",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps / USB-C)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "105 € – 260 € / USD",
+      "keySpecs": [
+        "Controladora NVMe con caché TurboWrite optimizada",
+        "Escritura sostenida estable ~950 MB/s en 2 TB y 4 TB",
+        "Chasis de goma IP65 resistente a polvo, agua y caídas de 3 metros"
+      ],
+      "pros": [
+        "Casi nulo thermal throttling en sesiones largas de montaje",
+        "Compatible al 100 % con puertos USB-C de Mac, PC y cámaras",
+        "Rendimiento sostenido muy superior al T7 estándar bajo carga continua"
+      ],
+      "cons": [
+        "Limitado a 10 Gbps (unos 1.000 MB/s reales)",
+        "El recubrimiento exterior de goma atrae pelusas"
+      ],
+      "analysis": "El Samsung T7 Shield es la apuesta más equilibrada para editar en Premiere Pro y DaVinci Resolve con material 4K 10-bit 4:2:2 o multicámara de hasta tres flujos. Gracias a su carcasa termoconductora recubierta de elastómero, disipa el calor mejor que modelos ultradelgados de aluminio y mantiene velocidades cercanas a los 950 MB/s incluso al volcar cientos de gigabytes seguidos, evitando los microcortes al hacer scrubbing en la línea de tiempo.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield portable SSD"
+    },
+    {
+      "name": "Samsung T9",
+      "badge": "Máximo Flujo 20 Gbps",
+      "bestFor": "Montaje 4K/6K ProRes, Blackmagic RAW y PCs con USB 3.2 Gen 2x2",
+      "interfaceSpec": "USB 3.2 Gen 2x2 (20 Gbps / USB-C)",
+      "speedReadWrite": "2.000 / 1.950 MB/s",
+      "priceRange": "140 € – 340 € / USD",
+      "keySpecs": [
+        "Interfaz USB 3.2 Gen 2x2 de doble carril (20 Gbps)",
+        "Lectura y escritura sostenida real de ~1.000 MB/s tras agotar SLC en 4 TB",
+        "Control térmico Dynamic Thermal Guard integrado"
+      ],
+      "pros": [
+        "Duplica el ancho de banda en placas base y portátiles Windows compatibles",
+        "Caché SLC generosa ideal para ingesta rápida de tarjetas CFexpress/SD",
+        "Muy estable en proyectos pesados de DaVinci Resolve Fusion"
+      ],
+      "cons": [
+        "Los Mac (Apple Silicon/Intel) no soportan 2x2 y lo limitan a 10 Gbps",
+        "Precio notablemente más alto por TB que el T7 Shield"
+      ],
+      "analysis": "Si trabajas en una torre PC o portátil Windows equipado con puerto USB-C 20 Gbps (Gen 2x2), el Samsung T9 recorta a la mitad los tiempos de volcado de material RAW y permite trabajar con varias pistas de ProRes 422 HQ sin generar proxies. Eso sí, si editas exclusivamente en MacBook o Mac Studio, macOS omite el estándar Gen 2x2 y hará funcionar este disco a 10 Gbps, por lo que en entorno Apple te conviene más el T7 Shield o una caja Thunderbolt/USB4.",
+      "queryES": "Samsung T9 SSD externo 2TB",
+      "queryUS": "Samsung T9 portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-sostenida-vs-velocidad-de-caja",
+      "heading": "Velocidad real necesaria para editar 4K sin tirones",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al comprar un SSD externo para editar vídeo es fijarse únicamente en la cifra máxima impresa en la caja. Esos 1.050 MB/s o 2.000 MB/s corresponden a ráfagas cortas dentro de la caché SLC del disco, pero durante una sesión de montaje real, Premiere Pro y DaVinci Resolve realizan lecturas aleatorias constantes y escrituras continuas de renderizados.",
+        "Para calcular si tu unidad externa da la talla, conviene traducir los megabits por segundo (Mbps) de tu cámara a megabytes por segundo (MB/s). Un clip 4K estándar a 150 Mbps consume apenas 18,75 MB/s; sin embargo, cuando apilas tres cámaras en modo multicámara, aplicas corrección de color con nodos en Resolve o trabajas en Apple ProRes 422 HQ (alrededor de 90-110 MB/s por flujo), el ancho de banda real requerido se multiplica rápido.",
+        "Por debajo de 400 MB/s sostenidos —algo habitual en SSDs económicos con memoria QLC sin caché DRAM o que sufren estrangulamiento térmico— la reproducción se detiene al mover el cabezal rápido (scrubbing). Un SSD externo fiable para edición profesional debe sostener al menos 750 a 900 MB/s constantes sin caer por temperatura."
+      ],
+      "bullets": [
+        "4K H.264/H.265 (100-400 Mbps): 1 flujo requiere ~50 MB/s; aquí limita más el procesador/GPU que el disco.",
+        "4K ProRes 422 HQ / DNxHR HQX: ~110 MB/s por pista; en multicámara de 4 ángulos necesitas >450 MB/s reales.",
+        "4K/6K RAW (BRAW, RED, ProRes RAW): entre 250 y 500 MB/s por pista; exige SSD USB 3.2 Gen 2x2 o Thunderbolt."
+      ],
+      "table": {
+        "caption": "Requisitos de ancho de banda según códec y flujo de trabajo",
+        "headers": [
+          "Códec y resolución",
+          "Tasa por pista (MB/s)",
+          "Multicámara 3 pistas",
+          "Interfaz recomendada"
+        ],
+        "rows": [
+          [
+            "4K H.265 10-bit 4:2:2 (200 Mbps)",
+            "25 MB/s",
+            "~75 MB/s + carga CPU",
+            "USB 3.2 Gen 2 (10 Gbps)"
+          ],
+          [
+            "4K Apple ProRes 422 (500 Mbps)",
+            "~63 MB/s",
+            "~190 MB/s",
+            "USB 3.2 Gen 2 (10 Gbps)"
+          ],
+          [
+            "4K Apple ProRes 422 HQ (880 Mbps)",
+            "~110 MB/s",
+            "~330 MB/s",
+            "USB 3.2 Gen 2 (10 Gbps)"
+          ],
+          [
+            "6K Blackmagic RAW 5:1",
+            "~220 MB/s",
+            "~660 MB/s",
+            "USB 3.2 Gen 2x2 o USB4/TB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-media-cache-proxies-y-proyectos",
+      "heading": "Dónde ubicar Media Cache, proxies y base de datos del proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Colocar absolutamente todo en el mismo SSD externo funciona en proyectos sencillos, pero si buscas la máxima fluidez conviene repartir la carga entre el SSD interno NVMe de tu ordenador (PC o Mac) y el SSD externo. El disco interno suele operar sobre bus PCIe 4.0 con latencias muy bajas y velocidades de 3.500 a 7.000 MB/s, ideales para archivos pequeños y aleatorios.",
+        "En Adobe Premiere Pro, entra en Preferencias > Caché de medios y asigna la carpeta de Media Cache y Media Cache Database al SSD interno si tienes al menos 100 GB libres. Si tu portátil tiene poco almacenamiento interno, puedes dejar la caché en el SSD externo, pero asegúrate de fijar un límite automático de tamaño (por ejemplo, 50 GB) para no saturar la unidad y degradar su velocidad de escritura.",
+        "En DaVinci Resolve ocurre algo similar: la base de datos de proyectos (Project Library) debe residir en el disco interno por seguridad y rapidez al guardar cambios cada pocos segundos. Los archivos originales de cámara (Source Media) y la carpeta de Proxy Media pueden vivir perfectamente en el SSD externo, permitiéndote llevarte el proyecto completo de un equipo a otro con solo exportar el archivo .drp."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Edición",
+        "text": "Nunca llenes tu SSD externo por encima del 80-85 % de su capacidad total mientras editas. Cuando queda poco espacio libre, la controladora se queda sin bloques libres para la caché SLC y la velocidad de escritura puede caer de 950 MB/s a menos de 150 MB/s."
+      }
+    },
+    {
+      "id": "formato-de-archivos-exfat-vs-ntfs-apfs",
+      "heading": "Sistema de archivos: por qué evitar exFAT en proyectos críticos",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de SSD externos vienen formateados de fábrica en exFAT para funcionar tanto en Windows como en macOS sin instalar nada. Aunque resulta cómodo, exFAT carece de registro por diario (journaling). Si el cable USB-C se desconecta accidentalmente o se va la luz mientras DaVinci Resolve está escribiendo archivos de caché o guardando un render, la tabla de asignación puede corromperse y dejar archivos inaccesibles.",
+        "Si editas exclusivamente en Windows, formatea el SSD externo en NTFS antes de volcar tu primer rodaje. Si trabajas únicamente en Mac, utiliza APFS (para SSD es más rápido y seguro que Mac OS Plus). Solo recurre a exFAT si necesitas mover físicamente el mismo disco entre un PC Windows y un Mac en mitad de una producción, y en ese caso mantén siempre una copia de seguridad del material bruto en otro disco duro."
+      ],
+      "bullets": [
+        "Solo Windows: NTFS (máxima estabilidad, soporte nativo y journaling ante desconexiones).",
+        "Solo macOS: APFS (gestión optimizada para memoria flash NAND y instantáneas rápidas).",
+        "Entorno mixto Windows/Mac: exFAT solo para intercambio o usa software puente como Paragon APFS/NTFS."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-cable-puerto-y-energia",
+      "heading": "Cuellos de botella ocultos: cables, puertos y ahorro de energía",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios conectan un SSD de 1.000 MB/s o 2.000 MB/s y descubren en CrystalDiskMark o Blackmagic Disk Speed Test que no pasan de 40 MB/s o 450 MB/s. En el 90 % de los casos el culpable no es el disco, sino un cable USB-C pensado únicamente para carga de móviles (limitado a protocolo USB 2.0 de 480 Mbps) o haberlo enchufado en el puerto frontal de la torre PC que solo ofrece USB 3.0 de 5 Gbps.",
+        "Utiliza siempre el cable corto incluido en la caja del SSD externo o un cable certificado USB 3.2 Gen 2 / USB4 de 10 Gbps o 20 Gbps. Además, en portátiles Windows revisa el Plan de energía y desactiva la suspensión selectiva de USB; de lo contrario, el sistema puede poner en reposo el puerto durante una pausa y provocar que Premiere pierda la conexión con los clips en la línea de tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede editar 4K en DaVinci Resolve desde un disco duro mecánico (HDD) externo?",
+      "answer": "Solo con proxies en resolución 720p o 1080p de bajo bitrate. Un HDD externo portátil de 2,5 pulgadas ronda los 110-130 MB/s secuenciales, pero su tiempo de acceso aleatorio es altísimo, por lo que al hacer scrubbing o reproducir varias pistas 4K sufrirás tirones constantes."
+    },
+    {
+      "question": "¿Qué velocidad de SSD externo necesito si edito en un MacBook Air o MacBook Pro?",
+      "answer": "Con un SSD USB 3.2 Gen 2 de 10 Gbps (unos 950-1.000 MB/s reales como el Samsung T7 Shield) tienes margen sobrado para 4K H.265 y ProRes. Recuerda que los Mac no soportan USB 3.2 Gen 2x2 (20 Gbps); si necesitas más de 1.000 MB/s en Mac debes pasar a una carcasa USB4 o Thunderbolt."
+    },
+    {
+      "question": "¿Es malo para la vida útil del SSD editar vídeo directamente en él todos los días?",
+      "answer": "No es un problema en absoluto para un editor estándar. Un SSD moderno de 2 TB suele ofrecer entre 600 y 1.200 TBW de resistencia. Incluso escribiendo 200 GB diarios en proyectos y cachés, tardarías más de ocho años en acercarte a su límite teórico de desgaste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

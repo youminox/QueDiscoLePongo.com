@@ -1,0 +1,249 @@
+{
+  "id": 257,
+  "slug": "que-ssd-ponerle-macbook-air-pro-2013-2017-adaptador-sintech",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a un MacBook Air o Pro (2013–2017) con Sintech",
+  "metaDescription": "Los SSD M.2 NVMe que funcionan sin fallos de hibernación ni alto consumo junto al adaptador Sintech en MacBook Intel A1466, A1502 y A1398.",
+  "primaryKeyword": "que ssd ponerle macbook air pro 2013 2017",
+  "secondaryKeywords": [
+    "que ssd ponerle macbook air pro 2013 2017 espana",
+    "que ssd ponerle macbook air pro 2013 2017 latinoamerica",
+    "comparativa que ssd ponerle macbook amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Crucial P3",
+    "Sintech Adaptador MacBook",
+    "Samsung T7"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Apple Propietario 12+16 pines → M.2 2280 vía Sintech",
+    "interfaceBus": "PCIe 2.0 / PCIe 3.0 x4 NVMe (según año del MacBook)",
+    "compatibleSystems": "MacBook Air A1466/A1465 (2013–2017), MacBook Pro A1502/A1398 (Late 2013–2015)",
+    "keyAlert": "Actualiza macOS a High Sierra o superior ANTES de cambiar el disco para instalar el firmware BootROM compatible con NVMe."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "10 min de lectura",
+  "wordCount": 2045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La combinación más fiable y estable para ampliar un MacBook Air o Pro (2013–2017) es unir el adaptador Sintech NGFF M.2 NVMe (versión corta o larga negra) con un SSD de bajo consumo y sin fallos de reposo como el WD Blue SN580 o el Crucial P3. Si prefieres no abrir tu MacBook, un SSD externo rápido como el Samsung T7 permite ampliar espacio o arrancar macOS por USB 3.0.",
+  "comparisonTable": {
+    "caption": "Componentes y SSD recomendados para ampliar MacBook Air y MacBook Pro (2013–2017)",
+    "headers": [
+      "Producto",
+      "Función / Interfaz",
+      "Velocidad máx. en MacBook",
+      "Consumo en reposo",
+      "Compatibilidad hibernación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "WD Blue SN580",
+        "SSD M.2 2280 NVMe PCIe 4.0",
+        "~1.500 – 3.000 MB/s (según modelo)",
+        "Muy bajo (DRAM-less)",
+        "Excelente con Sintech",
+        "Mejor SSD interno TLC por fiabilidad"
+      ],
+      [
+        "Crucial P3",
+        "SSD M.2 2280 NVMe PCIe 3.0",
+        "~1.500 – 3.000 MB/s",
+        "Muy bajo",
+        "Muy buena",
+        "Alternativa económica y fresca"
+      ],
+      [
+        "Sintech Adaptador MacBook",
+        "Adaptador 12+16 pines a M.2 M-Key",
+        "Sin pérdida de señal",
+        "Nulo (pasivo)",
+        "Necesario para M.2",
+        "Imprescindible para usar SSD estándar"
+      ],
+      [
+        "Samsung T7",
+        "SSD Externo USB 3.2 Gen 2",
+        "~420 MB/s (por USB 3.0 del Mac)",
+        "Nulo al desconectar",
+        "N/A (externo)",
+        "Ampliar sin abrir el portátil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Ganador Interno TLC",
+      "bestFor": "MacBook Air A1466 (2013–2017) y MacBook Pro Retina (2013–2015) que buscan máxima fiabilidad",
+      "interfaceSpec": "M.2 2280 NVMe PCIe 4.0 x4 (retrocompatible PCIe 2.0/3.0)",
+      "speedReadWrite": "4.150 / 4.150 MB/s (limitado por el Mac a 1.500–3.000 MB/s)",
+      "priceRange": "65 € – 120 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Memoria NAND TLC BiCS5 con caché HMB (sin DRAM dedicada)",
+        "600 TBW en 1 TB y 900 TBW en 2 TB con 5 años de garantía",
+        "Diseño de una sola cara (single-sided) y temperaturas muy contenidas"
+      ],
+      "pros": [
+        "Consumo eléctrico bajísimo que no castiga la batería del MacBook en reposo",
+        "Memoria TLC duradera para soportar paginación frecuente en equipos con 8 GB de RAM",
+        "Excelente estabilidad al despertar de la suspensión en macOS junto al adaptador Sintech"
+      ],
+      "cons": [
+        "Requiere obligatoriamente el adaptador Sintech para encajar en el puerto de Apple",
+        "El bus PCIe 2.0/3.0 del MacBook limita su velocidad punta frente a un PC moderno"
+      ],
+      "analysis": "El WD Blue SN580 es el sucesor natural de los míticos SN550 y SN570, que durante años fueron los favoritos de la comunidad Mac por su comportamiento impecable con macOS. Al no llevar chip DRAM independiente y emplear una controladora Western Digital muy eficiente, genera poquísimo calor dentro del chasis delgado de un MacBook Air A1466 o un MacBook Pro A1502. Además, sus celdas TLC garantizan que la unidad no se degrade rápido cuando macOS utiliza memoria virtual en el disco. En un MacBook Air 2015–2017 (PCIe 2.0 x4) alcanza unos 1.500 MB/s reales, y en un MacBook Pro 2015 (PCIe 3.0 x4) roza los 2.800–3.000 MB/s.",
+      "queryES": "WD Blue SN580 1TB M.2 NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    },
+    {
+      "name": "Crucial P3",
+      "badge": "Alternativa Económica Fresca",
+      "bestFor": "Ampliar MacBooks antiguos a 1 TB o 2 TB con el menor presupuesto posible",
+      "interfaceSpec": "M.2 2280 NVMe PCIe 3.0 x4",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "58 € – 110 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E21T de bajo consumo y memoria Micron QLC 176 capas",
+        "PCB de una sola cara compatible con el adaptador Sintech corto y largo",
+        "220 TBW en 1 TB y 440 TBW en 2 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Muy fresco en funcionamiento continuo, ideal para MacBooks con ventilación limitada",
+        "Suele ser entre 10 y 20 € / USD más barato que las alternativas TLC en 2 TB",
+        "Satura por completo el ancho de banda PCIe 2.0 y 3.0 de estos MacBook"
+      ],
+      "cons": [
+        "Menor resistencia a escrituras masivas (TBW) por usar celdas QLC frente al WD Blue SN580",
+        "Su velocidad de escritura cae si llenas la unidad por encima del 80 % de capacidad"
+      ],
+      "analysis": "El Crucial P3 sustituyó al popular Crucial P2 como la opción económica de referencia para revivir portátiles Apple de la generación 2013–2017. Su arquitectura PCIe 3.0 nativa y la ausencia de componentes calientes lo mantienen en temperaturas muy bajas mientras navegas, editas documentos o trabajas con bibliotecas de fotos. Aunque emplea memoria QLC (menos resistente que la TLC del WD Blue SN580 si mueves decenas de gigabytes diarios), para un usuario doméstico o estudiante que busca saltar de 128 GB a 1 TB sin gastar mucho dinero, el Crucial P3 ofrece una compatibilidad sólida y un arranque instantáneo.",
+      "queryES": "Crucial P3 1TB M.2 NVMe",
+      "queryUS": "Crucial P3 1TB PCIe 3.0 NVMe"
+    },
+    {
+      "name": "Sintech Adaptador MacBook",
+      "badge": "Adaptador Imprescindible",
+      "bestFor": "Conectar cualquier SSD M.2 2280 NVMe estándar en la ranura propietaria de Apple",
+      "interfaceSpec": "Conector Apple 12+16 pines a M.2 M-Key (2280)",
+      "speedReadWrite": "Soporta hasta PCIe 3.0 x4 sin cuello de botella",
+      "priceRange": "12 € – 18 € / USD",
+      "keySpecs": [
+        "Versión actualizada de placa negra (Sintech NGFF M.2 nVME SSD Adapter)",
+        "Compatible con MacBook Air 2013–2017 y MacBook Pro Retina Late 2013–2015",
+        "Incluye película aislante Kapton/protectora y tornillo de fijación en la mayoría de packs"
+      ],
+      "pros": [
+        "Evita pagar precios desorbitados por SSD propietarios de segunda mano o kits cerrados",
+        "La versión larga y la versión corta negra encajan con precisión sin forzar la tapa trasera"
+      ],
+      "cons": [
+        "Si compras clones sin marca muy baratos en lugar del Sintech original, aumentan los kernel panics",
+        "En algunos modelos conviene colocar cinta aislante Kapton sobre los pines si el SSD tiene chips atrás"
+      ],
+      "analysis": "El adaptador Sintech es la pieza clave de toda esta actualización. Apple utilizó entre 2013 y 2017 un conector PCIe propietario de 12+16 pines con un formato físico distinto al estándar M.2 M-Key que usan los PC. Este pequeño puente pasivo adapta únicamente las pistas eléctricas y el anclaje para que un SSD M.2 2280 común encaje en el portátil. Es fundamental asegurarse de comprar el Sintech oficial (placa negra revisada) y no imitaciones genéricas antiguas, ya que las copias de mala calidad provocan falsos contactos o fallos de estabilidad al entrar en suspensión profunda.",
+      "queryES": "Sintech adaptador M.2 NVMe MacBook Air Pro",
+      "queryUS": "Sintech NGFF M.2 NVMe SSD Adapter MacBook"
+    },
+    {
+      "name": "Samsung T7",
+      "badge": "Alternativa Sin Abrir el Mac",
+      "bestFor": "Usuarios que no se atreven a abrir el MacBook o necesitan copias Time Machine rápidas",
+      "interfaceSpec": "SSD Externo USB 3.2 Gen 2 (USB-C / USB-A)",
+      "speedReadWrite": "1.050 / 1.000 MB/s (limitado a ~420 MB/s en USB 3.0)",
+      "priceRange": "95 € – 175 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Chasis compacto de aluminio del tamaño de una tarjeta de crédito",
+        "Incluye cable USB-C a USB-A necesario para los puertos del MacBook Air/Pro 2013–2017",
+        "Cifrado por hardware AES-256 opcional"
+      ],
+      "pros": [
+        "Cero riesgo de dañar conectores internos o la batería del MacBook",
+        "Puedes llevar tus bibliotecas de Fotos, vídeos o máquinas virtuales fuera del disco interno",
+        "Te servirá en el futuro si actualizas a un MacBook Air/Pro moderno con USB-C"
+      ],
+      "cons": [
+        "Los puertos USB-A 3.0 de los MacBook 2013–2017 limitan su velocidad a unos 420 MB/s reales",
+        "Menos cómodo para llevar en la mochila que tener el almacenamiento dentro del portátil"
+      ],
+      "analysis": "Si tu MacBook Air o Pro funciona bien pero te asusta quitar los tornillos Pentalobe de la tapa trasera y desconectar la batería, el Samsung T7 es la vía sin complicaciones. Como trae de fábrica un cable USB-C a USB-A, se enchufa directo al lateral de cualquier MacBook de 2013 a 2017. Aunque el puerto USB 3.0 (5 Gbps) del portátil lo frena a unos 420 MB/s reales, sigue siendo cuatro veces más rápido que cualquier disco duro mecánico externo y permite incluso instalar macOS en él para arrancar aplicaciones pesadas sin tocar el SSD interno.",
+      "queryES": "Samsung T7 1TB SSD Externo",
+      "queryUS": "Samsung T7 1TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modelos-macbook-compatibles-y-no-compatibles",
+      "heading": "Qué MacBook exactos admiten el adaptador Sintech y cuáles NO",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir el SSD y el adaptador, verifica el código de modelo impreso en la base de aluminio de tu portátil. Apple cambió varias veces de conector propietario entre 2012 y 2018, por lo que no todos los MacBook Intel son compatibles con este kit.",
+        "El adaptador Sintech para SSD NVMe funciona en todos los MacBook Air de 11 y 13 pulgadas fabricados entre mediados de 2013 y 2017 (identificadores A1465 y A1466), así como en los MacBook Pro Retina de 13 y 15 pulgadas de finales de 2013 hasta mediados de 2015 (identificadores A1502 y A1398). Por el contrario, los modelos de 2012 y principios de 2013 usan un conector SATA propietario distinto, y los MacBook Pro con Touch Bar (2016 en adelante) llevan el almacenamiento soldado a la placa base o un módulo sin soporte NVMe estándar."
+      ],
+      "bullets": [
+        "Compatibles confirmados: MacBook Air 13\" A1466 (2013, 2014, 2015, 2017), MacBook Air 11\" A1465 (2013–2015), MacBook Pro 13\" A1502 (Late 2013, 2014, 2015), MacBook Pro 15\" A1398 (Late 2013, 2014, 2015).",
+        "No compatibles: MacBook Air/Pro 2012 o Early 2013 (conector 7+17 pines), MacBook 12\" Retina y MacBook Pro 2016+ con puertos USB-C."
+      ]
+    },
+    {
+      "id": "requisito-bootrom-macos-high-sierra",
+      "heading": "El paso obligatorio antes de abrir el MacBook: actualizar el firmware BootROM",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran el SSD NVMe y el adaptador Sintech, abren el MacBook, montan todo perfectamente y, al intentar instalar macOS desde un USB, el instalador no detecta el disco nuevo. En el 99 % de los casos, el motivo es no haber actualizado el firmware interno (BootROM) del MacBook antes de retirar el SSD original de Apple.",
+        "Los MacBook de 2013 y 2014 salieron de fábrica con versiones antiguas de OS X (Mavericks o Yosemite) que no sabían comunicarse con unidades NVMe genéricas. Al actualizar el equipo con su disco original puesto hasta macOS High Sierra (10.13) o superior (como macOS Monterey o Big Sur en los modelos soportados), Apple graba en la placa base el soporte nativo para SSD NVMe. Haz siempre esa actualización y crea un instalador USB de macOS antes de abrir el portátil."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica",
+        "text": "Desconecta SIEMPRE el cable plano de la batería nada más retirar la tapa inferior del MacBook. Trabajar en la ranura del SSD con la batería conectada puede provocar un cortocircuito en la placa lógica."
+      }
+    },
+    {
+      "id": "hibernacion-y-consumo-bateria",
+      "heading": "Por qué evitar ciertos SSD y cómo prevenir fallos al despertar del reposo",
+      "level": 2,
+      "paragraphs": [
+        "No todos los SSD NVMe del mercado se llevan bien con la gestión energética de los MacBook Intel antiguos. Modelos conocidos por su alto consumo en reposo o por controladoras conflictivas con los estados de ahorro de energía L1.2 (como ciertas revisiones de Samsung 970 EVO Plus sin actualizar firmware o discos PCIe 4.0 de gama alta muy calientes) pueden provocar reinicios inesperados (kernel panic) tras dejar el portátil cerrado varias horas o drenar la batería durante la noche.",
+        "Por eso recomendamos unidades probadas, frescas y de bajo consumo como el WD Blue SN580 o el Crucial P3. Además, si tu equipo es un modelo de 2013 o 2014 y notas consumo nocturno elevado al cerrar la tapa, puedes abrir la Terminal en macOS y ejecutar 'sudo pmset -a hibernatemode 0 standby 0 autopoweroff 0' para evitar que el sistema intente volcar la RAM al SSD NVMe en suspensión profunda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué kit comprar según tu MacBook y presupuesto",
+    "paragraphs": [
+      "Para realizar la ampliación interna necesitas exactamente tres cosas: un destornillador Pentalobe P5 (para los tornillos exteriores de la tapa) junto a un Torx T5 (para el tornillo del SSD), el adaptador Sintech NGFF M.2 NVMe y el SSD M.2 2280. En cuanto a capacidad, 1 TB es el punto ideal hoy en día para que macOS trabaje holgado durante años, aunque si trabajas con edición de vídeo o bibliotecas grandes de fotos puedes montar 2 TB sin inconvenientes.",
+      "Si buscas la mejor fiabilidad a largo plazo y un equilibrio perfecto de temperaturas, compra el WD Blue SN580 de 1 TB junto al Sintech Adaptador MacBook. Si el presupuesto manda y quieres gastar lo mínimo posible en 1 TB o 2 TB para uso ofimático, navegación y estudio, el Crucial P3 cumple sobradamente. Y si prefieres no manipular tornillos ni abrir el equipo, añade espacio al instante enchufando un Samsung T7 externo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito el adaptador Sintech corto o el largo para mi MacBook Air/Pro?",
+      "answer": "Ambos funcionan eléctricamente igual. La versión larga imita el tamaño completo de un SSD Apple para apoyar bien sobre el tornillo T5, mientras que la versión corta es más compacta y requiere atornillar el propio SSD al tornillo original del chasis. Cualquiera de las dos cabe sin problemas en los modelos 2013–2017."
+    },
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 como el WD Blue SN580 en un MacBook de 2015?",
+      "answer": "Sí. El estándar PCIe es totalmente retrocompatible: el WD Blue SN580 negociará automáticamente la conexión a PCIe 2.0 x4 o PCIe 3.0 x4 según la generación de tu MacBook, funcionando a la máxima velocidad que permita la placa base y manteniendo un consumo muy bajo."
+    },
+    {
+      "question": "¿Se pierde compatibilidad con macOS Monterey o OpenCore Legacy Patcher al cambiar el SSD?",
+      "answer": "No, al contrario. Una vez instalado el nuevo SSD NVMe con el adaptador Sintech, el MacBook lo reconoce como un disco interno nativo para instalar macOS Monterey, Big Sur o versiones más recientes mediante OpenCore Legacy Patcher."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

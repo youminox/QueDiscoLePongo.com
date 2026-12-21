@@ -1,0 +1,205 @@
+{
+  "id": 49,
+  "slug": "diferencias-5400-rpm-5900-rpm-7200-rpm-ruido-velocidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "5400 RPM vs 7200 RPM en Discos Duros: Velocidad, Ruido y Calor",
+  "metaDescription": "Cuánto rinden realmente 5400/5640 RPM frente a 7200 RPM en servidores NAS domésticos, PCs silenciosos y consumo eléctrico anual.",
+  "primaryKeyword": "5400 rpm vs 7200 rpm disco duro ruido velocidad",
+  "secondaryKeywords": [
+    "5400 rpm vs 7200 rpm disco duro ruido velocidad paso a paso",
+    "5400 rpm vs 7200 rpm disco duro ruido velocidad espana latinoamerica",
+    "guia 5400 rpm vs 7200"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Toshiba N300"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" y 2.5\" mecánico (CMR / SMR)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "PC de escritorio, NAS Synology/QNAP, grabadores CCTV",
+    "keyAlert": "La densidad de los platos influye casi tanto como las RPM: un 5400 RPM moderno de alta capacidad supera a un 7200 RPM antiguo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un disco duro de 7200 RPM ofrece entre un 20 % y un 35 % más de velocidad secuencial (220-280 MB/s) y menor latencia que uno de 5400 o 5900 RPM (140-200 MB/s). Sin embargo, gira más rápido, genera entre 4 y 8 dBA adicionales de ruido, vibra más y consume entre 2 y 3 vatios extra por unidad. Para NAS silenciosos en el salón y copias de seguridad, 5400/5900 RPM suele ser mejor opción; para edición, juegos pesados o NAS con varios usuarios simultáneos, conviene 7200 RPM.",
+  "products": [
+    {
+      "name": "WD Red Plus 4 TB (WD40EFPX)",
+      "badge": "Referencia Silenciosa 5400 RPM",
+      "bestFor": "NAS domésticos en salón o dormitorio y PCs silenciosos",
+      "interfaceSpec": "SATA III 6 Gbps (3.5\" CMR)",
+      "speedReadWrite": "180 / 180 MB/s",
+      "priceRange": "105 € – 135 € / USD",
+      "keySpecs": [
+        "Velocidad de giro: 5400 RPM reales",
+        "Tecnología de grabación CMR con 256 MB de caché",
+        "Carga de trabajo 180 TB/año y 3 años de garantía"
+      ],
+      "pros": [
+        "Nivel sonoro muy contenido (21 dBA en reposo y 27 dBA en búsqueda)",
+        "Temperaturas bajas (32-36 °C) incluso en cajas con flujo de aire modesto",
+        "Consumo eléctrico reducido (~3,1 W en reposo y ~4,8 W en lectura/escritura)"
+      ],
+      "cons": [
+        "Menor tasa sostenida que las variantes de 7200 RPM en transferencias masivas",
+        "Latencia de acceso superior si ejecutas máquinas virtuales o bases de datos"
+      ],
+      "analysis": "El WD Red Plus de 4 TB representa el equilibrio clásico para servidores NAS de 2 a 4 bahías ubicados cerca de zonas de trabajo o descanso. Al girar a 5400 RPM con grabación magnética convencional (CMR), evita las caídas de rendimiento típicas de los discos SMR durante reconstrucciones RAID y mantiene las vibraciones bajo control. Sus ~180 MB/s saturan sin problema una red Gigabit Ethernet (115 MB/s reales) sin disparar el calor interno del chasis.",
+      "queryES": "WD Red Plus 4TB WD40EFPX",
+      "queryUS": "WD Red Plus 4TB WD40EFPX"
+    },
+    {
+      "name": "Toshiba N300 8 TB (HDWG480UZSVA)",
+      "badge": "Rendimiento 7200 RPM",
+      "bestFor": "NAS con red 2.5GbE/10GbE y estaciones de trabajo con gran volumen de datos",
+      "interfaceSpec": "SATA III 6 Gbps (3.5\" CMR)",
+      "speedReadWrite": "260 / 260 MB/s",
+      "priceRange": "185 € – 225 € / USD",
+      "keySpecs": [
+        "Velocidad de giro: 7200 RPM con sensores de vibración rotacional (RV)",
+        "Grabación CMR y búfer de 256 MB o 512 MB según revisión",
+        "Diseñado para operación 24/7 con carga de 180 TB/año"
+      ],
+      "pros": [
+        "Supera los 250 MB/s sostenidos en pistas exteriores, aprovechando redes 2.5GbE",
+        "Menor tiempo de búsqueda aleatoria frente a unidades de 5400/5900 RPM",
+        "Excelente relación precio por terabyte en capacidades de 8 TB en adelante"
+      ],
+      "cons": [
+        "Acústica más perceptible (hasta 34-36 dBA en accesos intensivos)",
+        "Consumo cercano a 8-9 W bajo carga y mayor emisión térmica en chasis compactos"
+      ],
+      "analysis": "El Toshiba N300 de 8 TB demuestra por qué los discos de 7200 RPM siguen siendo necesarios en entornos exigentes. En un PC de escritorio para bibliotecas de vídeo, proyectos fotográficos o un NAS conectado por Ethernet 2.5 Gbps, la diferencia frente a un disco lento se nota al mover archivos de decenas de gigabytes o al reconstruir arreglos RAID pesados. Eso sí, conviene instalarlo en bahías con gomas antivibración y ventilación activa.",
+      "queryES": "Toshiba N300 8TB NAS",
+      "queryUS": "Toshiba N300 8TB NAS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-5400-5640-5900-7200-rpm",
+      "heading": "Qué significan exactamente 5400, 5640, 5900 y 7200 RPM",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas RPM indican las revoluciones por minuto a las que giran los platos magnéticos dentro de un disco duro mecánico (HDD). Cuanto más rápido rota el plato bajo el cabezal de lectura y escritura, menos tiempo tarda el sector solicitado en pasar por debajo de él (latencia rotacional) y mayor cantidad de datos puede leerse por segundo.",
+        "En el mercado doméstico y de servidores NAS encontrarás cuatro escalones habituales: 5400 RPM (clásico en portátiles de 2.5\" y discos de bajo consumo), 5640 RPM (usado por Western Digital en modelos etiquetados como '5400 RPM Class'), 5900 RPM (frecuente en gamas Seagate IronWolf y SkyHawk de capacidad media) y 7200 RPM (el estándar de alto rendimiento en 3.5\").",
+        "Conviene aclarar un matiz importante: la velocidad de giro no actúa de forma aislada. La densidad areal —cuántos gigabits caben en cada pulgada cuadrada del plato— ha aumentado drásticamente. Por eso, un disco actual de 10 TB a 5400 RPM puede alcanzar 210 MB/s secuenciales, superando con holgura a un modelo antiguo de 1 TB a 7200 RPM que apenas rondaba los 130 MB/s."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En modelos etiquetados como '5400 RPM Class', revisa siempre la ficha técnica oficial (datasheet): algunos fabricantes agrupan bajo esa etiqueta unidades que giran realmente a 5640 RPM o incluso 7200 RPM limitadas por firmware en acústica."
+      }
+    },
+    {
+      "id": "comparativa-velocidad-ruido-consumo",
+      "heading": "Tabla comparativa: rendimiento, ruido y consumo real",
+      "level": 2,
+      "paragraphs": [
+        "Para valorar si te compensa dar el salto a 7200 RPM, es útil observar todas las métricas juntas y no solo la tasa máxima de transferencia en megabytes por segundo. El comportamiento en pistas interiores del disco, el ruido en dBA y la carga térmica determinan la experiencia diaria en un PC de sobremesa o un NAS.",
+        "La siguiente tabla resume los rangos reales medidos en unidades CMR modernas de 3.5 pulgadas:"
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre discos duros de 5400, 5900 y 7200 RPM (3.5\" CMR)",
+        "headers": [
+          "Parámetro",
+          "5400 / 5640 RPM",
+          "5900 RPM",
+          "7200 RPM"
+        ],
+        "rows": [
+          [
+            "Lectura/escritura secuencial",
+            "145 – 195 MB/s",
+            "180 – 215 MB/s",
+            "220 – 280 MB/s"
+          ],
+          [
+            "Latencia rotacional media",
+            "5,55 ms",
+            "5,08 ms",
+            "4,16 ms"
+          ],
+          [
+            "Tiempo de acceso aleatorio",
+            "13 – 15 ms",
+            "11 – 13 ms",
+            "8,5 – 11 ms"
+          ],
+          [
+            "Ruido en reposo / búsqueda",
+            "20 – 24 dBA / 25 – 28 dBA",
+            "22 – 26 dBA / 27 – 30 dBA",
+            "27 – 31 dBA / 33 – 37 dBA"
+          ],
+          [
+            "Consumo típico (activo)",
+            "4,5 – 5,5 W",
+            "5,0 – 6,2 W",
+            "7,5 – 9,5 W"
+          ],
+          [
+            "Temperatura habitual en NAS",
+            "31 – 36 °C",
+            "33 – 38 °C",
+            "38 – 45 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-en-nas-y-red-gigabit",
+      "heading": "El cuello de botella de la red en servidores NAS domésticos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al montar un NAS Synology, QNAP o TrueNAS es pagar más dinero y asumir más ruido por discos de 7200 RPM cuando la red local funciona a 1 Gbps (Gigabit Ethernet). Una conexión Ethernet de 1 Gbps tiene un límite físico teórico de 125 MB/s, que en la práctica se traduce en unos 112-115 MB/s reales tras descontar la sobrecarga del protocolo SMB o NFS.",
+        "Incluso un disco de 5400 RPM moderno supera los 150 MB/s de escritura secuencial en la mayor parte de su superficie, y en configuraciones RAID 1, RAID 5 o SHR con varios discos la velocidad combinada es todavía mayor. Por tanto, en transferencias de archivos grandes por red 1GbE, un 5400 RPM y un 7200 RPM tardarán prácticamente lo mismo.",
+        "¿Cuándo sí marca la diferencia el disco de 7200 RPM dentro de un NAS? En tres escenarios concretos:"
+      ],
+      "bullets": [
+        "Redes de 2.5GbE, 5GbE o 10GbE: aquí el límite de red sube a 280-1100 MB/s y cada megabyte adicional del disco se aprovecha de inmediato.",
+        "Múltiples usuarios o tareas simultáneas: si alguien ve contenido en Plex mientras otro ordenador realiza copias de seguridad y el NAS indexa fotos, la menor latencia de búsqueda del 7200 RPM reduce los tirones.",
+        "Reconstrucción (resilvering) de volúmenes grandes: en discos de 12 TB a 20 TB, la mayor velocidad sostenida recorta varias horas el tiempo que el arreglo pasa degradado."
+      ]
+    },
+    {
+      "id": "ruido-vibracion-y-consumo-anual",
+      "heading": "Ruido, vibraciones y gasto eléctrico anual en PC y NAS",
+      "level": 2,
+      "paragraphs": [
+        "El oído humano percibe los decibelios de forma logarítmica: una diferencia de 6 a 8 dBA entre un disco de 5400 RPM y uno de 7200 RPM equivale subjetivamente a casi el doble de volumen sonoro. A esto se suma el chasquido grave del actuador al mover los cabezales y la resonancia que transmite el motor de 7200 RPM al chasis metálico de una torre PC o de un NAS plástico.",
+        "En cuanto al consumo eléctrico, la diferencia ronda los 2,5 a 3,5 vatios por disco en uso continuo. En un PC de escritorio que se apaga por las noches, el impacto en la factura es despreciable. Sin embargo, en un NAS encendido las 24 horas del día con 4 bahías, elegir 5400 RPM frente a 7200 RPM ahorra unos 10-12 W constantes, es decir, entre 87 y 105 kWh al año, además de bajar entre 5 y 8 °C la temperatura interna y permitir que los ventiladores giren más despacio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede mezclar un disco de 5400 RPM y uno de 7200 RPM en el mismo NAS o RAID?",
+      "answer": "Técnicamente sí funciona en la mayoría de sistemas RAID y Synology SHR, pero el arreglo completo quedará limitado por la velocidad del disco más lento. Además, los discos de distinta velocidad tienen diferentes patrones de vibración y latencia, por lo que lo ideal es mantener la misma gama dentro de un mismo volumen RAID."
+    },
+    {
+      "question": "¿Un disco de 7200 RPM dura menos años que uno de 5400 RPM?",
+      "answer": "No necesariamente si cuenta con buena refrigeración y diseño específico (como gamas NAS o Enterprise). No obstante, el calor excesivo acelera el desgaste mecánico: si un disco de 7200 RPM trabaja de forma continua por encima de 48-50 °C en una caja mal ventilada, su probabilidad de fallo aumenta respecto a uno a 35 °C."
+    },
+    {
+      "question": "¿Vale la pena un disco duro de 7200 RPM para instalar Windows o programas?",
+      "answer": "Hoy en día ningún disco duro mecánico, ni siquiera a 7200 RPM, es recomendable para el sistema operativo. Incluso un SSD SATA económico ofrece tiempos de acceso unas 100 veces inferiores y evita bloqueos del sistema. Reserva los HDD de 5400 o 7200 RPM únicamente para almacenamiento masivo, copias de seguridad o bibliotecas multimedia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

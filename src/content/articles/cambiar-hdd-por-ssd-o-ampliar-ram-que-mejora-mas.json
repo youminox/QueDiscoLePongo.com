@@ -1,0 +1,195 @@
+{
+  "id": 144,
+  "slug": "cambiar-hdd-por-ssd-o-ampliar-ram-que-mejora-mas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "¿Qué Acelera Más una Laptop Lenta: Poner un SSD o Más RAM?",
+  "metaDescription": "Comparativa práctica en equipos con 4 GB y 8 GB de RAM y disco mecánico para invertir tu presupuesto donde el salto sea inmediato.",
+  "primaryKeyword": "cambiar hdd por ssd o ampliar ram primero",
+  "secondaryKeywords": [
+    "cambiar hdd por ssd o ampliar ram primero paso a paso",
+    "cambiar hdd por ssd o ampliar ram primero espana latinoamerica",
+    "guia cambiar hdd por ssd"
+  ],
+  "amazonBrandsModels": [
+    "Crucial BX500",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\" / M.2 SATA / NVMe",
+    "interfaceBus": "SATA III 6 Gbps / PCIe NVMe",
+    "compatibleSystems": "Laptops Windows, PC de escritorio, Mac antiguos",
+    "keyAlert": "Si tu equipo usa disco mecánico (HDD), cambiarlo por un SSD genera un salto de velocidad mucho mayor que ampliar la RAM de 8 a 16 GB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu laptop o PC todavía tiene un disco duro mecánico (HDD), cambiarlo por un SSD es casi siempre la mejora que más acelera el equipo, especialmente si ya cuentas con 8 GB de RAM. Pasar de HDD a SSD reduce el arranque de más de un minuto a 15 segundos y elimina los bloqueos al abrir programas. Solo deberías priorizar la RAM si tienes 4 GB o menos y ya usas un SSD.",
+  "products": [
+    {
+      "name": "Crucial BX500 1 TB",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Revivir laptops antiguas con HDD gastando el mínimo presupuesto",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "55 € – 70 € / USD",
+      "keySpecs": [
+        "Formato 2.5 pulgadas y 7 mm compatible con casi cualquier portátil",
+        "Controladora sin caché DRAM orientada a uso doméstico",
+        "360 TBW en versión de 1 TB y 3 años de garantía"
+      ],
+      "pros": [
+        "Transforma por completo la fluidez de un equipo con HDD por poco dinero",
+        "Bajo consumo eléctrico que ayuda a ganar minutos de batería",
+        "Fácil de clonar o instalar desde cero en cualquier bahía SATA"
+      ],
+      "cons": [
+        "Rendimiento sostenido inferior en copias muy largas frente a modelos con DRAM",
+        "Versiones recientes combinan memoria TLC/QLC según lote"
+      ],
+      "analysis": "El Crucial BX500 es el recurso clásico cuando quieres rescatar una laptop de hace cinco o diez años con presupuesto ajustado. Aunque no compite con modelos profesionales bajo cargas intensivas, frente a un disco duro mecánico de 5.400 RPM multiplica por más de treinta la respuesta aleatoria del sistema.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SSD SATA"
+    },
+    {
+      "name": "Samsung 870 EVO 1 TB",
+      "badge": "Máxima Fiabilidad SATA",
+      "bestFor": "Equipos principales de trabajo que necesitan durabilidad y DRAM",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "80 € – 105 € / USD",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4",
+        "Memoria V-NAND TLC de alta resistencia",
+        "600 TBW en 1 TB y 5 años de garantía oficial"
+      ],
+      "pros": [
+        "Velocidad sostenida constante incluso al copiar archivos pesados",
+        "Latencias muy bajas y excelente resistencia a escrituras diarias",
+        "Compatible con Samsung Magician y herramientas gratuitas de clonación"
+      ],
+      "cons": [
+        "Más caro que alternativas económicas sin DRAM como BX500 o Kingston A400",
+        "Limitado por el techo de 560 MB/s del bus SATA III"
+      ],
+      "analysis": "Si vas a seguir utilizando esa laptop o PC de escritorio como equipo diario durante varios años más, el Samsung 870 EVO compensa su sobrecoste gracias a su caché DRAM y memoria TLC. Mantiene la fluidez incluso cuando el disco supera el 70% de ocupación.",
+      "queryES": "Samsung 870 EVO 1TB SSD",
+      "queryUS": "Samsung 870 EVO 1TB SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-hdd-es-el-mayor-cuello-de-botella",
+      "heading": "Por qué un disco mecánico convierte cualquier equipo en lento",
+      "level": 2,
+      "paragraphs": [
+        "Windows 10 y Windows 11 realizan decenas de tareas constantes en segundo plano: Windows Update, indexación de archivos, antivirus Defender y telemetría. Un disco duro mecánico de portátil (normalmente a 5.400 RPM) apenas puede atender unas 70 a 100 peticiones aleatorias por segundo. En cuanto abres el navegador mientras el sistema actualiza algo, el uso de disco sube al 100% en el Administrador de tareas y la pantalla se congela durante segundos.",
+        "Incluso si amplías la memoria RAM de 8 GB a 16 GB manteniendo ese HDD, el procesador seguirá esperando a que el cabezal magnético del disco encuentre cada archivo. Por eso tanta gente gasta dinero en memoria RAM nueva y se decepciona al notar que la laptop sigue tardando un minuto en arrancar."
+      ],
+      "bullets": [
+        "Un HDD de portátil alcanza ~100 MB/s secuenciales y menos de 1 MB/s en lectura aleatoria 4K.",
+        "Un SSD SATA básico llega a ~550 MB/s secuenciales y ~45 MB/s en lectura aleatoria 4K.",
+        "En acceso aleatorio real, un SSD es entre 35 y 50 veces más rápido que un disco mecánico."
+      ]
+    },
+    {
+      "id": "escenarios-4gb-8gb-ram-y-ssd-vs-hdd",
+      "heading": "Qué elegir según tu memoria RAM actual (4 GB vs 8 GB)",
+      "level": 2,
+      "paragraphs": [
+        "La decisión correcta depende de qué componente está saturado ahora mismo en tu ordenador. Puedes comprobarlo en treinta segundos abriendo el Administrador de tareas (Ctrl + Shift + Esc) en la pestaña Rendimiento."
+      ],
+      "table": {
+        "caption": "Guía de decisión según configuración actual de tu laptop o PC",
+        "headers": [
+          "Configuración actual",
+          "Síntoma principal",
+          "Qué cambiar primero",
+          "Impacto esperado"
+        ],
+        "rows": [
+          [
+            "HDD + 4 GB de RAM",
+            "Arranque eterno y cuelgues al abrir 4 pestañas",
+            "SSD primero (y RAM a 8 GB después si puedes)",
+            "Salto inmediato en arranque y fluidez; evita paginación lenta"
+          ],
+          [
+            "HDD + 8 GB de RAM",
+            "Disco al 100% en Administrador de tareas",
+            "SSD obligatoriamente",
+            "Transformación total del equipo; 8 GB bastan para ofimática"
+          ],
+          [
+            "SSD + 4 GB de RAM",
+            "El navegador recarga pestañas y se cierra",
+            "Ampliar RAM a 8 GB o 16 GB",
+            "Elimina cierres y ralentizaciones en multitarea"
+          ],
+          [
+            "SSD + 8 GB de RAM",
+            "Tirones al editar fotos, vídeos o jugar",
+            "Ampliar RAM a 16 GB",
+            "Permite trabajar con apps pesadas y juegos sin recargas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-efecto-oculto-del-archivo-de-paginacion",
+      "heading": "Cómo ayuda un SSD incluso cuando tienes poca memoria RAM",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un ordenador con 4 GB de RAM se queda sin memoria libre, Windows recurre al archivo de paginación (pagefile.sys) almacenado en el disco para volcar datos temporales. Si ese archivo vive en un HDD mecánico, cada cambio de ventana se convierte en una tortura de varios segundos de espera.",
+        "Al instalar un SSD, incluso ese volcado de emergencia ocurre decenas de veces más rápido. No sustituye a tener 8 GB o 16 GB de RAM si trabajas con programas pesados, pero hace que un equipo modesto de 4 GB vuelva a ser utilizable para navegar, usar Word, Excel o clases online mientras ahorras para añadir otro módulo de RAM."
+      ],
+      "callout": {
+        "label": "Cómo comprobar si tienes HDD o SSD sin abrir el portátil",
+        "text": "Pulsa la tecla Windows, escribe 'Desfragmentar y optimizar unidades' y ábrelo. En la columna 'Tipo de medio', Windows te indicará claramente si tu unidad C: es una 'Unidad de disco duro' (HDD) o una 'Unidad de estado sólido' (SSD)."
+      }
+    },
+    {
+      "id": "pasos-antes-de-comprar-ssd-o-ram",
+      "heading": "Comprobaciones previas antes de comprar la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un SSD o un módulo de memoria, verifica el formato físico que admite tu portátil. Muchos equipos fabricados desde 2017 incluyen una ranura M.2 libre además de la bahía SATA de 2.5 pulgadas, lo que te permite instalar un SSD NVMe para Windows y conservar el HDD antiguo como almacén secundario de archivos.",
+        "En cuanto a la memoria RAM, comprueba si tu portátil tiene dos ranuras SO-DIMM accesibles o si la memoria viene soldada a la placa base (algo habitual en ultrabooks finos). Si la RAM está soldada, cambiar el SSD será la única mejora física posible."
+      ],
+      "bullets": [
+        "Usa CPU-Z o Crucial System Scanner para confirmar si tu equipo usa DDR4 o DDR5 y si tiene ranuras libres.",
+        "Si vas a sustituir el único disco interno, prepara una carcasa USB externa o un pendrive para clonar Windows sin perder tus archivos.",
+        "Con 8 GB de RAM y un SSD de 500 GB o 1 TB, cualquier portátil con procesador Core i3/i5 o Ryzen 3/5 recupera años de vida útil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si tengo 8 GB de RAM y un HDD, ¿cuánto mejora solo cambiando a SSD?",
+      "answer": "La mejora es drástica: el tiempo de encendido pasa de 60-90 segundos a unos 12-16 segundos, los programas abren de inmediato y desaparece el clásico problema del disco al 100% en Windows 10 y 11. Con 8 GB de RAM y SSD, la mayoría de tareas cotidianas funcionan con total soltura."
+    },
+    {
+      "question": "¿Puedo poner un SSD y además ampliar la RAM más adelante?",
+      "answer": "Sí, en la mayoría de laptops con bahía SATA o ranura M.2 y zócalos SO-DIMM puedes hacer ambas mejoras por separado. Empezar por el SSD ofrece la ganancia más visible al instante y luego puedes subir a 16 GB de RAM si editas vídeo o abres decenas de pestañas."
+    },
+    {
+      "question": "¿Un SSD hace que los juegos den más FPS?",
+      "answer": "Un SSD no aumenta directamente los FPS máximos (que dependen de la tarjeta gráfica y el procesador), pero sí reduce drásticamente las pantallas de carga y elimina los tirones provocados al cargar texturas del mapa desde un disco mecánico lento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

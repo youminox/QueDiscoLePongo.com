@@ -1,0 +1,198 @@
+{
+  "id": 276,
+  "slug": "ampliar-ssd-surface-pro-8-9-10-11-m2-2230",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Cambiar el SSD M.2 2230 de Microsoft Surface Pro 8, 9, 10 y 11",
+  "metaDescription": "Tutorial rápido para abrir la compuerta magnética con Torx T3, reutilizar el blindaje térmico y restaurar la imagen oficial de recuperación.",
+  "primaryKeyword": "cambiar ssd surface pro 8 9 10 11",
+  "secondaryKeywords": [
+    "cambiar ssd surface pro 8 9 10 11 paso a paso",
+    "cambiar ssd surface pro 8 9 10 11 espana latinoamerica",
+    "guia cambiar ssd surface pro"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "Crucial P310 2230"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD M.2 2230 (30 mm de largo, una sola cara)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe (M-Key)",
+    "compatibleSystems": "Microsoft Surface Pro 8, Pro 9, Pro 10 y Pro 11",
+    "keyAlert": "Solo caben SSD M.2 2230 de una sola cara; los M.2 2280 estándar de PC no entran físicamente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1446,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar el SSD de una Surface Pro 8, 9, 10 u 11 lleva menos de 15 minutos sin abrir la pantalla: levantas la peana trasera, retiras la tapa magnética con un pin de SIM, desenroscas un tornillo Torx T3, trasladas el blindaje térmico metálico al nuevo SSD M.2 2230 PCIe 4.0 y restauras Windows desde un USB con la imagen oficial de recuperación de Microsoft.",
+  "products": [
+    {
+      "name": "WD_BLACK SN770M (1 TB / 2 TB)",
+      "badge": "Opción Más Fiable para Surface",
+      "bestFor": "Usuarios de Surface Pro 8, 9, 10 y 11 que buscan estabilidad térmica y rendimiento PCIe 4.0",
+      "interfaceSpec": "M.2 2230 · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "95 € – 185 € / USD",
+      "keySpecs": [
+        "Formato ultracorto M.2 2230 de una sola cara",
+        "Memoria NAND TLC de Western Digital con arquitectura sin DRAM (HMB)",
+        "Consumo ajustado compatible con los límites eléctricos de Surface"
+      ],
+      "pros": [
+        "Temperaturas muy controladas bajo el blindaje original de Microsoft",
+        "Memoria TLC con buena resistencia a escrituras sostenidas (600 TBW en 1 TB)"
+      ],
+      "cons": [
+        "Ligeramente más caro que modelos QLC básicos"
+      ],
+      "analysis": "El WD_BLACK SN770M es uno de los SSD M.2 2230 más equilibrados para actualizar cualquier Surface Pro moderna. Al utilizar memoria TLC y una controladora eficiente en consumo, evita picos de temperatura y reinicios inesperados por exceso de corriente en modo reposo.",
+      "queryES": "WD BLACK SN770M 1TB 2TB 2230",
+      "queryUS": "WD_BLACK SN770M 1TB 2TB M.2 2230"
+    },
+    {
+      "name": "Crucial P310 2230 (1 TB / 2 TB)",
+      "badge": "Mayor Velocidad Pico",
+      "bestFor": "Quienes buscan máxima velocidad secuencial y buena relación capacidad-precio en 2230",
+      "interfaceSpec": "M.2 2230 · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.100 / 6.000 MB/s",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Formato M.2 2230 compatible con Surface Pro, Steam Deck y ROG Ally",
+        "Hasta 7.100 MB/s de lectura secuencial en buses PCIe 4.0",
+        "Controladora Phison E27T de bajo consumo"
+      ],
+      "pros": [
+        "Velocidad punta sobresaliente para su tamaño compacto",
+        "Suele encontrarse en oferta por debajo del precio de otros 2230"
+      ],
+      "cons": [
+        "Usa memoria QLC, más lenta si llenas de golpe cientos de gigabytes"
+      ],
+      "analysis": "El Crucial P310 en formato 2230 aprovecha al máximo la interfaz PCIe 4.0 de las Surface Pro 9, 10 y 11. Su controladora sin DRAM mantiene el consumo contenido en uso ofimático y navegación, ofreciendo tiempos de arranque casi instantáneos.",
+      "queryES": "Crucial P310 2230 1TB 2TB NVMe",
+      "queryUS": "Crucial P310 1TB 2TB 2230 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-surface-pro-8-9-10-11",
+      "heading": "Qué SSD necesita tu Surface Pro y compatibilidad por generación",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las Surface Pro 7 y modelos anteriores que llevaban la unidad soldada a la placa base, Microsoft introdujo a partir de la Surface Pro 7+ y consolidó en las Surface Pro 8, 9, 10 y 11 una compuerta trasera de acceso rápido. Esto permite ampliar de 128 GB o 256 GB hasta 1 TB o 2 TB sin despegar la pantalla ni perder el equipo.",
+        "El requisito físico es innegociable: debes comprar un SSD M.2 2230 (22 mm de ancho por 30 mm de largo) con conector M-Key NVMe y diseño de una sola cara (single-sided). No intentes forzar un SSD M.2 2280 convencional porque choca contra el chasis, ni compres un M.2 SATA porque la ranura solo habla protocolo PCIe NVMe."
+      ],
+      "table": {
+        "caption": "Especificaciones de ranura M.2 según modelo de Microsoft Surface Pro",
+        "headers": [
+          "Modelo Surface",
+          "Formato físico",
+          "Bus soportado",
+          "Tornillo compuerta",
+          "Nota importante"
+        ],
+        "rows": [
+          [
+            "Surface Pro 8",
+            "M.2 2230 (1 cara)",
+            "PCIe 4.0 x4 (funciona a 3.0 en algunos firmwares)",
+            "Torx T3",
+            "Compatible con SSD Gen4 sin problemas"
+          ],
+          [
+            "Surface Pro 9 (Intel / 5G)",
+            "M.2 2230 (1 cara)",
+            "PCIe 4.0 x4 NVMe",
+            "Torx T3",
+            "La versión 5G SQ3 usa imagen ARM64"
+          ],
+          [
+            "Surface Pro 10 (Empresas)",
+            "M.2 2230 (1 cara)",
+            "PCIe 4.0 x4 NVMe",
+            "Torx T3",
+            "Incluye sello térmico metálico reutilizable"
+          ],
+          [
+            "Surface Pro 11 (Copilot+ PC)",
+            "M.2 2230 (1 cara)",
+            "PCIe 4.0 x4 NVMe",
+            "Torx T3",
+            "Usa procesadores Snapdragon X: requiere imagen ARM"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-y-herramientas-necesarias",
+      "heading": "Preparación previa: herramientas, BitLocker y USB de recuperación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo tornillo, prepara todo lo necesario para no quedarte con la tablet inutilizable a mitad del proceso. Necesitarás un destornillador de precisión Torx T3 (muy pequeño, evita usar puntas planas o T4 para no pasar la cabeza del tornillo), un clip o pin extractor de tarjetas SIM, una memoria USB de al menos 16 GB y una pequeña almohadilla térmica o pasta térmica fina.",
+        "También es fundamental respaldar tus archivos personales y anotar la clave de recuperación de BitLocker desde tu cuenta de Microsoft si planeas conservar el SSD original como unidad externa o volver a insertarlo más adelante. Si vas a hacer una instalación limpia desde cero, descarga la imagen oficial de recuperación de Surface introduciendo el número de serie de tu equipo en la web de soporte de Microsoft."
+      ],
+      "bullets": [
+        "Formatea la memoria USB de 16 GB o 32 GB en FAT32 y copia dentro el contenido descomprimido del ZIP de recuperación de Surface (o usa la herramienta Crear unidad de recuperación de Windows).",
+        "Apaga completamente la Surface Pro (no la dejes en suspensión) y desconecta el cargador y la funda teclado.",
+        "Ten especial cuidado en las Surface Pro 9 5G y Surface Pro 11 (Snapdragon): un instalador genérico de Windows x64 no arrancará; necesitas obligatoriamente la imagen ARM64 oficial de Microsoft."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Algunos SSD M.2 2230 económicos consumen más de 2,5 A en picos de arranque o carecen de estados de bajo consumo L1.2 bien ajustados, lo que puede provocar pantallazos azules o cierres al suspender la Surface. Modelos probados como el WD_BLACK SN770M o el Crucial P310 evitan este problema."
+      }
+    },
+    {
+      "id": "paso-a-paso-cambio-fisico-ssd",
+      "heading": "Paso a paso: abrir la compuerta, trasladar el blindaje e instalar el SSD",
+      "level": 2,
+      "paragraphs": [
+        "Con la Surface boca abajo sobre un paño suave, abre la peana trasera hasta su ángulo máximo. Verás una pequeña tapa rectangular en la esquina inferior (bajo la peana) con un orificio diminuto. Introduce el pin de SIM suavemente en el orificio para liberar el cierre magnético y retira la tapa metálica.",
+        "Verás el SSD original cubierto por una carcasa metálica plateada que actúa como disipador y blindaje electromagnético, sujeto por un único tornillo Torx T3. Desenróscalo con firmeza pero sin aplicar fuerza lateral excesiva y tira del SSD en un ángulo suave de unos 15 grados hacia fuera."
+      ],
+      "bullets": [
+        "Separa con cuidado las dos mitades de la funda metálica del SSD antiguo (puedes ayudarte de una púa de plástico) para liberarlo sin doblar el metal.",
+        "Limpia los restos secos de pasta térmica dentro del blindaje y aplica una fina lámina de almohadilla térmica de 0,5 mm o una gota mínima de pasta térmica no conductiva sobre la controladora del nuevo SSD.",
+        "Vuelve a cerrar el blindaje metálico alrededor del nuevo SSD M.2 2230, insértalo en la ranura M.2 de la Surface hasta que encaje el conector dorado y fija de nuevo el tornillo Torx T3 sin pasarlo de rosca.",
+        "Coloca la tapa trasera magnética presionando suavemente hasta que quede enrasada."
+      ]
+    },
+    {
+      "id": "restaurar-windows-imagen-oficial-surface",
+      "heading": "Cómo restaurar Windows con la imagen oficial de recuperación de Microsoft",
+      "level": 2,
+      "paragraphs": [
+        "Una vez montado el nuevo disco vacío, conecta el cargador original de la Surface y enchufa la memoria USB de recuperación en el puerto USB-C (necesitarás un adaptador USB-A a USB-C si tu pendrive es tradicional). Mantén pulsado el botón de bajar volumen, pulsa y suelta el botón de encendido y sigue sujetando bajar volumen hasta que aparezca el logotipo de Windows o Surface girando.",
+        "La tablet arrancará directamente desde el USB en el entorno de recuperación de Windows. Selecciona tu idioma y distribución de teclado, entra en Solucionar problemas y pulsa Recuperar desde una unidad. El asistente particionará el nuevo SSD M.2 2230, copiará el sistema operativo con todos los drivers específicos de pantalla táctil, lápiz y gestión energética de Surface, y reiniciará el equipo listo para configurar en unos 15 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde la garantía de Microsoft al cambiar el SSD de una Surface Pro?",
+      "answer": "En Europa y la mayoría de países, sustituir un componente diseñado para ser accesible por el usuario no anula la garantía legal del equipo siempre que no causes daños físicos durante el proceso. Eso sí, conserva el SSD original guardado: si alguna vez envías la Surface a reparar a Microsoft, conviene volver a colocar el disco de fábrica."
+    },
+    {
+      "question": "¿Puedo clonar el SSD antiguo en lugar de reinstalar Windows desde cero?",
+      "answer": "Sí, es posible si tienes una carcasa externa USB-C para SSD M.2 NVMe. Puedes clonar el disco original al nuevo usando Macrium Reflect o Clonezilla antes de abrir la tablet, o bien clonar el antiguo tras instalar el nuevo arrancando desde un USB. Aun así, la imagen oficial de recuperación es más rápida y limpia."
+    },
+    {
+      "question": "¿Caben SSD M.2 2230 de doble cara (double-sided) en la Surface Pro 8, 9, 10 u 11?",
+      "answer": "No es recomendable. El hueco bajo el blindaje térmico original está calculado al milímetro para módulos de una sola cara con todos los chips en la parte superior. Un SSD de doble cara no cierra bien dentro del blindaje metálico y puede ejercer presión mecánica sobre el conector de la placa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

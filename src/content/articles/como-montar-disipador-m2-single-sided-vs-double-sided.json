@@ -1,0 +1,191 @@
+{
+  "id": 122,
+  "slug": "como-montar-disipador-m2-single-sided-vs-double-sided",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Cómo Montar un Disipador M.2 (Single-Sided vs Double-Sided)",
+  "metaDescription": "Qué combinación de grosores de thermal pad (0.5 mm y 1.0 mm) usar arriba y abajo para no arquear el PCB del SSD al cerrar los tornillos.",
+  "primaryKeyword": "como instalar disipador ssd m2 thermal pad grosor",
+  "secondaryKeywords": [
+    "como instalar disipador ssd m2 thermal pad grosor paso a paso",
+    "como instalar disipador ssd m2 thermal pad grosor espana latinoamerica",
+    "guia como instalar disipador ssd"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "Arctic TP-3 Thermal Pad"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (Single-Sided y Double-Sided)",
+    "interfaceBus": "Disipación pasiva + Thermal Pads de silicona (0,5 mm / 1,0 mm)",
+    "compatibleSystems": "PC sobremesa, PlayStation 5, carcasas USB-C",
+    "keyAlert": "Usar un pad inferior demasiado grueso en un SSD double-sided dobla el PCB al atornillar; mide siempre antes de apretar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1615,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar un disipador M.2 sin arquear el PCB del SSD debes adaptar el grosor del thermal pad a su arquitectura física: en SSDs single-sided (chips solo arriba) usa un pad de 1,0 mm arriba y otro de 1,0 o 1,5 mm abajo si el disipador tiene bandeja trasera; en SSDs double-sided (chips en ambas caras) usa 0,5 mm o 1,0 mm arriba y estrictamente 0,5 mm abajo para evitar doblar la placa.",
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Disipador con Cuna Dual",
+      "bestFor": "SSDs PCIe 4.0/5.0 calientes en PC de escritorio y PlayStation 5",
+      "interfaceSpec": "M.2 2280 (compatible single y double-sided)",
+      "speedReadWrite": "Reducción térmica de 12 °C a 22 °C bajo carga",
+      "priceRange": "15 € – 22 € / USD",
+      "keySpecs": [
+        "Heatpipe de cobre integrada en bloque de aluminio negro",
+        "Incluye thermal pads diferenciados para cara superior e inferior",
+        "Altura total de 12 mm compatible con la bahía de PS5"
+      ],
+      "pros": [
+        "Cuna metálica trasera que evita pandeos si se respetan los pads incluidos",
+        "Caben perfectamente en PS5 cerrando la tapa metálica sin forzar",
+        "Enfría tanto la controladora como todos los chips NAND"
+      ],
+      "cons": [
+        "No cabe dentro de portátiles ni bajo tarjetas gráficas pegadas a la placa",
+        "Tornillos laterales pequeños que requieren destornillador PH0"
+      ],
+      "analysis": "El be quiet! MC1 Pro resuelve el problema más común de los disipadores tipo sándwich: incluye una cuna trasera y almohadillas calibradas para ajustar tanto unidades single-sided (como un Samsung 990 Pro o WD Black SN850X de 1-2 TB) como unidades double-sided de 4 TB u 8 TB. Su heatpipe reparte el calor concentrado en la controladora a lo largo de todo el bloque de aluminio, bajando fácilmente 15 °C respecto a un SSD desnudo.",
+      "queryES": "be quiet MC1 Pro disipador M2",
+      "queryUS": "be quiet MC1 Pro M.2 heatsink"
+    },
+    {
+      "name": "Arctic TP-3 Thermal Pad",
+      "badge": "Almohadilla Blanda Segura",
+      "bestFor": "Sustituir pads secos o ajustar alturas irregulares entre controladora y NAND",
+      "interfaceSpec": "Silicona blanda de alta compresibilidad (0,5 / 1,0 / 1,5 mm)",
+      "speedReadWrite": "Alta conductividad sin ejercer presión excesiva",
+      "priceRange": "9 € – 16 € / USD",
+      "keySpecs": [
+        "Dureza muy baja (Shore 00 muy blando) que se comprime sin doblar el PCB",
+        "Disponible en grosores de 0,5 mm, 1,0 mm y 1,5 mm",
+        "Eléctricamente aislante: cero riesgo de cortocircuitos en componentes SMD"
+      ],
+      "pros": [
+        "Compensa la diferencia de altura entre la controladora metálica y los chips NAND",
+        "No se desgarra tan fácil ni deja residuos aceitosos agresivos",
+        "Fácil de recortar a medida exacta de 22 x 70 mm con tijeras"
+      ],
+      "cons": [
+        "Un paquete trae plancha grande que tendrás que recortar manualmente",
+        "Requiere retirar con cuidado ambos plásticos protectores transparentes"
+      ],
+      "analysis": "Muchos disipadores integrados en placas base ASUS, MSI o Gigabyte traen thermal pads rígidos que o bien no tocan la controladora (más baja que las memorias en algunos SSDs) o ejercen demasiada presión sobre un lateral. El Arctic TP-3 destaca por ser extremadamente blando y compresible: absorbe pequeñas diferencias de milímetros entre los chips del SSD sin forzar las soldaduras BGA cuando aprietas el tornillo.",
+      "queryES": "Arctic TP-3 thermal pad 0.5mm 1mm",
+      "queryUS": "Arctic TP-3 thermal pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-single-sided-vs-double-sided",
+      "heading": "Cómo saber si tu SSD M.2 es single-sided o double-sided",
+      "level": 2,
+      "paragraphs": [
+        "Antes de despegar un solo plástico protector, mira el SSD M.2 de perfil. Un SSD single-sided (de una sola cara) tiene la controladora, la caché DRAM y los módulos de memoria NAND soldados únicamente en la cara superior; la parte inferior del circuito impreso (PCB) está completamente lisa, salvo quizá por una pegatina informativa o pistas de cobre.",
+        "Un SSD double-sided (de doble cara), muy habitual en capacidades de 4 TB y 8 TB o en modelos PCIe 3.0/4.0 antiguos como el Sabrent Rocket o ciertas versiones de Corsair MP600, lleva chips de memoria NAND soldados también en la cara inferior. Esto aumenta el grosor total del módulo en aproximadamente 1,0 a 1,3 milímetros por debajo, cambiando por completo el espacio libre disponible bajo el tornillo de montaje."
+      ],
+      "bullets": [
+        "Single-sided típico: Samsung 980 Pro, 990 Pro (1-4 TB), WD Black SN850X (1-2 TB), Crucial P3 Plus.",
+        "Double-sided típico: WD Black SN850X de 4 TB, Kingston KC3000 de 2 TB y 4 TB, Lexar NM790 de 4 TB (algunos lotes), SSDs de 8 TB.",
+        "Importante en portátiles: muchos ultrabooks solo admiten unidades single-sided porque el conector M.2 va pegado a la placa base."
+      ]
+    },
+    {
+      "id": "combinacion-exacta-de-grosores-thermal-pad",
+      "heading": "Qué grosor de thermal pad usar arriba y abajo sin doblar el PCB",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al montar un disipador de placa base o un disipador tipo sándwich (con bandeja inferior y tapa superior) es colocar pads de 1,0 mm o 1,5 mm en ambas caras de un SSD double-sided. Al apretar los tornillos laterales o el tornillo del extremo 2280, los chips inferiores empujan hacia arriba mientras la tapa empuja hacia abajo, arqueando el PCB en forma de plátano. A medio plazo, esa tensión mecánica puede fracturar las bolas de soldadura BGA de la controladora.",
+        "Por otro lado, si colocas un SSD single-sided en una placa base que trae un pad preinstalado en la base inferior pensado para doble cara, o si montas un disipador con cuna trasera sin pad inferior, el SSD puede quedar inclinado o perder disipación por la cara trasera del PCB. Utiliza la siguiente tabla de grosores como referencia segura antes de cerrar."
+      ],
+      "table": {
+        "caption": "Combinación recomendada de grosores de thermal pad (M.2 2280)",
+        "headers": [
+          "Tipo de SSD y montaje",
+          "Thermal pad superior",
+          "Thermal pad inferior",
+          "Notas de ajuste seguro"
+        ],
+        "rows": [
+          [
+            "Single-sided en disipador tipo sándwich (con bandeja)",
+            "1,0 mm (o 0,5 mm si es muy blando)",
+            "1,0 mm a 1,5 mm",
+            "El pad inferior rellena el hueco entre el PCB liso y la bandeja trasera."
+          ],
+          [
+            "Double-sided en disipador tipo sándwich (con bandeja)",
+            "0,5 mm (máximo 1,0 mm blando)",
+            "0,5 mm obligatorio",
+            "Nunca uses 1,0 mm o 1,5 mm abajo; cerraría a la fuerza arqueando el PCB."
+          ],
+          [
+            "Single-sided en placa base con disipador solo superior",
+            "1,0 mm o 1,5 mm (el de fábrica)",
+            "Sin pad inferior (aire) o 1,0 mm si la placa trae backplate M.2",
+            "Verifica que la almohadilla de la placa haga contacto plano con la controladora."
+          ],
+          [
+            "Double-sided en placa base con backplate M.2 inferior",
+            "0,5 mm o 1,0 mm blando",
+            "Retirar el pad inferior de goma grueso de la placa o usar 0,5 mm",
+            "Muchas placas ASUS/MSI traen un taco de goma en medio del slot que debe retirarse en SSDs double-sided."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-montaje-limpio-y-contacto-real",
+      "heading": "Montaje paso a paso y comprobación de contacto real",
+      "level": 2,
+      "paragraphs": [
+        "Primero, limpia suavemente la superficie superior de los chips con un poco de alcohol isopropílico solo si el SSD es usado y tenía restos de pasta o pad viejo. Si es un SSD nuevo, no hace falta quitar la pegatina frontal del fabricante: marcas como Samsung, WD o Crucial fabrican esas etiquetas con una lámina fina de cobre o grafito que conduce el calor y, además, retirarlas puede anular la garantía en ciertas regiones.",
+        "Retira únicamente una cara del plástico protector del thermal pad y pégalo centrado sobre el SSD (o sobre la base del disipador). Luego retira el segundo plástico protector —un paso que sorprendentemente mucha gente olvida y que provoca temperaturas de 85 °C— y apoya el disipador superior de forma paralela. Aprieta los tornillos de manera alterna (un par de vueltas a cada lado) hasta que notes resistencia suave; nunca fuerces el tope si ves que el PCB empieza a curvarse."
+      ],
+      "callout": {
+        "label": "Prueba de la Huella",
+        "text": "Si quieres estar 100 % seguro de que el pad toca la controladora (que a veces es 0,3 mm más baja que las memorias NAND), monta el disipador, aprieta suave, vuelve a desmontarlo y revisa si el thermal pad tiene marcada la huella rectangular de todos los chips. Si un chip no dejó marca, necesitas un pad 0,5 mm más grueso arriba o un modelo más blando."
+      }
+    },
+    {
+      "id": "errores-en-placas-base-ps5-y-carcasas-externas",
+      "heading": "Particularidades al montar en placa base, PS5 y carcasas USB-C",
+      "level": 2,
+      "paragraphs": [
+        "En placas base modernas de escritorio (B650, X670, B760, Z790) el principal peligro oculto es la pequeña almohadilla de goma cuadrada que muchos fabricantes pegan en mitad de la ranura M.2 de la placa base para dar apoyo a SSDs single-sided. Si instalas un SSD double-sided encima de ese taco sin quitarlo o sin cambiarlo por el espaciador más fino incluido en la caja de la placa, doblarás el SSD nada más encajar el cierre rápido.",
+        "En PlayStation 5, el límite físico de altura total del conjunto SSD + disipador es de 11,25 mm desde la placa (y 8 mm por encima del PCB). Cualquier disipador de hasta 12 mm totales como el be quiet! MC1 Pro entra bien y permite cerrar la tapa metálica de la bahía, pero disipadores tipo torre con heatpipes altas de PC sobremesa no caben y bloquearán la tapa. En carcasas externas USB-C, en cambio, la propia carcasa de aluminio actúa como disipador: usa un pad de 1,0 mm o 1,5 mm arriba para que el calor pase de los chips al chasis metálico exterior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo quitar la pegatina del fabricante del SSD antes de poner el thermal pad?",
+      "answer": "No es necesario y en muchos casos conviene dejarla. La mayoría de SSDs NVMe modernos de Samsung, WD o Kingston usan etiquetas metálicas o de grafeno diseñadas para transferir calor al disipador, y arrancarlas puede invalidar la garantía oficial."
+    },
+    {
+      "question": "¿Puedo poner pasta térmica normal de procesador en lugar de un thermal pad en un SSD M.2?",
+      "answer": "No es recomendable. La pasta térmica está pensada para presiones altas y holguras microscópicas; en un SSD M.2 hay saltos de altura de hasta 0,5 mm entre la controladora y los chips NAND que la pasta no rellena bien, además de poder manchar los pequeños condensadores SMD alrededor."
+    },
+    {
+      "question": "¿Qué temperatura es normal en un SSD M.2 después de montar bien el disipador?",
+      "answer": "En reposo suele rondar los 32 °C a 42 °C, y bajo transferencias largas o juegos pesados debería mantenerse entre 48 °C y 65 °C. Si supera los 75 °C–80 °C con disipador puesto, revisa que hayas quitado ambos plásticos protectores del pad y que haga contacto real con la controladora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol"
+  ]
+}

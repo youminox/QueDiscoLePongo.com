@@ -1,0 +1,194 @@
+{
+  "id": 146,
+  "slug": "como-pasar-juegos-microsd-vieja-a-nueva-nintendo-switch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Pasar tus Juegos de una microSD Pequeña a Otra en Switch",
+  "metaDescription": "Tutorial rápido en Windows y Mac (cuidado con archivos ocultos en macOS) para migrar toda tu biblioteca sin perder partidas ni capturas.",
+  "primaryKeyword": "pasar juegos microsd a otra mas grande nintendo switch",
+  "secondaryKeywords": [
+    "pasar juegos microsd a otra mas grande nintendo switch paso a paso",
+    "pasar juegos microsd a otra mas grande nintendo switch espana latinoamerica",
+    "guia pasar juegos microsd a"
+  ],
+  "amazonBrandsModels": [
+    "SanDisk Extreme microSDXC A2",
+    "UGREEN Lector de Tarjetas microSD"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "microSDHC / microSDXC (hasta 2 TB)",
+    "interfaceBus": "UHS-I (104 MB/s máx. en Nintendo Switch)",
+    "compatibleSystems": "Nintendo Switch, Switch Lite, Switch OLED",
+    "keyAlert": "Las partidas guardadas nunca van en la microSD; viven en la memoria interna de la consola"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pasar tus juegos de una microSD vieja a otra más grande en Nintendo Switch sin volver a descargarlos, apaga la consola por completo, copia la carpeta completa 'Nintendo' de la tarjeta antigua a tu PC o Mac y pégala en la raíz de la nueva microSD ya formateada por la Switch. Si usas Mac, debes limpiar el bit de archivo oculto desde Terminal para evitar errores de lectura.",
+  "products": [
+    {
+      "name": "SanDisk Extreme microSDXC A2",
+      "badge": "Recomendación Fiable",
+      "bestFor": "Ampliar Nintendo Switch / OLED a 256 GB, 512 GB o 1 TB sin cuellos de botella",
+      "interfaceSpec": "UHS-I U3 / V30 / A2",
+      "speedReadWrite": "190 / 130 MB/s (limitado a ~100 MB/s en Switch)",
+      "priceRange": "24 € – 85 € / USD",
+      "keySpecs": [
+        "Certificación A2 para mejor acceso aleatorio en cargas de juegos digitales",
+        "Formato microSDXC compatible de serie con todas las Nintendo Switch",
+        "Garantía limitada de por vida según región"
+      ],
+      "pros": [
+        "Satura el lector UHS-I de Nintendo Switch sin caídas en descargas largas",
+        "Excelente relación coste-capacidad en 512 GB frente a tarjetas con logo oficial"
+      ],
+      "cons": [
+        "No incluye lector USB; necesitarás uno si tu portátil no tiene ranura SD"
+      ],
+      "analysis": "Nintendo Switch limita su lector interno al bus UHS-I (alrededor de 95 a 104 MB/s teóricos), por lo que pagar de más por tarjetas UHS-II no aporta beneficio alguno. La SanDisk Extreme A2 ofrece velocidades de escritura constantes muy superiores a las gamas básicas Ultra y reduce el tiempo de transferencia al pasar decenas de gigabytes desde el ordenador.",
+      "queryES": "SanDisk Extreme microSDXC 512GB",
+      "queryUS": "SanDisk Extreme microSDXC 512GB"
+    },
+    {
+      "name": "UGREEN Lector de Tarjetas microSD",
+      "badge": "Accesorio Necesario",
+      "bestFor": "Conectar la microSD en portátiles Windows, MacBook o PC sin ranura",
+      "interfaceSpec": "USB 3.0 / USB-C 5 Gbps",
+      "speedReadWrite": "Hasta 170 MB/s (UHS-I)",
+      "priceRange": "10 € – 16 € / USD",
+      "keySpecs": [
+        "Doble ranura SD y microSD con lectura simultánea",
+        "Conector USB-C y USB-A según versión",
+        "Plug & Play sin drivers en Windows 11 y macOS"
+      ],
+      "pros": [
+        "Permite conectar ambas tarjetas a la vez para copiar de una a otra directo",
+        "Carcasa compacta de aluminio que evita desconexiones accidentales"
+      ],
+      "cons": [
+        "En copias de 200 GB seguidos puede entibiarse ligeramente"
+      ],
+      "analysis": "Si tu ordenador solo tiene puertos USB-C o carece de lector integrado, un adaptador USB 3.0 dedicado como este de UGREEN agiliza enormemente la migración. Al soportar UHS-I completo, evita que una copia de 256 GB tarde horas como ocurre con lectores USB 2.0 antiguos.",
+      "queryES": "UGREEN lector tarjetas microSD USB C",
+      "queryUS": "UGREEN SD card reader USB C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-mitos-partidas",
+      "heading": "Antes de empezar: qué se guarda en la microSD y qué no",
+      "level": 2,
+      "paragraphs": [
+        "El miedo más habitual al cambiar de tarjeta es perder las partidas de Zelda, Pokémon o Animal Crossing. Conviene aclarar un dato tranquilizador: Nintendo Switch jamás guarda datos de guardado (save data) en la tarjeta microSD. Todas las partidas residen exclusivamente en la memoria NAND interna de la consola o en la nube de Nintendo Switch Online.",
+        "En la microSD solo se almacenan los archivos descargables de los juegos, actualizaciones, contenidos descargables (DLC) y tus capturas de pantalla o vídeos si configuraste esa ruta. Aun así, copiar la carpeta correctamente te ahorrará tener que volver a descargar cientos de gigabytes desde la eShop."
+      ],
+      "bullets": [
+        "Apaga la Nintendo Switch por completo manteniendo pulsado el botón de encendido 3 segundos y eligiendo 'Opciones de apagado' > 'Apagar'. No basta con dejarla en modo espera.",
+        "Si la nueva tarjeta nunca ha sido usada en la consola, insértala primero vacía en la Switch apagada, enciende la consola y formatéala desde Configuración de la consola > Consola > Formatear > Formatear tarjeta microSD."
+      ]
+    },
+    {
+      "id": "pasos-en-windows-paso-a-paso",
+      "heading": "Cómo migrar la microSD en Windows 10 y Windows 11",
+      "level": 2,
+      "paragraphs": [
+        "El proceso en Windows es directo porque el sistema de archivos exFAT o FAT32 no añade atributos incompatibles con el sistema operativo Horizon OS de Nintendo. Necesitarás un lector de tarjetas microSD (o adaptador SD) conectado al PC y espacio libre suficiente en tu disco duro si no tienes dos lectores simultáneos.",
+        "Sigue esta secuencia exacta para evitar errores de lectura al volver a insertar la tarjeta:"
+      ],
+      "bullets": [
+        "1. Extrae la microSD antigua de tu Switch apagada e introdúcela en el ordenador.",
+        "2. Abre la unidad y localiza la carpeta llamada exactamente 'Nintendo' en la raíz.",
+        "3. Copia toda la carpeta 'Nintendo' a una ubicación temporal en tu escritorio (no la muevas con Ctrl+X; usa Copiar con Ctrl+C por seguridad).",
+        "4. Expulsa de forma segura la tarjeta antigua e inserta la nueva microSD (ya formateada previamente en la Switch).",
+        "5. Si la nueva tarjeta ya tiene una carpeta 'Nintendo' vacía creada durante el formateo, bórrala o sobrescríbela pegando la carpeta 'Nintendo' que guardaste en el escritorio.",
+        "6. Expulsa la tarjeta de forma segura desde la barra de tareas, insértala en la Switch apagada y enciende la consola."
+      ],
+      "table": {
+        "caption": "Resumen de compatibilidad y tiempos estimados de copia (USB 3.0 UHS-I)",
+        "headers": [
+          "Sistema / Herramienta",
+          "Formato recomendado",
+          "Riesgo de archivos ocultos",
+          "Tiempo aprox. (128 GB)"
+        ],
+        "rows": [
+          [
+            "Windows 10 / 11",
+            "exFAT (formateado en Switch)",
+            "Ninguno",
+            "20 – 30 minutos"
+          ],
+          [
+            "macOS (Finder solo)",
+            "exFAT (formateado en Switch)",
+            "Alto (atributos de archivo / ._)",
+            "20 – 30 minutos"
+          ],
+          [
+            "macOS + Terminal",
+            "exFAT (formateado en Switch)",
+            "Resuelto tras ejecutar comandos",
+            "22 – 32 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problema-mac-archivos-ocultos-terminal",
+      "heading": "Cuidado si usas Mac: cómo evitar el error de lectura en macOS",
+      "level": 2,
+      "paragraphs": [
+        "Copiar la carpeta 'Nintendo' usando simplemente arrastrar y soltar en Finder de macOS provoca casi siempre un fallo conocido en Nintendo Switch: al encender la consola aparece el código de error 2016-0247 o la consola indica que la microSD no contiene datos válidos.",
+        "Esto sucede porque macOS marca la carpeta copiada con el bit de archivo de respaldo (Archive bit) de forma distinta a Windows y genera metadatos ocultos '._' (AppleDouble) dentro de los directorios de Nintendo. La solución es muy sencilla y solo requiere abrir la aplicación Terminal tras finalizar la copia a la nueva tarjeta."
+      ],
+      "bullets": [
+        "Abre Terminal (Cmd + Espacio, escribe Terminal) con la nueva microSD ya conectada y la carpeta Nintendo copiada dentro.",
+        "Ejecuta el comando para limpiar archivos basura ocultos: dot_clean -m /Volumes/NOMBRE_DE_TU_SD",
+        "Ejecuta el comando para restaurar el bit de archivo que exige la Switch: sudo chflags -R arch /Volumes/NOMBRE_DE_TU_SD/Nintendo",
+        "Introduce tu contraseña de Mac (no se verán caracteres al escribir), pulsa Enter y espera unos segundos a que termine antes de expulsar la tarjeta."
+      ],
+      "callout": {
+        "label": "Truco rápido en Mac",
+        "text": "Si no sabes el nombre exacto de tu tarjeta en /Volumes/, escribe 'sudo chflags -R arch ' con un espacio al final y arrastra la carpeta 'Nintendo' de la microSD directamente dentro de la ventana de Terminal."
+      }
+    },
+    {
+      "id": "comprobacion-final-y-tarjetas-falsas",
+      "heading": "Verificación en la consola y cuidado con tarjetas falsificadas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez insertada la nueva tarjeta en tu Nintendo Switch apagada, enciende la consola y entra en Configuración de la consola > Gestión de datos. Ahí deberías ver reflejada la nueva capacidad total libre y todos tus juegos instalados listos para arrancar sin iconos de descarga en la nube.",
+        "Si notas que los juegos tardan muchísimo en copiar en el PC (por debajo de 15 MB/s) o dan errores de corrupción al abrirlos en Switch, sospecha de tarjetas falsificadas compradas en marketplaces de terceros. En tarjetas de 512 GB o 1 TB, es recomendable pasar primero una comprobación rápida con H2testw en Windows o F3 en Mac si el precio parecía demasiado bueno para ser cierto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta microSD de 1 TB o 1,5 TB en la Nintendo Switch original?",
+      "answer": "Sí. Tanto la Nintendo Switch estándar de 2017 como la Switch Lite y la Switch OLED son compatibles con el estándar microSDXC, que admite capacidades oficiales de hasta 2 TB tras actualizar el sistema operativo de la consola."
+    },
+    {
+      "question": "¿Qué pasa si mezclo juegos de dos tarjetas microSD distintas?",
+      "answer": "No se recomienda intercambiar tarjetas microSD con juegos distintos habitualmente, porque las ranuras de Switch tienen un desgaste mecánico delicado y la consola no fusiona carpetas de forma automática. Es mucho mejor consolidar toda tu biblioteca en una sola tarjeta grande."
+    },
+    {
+      "question": "¿Necesito formatear la nueva microSD en el PC antes de copiar los juegos?",
+      "answer": "No es obligatorio formatearla en el PC; de hecho, el método más seguro es insertarla vacía en la Nintendo Switch apagada y formatearla desde el propio menú de la consola para asegurar el tamaño de clúster exFAT óptimo que espera Horizon OS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

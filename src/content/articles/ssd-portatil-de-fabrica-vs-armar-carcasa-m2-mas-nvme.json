@@ -1,0 +1,209 @@
+{
+  "id": 200,
+  "slug": "ssd-portatil-de-fabrica-vs-armar-carcasa-m2-mas-nvme",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "SSD Portátil Sellado vs Armar el Tuyo con Carcasa M.2 + NVMe",
+  "metaDescription": "Comparamos precio por TB, resistencia IP65, garantía, tamaño y velocidad real entre un Samsung T7 / Crucial X9 y un combo DIY con carcasa UGREEN.",
+  "primaryKeyword": "ssd portatil comprado vs carcasa m2 nvme",
+  "secondaryKeywords": [
+    "ssd portatil comprado vs carcasa m2 nvme paso a paso",
+    "ssd portatil comprado vs carcasa m2 nvme espana latinoamerica",
+    "guia ssd portatil comprado vs"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN CM559 10Gbps",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo Sellado vs Carcasa M.2 2280 + NVMe",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) / Gen 2x2 (20 Gbps)",
+    "compatibleSystems": "PC Windows, Mac, PS5, Xbox, iPhone 15/16 Pro",
+    "keyAlert": "Un combo M.2 DIY permite reutilizar el SSD interno en el futuro, pero carece de sellado IP65 frente a lluvia y polvo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1592,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Armar tu propio SSD externo con una carcasa M.2 USB-C y un SSD NVMe suele ser entre un 15 % y un 25 % más barato en capacidades de 2 TB o 4 TB, además de permitirte cambiar o reutilizar la unidad en un PC en el futuro. En cambio, un SSD portátil sellado de fábrica como el Samsung T7 Shield ofrece un tamaño más compacto, protección IP65 contra agua y golpes, mejor estabilidad térmica sin ensamblaje y una única garantía oficial.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Mejor Sellado de Fábrica",
+      "bestFor": "Fotógrafos, creadores en exteriores y usuarios que priorizan durabilidad IP65",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) nativo",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "95 € – 185 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Certificación IP65 contra agua y polvo",
+        "Resistencia a caídas de hasta 3 metros",
+        "Carcasa de goma térmica sin puente USB secundario"
+      ],
+      "pros": [
+        "Mantiene velocidades de ~1.000 MB/s sostenidos sin estrangulamiento térmico",
+        "Diseño ultracompacto con conector USB-C integrado en placa",
+        "Garantía unificada de 3 años directamente con Samsung"
+      ],
+      "cons": [
+        "No se puede abrir ni reemplazar la memoria NAND interna",
+        "Más caro por terabyte en capacidades de 2 TB y 4 TB frente a un combo DIY"
+      ],
+      "analysis": "El Samsung T7 Shield elimina el eslabón más débil de las unidades externas caseras: la placa puente USB-a-NVMe independiente. Al integrar el controlador en un chasis recubierto de elastómero con certificación IP65, soporta lluvia ligera, polvo y golpes en mochila sin desconexiones por sobrecalentamiento ni holguras internas.",
+      "queryES": "Samsung T7 Shield SSD externo 1TB 2TB",
+      "queryUS": "Samsung T7 Shield Portable SSD"
+    },
+    {
+      "name": "UGREEN CM559 10Gbps",
+      "badge": "Mejor Base para Combo DIY",
+      "bestFor": "Reciclar un SSD M.2 antiguo o montar almacenamiento modular de 2 TB a 4 TB",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) con chip RTL9210B",
+      "speedReadWrite": "Hasta 1.000 / 950 MB/s (según SSD instalado)",
+      "priceRange": "20 € – 28 € / USD (solo carcasa)",
+      "keySpecs": [
+        "Compatible con M.2 NVMe y M.2 SATA (2230/2242/2260/2280)",
+        "Cuerpo de aluminio con almohadilla térmica incluida",
+        "Instalación sin herramientas mediante cierre rápido"
+      ],
+      "pros": [
+        "Permite aprovechar ofertas agresivas de SSD NVMe PCIe 3.0 o 4.0",
+        "Puedes extraer el SSD en cualquier momento para instalarlo en un portátil o PC",
+        "Controladora Realtek RTL9210B estable con soporte UASP y TRIM"
+      ],
+      "cons": [
+        "Sin resistencia al agua ni al polvo; el aluminio se calienta bastante al tacto",
+        "Garantía dividida entre fabricante de la carcasa y fabricante del SSD"
+      ],
+      "analysis": "La UGREEN CM559 convierte cualquier unidad M.2 2280 en un disco portátil de 10 Gbps en menos de dos minutos. Su chasis de aluminio actúa como disipador pasivo mediante la almohadilla térmica incluida, evitando que el SSD reduzca su rendimiento en copias largas, aunque carece de sellado frente a líquidos o golpes duros.",
+      "queryES": "UGREEN CM559 carcasa SSD M2 NVMe",
+      "queryUS": "UGREEN M2 NVMe enclosure 10Gbps CM559"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-interna-sellado-vs-diy",
+      "heading": "Diferencias de arquitectura: PCB integrado frente a puente USB-NVMe",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, un SSD portátil comprado de fábrica y una carcasa M.2 con un SSD NVMe dentro cumplen exactamente la misma función: guardar archivos a unos 1.000 MB/s por USB-C. Sin embargo, por dentro funcionan de manera distinta. Los modelos sellados modernos como el Samsung T7 Shield o el Crucial X9 Pro suelen utilizar una placa base diseñada a medida donde la memoria NAND y el controlador conversan de forma mucho más directa con el puerto USB-C.",
+        "Cuando armas tu propio disco externo, introduces una capa intermedia: un chip puente (normalmente Realtek RTL9210B, ASMedia ASM2362 o JMicron JMS583 en 10 Gbps, y ASM2464PD en USB4 de 40 Gbps). Este chip traduce el protocolo PCIe NVMe del SSD al protocolo USB. Aunque funciona bien en el día a día, esa traducción consume entre 1 W y 1,5 W adicionales y genera calor extra en un espacio cerrado."
+      ],
+      "bullets": [
+        "En un SSD sellado de fábrica, la eficiencia energética suele ser superior, algo clave al conectarlo a teléfonos móviles o portátiles con batería.",
+        "En un combo DIY puedes elegir exactamente qué memoria NAND compras (TLC con alta durabilidad TBW frente a QLC económica).",
+        "Si falla el conector USB-C en un modelo sellado, pierdes el acceso directo a tus datos; en una carcasa M.2 basta con sacar el SSD y conectarlo a una placa base."
+      ]
+    },
+    {
+      "id": "precio-por-tb-y-reutilizacion",
+      "heading": "Precio por terabyte y reutilización: cuándo ahorras dinero de verdad",
+      "level": 2,
+      "paragraphs": [
+        "En capacidades de 1 TB, la diferencia de precio entre comprar un SSD externo sellado en oferta y montar una carcasa más un SSD NVMe básico suele ser mínima, a veces de apenas 5 a 10 euros o dólares. Donde el montaje casero (DIY) marca una ventaja clara es a partir de los 2 TB y especialmente en 4 TB, donde las unidades M.2 internas suelen bajar de precio mucho más rápido que los discos portátiles terminados.",
+        "Además está el factor de segunda vida. Si dentro de dos años actualizas el SSD de tu PC de escritorio o portátil por uno más rápido, el viejo M.2 NVMe no queda inservible: lo metes en una carcasa de 20 euros y obtienes un disco externo rapidísimo por una fracción del coste. A la inversa, si compras un combo DIY hoy para copias de seguridad, mañana puedes desmontarlo y usar ese SSD dentro de una PS5 o un sobremesa."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vas a montar tu propio SSD portátil de 10 Gbps (1.000 MB/s reales), no gastes dinero en un SSD PCIe 4.0 de gama alta de 7.000 MB/s. El puerto USB 3.2 Gen 2 hará cuello de botella a ~1.050 MB/s; un WD Blue SN580 o un Crucial P3 Plus ofrecen exactamente el mismo rendimiento externo por mucho menos dinero y se calientan menos."
+      }
+    },
+    {
+      "id": "comparativa-tecnica-sellado-vs-diy",
+      "heading": "Comparativa directa: SSD sellado vs carcasa M.2 + NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Para tomar una decisión rápida según tu presupuesto y entorno de trabajo, conviene revisar cómo se comporta cada opción en resistencia física, temperatura, consumo eléctrico y soporte posventa."
+      ],
+      "table": {
+        "caption": "SSD portátil de fábrica frente a montaje con carcasa M.2 NVMe",
+        "headers": [
+          "Criterio técnico",
+          "SSD Portátil Sellado (ej. Samsung T7 Shield)",
+          "Carcasa M.2 + SSD NVMe (ej. UGREEN CM559)"
+        ],
+        "rows": [
+          [
+            "Coste típico 1 TB / 2 TB",
+            "95 € / 185 € aprox.",
+            "85 € / 145 € aprox. (aprovechando ofertas NVMe)"
+          ],
+          [
+            "Velocidad real por USB 3.2 Gen 2",
+            "950 – 1.050 MB/s constantes",
+            "920 – 1.020 MB/s (depende del SSD y la caché SLC)"
+          ],
+          [
+            "Resistencia agua, polvo y golpes",
+            "IP65 y caídas de hasta 3 m (según modelo)",
+            "Nula frente a líquidos; sensible a golpes secos"
+          ],
+          [
+            "Gestión térmica y consumo",
+            "Optimizado de fábrica, menor consumo pico",
+            "Aluminio muy caliente en copias largas; mayor consumo"
+          ],
+          [
+            "Mantenimiento y reutilización",
+            "No ampliable ni desmontable",
+            "100 % modular: puedes cambiar el SSD o usarlo en PC"
+          ],
+          [
+            "Garantía y soporte",
+            "Unificada (3 a 5 años con una sola marca)",
+            "Dividida (1-2 años carcasa + 3-5 años el SSD)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "velocidad-sostenida-y-compatibilidad",
+      "heading": "Velocidad sostenida, grabación ProRes en iPhone y consolas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un SSD externo para grabar vídeo Apple ProRes 4K directamente desde un iPhone 15 Pro o 16 Pro, o para ejecutar juegos desde una consola o Mac. Aquí el detalle crítico no es la velocidad máxima de pico, sino la velocidad sostenida cuando se llena la caché SLC y el consumo eléctrico máximo.",
+        "Un SSD NVMe interno barato basado en memoria QLC puede caer por debajo de los 150 MB/s tras copiar 40 o 50 GB seguidos, provocando cortes en grabaciones de vídeo largas. Además, algunos SSD NVMe de alto rendimiento tienen picos de consumo cercanos a 7 W u 8 W, lo que supera el límite de 4,5 W que entregan muchos puertos USB-C de teléfonos o portátiles antiguos, causando desconexiones repentinas. Los SSD portátiles sellados están calibrados para no superar los márgenes de energía del bus USB."
+      ],
+      "bullets": [
+        "Para grabar vídeo directo desde cámara o iPhone, prioriza un SSD sellado o un combo DIY con SSD TLC de bajo consumo.",
+        "Para editar proyectos en DaVinci Resolve o Premiere desde Mac/PC, ambos rinden igual a 10 Gbps si el cable USB-C es de calidad.",
+        "En PS5 y Xbox Series X/S, ningún SSD externo USB puede ejecutar juegos nativos de nueva generación; ambos sirven únicamente para almacenar o jugar títulos de PS4/Xbox One."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-perfil",
+      "heading": "Veredicto práctico: qué elegir según tu uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Elige un SSD portátil sellado de fábrica si trabajas en exteriores, viajas con frecuencia, grabas vídeo conectado al móvil o simplemente quieres sacar el cable de la caja y olvidarte de configuraciones, almohadillas térmicas o posibles incompatibilidades de firmware. La tranquilidad de la certificación IP65 y una sola garantía compensan los 15 o 30 euros extra.",
+        "Elige armar tu propio SSD con carcasa M.2 + NVMe si buscas el menor coste por gigabyte en 2 TB o 4 TB, si ya tienes un SSD M.2 guardado tras actualizar tu portátil, o si valoras poder abrir la carcasa en el futuro para recuperar datos o reutilizar la unidad dentro de un ordenador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más rápido un SSD NVMe en carcasa externa que un Samsung T7 o Crucial X9?",
+      "answer": "En puertos USB 3.2 Gen 2 (10 Gbps) ambos alcanzan exactamente el mismo techo físico de unos 1.000 a 1.050 MB/s. Solo notarás más velocidad en un combo DIY si compras tanto una carcasa USB 3.2 Gen 2x2 (20 Gbps) o USB4/Thunderbolt (40 Gbps) como un puerto compatible en tu ordenador."
+    },
+    {
+      "question": "¿Puedo usar un SSD M.2 SATA en cualquier carcasa M.2 USB-C?",
+      "answer": "No en todas. Muchas carcasas económicas solo admiten protocolo NVMe (PCIe). Si tienes un SSD M.2 SATA antiguo (con dos muescas B+M Key), debes comprar una carcasa dual-protocolo compatible con NVMe y SATA, como la UGREEN CM559 con chip Realtek RTL9210B."
+    },
+    {
+      "question": "¿Se pierde la garantía del SSD NVMe si lo meto en una carcasa externa?",
+      "answer": "No. Instalar un SSD M.2 estándar en una carcasa externa no anula la garantía del fabricante del SSD, siempre que no dañes físicamente la placa ni retires la pegatina de serie del módulo (la cual suele llevar el número de serie y el código de lote)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

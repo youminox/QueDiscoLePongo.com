@@ -1,0 +1,186 @@
+{
+  "id": 96,
+  "slug": "como-saber-si-ranura-m2-laptop-acepta-nvme-o-solo-sata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Cómo Saber si la Ranura M.2 de tu Laptop Acepta NVMe o Solo SATA",
+  "metaDescription": "Guía definitiva por generación de procesador Intel/AMD, muescas físicas y consulta de manual técnico para evitar devoluciones.",
+  "primaryKeyword": "como saber si ranura m2 es nvme o sata",
+  "secondaryKeywords": [
+    "como saber si ranura m2 es nvme o sata paso a paso",
+    "como saber si ranura m2 es nvme o sata espana latinoamerica",
+    "guia como saber si ranura"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SA510 M.2 SATA",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / M.2 2242 (Muesca M vs Muesca B+M)",
+    "interfaceBus": "PCIe NVMe (x2 / x4) vs SATA III (6 Gbps)",
+    "compatibleSystems": "Portátiles Windows, Ultrabooks, Mini PC y Placas Base",
+    "keyAlert": "Una muesca M en la placa base no garantiza soporte SATA; muchos equipos modernos solo aceptan NVMe"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para confirmar si la ranura M.2 de tu portátil acepta SSD NVMe o solo SATA, combina tres comprobaciones: revisa el manual de servicio oficial de tu modelo exacto, verifica las muescas del conector físico (M-Key suele ser NVMe o combo, B-Key solo SATA) y comprueba la generación del procesador. Los portátiles Intel desde la 6.ª/7.ª generación y AMD Ryzen soportan NVMe, mientras que equipos de 4.ª o 5.ª generación suelen limitarse a M.2 SATA.",
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Si tu ranura acepta NVMe",
+      "bestFor": "Portátiles con soporte M.2 PCIe NVMe (Gen 3 o Gen 4) que buscan frescura y bajo consumo",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "45 € – 125 € / USD",
+      "keySpecs": [
+        "Formato M.2 2280 de una sola cara (single-sided)",
+        "Tecnología HMB sin DRAM y bajo consumo en reposo",
+        "Garantía de 5 años y hasta 900 TBW en versión de 2 TB"
+      ],
+      "pros": [
+        "Funciona sin problemas en ranuras PCIe 3.0 antiguas y PCIe 4.0 modernas",
+        "No requiere disipador grueso, ideal para el espacio reducido de un portátil"
+      ],
+      "cons": [
+        "Inservible en ranuras M.2 que únicamente cablean el bus SATA"
+      ],
+      "analysis": "Si confirmas que tu laptop admite protocolo NVMe, el WD Blue SN580 es una de las opciones más equilibradas para actualizarlo. Su diseño de una sola cara evita problemas de altura con componentes debajo del zócalo y su eficiencia energética protege la autonomía de la batería frente a unidades PCIe 4.0 de gama extrema mucho más calientes.",
+      "queryES": "WD Blue SN580 NVMe",
+      "queryUS": "WD Blue SN580 NVMe"
+    },
+    {
+      "name": "WD Blue SA510 M.2 SATA",
+      "badge": "Si tu ranura solo acepta SATA",
+      "bestFor": "Portátiles antiguos (Intel 4.ª-6.ª gen, gamas Celeron/Pentium) limitados a M.2 SATA",
+      "interfaceSpec": "M.2 2280 SATA III 6 Gbps (muesca B+M)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "45 € – 95 € / USD",
+      "keySpecs": [
+        "Conector M.2 2280 con doble muesca B+M",
+        "Bus SATA III (6 Gbps) compatible con equipos sin líneas PCIe en el zócalo",
+        "Incluye licencia de clonación Acronis True Image"
+      ],
+      "pros": [
+        "Multiplica por cinco la agilidad frente a un disco duro mecánico en equipos veteranos",
+        "Temperaturas muy contenidas sin necesidad de almohadillas térmicas"
+      ],
+      "cons": [
+        "Tope real de ~550 MB/s y no funciona en ranuras modernas exclusivamente NVMe"
+      ],
+      "analysis": "El WD Blue SA510 en versión M.2 2280 está pensado específicamente para portátiles que solo admiten el protocolo SATA en su puerto M.2. Aunque comparte el mismo tamaño físico de 22x80 mm que un NVMe, su doble muesca B+M permite encajarlo en zócalos antiguos que carecen de líneas PCIe cableadas.",
+      "queryES": "WD Blue SA510 M.2 SATA",
+      "queryUS": "WD Blue SA510 M.2 SATA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-m2-forma-y-protocolo",
+      "heading": "Por qué M.2 es solo el tamaño y no la velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar un SSD para portátil es asumir que cualquier unidad alargada de 22 milímetros de ancho por 80 de largo (formato M.2 2280) funcionará en cualquier ranura M.2. En realidad, M.2 describe únicamente el factor de forma físico del conector y del circuito impreso, nunca el idioma eléctrico que habla por dentro.",
+        "Un zócalo M.2 dentro de un laptop puede estar conectado internamente a la placa base de tres maneras distintas: solo mediante líneas SATA (hasta 600 MB/s reales), solo mediante líneas PCIe para protocolo NVMe (de 1.500 a 7.400 MB/s según generación), o de forma híbrida aceptando ambos protocolos. Si compras un SSD NVMe y tu ranura solo tiene cableado SATA, el portátil ni siquiera lo detectará en la BIOS; y lo mismo ocurre a la inversa en muchos portátiles recientes que eliminaron el soporte SATA del zócalo M.2."
+      ],
+      "bullets": [
+        "M.2 SATA: utiliza el mismo protocolo AHCI/SATA III que un SSD clásico de 2,5 pulgadas.",
+        "M.2 NVMe: se comunica directo por el bus PCI Express (x2 o x4 carriles) con latencias muy inferiores.",
+        "Longitud del módulo: además del protocolo, verifica si tu hueco mide 80 mm (2280), 42 mm (2242) o 30 mm (2230)."
+      ]
+    },
+    {
+      "id": "guia-muescas-fisicas-b-m",
+      "heading": "Cómo leer las muescas del conector (B-Key, M-Key y B+M)",
+      "level": 2,
+      "paragraphs": [
+        "Si abres la tapa inferior de tu portátil o inspeccionas el SSD que ya viene instalado de fábrica, fíjate en los pines dorados del conector. La posición de la muesca (la hendidura que impide insertarlo al revés) ofrece una pista visual rápida, aunque tiene un matiz importante que conviene conocer para no equivocarse.",
+        "Los SSD M.2 SATA comerciales suelen llevar dos muescas (B+M Key) para poder entrar físicamente tanto en ranuras B como en ranuras M. En cambio, un SSD M.2 NVMe PCIe x4 moderno lleva una sola muesca en el lado derecho mirando la etiqueta de frente (M-Key). Esto significa que un disco M.2 SATA encaja físicamente en un zócalo M-Key de un portátil moderno, pero si el fabricante no conectó líneas SATA a ese zócalo, no funcionará."
+      ],
+      "table": {
+        "caption": "Identificación visual de ranuras M.2 en portátiles y compatibilidad eléctrica",
+        "headers": [
+          "Tipo de Muesca en el Zócalo",
+          "Protocolo Habitual",
+          "Qué SSD Encaja Físicamente",
+          "Precaución Clave"
+        ],
+        "rows": [
+          [
+            "Muesca B (izquierda)",
+            "Solo SATA o PCIe x2 antiguo",
+            "SSD M.2 SATA (B+M) o NVMe B+M antiguo",
+            "Un NVMe moderno M-Key NO entra físicamente"
+          ],
+          [
+            "Muesca M (derecha)",
+            "NVMe PCIe x4 (o Combo NVMe/SATA)",
+            "SSD NVMe M-Key y SSD SATA B+M",
+            "En laptops recientes de 2020+, suele aceptar SOLO NVMe"
+          ],
+          [
+            "Etiqueta impresa en placa",
+            "SATA / PCIe / Combo",
+            "Según serigrafía junto al zócalo",
+            "Busca textos como 'SSD1 PCIe Only' o 'SATA/NVMe'"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-generacion-procesador",
+      "heading": "La regla de la generación del procesador Intel y AMD",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no tienes el portátil abierto delante, la generación de la CPU revela con enorme precisión qué soporta la placa base. El soporte nativo de arranque sobre NVMe comenzó a estandarizarse en portátiles entre 2015 y 2016.",
+        "En procesadores Intel Core de 4.ª y 5.ª generación (Haswell y Broadwell, ej. i5-4200U o i7-5500U), el 95 % de las ranuras M.2 son exclusivamente SATA. En la 6.ª y 7.ª generación (Skylake y Kaby Lake), convivieron ranuras solo SATA en gamas económicas con ranuras combo o NVMe en gamas medias y altas. A partir de Intel Core de 8.ª generación (ej. i5-8250U) y de cualquier AMD Ryzen (serie 2000 en adelante), prácticamente todas las ranuras M.2 principales son NVMe PCIe x4. Ojo con los portátiles de gama básica con Intel Celeron N4020, Pentium Silver o AMD Athlon antiguos: muchos fabricantes siguen limitando sus zócalos M.2 a SATA o PCIe x2 para ahorrar costes."
+      ],
+      "callout": {
+        "label": "Truco sin abrir el portátil",
+        "text": "Si tu equipo ya trae un SSD instalado y quieres saber si es NVMe o SATA antes de abrirlo, pulsa Windows + R, escribe msinfo32, ve a Componentes > Almacenamiento > Discos y busca el nombre exacto del modelo, o abre CrystalDiskInfo para ver el campo 'Modo de transferencia' (PCIe 3.0/4.0 frente a SATA/600)."
+      }
+    },
+    {
+      "id": "consultar-manual-y-segundo-slot",
+      "heading": "Cómo verificar el manual oficial y cuidado con el segundo zócalo",
+      "level": 2,
+      "paragraphs": [
+        "La única fuente infalible al 100 % es el manual de especificaciones técnicas o de mantenimiento (Hardware Maintenance Manual) del fabricante. Escribe en Google el modelo exacto de la pegatina inferior (por ejemplo, 'Lenovo IdeaPad 3 15ALC6 PSREF' o 'HP Pavilion 15-eg0000 maintenance and service guide') y busca la sección Storage.",
+        "Presta especial atención si tu portátil gaming o de trabajo tiene dos ranuras M.2. Es habitual que la ranura principal ligada a la CPU soporte únicamente PCIe NVMe, mientras que la segunda ranura ligada al chipset sea híbrida (NVMe/SATA) o, en ciertos portátiles de 2017-2019, acepte únicamente M.2 SATA. Confirmar este detalle en el PDF oficial evita devoluciones innecesarias y horas perdidas desmontando la carcasa."
+      ],
+      "bullets": [
+        "Lenovo: busca el modelo + 'PSREF' para ver la ficha técnica exacta de almacenamiento.",
+        "HP y Dell: descarga el 'Service Manual' o 'Setup and Specifications' en su web de soporte.",
+        "ASUS, Acer y MSI: consulta la tabla de especificaciones de la placa o usa el verificador de compatibilidad de Crucial como segunda referencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 NVMe en una ranura que dice solo SATA?",
+      "answer": "No. Aunque algunos zócalos antiguos tienen la misma muesca M física, si la placa base solo cableó líneas del controlador SATA, un SSD NVMe no recibirá señales PCIe y no aparecerá ni en la BIOS ni en el instalador de Windows."
+    },
+    {
+      "question": "¿Funciona un SSD M.2 SATA en cualquier ranura M.2 NVMe moderna?",
+      "answer": "No necesariamente. Aunque la doble muesca B+M del disco SATA encaje físicamente en el conector M-Key moderno, la mayoría de portátiles fabricados desde 2021 han eliminado el soporte SATA de sus ranuras M.2 y solo reconocen unidades NVMe."
+    },
+    {
+      "question": "¿Qué pasa si mi portátil tiene ranura NVMe PCIe 3.0 y compro un SSD PCIe 4.0?",
+      "answer": "Funciona perfectamente sin ningún problema de compatibilidad. El estándar PCI Express es retrocompatible: el SSD PCIe 4.0 trabajará al límite máximo de tu ranura PCIe 3.0 (alrededor de 3.500 MB/s reales) manteniendo sus bajas latencias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

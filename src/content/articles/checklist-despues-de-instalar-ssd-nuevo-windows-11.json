@@ -1,0 +1,198 @@
+{
+  "id": 300,
+  "slug": "checklist-despues-de-instalar-ssd-nuevo-windows-11",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Checklist Completa Después de Instalar un SSD Nuevo en Windows 11",
+  "metaDescription": "Los 7 ajustes reales que sí importan (drivers de chipset, TRIM, firmware, plan de energía PCIe, salud S.M.A.R.T. y benchmark) sin mitos antiguos.",
+  "primaryKeyword": "que hacer despues de instalar ssd nuevo windows",
+  "secondaryKeywords": [
+    "que hacer despues de instalar ssd nuevo windows paso a paso",
+    "que hacer despues de instalar ssd nuevo windows espana latinoamerica",
+    "guia que hacer despues de"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 NVMe / SATA 2.5\" en Windows 11",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 NVMe y SATA III AHCI",
+    "compatibleSystems": "PC de sobremesa y portátiles Windows 11",
+    "keyAlert": "No desactives el archivo de paginación, la indexación ni la restauración del sistema; en SSDs modernos ya no hace falta y perjudica la estabilidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Después de instalar un SSD nuevo en Windows 11, solo necesitas comprobar siete puntos reales: inicializarlo en GPT si es unidad secundaria, actualizar su firmware oficial, instalar los drivers de chipset de AMD/Intel, verificar que TRIM está activo, confirmar el enlace PCIe x4 en CrystalDiskInfo, comprobar las temperaturas bajo un benchmark corto y activar el almacenamiento reservado sin tocar mitos obsoletos de Windows 7.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO 1TB / 2TB NVMe",
+      "badge": "Software de Gestión Líder",
+      "bestFor": "Usuarios que quieren actualizar firmware, revisar salud y hacer pruebas desde una sola app",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 175 € / USD",
+      "keySpecs": [
+        "Compatible con Samsung Magician para firmware, S.M.A.R.T. y benchmark",
+        "Caché DRAM LPDDR4 dedicada y memoria V-NAND TLC",
+        "Cifrado por hardware BitLocker (TCG Opal 2.0)"
+      ],
+      "pros": [
+        "Samsung Magician detecta actualizaciones críticas de firmware al instante",
+        "Rendimiento máximo sostenido tras instalación limpia o clonación",
+        "Excelente soporte de drivers NVMe nativos en Windows 11"
+      ],
+      "cons": [
+        "Precio superior frente a modelos sin DRAM",
+        "Conviene actualizar el firmware nada más instalarlo en unidades de stock antiguo"
+      ],
+      "analysis": "El Samsung 990 PRO ilustra perfectamente la importancia del punto 2 de esta checklist: actualizar el firmware tras estrenar el disco. Sus primeras unidades requerían una actualización mediante Samsung Magician para corregir lecturas de desgaste prematuro; hoy se resuelve en dos minutos desde Windows 11 sin perder datos.",
+      "queryES": "Samsung 990 PRO 2TB NVMe",
+      "queryUS": "Samsung 990 PRO 2TB PCIe 4.0"
+    },
+    {
+      "name": "Crucial T500 1TB / 2TB NVMe",
+      "badge": "Alternativa Equilibrada",
+      "bestFor": "PCs y laptops Windows 11 que buscan alto rendimiento PCIe 4.0 con DRAM",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 160 € / USD",
+      "keySpecs": [
+        "Memoria Micron TLC de 232 capas con caché DRAM",
+        "Gestión completa mediante Crucial Storage Executive",
+        "Bajo consumo en carga frente a generaciones anteriores"
+      ],
+      "pros": [
+        "Rendimiento real excelente en apertura de aplicaciones y juegos DirectStorage",
+        "Herramienta Crucial Storage Executive ligera para verificar firmware y S.M.A.R.T.",
+        "Compatible con Windows 11 sin drivers propietarios adicionales"
+      ],
+      "cons": [
+        "Velocidad tras agotar caché SLC algo inferior a la del 990 PRO en 2 TB",
+        "Storage Executive tiene interfaz menos moderna que Samsung Magician"
+      ],
+      "analysis": "El Crucial T500 funciona de forma impecable con el controlador NVMe integrado de Windows 11. Con instalar los drivers del chipset de la placa base y pasar una revisión rápida en Crucial Storage Executive para confirmar que está en el último firmware, queda listo para rendir al máximo.",
+      "queryES": "Crucial T500 2TB NVMe",
+      "queryUS": "Crucial T500 2TB Gen4 NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "los-7-pasos-reales-tras-instalar-ssd-windows-11",
+      "heading": "Los 7 pasos reales que SÍ debes hacer tras instalar tu SSD nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Ya sea que hayas clonado tu sistema anterior, realizado una instalación limpia de Windows 11 o añadido un segundo SSD M.2 para juegos, dedicar diez minutos a verificar estos siete puntos te ahorrará cuellos de botella ocultos y fallos futuros."
+      ],
+      "bullets": [
+        "1. Inicializar en GPT y asignar letra (solo si es disco secundario): abre Administración de discos (Win + X), elige estilo de partición GPT (no MBR) y formatea en NTFS con tamaño de unidad de asignación predeterminado.",
+        "2. Actualizar el firmware oficial del fabricante: descarga Samsung Magician, Crucial Storage Executive, Western Digital Dashboard, Kingston SSD Manager o Sabrent Rocket Control Panel. Un firmware nuevo puede corregir caídas de velocidad, errores de suspensión o bugs de detección.",
+        "3. Instalar los drivers oficiales del chipset (AMD o Intel): no uses el driver genérico antiguo de Windows Update si tu placa es reciente; los drivers de chipset mejoran la gestión de energía PCIe y la estabilidad de los puertos M.2.",
+        "4. Confirmar el modo de transferencia y alineación en CrystalDiskInfo: verifica que 'Modo de transferencia' marque PCIe 4.0 x4 (o 3.0 x4 según tu placa) y no PCIe 3.0 x1 o x2 por error de ranura.",
+        "5. Comprobar que TRIM está activo: abre Terminal / CMD como administrador y ejecuta 'fsutil behavior query DisableDeleteNotify'. Si devuelve '0' en NTFS, TRIM está activo y funcionando.",
+        "6. Revisar el plan de energía PCIe en portátiles y sobremesas: si notas microcortes o latencia al despertar el SSD, prueba en Opciones de energía > Configuración avanzada > PCI Express > Administración de energía del estado del vínculo (Desactivado en PC de escritorio; Ahorro moderado en portátil).",
+        "7. Pasar un test corto (CrystalDiskMark) y vigilar temperatura máxima: una sola pasada de 1 GiB confirma que las lecturas secuenciales coinciden con las anunciadas y que el disipador mantiene el SSD por debajo de 70 °C."
+      ]
+    },
+    {
+      "id": "tabla-que-hacer-y-mitos-que-evitar",
+      "heading": "Qué ajustes SÍ importan vs mitos antiguos de Windows que debes ignorar",
+      "level": 2,
+      "paragraphs": [
+        "En internet siguen circulando guías copiadas de la época de Windows 7 y los primeros SSDs de 64 GB con poca resistencia de escritura. Aplicar esos consejos hoy en Windows 11 con unidades NVMe de 1 TB o 2 TB no solo no ahorra vida útil, sino que provoca pantallazos azules, lentitud al buscar archivos o pérdida de copias de seguridad."
+      ],
+      "table": {
+        "caption": "Guía rápida: ajustes recomendados en Windows 11 vs mitos obsoletos",
+        "headers": [
+          "Ajuste en Windows 11",
+          "¿Hacerlo o evitarlo?",
+          "Motivo técnico real"
+        ],
+        "rows": [
+          [
+            "Activar TRIM (DisableDeleteNotify = 0)",
+            "Sí (verificar)",
+            "Mantiene la velocidad de escritura y evita desgaste innecesario en celdas NAND"
+          ],
+          [
+            "Optimizar unidades (Desfragmentador de Windows)",
+            "Dejar automático",
+            "Windows 11 NO desfragmenta SSDs; ejecuta 'Volver a optimizar' (comando TRIM programado)"
+          ],
+          [
+            "Desactivar archivo de paginación (pagefile.sys)",
+            "NO desactivar",
+            "Muchos juegos y apps fallan o se cierran sin pagefile aunque tengas 32 GB de RAM"
+          ],
+          [
+            "Desactivar Windows Search / Indexación",
+            "NO desactivar",
+            "El impacto en escrituras es despreciable y perderás búsquedas rápidas en el menú Inicio"
+          ],
+          [
+            "Desactivar caché de escritura en el dispositivo",
+            "NO desactivar",
+            "Deshabilitarla desploma el rendimiento aleatorio del SSD hasta un 70 %"
+          ],
+          [
+            "Actualizar firmware desde la app del fabricante",
+            "Sí (obligatorio)",
+            "Corrige fallos de retención, temperaturas y compatibilidad con Modern Standby"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Mito Frecuente",
+        "text": "Nunca desactives el servicio 'Optimizar unidades' de Windows 11 pensando que desfragmentará tu SSD. Windows reconoce automáticamente las unidades de estado sólido y solo envía el comando TRIM semanalmente."
+      }
+    },
+    {
+      "id": "como-comprobar-que-funciona-a-velocidad-real",
+      "heading": "Cómo interpretar CrystalDiskInfo y detectar cuellos de botella en 1 minuto",
+      "level": 2,
+      "paragraphs": [
+        "El error más común tras instalar un SSD M.2 nuevo es colocarlo en una ranura secundaria de la placa base que comparte ancho de banda con puertos SATA o funciona a velocidad PCIe 3.0 x2 en lugar de PCIe 4.0 x4. Si no lo compruebas, el equipo arranca normal pero el disco rinde a la mitad o a un cuarto de su capacidad.",
+        "Al abrir CrystalDiskInfo, fíjate en la línea 'Modo de transferencia': a la izquierda aparece el modo actual y a la derecha el modo máximo soportado por el SSD (por ejemplo, PCIe 4.0 x4 | PCIe 4.0 x4). Si a la izquierda ves x2 o PCIe 3.0 en un equipo PCIe 4.0, revisa el manual de tu placa base para mover el SSD a la ranura M.2_1 conectada directamente al procesador."
+      ]
+    },
+    {
+      "id": "espacio-libre-recomendado-para-rendimiento",
+      "heading": "Cuánto espacio libre dejar en tu SSD nuevo para no perder velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los SSDs modernos reservan un pequeño porcentaje oculto de fábrica para sobreaprovisionamiento (over-provisioning), casi todos dependen de una caché pseudo-SLC dinámica para mantener velocidades de escritura máximas. Esa caché utiliza celdas libres de la unidad.",
+        "Cuando llenas el SSD por encima del 85–90 % de su capacidad total, la caché SLC se encoge drásticamente y las escrituras pesadas o actualizaciones grandes de Windows se vuelven más lentas. Procura mantener siempre entre un 10 % y un 15 % de espacio libre en la unidad principal de Windows 11."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es necesario instalar drivers NVMe del fabricante (Samsung, WD, Crucial) en Windows 11?",
+      "answer": "No es obligatorio en la gran mayoría de SSDs modernos. De hecho, Samsung dejó de publicar drivers NVMe propietarios para sus modelos PCIe 4.0 (980 PRO y 990 PRO) porque el controlador nativo stornvme.sys de Windows 11 ofrece el máximo rendimiento, compatibilidad con BitLocker y menor riesgo de pantallazos azules."
+    },
+    {
+      "question": "¿Qué hago si Windows 11 no muestra mi SSD nuevo en 'Este equipo' después de instalarlo?",
+      "answer": "Es completamente normal en discos secundarios nuevos sin formato. Haz clic derecho en el botón Inicio, entra en 'Administración de discos', busca el disco marcado como 'No asignado' o 'Sin inicializar', inicialízalo en formato GPT y crea un 'Nuevo volumen simple' en NTFS para asignarle una letra."
+    },
+    {
+      "question": "¿Cuánto dura un SSD nuevo si juego y edito vídeo todos los días en Windows 11?",
+      "answer": "Mucho más de lo que suele durar el propio ordenador. Un SSD TLC de 1 TB suele garantizar 600 TBW (terabytes escritos), lo que equivale a escribir más de 160 GB todos los días durante 10 años seguidos. No necesitas obsesionarte con ahorrar escrituras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "thermalright-hr-09-2280-disipador-m2-analisis"
+  ]
+}

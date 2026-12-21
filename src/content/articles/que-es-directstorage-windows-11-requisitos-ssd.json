@@ -1,0 +1,187 @@
+{
+  "id": 128,
+  "slug": "que-es-directstorage-windows-11-requisitos-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "DirectStorage en Windows 11: Requisitos Reales de SSD NVMe",
+  "metaDescription": "Cómo acelera DirectStorage la descompresión de texturas desde el SSD NVMe hacia la GPU y cómo verificar si tu PC lo tiene activo.",
+  "primaryKeyword": "que es directstorage requisitos ssd",
+  "secondaryKeywords": [
+    "que es directstorage requisitos ssd paso a paso",
+    "que es directstorage requisitos ssd espana latinoamerica",
+    "guia que es directstorage requisitos"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN850X",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 NVMe (PCIe 3.0 o PCIe 4.0)",
+    "interfaceBus": "NVMe 1.4+ / PCIe 3.0 x4 o superior",
+    "compatibleSystems": "Windows 11 (óptimo), Windows 10 1909+, GPU DirectX 12",
+    "keyAlert": "DirectStorage funciona en cualquier SSD NVMe PCIe 3.0 o 4.0 (no exige PCIe 5.0), pero requiere que el juego esté programado para esta API."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1135,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "DirectStorage es una API de Microsoft para Windows 11 que permite enviar los datos comprimidos de los juegos directamente desde el SSD NVMe hacia la tarjeta gráfica, evitando el cuello de botella del procesador. Para aprovecharlo necesitas un SSD NVMe PCIe 3.0 x4 o 4.0 x4 (M.2), una GPU compatible con DirectX 12 Shader Model 6.0 y un juego compatible.",
+  "products": [
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Óptimo para DirectStorage",
+      "bestFor": "PC gaming con Windows 11 y juegos con carga masiva de texturas",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.300 / 6.300 MB/s",
+      "priceRange": "85 € – 159 € / $89 – $165 USD",
+      "keySpecs": [
+        "Alta lectura aleatoria 4K y bajas latencias de cola",
+        "Game Mode 2.0 optimizado para lectura predictiva",
+        "Caché DRAM integrada"
+      ],
+      "pros": [
+        "Excelente rendimiento en colas de peticiones paralelas típicas de DirectStorage",
+        "Disponible en 1 TB, 2 TB y 4 TB con o sin disipador"
+      ],
+      "cons": [
+        "Precio superior al de unidades PCIe 4.0 sin DRAM"
+      ],
+      "analysis": "El WD_BLACK SN850X destaca precisamente en las métricas que más valora DirectStorage: lecturas aleatorias de bloques pequeños con múltiples colas paralelas. Su modo de juego integrado en Windows reduce la latencia al cargar mundos abiertos.",
+      "queryES": "WD_BLACK SN850X SSD NVMe",
+      "queryUS": "WD_BLACK SN850X NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Máxima Velocidad PCIe 4.0",
+      "bestFor": "Equipos gaming de gama alta que buscan tiempos de carga mínimos",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 175 € / $99 – $179 USD",
+      "keySpecs": [
+        "Controladora Pascal de 8 nm eficiente y fría",
+        "Hasta 1.400.000 IOPS en lectura aleatoria",
+        "Caché DRAM LPDDR4 dedicada"
+      ],
+      "pros": [
+        "Líder en IOPS aleatorios dentro del estándar PCIe 4.0",
+        "Temperaturas muy controladas bajo carga gráfica intensa dentro de la torre"
+      ],
+      "cons": [
+        "Coste algo elevado frente a modelos equivalentes"
+      ],
+      "analysis": "Con hasta 1,4 millones de IOPS en lectura aleatoria, el Samsung 990 PRO ofrece un caudal de datos sobrado para alimentar la descompresión por GPU en títulos compatibles con DirectStorage 1.1 y 1.2.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-directstorage-frente-carga-tradicional",
+      "heading": "Cómo cambia la carga de juegos con DirectStorage",
+      "level": 2,
+      "paragraphs": [
+        "Históricamente, cuando un videojuego en PC necesitaba cargar un escenario nuevo, el archivo viajaba desde el disco hacia la memoria RAM, donde los núcleos de la CPU tenían que descomprimir los paquetes uno a uno antes de enviarlos a la memoria de vídeo (VRAM) de la tarjeta gráfica. Esa arquitectura heredada de los discos duros mecánicos limitaba el flujo de datos, provocando que un SSD NVMe de 7.000 MB/s rindiera de forma parecida a un SSD SATA de 550 MB/s.",
+        "DirectStorage resuelve este atasco de dos maneras. Primero, sustituye la antigua pila de entrada/salida de Windows por peticiones paralelas optimizadas para las miles de colas que soporta el protocolo NVMe. Segundo, a partir de DirectStorage 1.1, traslada la descompresión de texturas desde la CPU directamente hacia los sombreadores de la tarjeta gráfica (GPU decompression), reduciendo los tiempos de carga a apenas uno o dos segundos."
+      ]
+    },
+    {
+      "id": "requisitos-reales-ssd-windows-gpu",
+      "heading": "Requisitos reales de SSD, Windows y tarjeta gráfica",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que DirectStorage exige obligatoriamente un SSD PCIe 5.0 de última generación o incluso un SSD PCIe 4.0 de gama alta. Microsoft confirmó oficialmente que el requisito mínimo oficial de almacenamiento es cualquier SSD NVMe conectado por PCIe 3.0 x4 o superior, aunque recomienda una unidad PCIe 4.0 de al menos 1 TB para disfrutar del máximo margen.",
+        "Además del SSD, tu equipo debe cumplir dos condiciones adicionales: contar con una tarjeta gráfica compatible con DirectX 12 y Shader Model 6.0 (prácticamente cualquier NVIDIA RTX o GTX serie 10/16 en adelante, AMD Radeon RX 5000/6000/7000 o Intel Arc) y ejecutar Windows 11. Aunque Microsoft mantiene compatibilidad parcial en Windows 10 (versión 1909 o posterior), Windows 11 incorpora la pila de almacenamiento reescrita en el kernel que entrega el verdadero salto de rendimiento."
+      ],
+      "table": {
+        "caption": "Requisitos de hardware para activar DirectStorage en PC",
+        "headers": [
+          "Componente",
+          "Requisito mínimo",
+          "Recomendado para máximo rendimiento",
+          "Impacto real"
+        ],
+        "rows": [
+          [
+            "Almacenamiento",
+            "SSD M.2 NVMe PCIe 3.0 x4",
+            "SSD M.2 NVMe PCIe 4.0 x4 con TLC",
+            "Elimina microcortes y baja la carga a 1–3 s"
+          ],
+          [
+            "Sistema Operativo",
+            "Windows 10 (1909+)",
+            "Windows 11 (22H2 o superior)",
+            "Windows 11 incluye el BypassIO optimizado"
+          ],
+          [
+            "Tarjeta Gráfica",
+            "DirectX 12 + Shader Model 6.0",
+            "RTX 3000/4000 o Radeon RX 6000/7000+",
+            "Permite descompresión directa en GPU"
+          ],
+          [
+            "Videojuego",
+            "Integración SDK DirectStorage",
+            "DirectStorage 1.1 o 1.2 (GPU Decomp)",
+            "Sin soporte del juego, no se activa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-comprobar-si-tu-pc-soporta-directstorage",
+      "heading": "Cómo comprobar en 10 segundos si tu PC ya lo tiene activo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas descargar ningún programa externo para saber si tus unidades y tu tarjeta gráfica están listas para DirectStorage en Windows 11. Microsoft integró un panel de verificación dentro de la propia barra de juegos del sistema:"
+      ],
+      "bullets": [
+        "Pulsa las teclas Windows + G para abrir la Xbox Game Bar.",
+        "Haz clic en el icono del engranaje (Configuración) situado en la barra superior.",
+        "Entra en la pestaña «Características de juego» en el menú izquierdo.",
+        "Revisa el apartado «DirectStorage»: te indicará si tu GPU admite DirectStorage, qué unidades SSD tienen «NVMe compatible con BypassIO» y si el sistema operativo está listo."
+      ],
+      "callout": {
+        "label": "Nota sobre Antivirus y Discos SATA",
+        "text": "Si en la Xbox Game Bar aparece que tu unidad NVMe no soporta BypassIO, puede deberse a un filtro antiguo de un antivirus de terceros o a que el juego está instalado en un SSD SATA o HDD secundario."
+      }
+    },
+    {
+      "id": "vale-la-pena-actualizar-solo-por-directstorage",
+      "heading": "¿Merece la pena cambiar de SSD solo por DirectStorage?",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía instalas tus juegos modernos en un disco duro mecánico (HDD) o en un SSD SATA de 2.5 pulgadas y tu placa base tiene una ranura M.2 NVMe libre, el cambio a un NVMe PCIe 4.0 como el WD_BLACK SN850X o el Samsung 990 PRO sí marca una diferencia clara en títulos compatibles (como Ratchet & Clank: Una Dimensión Aparte, Forspoken o Horizon Forbidden West) y en la fluidez general del sistema.",
+        "En cambio, si ya tienes un buen SSD NVMe PCIe 3.0 o PCIe 4.0 funcionando correctamente, no es necesario gastar dinero en un SSD PCIe 5.0 de 14.000 MB/s por culpa de DirectStorage: las pruebas reales demuestran que la diferencia de carga frente a un buen PCIe 4.0 apenas supera medio segundo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿DirectStorage funciona en un SSD SATA de 2.5 pulgadas?",
+      "answer": "La tecnología puede ejecutarse en modo compatibilidad sobre un SSD SATA, pero no aprovecha el acceso paralelo NVMe ni el BypassIO completo de Windows 11. Para notar la reducción real de tiempos de carga a pocos segundos, necesitas un SSD M.2 NVMe."
+    },
+    {
+      "question": "¿Necesito un SSD PCIe 4.0 o sirve un NVMe PCIe 3.0 para DirectStorage?",
+      "answer": "Un SSD NVMe PCIe 3.0 x4 (de unos 3.000–3.500 MB/s) ya cumple los requisitos oficiales de Microsoft y ofrece una mejora enorme frente a SATA. Un modelo PCIe 4.0 x4 (6.000–7.400 MB/s) recorta algo más los tiempos de carga, pero no es obligatorio."
+    },
+    {
+      "question": "¿DirectStorage acelera todos mis juegos de Steam o solo algunos?",
+      "answer": "Solo acelera los videojuegos cuyos desarrolladores hayan integrado el SDK de DirectStorage en el motor del juego. En títulos antiguos que no lo soportan, el juego seguirá cargando por el método tradicional aunque tengas Windows 11 y un SSD PCIe 4.0."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

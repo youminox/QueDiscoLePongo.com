@@ -1,0 +1,202 @@
+{
+  "id": 140,
+  "slug": "como-mover-carpetas-descargas-documentos-juegos-steam-segundo-disco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Cómo Mover Descargas, Documentos y Juegos de Steam al Segundo Disco",
+  "metaDescription": "Libera decenas de gigabytes de tu unidad C: moviendo carpetas de usuario y bibliotecas de Steam/Epic Games de forma segura sin romper accesos.",
+  "primaryKeyword": "mover descargas documentos juegos steam segundo disco",
+  "secondaryKeywords": [
+    "mover descargas documentos juegos steam segundo disco paso a paso",
+    "mover descargas documentos juegos steam segundo disco espana latinoamerica",
+    "guia mover descargas documentos juegos"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770",
+    "Seagate BarraCuda 3.5"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD M.2 NVMe / SATA 2.5\" / HDD 3.5\"",
+    "interfaceBus": "PCIe 4.0 x4 NVMe / SATA III 6 Gbps",
+    "compatibleSystems": "PC Windows 10/11, Laptops",
+    "keyAlert": "Nunca cortes y pegues carpetas de usuario o juegos a mano; usa las rutas nativas del sistema y los gestores de cada launcher"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mover Descargas, Documentos y juegos al segundo disco sin romper accesos directos ni registros de Windows, debes usar la pestaña Ubicación dentro de Propiedades para las carpetas de usuario y el gestor de almacenamiento interno de Steam o Epic Games para las bibliotecas. Cortar y pegar manualmente rompe rutas de aplicaciones, partidas guardadas y actualizaciones automáticas.",
+  "products": [
+    {
+      "name": "WD_BLACK SN770 2 TB",
+      "badge": "Recomendado para Juegos",
+      "bestFor": "Segundo SSD M.2 NVMe para bibliotecas de Steam, Epic y archivos pesados",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "5.150 / 4.850 MB/s",
+      "priceRange": "115 € – 140 € / USD",
+      "keySpecs": [
+        "Controladora SanDisk/WD propietaria sin DRAM (HMB)",
+        "Memoria NAND TLC BiCS5 de 112 capas",
+        "1.200 TBW de resistencia y 5 años de garantía"
+      ],
+      "pros": [
+        "Tiempos de carga prácticamente idénticos a modelos PCIe 4.0 tope de gama",
+        "Consumo moderado y temperaturas contenidas en portátiles y sobremesas",
+        "Excelente relación coste por gigabyte en capacidades de 1 TB y 2 TB"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada, aunque en juegos no penaliza",
+        "No incluye disipador térmico en la versión estándar"
+      ],
+      "analysis": "El WD_BLACK SN770 es una de las opciones más equilibradas para dedicar exclusivamente a juegos modernos y carpetas pesadas. Su memoria TLC ofrece estabilidad sostenida al descargar e instalar títulos de más de 100 GB desde Steam sin los desplomes de velocidad típicos de unidades QLC económicas, manteniendo tiempos de carga y descompresión muy ágiles.",
+      "queryES": "WD_BLACK SN770 2TB NVMe",
+      "queryUS": "WD_BLACK SN770 2TB NVMe"
+    },
+    {
+      "name": "Seagate BarraCuda 3.5\" 4 TB",
+      "badge": "Almacenamiento Masivo Económico",
+      "bestFor": "PC de escritorio que necesitan terabytes baratos para Descargas, vídeos y copias",
+      "interfaceSpec": "SATA III 6 Gbps (3.5 pulgadas)",
+      "speedReadWrite": "190 / 180 MB/s",
+      "priceRange": "85 € – 105 € / USD",
+      "keySpecs": [
+        "Formato 3.5 pulgadas para torre de PC de sobremesa",
+        "256 MB de caché y 5.400 RPM en modelo de 4 TB",
+        "Tecnología SMR orientada a archivo secuencial y copias"
+      ],
+      "pros": [
+        "Coste por terabyte muy inferior al de cualquier SSD",
+        "Silencioso y fresco para guardar instaladores, ISOs, fotos y Documentos",
+        "Fácil de instalar en cualquier caja ATX o micro-ATX con bahía de 3.5 pulgadas"
+      ],
+      "cons": [
+        "No recomendable para juegos AAA actuales con streaming de texturas",
+        "Grabación SMR más lenta al sobrescribir archivos grandes de forma continua"
+      ],
+      "analysis": "Si tu objetivo es vaciar la unidad C: de archivos multimedia, instaladores acumulados en Descargas y bibliotecas de documentos en un PC de sobremesa, un disco mecánico de 4 TB sigue siendo imbatible por precio. Conviene reservarlo para datos fríos y juegos ligeros, dejando los títulos pesados en un SSD.",
+      "queryES": "Seagate BarraCuda 4TB 3.5",
+      "queryUS": "Seagate BarraCuda 4TB 3.5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-segundo-disco-antes-de-mover-datos",
+      "heading": "Prepara el segundo disco antes de trasladar carpetas o juegos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas un segundo SSD o disco duro en tu ordenador, Windows suele asignarle una letra de unidad como D: o E:. Antes de mover ni un solo archivo, asegúrate de que el sistema de archivos sea NTFS. Algunas unidades externas o particiones recién creadas vienen en exFAT, formato incompatible con la gestión de permisos de las carpetas de usuario de Windows y problemático con ciertos lanzadores como Xbox App o Steam.",
+        "Crea en la raíz del segundo disco una estructura ordenada antes de iniciar los cambios. Por ejemplo, crea D:\\Usuario\\Descargas, D:\\Usuario\\Documentos y D:\\Juegos\\SteamLibrary. Nunca apuntes la carpeta Descargas directamente a la raíz D:\\ sin subcarpeta: si lo haces, todos los archivos sueltos se mezclarán en la raíz del disco y revertir la ruta en el futuro será mucho más engorroso."
+      ],
+      "bullets": [
+        "Verifica en Administración de discos que la partición aparezca como 'Correcto' y en formato NTFS.",
+        "Crea subcarpetas específicas para cada biblioteca antes de reasignar rutas.",
+        "Comprueba si OneDrive está sincronizando Documentos o Escritorio; si es así, pausa o desvincula la copia de seguridad en la nube antes de cambiar la ubicación local."
+      ]
+    },
+    {
+      "id": "mover-descargas-documentos-windows",
+      "heading": "Cómo mover Descargas, Documentos e Imágenes en Windows 10 y 11",
+      "level": 2,
+      "paragraphs": [
+        "Windows integra una herramienta oficial para reubicar las carpetas personales sin alterar el registro manualmente ni romper los accesos del Explorador de archivos. El procedimiento funciona igual en Windows 10 y Windows 11, tanto en PC de sobremesa como en portátiles."
+      ],
+      "bullets": [
+        "Abre el Explorador de archivos y dirígete a C:\\Users\\TuUsuario (o haz clic derecho sobre Descargas en el panel izquierdo).",
+        "Haz clic derecho en la carpeta Descargas y selecciona Propiedades.",
+        "Entra en la pestaña Ubicación y pulsa el botón Mover.",
+        "Selecciona la nueva carpeta creada previamente en el segundo disco, por ejemplo D:\\Usuario\\Descargas, y pulsa Seleccionar carpeta.",
+        "Haz clic en Aplicar y confirma con Sí cuando Windows pregunte si deseas mover todos los archivos existentes a la nueva ubicación."
+      ],
+      "callout": {
+        "label": "Advertencia sobre OneDrive",
+        "text": "Si tu carpeta Documentos o Escritorio muestra rutas del tipo C:\\Users\\Nombre\\OneDrive\\Documentos, Windows puede ocultar la pestaña Ubicación. En ese caso, abre la configuración de OneDrive, entra en Sincronización y copia de seguridad > Administrar copia de seguridad y desactiva esas carpetas antes de moverlas al segundo disco."
+      }
+    },
+    {
+      "id": "mover-juegos-steam-epic-xbox",
+      "heading": "Cómo mover juegos de Steam, Epic Games y Xbox App sin volver a descargar",
+      "level": 2,
+      "paragraphs": [
+        "Volver a descargar 500 GB de juegos por instalar un segundo SSD es innecesario. Todos los lanzadores modernos permiten trasladar juegos instalados conservando partidas, parches y configuración de idiomas. El método varía ligeramente según la plataforma."
+      ],
+      "table": {
+        "caption": "Método oficial para mover juegos instalados al segundo disco según plataforma",
+        "headers": [
+          "Plataforma",
+          "Ruta en el menú del cliente",
+          "Requiere carpeta vacía",
+          "Conserva partidas locales"
+        ],
+        "rows": [
+          [
+            "Steam",
+            "Parámetros > Almacenamiento > Añadir unidad > Mover",
+            "No (crea steamapps)",
+            "Sí (y en Steam Cloud)"
+          ],
+          [
+            "Xbox App (PC Game Pass)",
+            "Clic derecho en juego > Administrar > Archivos > Cambiar unidad",
+            "No",
+            "Sí (en nube Xbox y AppData)"
+          ],
+          [
+            "Epic Games Launcher",
+            "Copiar carpeta, desinstalar, iniciar descarga en D: y pausar",
+            "Sí",
+            "Sí (suelen vivir en Documentos/AppData)"
+          ],
+          [
+            "Battle.net / EA App",
+            "Mover carpeta manualmente y usar 'Localizar juego'",
+            "No",
+            "Sí"
+          ]
+        ]
+      },
+      "paragraphsAfter": []
+    },
+    {
+      "id": "errores-comunes-y-que-dejar-en-unidad-c",
+      "heading": "Qué conviene dejar en la unidad C: para mantener el sistema ágil",
+      "level": 2,
+      "paragraphs": [
+        "Aunque liberes espacio en la unidad principal, no conviene moverlo todo al segundo disco si ese segundo disco es un HDD mecánico. Los programas de uso diario como el navegador, la suite ofimática, editores de vídeo o drivers deben permanecer en el SSD principal (C:) porque generan miles de lecturas aleatorias pequeñas cada segundo.",
+        "Tampoco intentes mover manualmente las carpetas Archivos de programa o AppData. Muchos instaladores fijan rutas absolutas en el Registro de Windows; forzar su traslado provocará errores de DLL faltantes y fallos al actualizar aplicaciones. Si tu SSD principal tiene menos de 256 GB y ya no da más de sí, la solución correcta es clonar el sistema a un SSD de 1 TB en lugar de fragmentar programas en dos unidades."
+      ],
+      "bullets": [
+        "Deja en C: el sistema operativo, navegadores, herramientas de trabajo y caché de aplicaciones.",
+        "Mueve al segundo SSD NVMe o SATA los juegos modernos, máquinas virtuales y proyectos de vídeo activos.",
+        "Envía al segundo HDD (si es mecánico) las descargas acumuladas, copias de seguridad, música, fotos y juegos antiguos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si muevo la carpeta Descargas al disco D: los navegadores guardarán allí automáticamente?",
+      "answer": "Sí, en la mayoría de casos. Chrome, Edge y Firefox utilizan por defecto la ruta del sistema asignada a Descargas. Si habías configurado manualmente una ruta fija en los ajustes de tu navegador, basta con actualizarla una sola vez hacia D:\\Usuario\\Descargas para que todas las descargas futuras vayan al segundo disco."
+    },
+    {
+      "question": "¿Puedo mover juegos de Steam a un disco duro externo por USB?",
+      "answer": "Técnicamente puedes añadir un disco externo USB 3.0 o superior como biblioteca de Steam, pero no es lo más recomendable si lo desconectas con frecuencia. Cada vez que desconectes la unidad mientras Steam está abierto puede perder la referencia de la biblioteca, aunque al reconectarlo y reiniciar Steam volverá a detectarlos."
+    },
+    {
+      "question": "¿Qué hago si moví una carpeta de usuario por error a la raíz D:\\?",
+      "answer": "Abre Propiedades de esa carpeta, ve a la pestaña Ubicación y pulsa Restaurar predeterminados para devolverla temporalmente a C:\\Users\\TuUsuario. Después crea una subcarpeta específica en D:\\ (como D:\\Usuario\\Descargas) y repite el proceso seleccionando esa subcarpeta concreta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

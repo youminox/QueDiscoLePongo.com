@@ -1,0 +1,287 @@
+{
+  "id": 8,
+  "slug": "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Mejores SSD Externos USB4 y Thunderbolt para Mac mini y MacBook",
+  "metaDescription": "Cómo ampliar un Mac M1, M2, M3 o M4 a más de 3.200 MB/s por la mitad de precio: UGREEN USB4 40Gbps, OWC Express 1M2, Samsung T7 Shield y SanDisk Desk Drive.",
+  "primaryKeyword": "mejores ssd externos thunderbolt usb4 mac",
+  "secondaryKeywords": [
+    "mejores ssd externos thunderbolt usb4 mac espana",
+    "mejores ssd externos thunderbolt usb4 mac latinoamerica",
+    "comparativa mejores ssd externos thunderbolt amazon"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa USB4 40Gbps",
+    "OWC Express 1M2",
+    "Samsung T7 Shield",
+    "Crucial X9 Pro",
+    "SanDisk Desk Drive"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Carcasa USB4 / Thunderbolt M.2 NVMe y SSD Externos USB-C",
+    "interfaceBus": "USB4 / Thunderbolt 3-4 (40 Gbps) y USB 3.2 Gen 2 (10 Gbps)",
+    "compatibleSystems": "Mac mini, MacBook Air/Pro, Mac Studio (Apple Silicon M1–M4)",
+    "keyAlert": "Los Mac NO soportan USB 3.2 Gen 2x2 (20 Gbps): un disco de 20 Gbps caerá a ~1.000 MB/s en Mac. Para pasar de 3.000 MB/s necesitas USB4 o Thunderbolt."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2334,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook.webp",
+  "imageAlt": "Mejores SSD Externos USB4 y Thunderbolt para Mac mini y MacBook",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si quieres ampliar un Mac mini o MacBook con velocidades de almacenamiento interno (más de 3.200 MB/s reales) sin pagar el sobrecoste de Apple, la mejor opción es montar un SSD NVMe dentro de la carcasa UGREEN USB4 40Gbps o la OWC Express 1M2, ambas con controladora ASM2464PD. Si solo necesitas archivo portátil fiable a 1.000 MB/s, el Samsung T7 Shield o el Crucial X9 Pro son apuestas seguras.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones de almacenamiento externo para Mac mini y MacBook",
+    "headers": [
+      "Modelo",
+      "Interfaz Real en Mac",
+      "Velocidad Real Mac",
+      "Formato / Tipo",
+      "Mejor Para"
+    ],
+    "rows": [
+      [
+        "UGREEN Carcasa USB4 40Gbps",
+        "USB4 / Thunderbolt (40 Gbps)",
+        "~3.200 – 3.700 MB/s",
+        "Carcasa M.2 (ASM2464PD)",
+        "Máxima velocidad calidad-precio"
+      ],
+      [
+        "OWC Express 1M2",
+        "USB4 / Thunderbolt (40 Gbps)",
+        "~3.150 – 3.800 MB/s",
+        "Carcasa o kit M.2 fanless",
+        "Estabilidad térmica 24/7 sin ruido"
+      ],
+      [
+        "Samsung T7 Shield",
+        "USB 3.2 Gen 2 (10 Gbps)",
+        "~950 – 1.050 MB/s",
+        "SSD externo sellado IP65",
+        "Portabilidad resistente y Time Machine"
+      ],
+      [
+        "Crucial X9 Pro",
+        "USB 3.2 Gen 2 (10 Gbps)",
+        "~950 – 1.050 MB/s",
+        "SSD compacto aluminio IP55",
+        "Fotógrafos y viajes ligeros"
+      ],
+      [
+        "SanDisk Desk Drive",
+        "USB 3.2 Gen 2 (10 Gbps)",
+        "~950 – 1.000 MB/s",
+        "SSD de escritorio 4 TB / 8 TB",
+        "Bibliotecas masivas en Mac mini"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Carcasa USB4 40Gbps",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Ampliar un Mac mini M2/M4 o MacBook Pro con 2 TB o 4 TB a velocidad de disco interno por la mitad de dinero",
+      "interfaceSpec": "USB4 / Thunderbolt 3 y 4 (40 Gbps, chip ASMedia ASM2464PD)",
+      "speedReadWrite": "Hasta 3.700 / 3.400 MB/s en Apple Silicon",
+      "priceRange": "85 € – 115 € / USD (solo carcasa)",
+      "keySpecs": [
+        "Controladora ASMedia ASM2464PD compatible con USB4, TB3/TB4 y USB 3.2",
+        "Cuerpo mecanizado en aluminio con ventilador interno silencioso y pads térmicos",
+        "Admite SSD M.2 NVMe 2280 hasta 4 TB o 8 TB + cable USB4 incluido"
+      ],
+      "pros": [
+        "Supera los 3.200 MB/s sostenidos en macOS sin desconexiones aleatorias",
+        "Cuesta menos de la mitad que las unidades Thunderbolt preensambladas de marca",
+        "Permite elegir exactamente el SSD NVMe interno y ampliarlo en el futuro"
+      ],
+      "cons": [
+        "Integra un microventilador activo (apenas audible, pero no es 100 % pasivo)",
+        "Requiere comprar el SSD M.2 NVMe por separado (recomendable PCIe 4.0 frío)"
+      ],
+      "analysis": "La carcasa UGREEN USB4 de 40 Gbps cambió las reglas del juego para los usuarios de Mac gracias a la incorporación del controlador ASMedia ASM2464PD. A diferencia de los antiguos puentes Thunderbolt 3 que sufrían incompatibilidades al conectarse a puertos USB convencionales, este chip negocia de forma nativa USB4 a 40 Gbps en cualquier Mac con procesador M1, M2, M3 o M4, y mantiene compatibilidad hacia atrás con puertos USB-C de 10 Gbps. Al emparejarla con un SSD NVMe eficiente como un WD Black SN850X o un Samsung 990 EVO Plus, arroja cifras superiores a 3.300 MB/s en Blackmagic Disk Speed Test, permitiendo incluso instalar macOS o alojar bibliotecas completas de Final Cut Pro y Logic Pro sin notar diferencia frente al almacenamiento soldado por Apple.",
+      "queryES": "UGREEN Carcasa SSD M2 NVMe USB4 40Gbps",
+      "queryUS": "UGREEN 40Gbps M2 NVMe SSD Enclosure USB4"
+    },
+    {
+      "name": "OWC Express 1M2",
+      "badge": "Mejor Refrigeración Pasiva",
+      "bestFor": "Estudios de audio, edición 4K/8K y Mac mini encendidos 24 horas que exigen cero ruido",
+      "interfaceSpec": "USB4 / Thunderbolt (40 Gbps, chip ASMedia ASM2464PD)",
+      "speedReadWrite": "Hasta 3.151 – 3.800 MB/s reales",
+      "priceRange": "125 € – 145 € / USD (carcasa) / 280 €+ (con SSD)",
+      "keySpecs": [
+        "Chasis completo de aluminio con aletas disipadoras de grado profesional",
+        "Refrigeración 100 % pasiva (0 dB de ruido) sin partes móviles",
+        "Compatible con SSD M.2 NVMe 2280, 2242 y 2230"
+      ],
+      "pros": [
+        "Cero ruido absoluto gracias a su enorme disipador pasivo de aluminio",
+        "Mantiene velocidades máximas en copias continuas de cientos de gigabytes sin throttling",
+        "Certificación y soporte técnico histórico especializado en ecosistema Mac"
+      ],
+      "cons": [
+        "Más pesada y voluminosa que una carcasa de bolsillo",
+        "Precio superior al de la alternativa de UGREEN"
+      ],
+      "analysis": "OWC es sinónimo de fiabilidad en entornos profesionales de Apple, y la Express 1M2 es su respuesta moderna a las exigencias térmicas de los SSD NVMe de alta velocidad. En lugar de recurrir a un ventilador diminuto que a la larga puede acumular polvo o generar zumbidos cerca de un micrófono de condensador, toda la carcasa actúa como un bloque disipador acanalado de aluminio grueso. En nuestras pruebas de carga sostenida, mantiene el SSD interno por debajo de los 55 °C incluso tras volcar tarjetas CFexpress completas en DaVinci Resolve. Puedes adquirirla vacía para montar tu propio disco NVMe o en kit preconfigurado listo para enchufar y trabajar desde el primer minuto.",
+      "queryES": "OWC Express 1M2 USB4 NVMe",
+      "queryUS": "OWC Express 1M2 USB4 NVMe Enclosure"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Mejor Portátil Resistente",
+      "bestFor": "Viajes, rodajes en exterior, copias Time Machine y usuarios que no necesitan más de 1.000 MB/s",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "105 € – 260 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Certificación IP65 contra polvo y chorros de agua + resistencia a caídas de 3 metros",
+        "Cuerpo de aluminio recubierto de goma elastómera antideslizante",
+        "Soporte de cifrado por hardware AES-256 (software Samsung)"
+      ],
+      "pros": [
+        "Rendimiento sostenido muy constante tras llenar la caché (unos ~900 MB/s reales)",
+        "Extremadamente fiable y compatible con Mac, iPad Pro y iPhone 15/16 Pro",
+        "No requiere montaje ni destornilladores: listo para usar"
+      ],
+      "cons": [
+        "Limitado a ~1.000 MB/s por el bus USB 3.2 Gen 2 (tres veces menos que USB4)",
+        "El recubrimiento de goma atrae ligeramente el polvo en bolsillos"
+      ],
+      "analysis": "No todo flujo de trabajo en Mac requiere 3.500 MB/s. Para copias de seguridad con Time Machine, bibliotecas de Lightroom, almacenamiento de documentos o grabación directa de vídeo ProRes desde un iPhone Pro, el Samsung T7 Shield sigue siendo el estándar dorado de la industria. A diferencia del T7 clásico o de competidores más baratos que desploman su velocidad a 200 MB/s tras copiar 40 GB seguidos, el T7 Shield gestiona el calor de forma sobresaliente y sostiene casi 900 MB/s continuos durante copias masivas. Además, su formato sellado IP65 soporta lluvias ligeras y golpes accidentales en mochilas sin poner en riesgo tus archivos.",
+      "queryES": "Samsung T7 Shield 1TB 2TB 4TB SSD",
+      "queryUS": "Samsung T7 Shield Portable SSD"
+    },
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Más Compacto",
+      "bestFor": "Usuarios de MacBook Air que buscan un SSD minúsculo de aluminio para llevar siempre encima",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "95 € – 240 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Dimensiones ultracompactas (65 x 50 mm) y apenas 38 gramos de peso",
+        "Memoria Micron TLC directa de fábrica (sin degradación QLC)",
+        "Resistencia IP55 frente a agua y polvo + 5 años de garantía"
+      ],
+      "pros": [
+        "Tamaño diminuto que cabe en el bolsillo pequeño del vaquero",
+        "Memoria TLC real capaz de sostener escrituras largas sin caídas bruscas",
+        "Incluye orificio para mosquetón y luz LED discreta"
+      ],
+      "cons": [
+        "Velocidad tope de ~1.000 MB/s en Mac (inferior a USB4)",
+        "No incluye cable USB-A en la caja (solo USB-C a USB-C, ideal para Mac)"
+      ],
+      "analysis": "Frente a otros discos portátiles minúsculos que ocultan memorias QLC lentas en su interior, el Crucial X9 Pro apuesta por celdas Micron TLC de alta calidad dentro de un chasis de aluminio anodizado que apenas abulta lo que una tarjeta de crédito recortada. En macOS entrega unos 960–1.000 MB/s reales tanto en lectura como en escritura, sin estrangulamiento térmico severo en transferencias de 100 GB. Es importante no confundirlo con el Crucial X10 Pro: aunque el X10 Pro anuncia 2.100 MB/s bajo USB 3.2 Gen 2x2, los ordenadores Mac ignoran ese estándar y lo limitan exactamente a los mismos 1.000 MB/s que ofrece este X9 Pro por menos dinero.",
+      "queryES": "Crucial X9 Pro 1TB 2TB 4TB SSD",
+      "queryUS": "Crucial X9 Pro Portable SSD"
+    },
+    {
+      "name": "SanDisk Desk Drive",
+      "badge": "Gran Capacidad Escritorio",
+      "bestFor": "Usuarios de Mac mini o Mac Studio que buscan 4 TB u 8 TB silenciosos en el escritorio",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) con alimentación externa",
+      "speedReadWrite": "1.000 / 900 MB/s",
+      "priceRange": "330 € – 650 € / USD (4 TB – 8 TB)",
+      "keySpecs": [
+        "Capacidades masivas de 4 TB y 8 TB en formato de sobremesa compacto",
+        "Cuatro veces más rápido que un HDD externo de escritorio tradicional",
+        "Funciona en silencio absoluto sin platos mecánicos girando"
+      ],
+      "pros": [
+        "Alternativa silenciosa y mucho más rápida frente a discos duros mecánicos de 8 TB",
+        "Estética minimalista que combina bien junto a un Mac mini o Studio Display",
+        "Velocidad sólida cercana a 950 MB/s para bibliotecas de fotos y archivos de vídeo"
+      ],
+      "cons": [
+        "Requiere adaptador de corriente de pared (no se alimenta solo por el puerto USB-C)",
+        "Usa interfaz de 10 Gbps en lugar de USB4, desaprovechando el ancho de banda del Mac"
+      ],
+      "analysis": "El SanDisk Desk Drive ocupa un nicho muy específico: usuarios de escritorio que están cansados del ruido y la lentitud de los discos duros externos de 3,5 pulgadas, pero que necesitan 4 TB u 8 TB de almacenamiento continuo para bibliotecas de Apple Fotos, backups completos o archivos de música. Al prescindir de partes mecánicas, ofrece acceso instantáneo a miles de miniaturas sin esperas de arranque y un silencio total sobre la mesa. Eso sí, requiere conectarse a un enchufe mediante su fuente de alimentación incluida y se conforma con 10 Gbps (~1.000 MB/s), por lo que si buscas editar proyectos multicámara pesados en tiempo real, te convendrá más una carcasa USB4 de 40 Gbps.",
+      "queryES": "SanDisk Desk Drive 4TB 8TB SSD",
+      "queryUS": "SanDisk Desk Drive 4TB 8TB SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-usb-2x2-en-mac",
+      "heading": "La trampa de los SSD de 20 Gbps en Mac: por qué debes evitar USB 3.2 Gen 2x2",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar un disco externo para MacBook o Mac mini es fijarse en anuncios que prometen «2.000 MB/s» bajo el estándar USB 3.2 Gen 2x2 (como los Samsung T9, Crucial X10 Pro o Kingston XS2000). Apple nunca implementó soporte para el modo de doble carril 2x2 en sus controladores USB de los procesadores M1, M2, M3 ni M4.",
+        "Cuando conectas cualquiera de esos discos de 20 Gbps a un puerto Thunderbolt / USB4 de un Mac, el sistema negocia la conexión a la velocidad estándar inferior: USB 3.2 Gen 2 de 10 Gbps. El resultado es que pagarás un sobreprecio importante por un disco que rendirá a un máximo de ~950–1.050 MB/s, exactamente igual que un Samsung T7 Shield o un Crucial X9 Pro."
+      ],
+      "bullets": [
+        "Puertos de Mac Apple Silicon: soportan USB 3.2 Gen 2 (10 Gbps -> ~1.000 MB/s) y USB4 / Thunderbolt 3-4 (40 Gbps -> ~3.200–3.800 MB/s).",
+        "No existe término medio de 20 Gbps en macOS: o compras 10 Gbps económicos, o das el salto directo a USB4 / Thunderbolt."
+      ],
+      "callout": {
+        "label": "Advertencia Mac",
+        "text": "Si ves un SSD externo de 2.000 MB/s para tu Mac, comprueba sus especificaciones: si es USB 3.2 Gen 2x2, en macOS correrá exactamente a la mitad de velocidad."
+      }
+    },
+    {
+      "id": "carcasa-usb4-vs-ssd-preensamblado",
+      "heading": "Carcasa USB4 + NVMe suelto vs SSD Thunderbolt preensamblado",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, la única forma de superar los 3.000 MB/s fuera de un Mac era pagar más de 300 €/$ por unidades cerradas de 1 TB o 2 TB con certificación Thunderbolt 3. Hoy, gracias a la llegada de las carcasas con controlador ASMedia ASM2464PD (como la UGREEN USB4 o la OWC Express 1M2), montar tu propio SSD externo toma menos de cinco minutos con un destornillador y ahorra cientos de euros.",
+        "Además de costar menos por terabyte, montar una carcasa USB4 te permite elegir un SSD interno PCIe 4.0 de alta resistencia TBW (como el WD Black SN850X, Lexar NM790 o Samsung 990 EVO Plus) y reutilizarlo o sustituirlo en el futuro si se queda pequeño."
+      ]
+    },
+    {
+      "id": "arrancar-macos-desde-ssd-externo",
+      "heading": "¿Se puede instalar y arrancar macOS desde un SSD USB4 externo?",
+      "level": 2,
+      "paragraphs": [
+        "Sí. En los Mac mini o Mac Studio con solo 256 GB o 512 GB internos, instalar macOS directamente en un SSD USB4 de 2 TB o 4 TB es una práctica cada vez más habitual entre desarrolladores y editores. Con velocidades superiores a 3.200 MB/s, el sistema operativo arranca rápido y las aplicaciones cargan con total fluidez.",
+        "Eso sí, ten presente dos detalles prácticos: las actualizaciones mayores de macOS y Apple Intelligence pueden requerir ajustes de seguridad o instalarse primero en el disco interno si usas cuentas con ciertas restricciones corporativas, y debes evitar desconectar el cable accidentalmente mientras el equipo está encendido."
+      ]
+    },
+    {
+      "id": "formato-apfs-vs-exfat-en-mac",
+      "heading": "APFS vs ExFAT: cómo formatear tu nuevo SSD al sacarlo de la caja",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de SSD externos vienen formateados de fábrica en ExFAT para funcionar tanto en Windows como en Mac. Sin embargo, si vas a usar la unidad exclusivamente con ordenadores Apple, te conviene abrir la Utilidad de Discos y formatearla inmediatamente en APFS (Apple File System).",
+        "APFS ofrece duplicación instantánea de archivos, cifrado nativo transparente, soporte para instantáneas de Time Machine y mucha mayor resistencia frente a corrupción de datos si se va la luz. Deja ExFAT únicamente para discos de intercambio continuo entre ordenadores Mac y PC con Windows."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor SSD externo para tu Mac",
+    "paragraphs": [
+      "La decisión se reduce a dos escenarios muy claros según el tipo de tareas que realices frente a tu Mac mini o MacBook. Si vas a editar vídeo 4K/6K multicámara, trabajar con grandes librerías de muestras en Logic Pro, ejecutar máquinas virtuales o mover tu carpeta de usuario fuera del almacenamiento interno de 256 GB de Apple, invierte en una carcasa USB4 de 40 Gbps (UGREEN si priorizas precio; OWC Express 1M2 si necesitas silencio pasivo absoluto) combinada con un SSD NVMe PCIe 4.0 TLC de 2 TB o 4 TB.",
+      "Por el contrario, si tu objetivo es hacer copias de seguridad con Time Machine, guardar fotografías de viaje, liberar espacio de documentos antiguos o grabar vídeo desde un iPhone Pro, no necesitas pagar el sobreprecio de USB4. Tanto el Samsung T7 Shield como el Crucial X9 Pro ofrecen unos 1.000 MB/s constantes, consumen menos batería en un MacBook Air desenchufado y resisten golpes y salpicaduras en la mochila."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona una carcasa USB4 como la UGREEN o la OWC en un Mac con chip M1?",
+      "answer": "Sí, todos los Mac con procesadores M1, M2, M3 y M4 integran puertos Thunderbolt / USB4 de 40 Gbps totalmente compatibles con las carcasas basadas en el chip ASMedia ASM2464PD, alcanzando entre 3.100 y 3.700 MB/s reales."
+    },
+    {
+      "question": "¿Qué SSD M.2 NVMe conviene meter dentro de una carcasa USB4 para Mac?",
+      "answer": "Lo ideal es un SSD PCIe 4.0 x4 con memoria TLC y buena eficiencia térmica para que no se caliente en exceso dentro de la carcasa cerrada. Modelos como el WD Black SN850X, Samsung 990 EVO Plus o Lexar NM790 funcionan de maravilla."
+    },
+    {
+      "question": "¿Un SSD USB4 consume mucha batería si lo conecto a un MacBook Air?",
+      "answer": "Las carcasas USB4 de 40 Gbps consumen bastante más energía que un SSD USB 3.2 de 10 Gbps como el Crucial X9 Pro (pueden gastar entre 4 W y 7 W bajo carga). Si trabajas a menudo lejos del enchufe, tenlo en cuenta y expulsa la unidad cuando no la uses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd",
+    "laptops-con-bahia-sata-vacia-sin-cable-flex-ni-bracket"
+  ]
+}

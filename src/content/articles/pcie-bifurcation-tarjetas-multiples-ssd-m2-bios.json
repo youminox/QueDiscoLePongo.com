@@ -1,0 +1,198 @@
+{
+  "id": 298,
+  "slug": "pcie-bifurcation-tarjetas-multiples-ssd-m2-bios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "PCIe Bifurcation (x4/x4/x4/x4): Por Qué tu Tarjeta Multi-M.2 Solo Lee 1 Disco",
+  "metaDescription": "Qué debes activar en la BIOS de tu placa base antes de comprar tarjetas PCIe x16 para 4 SSD NVMe y qué placas NO lo soportan.",
+  "primaryKeyword": "que es pcie bifurcation tarjeta multiple m2",
+  "secondaryKeywords": [
+    "que es pcie bifurcation tarjeta multiple m2 paso a paso",
+    "que es pcie bifurcation tarjeta multiple m2 espana latinoamerica",
+    "guia que es pcie bifurcation"
+  ],
+  "amazonBrandsModels": [
+    "ASUS Hyper M.2 x16",
+    "Sabrent EC-PCIE Adaptador M.2"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Tarjeta PCIe x16 a Cuádruple M.2 2280",
+    "interfaceBus": "PCIe Bifurcation x4/x4/x4/x4 o x8/x4/x4",
+    "compatibleSystems": "PC de escritorio, Workstations, Servidores con BIOS compatible",
+    "keyAlert": "Si tu placa base no soporta PCIe Bifurcation en la BIOS ni tienes tarjeta con chip switch PLX, una tarjeta para 4 SSD solo detectará el primer disco."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "PCIe Bifurcation es la capacidad de la placa base y el procesador para dividir una ranura PCIe x16 única en cuatro enlaces independientes de cuatro carriles (x4/x4/x4/x4). Las tarjetas adaptadoras económicas para cuatro SSD M.2 NVMe son completamente pasivas; si no activas la bifurcación en la BIOS o tu placa no la soporta, el sistema solo reconocerá el primer SSD conectado.",
+  "products": [
+    {
+      "name": "ASUS Hyper M.2 x16 Gen 4 / Gen 5 Card",
+      "badge": "Estándar Multi-M.2 Pasivo",
+      "bestFor": "Workstations y placas base con soporte oficial de bifurcación x4/x4/x4/x4",
+      "interfaceSpec": "PCIe 4.0 / 5.0 x16 (requiere bifurcación en BIOS)",
+      "speedReadWrite": "Hasta 4 SSDs NVMe a velocidad nativa x4 cada uno",
+      "priceRange": "55 € – 85 € / USD",
+      "keySpecs": [
+        "4 ranuras M.2 2242/2260/2280/22110 NVMe",
+        "Cubierta completa de aluminio con ventilador activo integrado",
+        "Compatible con Intel VROC y AMD RAID NVMe"
+      ],
+      "pros": [
+        "Disipación activa potente para mantener 4 SSDs Gen4 frescos bajo carga",
+        "Cero latencia añadida al conectarse directo a los carriles de la CPU",
+        "Excelente calidad de PCB y alimentación dedicada de hasta 14 W por unidad"
+      ],
+      "cons": [
+        "No funciona en la mayoría de placas base de gama media sin chip PLX",
+        "Requiere sacrificar la ranura PCIe x16 principal si la CPU no tiene más carriles"
+      ],
+      "analysis": "La ASUS Hyper M.2 x16 es la tarjeta más popular para montar arreglos de cuatro SSD NVMe en un único puerto PCIe x16, pero también la que más devoluciones sufre por desconocimiento técnico. Al carecer de chip multiplexor, depende al 100 % de que tu placa base y CPU permitan dividir la ranura en x4/x4/x4/x4 desde la BIOS.",
+      "queryES": "ASUS Hyper M.2 x16 Gen 4",
+      "queryUS": "ASUS Hyper M.2 x16 Gen 4 Card"
+    },
+    {
+      "name": "Sabrent EC-PCIE Adaptador M.2 NVMe (1 disco)",
+      "badge": "Alternativa Sin Bifurcation",
+      "bestFor": "Placas base domésticas sin bifurcación que solo necesitan añadir 1 SSD NVMe extra",
+      "interfaceSpec": "PCIe 3.0 / 4.0 x4 (sin requisitos de BIOS especiales)",
+      "speedReadWrite": "Hasta 7.000 MB/s en ranuras PCIe 4.0 x4",
+      "priceRange": "14 € – 20 € / USD",
+      "keySpecs": [
+        "Compatible con cualquier ranura PCIe x4, x8 o x16",
+        "No requiere PCIe Bifurcation en la BIOS",
+        "Incluye disipador de aluminio y pad térmico"
+      ],
+      "pros": [
+        "Funciona en prácticamente cualquier PC de sobremesa moderno",
+        "Precio muy bajo frente a tarjetas multi-M.2 con chip switch",
+        "No roba carriles a la tarjeta gráfica si se usa en el puerto x4 del chipset"
+      ],
+      "cons": [
+        "Solo admite un único SSD M.2 por ranura PCIe",
+        "Requiere una ranura eléctrica mínima x4 para rendir al máximo"
+      ],
+      "analysis": "Si descubres que tu placa base no soporta bifurcación y solo necesitas añadir un SSD M.2 adicional, un adaptador simple x4 como el Sabrent EC-PCIE evita complicaciones y gastos innecesarios. Funciona de forma inmediata en cualquier ranura secundaria x16 cableada a x4 sin tocar ajustes avanzados de BIOS.",
+      "queryES": "Sabrent EC-PCIE adaptador M2 PCIe",
+      "queryUS": "Sabrent NVMe M.2 SSD to PCIe EC-PCIE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-pcie-bifurcation-y-por-que-falla",
+      "heading": "Por qué una tarjeta para 4 SSDs solo detecta 1 disco si no activas Bifurcation",
+      "level": 2,
+      "paragraphs": [
+        "Por defecto, cuando insertas una tarjeta en la ranura PCIe x16 de tu placa base, el procesador asigna los 16 carriles a un único dispositivo (como una tarjeta gráfica). Si en su lugar colocas una tarjeta adaptadora pasiva con cuatro zócalos M.2 —como la ASUS Hyper M.2, MSI Xpander o Gigabyte AORUS Gen4 AIC—, el primer SSD se conecta a los carriles 0–3, el segundo a los carriles 4–7, el tercero a los 8–11 y el cuarto a los 12–15.",
+        "Sin PCIe Bifurcation activada en la BIOS, la controladora PCIe del procesador solo negocia el enlace con el dispositivo que responde en los primeros carriles (el SSD #1) e ignora por completo el resto de líneas. El resultado es frustrante pero normal: en el Administrador de Discos de Windows o en Linux aparece únicamente la primera unidad, mientras las otras tres permanecen invisibles aunque reciban corriente."
+      ],
+      "bullets": [
+        "Configuración estándar sin dividir: 1 dispositivo x16 (solo lee el SSD #1).",
+        "Bifurcación x8/x8: permite leer 2 dispositivos (útil en tarjetas dobles o para leer los 2 primeros SSDs de una tarjeta cuádruple).",
+        "Bifurcación x8/x4/x4: permite leer hasta 3 SSDs NVMe simultáneamente.",
+        "Bifurcación x4/x4/x4/x4: necesaria para que los 4 SSDs M.2 funcionen a velocidad completa de cuatro carriles cada uno."
+      ]
+    },
+    {
+      "id": "que-placas-base-soportan-bifurcation-tabla",
+      "heading": "Qué plataformas y placas base soportan PCIe Bifurcation (y cuáles NO)",
+      "level": 2,
+      "paragraphs": [
+        "La compatibilidad no depende solo de la marca de la placa base, sino de cuántos carriles PCIe tiene tu procesador y de cómo el fabricante haya cableado físicamente las ranuras en el circuito impreso. Muchas placas base de consumo tienen una segunda ranura de tamaño x16 que en realidad solo está cableada eléctricamente a x4 desde el chipset: en esa ranura es físicamente imposible meter cuatro SSDs NVMe independientes mediante bifurcación pasiva.",
+        "Para usar 4 SSDs con bifurcación x4/x4/x4/x4 necesitas una ranura conectada directamente a la CPU con los 16 carriles reales disponibles, algo habitual en la ranura principal (donde suele ir la tarjeta gráfica) o en plataformas HEDT y de servidor."
+      ],
+      "table": {
+        "caption": "Compatibilidad habitual de PCIe Bifurcation por plataforma y tipo de placa base",
+        "headers": [
+          "Plataforma / Chipset",
+          "Soporte x4/x4/x4/x4 en BIOS",
+          "Notas críticas de uso",
+          "¿Viable con GPU dedicada?"
+        ],
+        "rows": [
+          [
+            "AMD AM4 / AM5 (B550, X570, B650, X670)",
+            "Sí (en mayoría de placas ASUS, ASRock, Gigabyte, MSI)",
+            "Suele aplicarse a la ranura PCIe x16 principal o dividirse x8/x8 con la segunda",
+            "Limitado: si usas GPU en x8, solo quedan 2 SSDs (x4/x4)"
+          ],
+          [
+            "Intel LGA 1200 / 1700 / 1850 (B660, B760, Z690, Z790)",
+            "Muy limitado (solo algunas Z690/Z790 de gama alta)",
+            "La mayoría solo permite x8/x8 o x8/x4/x4 (máximo 2 o 3 SSDs)",
+            "Difícil salvo en placas Workstation o con GPU integrada"
+          ],
+          [
+            "AMD Threadripper / EPYC / Intel Xeon",
+            "Sí, nativo en casi todas las ranuras x16",
+            "Cuentan con 64 a 128 carriles PCIe; pensado para esto",
+            "Sí, sin sacrificar la tarjeta gráfica"
+          ],
+          [
+            "Ranuras secundarias conectadas al Chipset (x4 eléctrico)",
+            "No (físicamente imposible)",
+            "Aunque la ranura sea larga como una x16, solo tiene 4 carriles reales",
+            "Solo admite 1 SSD NVMe pasivo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si tu PC tiene una tarjeta gráfica dedicada ocupando el primer puerto PCIe x16, revisa en el manual de tu placa base cuántos carriles quedan libres en la segunda ranura. En la mayoría de PCs gaming, al ocupar dos ranuras de CPU estas bajan a x8/x8, lo que solo permite usar 2 SSDs (x4/x4) en la tarjeta multi-M.2."
+      }
+    },
+    {
+      "id": "como-activar-bifurcation-en-bios-paso-a-paso",
+      "heading": "Cómo activar PCIe Bifurcation en la BIOS paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante de placas base llama a esta opción de forma ligeramente distinta dentro de los menús avanzados de la BIOS/UEFI. Antes de abrir el menú, asegúrate de haber actualizado la BIOS a una versión reciente, ya que varios fabricantes añadieron la opción x4/x4/x4/x4 mediante actualizaciones posteriores al lanzamiento."
+      ],
+      "bullets": [
+        "ASUS: entra en Advanced Mode (F7) > Advanced > Onboard Devices Configuration > PCIEX16_1 Bandwidth Bifurcation Configuration y selecciona 'PCIe RAID Mode' o 'X4/X4/X4/X4'.",
+        "MSI: entra en Advanced (F7) > Settings > Advanced > PCIe/PCI Subsystem Settings > PCI_E1 Lanes Configuration y cambia de Auto a 'x4+x4+x4+x4'.",
+        "Gigabyte: ve a Settings > IO Ports > PCIe Bifurcation Support y selecciona 'PCIE x4/x4/x4/x4'.",
+        "ASRock: busca en Advanced > AMD CBS / Chipset Configuration > PCIe Bifurcation y selecciona el modo 'x4x4x4x4'."
+      ]
+    },
+    {
+      "id": "alternativas-si-tu-placa-no-tiene-bifurcation",
+      "heading": "Qué hacer si tu placa base NO soporta PCIe Bifurcation",
+      "level": 2,
+      "paragraphs": [
+        "Si entras en tu BIOS y la opción no aparece por ningún lado (muy común en placas económicas A520, H610, B660 básicas o portátiles con eGPU), tienes dos caminos técnicos según tu presupuesto y necesidad de almacenamiento.",
+        "La primera alternativa es comprar una tarjeta adaptadora multi-M.2 con chip switch PCIe integrado (como los controladores PLX PEX8747 o ASMedia ASM2824). Estas tarjetas llevan un procesador interno que multiplexa los 4 SSDs hacia una ranura x4 o x8 sin pedir permiso a la BIOS, aunque cuestan entre 120 € y 250 €.",
+        "La segunda alternativa, mucho más económica para uso doméstico, es utilizar un adaptador simple de 1 solo SSD (como el Sabrent EC-PCIE) en cada ranura PCIe libre, o bien recurrir a una carcasa externa USB-C / USB4 si ya agotaste las ranuras internas de tu placa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta de 4 SSD M.2 si mi placa solo permite bifurcación x8/x8?",
+      "answer": "Sí, pero con un matiz importante: en modo x8/x8, el sistema dividirá los 16 carriles en dos bloques de 8 carriles, por lo que solo detectará el SSD #1 y el SSD #3 (o los dos primeros según el diseño del PCB de la tarjeta). Los otros dos zócalos M.2 quedarán inactivos."
+    },
+    {
+      "question": "¿Necesito crear un RAID para que funcionen los 4 SSDs con PCIe Bifurcation?",
+      "answer": "No. Aunque muchas BIOS etiquetan la opción como 'PCIe RAID Mode' o 'Hyper M.2 Mode', una vez activada la bifurcación x4/x4/x4/x4 puedes usar los cuatro SSDs como unidades completamente independientes en Windows, Linux o Proxmox sin necesidad de montar ningún RAID."
+    },
+    {
+      "question": "¿Se puede arrancar Windows desde uno de los SSDs instalados en una tarjeta multi-M.2?",
+      "answer": "En placas base modernas con UEFI sí es posible arrancar desde un SSD individual conectado en la tarjeta PCIe, siempre que no esté configurado dentro de un RAID propietario que requiera controladores previos en la instalación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "ugreen-carcasa-m2-nvme-sata-cm559-analisis"
+  ]
+}

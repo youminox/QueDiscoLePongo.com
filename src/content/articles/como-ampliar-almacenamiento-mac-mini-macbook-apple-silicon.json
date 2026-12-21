@@ -1,0 +1,198 @@
+{
+  "id": 70,
+  "slug": "como-ampliar-almacenamiento-mac-mini-macbook-apple-silicon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Ampliar un Mac mini o MacBook Apple Silicon con SSD Externo",
+  "metaDescription": "Mueve la Fototeca, bibliotecas de Final Cut/Logic y apps pesadas a un SSD USB4 o USB-C manteniendo macOS rápido y organizado.",
+  "primaryKeyword": "ampliar almacenamiento mac mini m4 macbook ssd externo",
+  "secondaryKeywords": [
+    "ampliar almacenamiento mac mini m4 macbook ssd externo paso a paso",
+    "ampliar almacenamiento mac mini m4 macbook ssd externo espana latinoamerica",
+    "guia ampliar almacenamiento mac mini"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Carcasa USB4 40Gbps",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C / Carcasa M.2 NVMe",
+    "interfaceBus": "Thunderbolt 4 / USB4 (40 Gbps) o USB 3.2 Gen 2 (10 Gbps)",
+    "compatibleSystems": "Mac mini M1/M2/M4, MacBook Air y MacBook Pro Apple Silicon",
+    "keyAlert": "Formatea siempre en APFS antes de mover Fototeca o instalar apps de macOS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Mac mini y MacBook con chips M1, M2, M3 o M4 llevan la memoria SSD soldada a la placa base o en módulos propietarios no estándar, por lo que ampliar su capacidad pasa por conectar un SSD externo vía Thunderbolt/USB4 (hasta 3.200 MB/s reales) o USB 3.2 Gen 2 (1.000 MB/s). Formateando en APFS podrás mover sin pérdidas la Fototeca, bibliotecas de Final Cut Pro y juegos pesados.",
+  "products": [
+    {
+      "name": "UGREEN Carcasa SSD M.2 NVMe USB4 40Gbps (ASM2464PD)",
+      "badge": "Máxima Velocidad (USB4)",
+      "bestFor": "Mac mini M4/M2 de escritorio y edición 4K/8K en Final Cut Pro",
+      "interfaceSpec": "USB4 / Thunderbolt 4 (40 Gbps) + M.2 2280 NVMe PCIe 4.0",
+      "speedReadWrite": "3.600 / 3.100 MB/s (según SSD NVMe)",
+      "priceRange": "85 € – 105 € / USD (sin SSD)",
+      "keySpecs": [
+        "Controladora ASMedia ASM2464PD compatible con USB4 y Thunderbolt 3/4",
+        "Chasis de aluminio mecanizado con ventilador silencioso integrado",
+        "Admite SSD M.2 2280 PCIe 4.0 de hasta 4 TB o 8 TB"
+      ],
+      "pros": [
+        "Iguala o supera la velocidad del SSD interno de un Mac mini base de 256 GB",
+        "Permite elegir el SSD NVMe interno con mayor durabilidad TBW",
+        "Excelente disipación térmica bajo cargas sostenidas"
+      ],
+      "cons": [
+        "Requiere comprar el SSD M.2 NVMe por separado",
+        "Más voluminosa que un SSD portátil sellado para llevar en mochila"
+      ],
+      "analysis": "Para un Mac mini M4 o un Mac Studio que permanece fijo en el escritorio, combinar esta carcasa USB4 con un NVMe PCIe 4.0 como el WD_BLACK SN850X o Samsung 990 PRO ofrece más de 3.100 MB/s reales. Es la vía más rentable para conseguir 2 TB o 4 TB a precio de mercado frente a las ampliaciones de fábrica de Apple.",
+      "queryES": "UGREEN carcasa SSD M2 NVMe USB4 40Gbps",
+      "queryUS": "UGREEN M2 NVMe enclosure USB4 40Gbps"
+    },
+    {
+      "name": "Samsung T7 Shield 2 TB",
+      "badge": "Mejor Portátil Resistente",
+      "bestFor": "MacBook Air y MacBook Pro en movilidad, fotografía y copias Time Machine",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) USB-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "145 € – 185 € / USD",
+      "keySpecs": [
+        "Certificación IP65 contra polvo y agua con recubrimiento de goma",
+        "Rendimiento sostenido estable sin caídas bruscas de caché",
+        "Cable USB-C a USB-C incluido y cifrado AES 256 bits"
+      ],
+      "pros": [
+        "Compacto, ligero y sin necesidad de montaje previo",
+        "Consumo eléctrico moderado que no drena la batería del MacBook",
+        "Soporta caídas de hasta 3 metros"
+      ],
+      "cons": [
+        "Limitado a ~1.000 MB/s por el bus USB 3.2 Gen 2 de macOS",
+        "No aprovecha el ancho de banda completo de los puertos Thunderbolt"
+      ],
+      "analysis": "Aunque los Mac Apple Silicon no soportan el estándar USB 3.2 Gen 2x2 (20 Gbps) y degradan esos discos a 10 Gbps, el Samsung T7 Shield rinde al máximo de lo que permite USB 3.2 Gen 2. Sus 1.000 MB/s sostenidos bastan de sobra para trabajar con catálogos de Lightroom, bibliotecas de Fotos y máquinas virtuales ligeras.",
+      "queryES": "Samsung T7 Shield 2TB SSD externo",
+      "queryUS": "Samsung T7 Shield 2TB portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-ampliar-interno-apple-silicon",
+      "heading": "Por qué los Mac Apple Silicon dependen del almacenamiento externo",
+      "level": 2,
+      "paragraphs": [
+        "Desde la transición a los procesadores M1, M2, M3 y M4, Apple integra los chips de memoria NAND directamente en la placa lógica o utiliza placas modulares propietarias sin compatibilidad M.2 NVMe estándar (como ocurre en el Mac Studio o el nuevo Mac mini M4, donde además la controladora reside dentro del propio SoC Apple Silicon).",
+        "Intentar abrir un MacBook Air o MacBook Pro para cambiar el SSD resulta inviable para el usuario doméstico. Afortunadamente, todos los equipos Apple Silicon incorporan puertos Thunderbolt / USB4 de hasta 40 Gbps (y hasta 120 Gbps con Thunderbolt 5 en modelos M4 Pro/Max), capaces de sostener tasas de transferencia equiparables a un disco interno."
+      ],
+      "bullets": [
+        "En un Mac mini base de 256 GB, el SSD interno suele ofrecer unos 1.500–2.800 MB/s; una carcasa USB4 alcanza fácilmente 3.100–3.600 MB/s.",
+        "Evita comprar SSD externos USB 3.2 Gen 2x2 (20 Gbps) pensando en duplicar velocidad: macOS no implementa ese modo y los hará funcionar a 10 Gbps (~1.000 MB/s)."
+      ],
+      "callout": {
+        "label": "Regla de Oro en macOS",
+        "text": "Antes de mover cualquier biblioteca de Apple (Fotos, Música, Final Cut Pro o Logic Pro), formatea el SSD externo en formato APFS (no exFAT). Tanto la Fototeca de iCloud como la instalación de apps desde la App Store exigen APFS para conservar permisos y enlaces duros."
+      }
+    },
+    {
+      "id": "comparativa-buses-mac-apple-silicon",
+      "heading": "Qué interfaz y velocidad necesitas según tu flujo de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tareas exigen gastar más en una unidad USB4 o Thunderbolt. Un disco de 10 Gbps ya es más rápido que cualquier SSD SATA interno tradicional y suficiente para archivos multimedia, mientras que USB4 brilla cuando ejecutas proyectos pesados o máquinas virtuales."
+      ],
+      "table": {
+        "caption": "Rendimiento real de almacenamiento externo en Mac Apple Silicon",
+        "headers": [
+          "Estándar de Conexión",
+          "Velocidad Real en Mac",
+          "Consumo y Temperatura",
+          "Uso Recomendado"
+        ],
+        "rows": [
+          [
+            "USB 3.2 Gen 2 (10 Gbps)",
+            "900 – 1.050 MB/s",
+            "Muy bajo, ideal con batería",
+            "Fototeca, Lightroom, documentos, copias Time Machine"
+          ],
+          [
+            "USB 3.2 Gen 2x2 (20 Gbps)",
+            "Limitado a ~1.000 MB/s en Mac",
+            "Bajo / Moderado",
+            "No compensa el sobrecoste en macOS"
+          ],
+          [
+            "USB4 / Thunderbolt 3-4 (40 Gbps)",
+            "2.800 – 3.600 MB/s",
+            "Alto, requiere chasis de aluminio",
+            "Edición 4K/8K, Logic Pro, juegos, arrancar macOS externo"
+          ],
+          [
+            "Thunderbolt 5 (80/120 Gbps)",
+            "5.500 – 6.200 MB/s",
+            "Alto, diseño profesional",
+            "MacBook Pro / Mac mini M4 Pro en postproducción avanzada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-mover-fototeca-y-bibliotecas",
+      "heading": "Paso a paso: cómo mover Fototeca, aplicaciones y juegos sin romper rutas",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al ampliar un Mac es arrastrar carpetas sueltas sin actualizar las rutas de las aplicaciones del sistema. Sigue este orden para liberar decenas o cientos de gigabytes de tu unidad interna de forma limpia y reversible."
+      ],
+      "bullets": [
+        "1. Formatea en APFS: Abre Utilidad de Discos, pulsa en Visualización > Mostrar todos los dispositivos, selecciona la unidad raíz del SSD externo y borra con Esquema: Mapa de particiones GUID y Formato: APFS (o APFS cifrado si buscas seguridad).",
+        "2. Mover la Fototeca de Apple: Cierra la app Fotos, copia el archivo 'Fototeca.photoslibrary' (ubicado en ~/Imágenes) al SSD externo, mantén pulsada la tecla Opción (⌥) al abrir Fotos, elige la nueva ubicación y ve a Ajustes > General > Usar como fototeca del sistema.",
+        "3. Mover apps grandes de la App Store: Desde macOS Sequoia (15.1 o superior), entra en App Store > Ajustes y activa 'Descargar e instalar aplicaciones grandes en un disco separado' para que juegos y suites pesadas de más de 1 GB vayan directo al SSD externo.",
+        "4. Bibliotecas de Steam, Final Cut y Logic: En Steam ve a Parámetros > Almacenamiento y añade una carpeta en el SSD externo. En Final Cut Pro selecciona la biblioteca y elige Archivo > Consolidar archivos de la biblioteca hacia el disco externo."
+      ]
+    },
+    {
+      "id": "arrancar-macos-desde-ssd-externo",
+      "heading": "¿Conviene instalar y arrancar macOS desde el SSD externo?",
+      "level": 2,
+      "paragraphs": [
+        "En un Mac mini de escritorio con 256 GB internos, instalar macOS completo en una carcasa USB4 de 2 TB o 4 TB es una técnica habitual y totalmente soportada por Apple Silicon. Solo necesitas descargar el instalador de macOS desde la App Store o Terminal, seleccionar el volumen APFS externo como destino y ajustar el disco de arranque en Ajustes del Sistema.",
+        "Ten en cuenta dos matices importantes: primero, Apple Intelligence y ciertas funciones de Apple Pay exigen que la seguridad de arranque se mantenga estándar y, en versiones recientes de macOS, algunas funciones de IA local solo se habilitan cuando el sistema arranca desde el almacenamiento interno. Segundo, jamás desconectes el cable USB4 mientras el Mac esté en reposo si arrancas desde fuera, o provocarás un reinicio inesperado."
+      ],
+      "callout": {
+        "label": "Consejo para MacBook",
+        "text": "En portátiles que viajan contigo, mantén macOS en el SSD interno y usa el externo solo para datos, caché de vídeo y bibliotecas. Así evitas quedarte sin sistema si un golpe suelta el cable USB-C."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos SSD externos a la vez en un Mac mini M4?",
+      "answer": "Sí. El Mac mini M4 cuenta con tres puertos Thunderbolt 4 traseros (o Thunderbolt 5 en el M4 Pro) y dos puertos USB-C frontales de 10 Gbps. Puedes conectar un SSD USB4 rápido en los puertos traseros para proyectos activos y otro SSD SATA/USB-C económico en el frontal o trasero para copias de seguridad con Time Machine."
+    },
+    {
+      "question": "¿Por qué mi SSD externo se desconecta solo cuando el MacBook entra en reposo?",
+      "answer": "Suele ocurrir por cables USB-C de baja calidad sin certificación de datos o por carcasas NVMe que consumen más energía de la que entrega un hub sin alimentación externa. Conecta siempre el SSD directamente a un puerto del Mac con un cable certificado USB4/Thunderbolt o 10 Gbps corto, y desactiva 'Poner los discos duros en reposo cuando sea posible' en Ajustes > Energía."
+    },
+    {
+      "question": "¿Pierdo velocidad de iCloud si muevo la Fototeca al disco externo?",
+      "answer": "No, siempre que el SSD esté formateado en APFS y hayas marcado la biblioteca externa como 'Fototeca del sistema' en los ajustes de la app Fotos. Si desconectas el disco temporalmente, simplemente recuerda conectarlo antes de abrir Fotos para que no te pida crear una biblioteca nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

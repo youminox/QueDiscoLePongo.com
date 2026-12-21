@@ -1,0 +1,255 @@
+{
+  "id": 85,
+  "slug": "crucial-p3-plus-ssd-nvme-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-nvme-m2",
+  "title": "Crucial P3 Plus NVMe: Análisis Honesto de Rendimiento y QLC",
+  "metaDescription": "Análisis del Crucial P3 Plus (5.000 MB/s): pros y contras de su memoria QLC sin DRAM, caídas en escrituras largas y alternativas TLC al mismo precio.",
+  "primaryKeyword": "crucial p3 plus analisis",
+  "secondaryKeywords": [
+    "crucial p3 plus analisis espana",
+    "crucial p3 plus analisis latinoamerica",
+    "comparativa crucial p3 plus analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial P3 Plus",
+    "WD Blue SN580",
+    "Kingston NV3",
+    "Crucial P3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (Single-Sided)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4",
+    "compatibleSystems": "PC, Laptops, PS5 (con disipador)",
+    "keyAlert": "Memoria QLC sin DRAM: excelente para juegos y uso diario, pero cae a ~150 MB/s tras llenar su caché SLC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "11 min de lectura",
+  "wordCount": 2308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial P3 Plus es un SSD NVMe PCIe 4.0 económico que alcanza 5.000 MB/s en lectura gracias a la controladora Phison E21T y memoria Micron QLC sin DRAM. Resulta muy recomendable para ampliar almacenamiento en portátiles, PC gaming o bibliotecas de juegos, pero su baja resistencia (220 TBW en 1 TB) y la fuerte caída de escritura tras saturar la caché lo dejan por detrás de rivales TLC como el WD Blue SN580 cuando el precio es similar.",
+  "comparisonTable": {
+    "caption": "Comparativa del Crucial P3 Plus frente a sus rivales directos de gama de entrada",
+    "headers": [
+      "Modelo",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Memoria NAND / DRAM",
+      "Resistencia (1 TB)"
+    ],
+    "rows": [
+      [
+        "Crucial P3 Plus",
+        "PCIe 4.0 x4 NVMe",
+        "5.000 / 4.200 MB/s",
+        "Micron QLC / Sin DRAM (HMB)",
+        "220 TBW"
+      ],
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4 NVMe",
+        "4.150 / 4.150 MB/s",
+        "SanDisk TLC / Sin DRAM (HMB)",
+        "600 TBW"
+      ],
+      [
+        "Kingston NV3",
+        "PCIe 4.0 x4 NVMe",
+        "6.000 / 4.000 MB/s",
+        "QLC o TLC (variable) / Sin DRAM",
+        "320 TBW"
+      ],
+      [
+        "Crucial P3",
+        "PCIe 3.0 x4 NVMe",
+        "3.500 / 3.000 MB/s",
+        "Micron QLC / Sin DRAM (HMB)",
+        "220 TBW"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial P3 Plus",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Ampliar almacenamiento de juegos y uso general con presupuesto ajustado",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "5.000 / 4.200 MB/s",
+      "priceRange": "58 € – 225 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5021-E21T (4 canales)",
+        "NAND Micron 176 capas QLC + caché HMB",
+        "220 TBW (1 TB) / 440 TBW (2 TB) / 800 TBW (4 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Precios muy agresivos en capacidades de 2 TB y 4 TB",
+        "Diseño single-sided fresco y compatible con laptops delgados",
+        "Buen rendimiento en lectura secuencial y carga de videojuegos"
+      ],
+      "cons": [
+        "Escritura sostenida cae por debajo de 150 MB/s al agotarse la caché SLC",
+        "Resistencia TBW reducida (220 TBW en 1 TB frente a 600 TBW en discos TLC)"
+      ],
+      "analysis": "El Crucial P3 Plus nació como la puerta de entrada económica al estándar PCIe 4.0 dentro del catálogo de Micron. Monta la eficiente controladora Phison E21T de cuatro canales acompañada de memoria flash QLC de 176 capas y carece de caché DRAM dedicada, apoyándose en la memoria del sistema mediante HMB. En ráfagas cortas y cargas de lectura cotidianas —como iniciar Windows, abrir aplicaciones o cargar niveles en juegos— responde con soltura y alcanza picos reales cercanos a los 5.000 MB/s en versiones de 1 TB y 2 TB. El punto flaco aparece al copiar archivos pesados de forma continua: una vez que la caché pSLC dinámica se llena (y más rápido cuanto más lleno esté el SSD), la velocidad de escritura se desploma a niveles propios de un disco duro mecánico, entre 100 y 200 MB/s. Por ello brilla en 2 TB o 4 TB como unidad secundaria para juegos o archivo multimedia en oferta, pero no es la mejor opción para edición de vídeo 4K intensiva.",
+      "queryES": "Crucial P3 Plus NVMe SSD",
+      "queryUS": "Crucial P3 Plus NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Alternativa TLC Recomendada",
+      "bestFor": "Sistema operativo principal, edición ligera y mayor durabilidad a largo plazo",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "62 € – 125 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora propia Western Digital / SanDisk Polaris 3",
+        "Memoria BiCS5 TLC de 112 capas + HMB",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Memoria TLC auténtica con casi el triple de TBW que el P3 Plus",
+        "Escritura sostenida muy superior tras saturar la caché SLC (~600 MB/s)",
+        "Excelente estabilidad térmica en portátiles y PC de escritorio"
+      ],
+      "cons": [
+        "Lectura máxima inferior sobre el papel (4.150 frente a 5.000 MB/s)",
+        "No cuenta con versión de 4 TB en esta familia"
+      ],
+      "analysis": "Aunque en la ficha técnica marque 4.150 MB/s frente a los 5.000 MB/s del Crucial P3 Plus, en el uso real el WD Blue SN580 es una unidad más sólida y consistente. Su gran baza está en emplear memoria NAND TLC de 112 capas en lugar de QLC. Esa diferencia arquitectónica se traduce en dos ventajas palpables: primero, ofrece 600 TBW en el modelo de 1 TB (casi el triple de resistencia oficial que los 220 TBW del Crucial); segundo, cuando copias carpetas de 80 o 120 GB de una sola vez, el SN580 mantiene tasas de escritura sostenida mucho más estables sin desplomarse a cifras de disco mecánico. Además, su firmware gestiona muy bien el consumo en reposo en laptops Windows y suele costar prácticamente lo mismo que el P3 Plus en Amazon. Salvo que necesites 4 TB a precio mínimo, es el rival directo que conviene elegir como unidad principal del sistema.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Kingston NV3",
+      "badge": "Rival en Velocidad Pico",
+      "bestFor": "Usuarios que buscan 6.000 MB/s al menor precio posible para cargas mixtas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "6.000 / 4.000 MB/s",
+      "priceRange": "56 € – 115 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2268XT o Phison E27T (según lote)",
+        "NAND TLC o QLC variable según disponibilidad de fábrica",
+        "320 TBW (1 TB) / 640 TBW (2 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Picos secuenciales de hasta 6.000 MB/s en lectura",
+        "Muy bajo consumo eléctrico y formato de una sola cara",
+        "Precio habitualmente por debajo de los 60 €/$ en 1 TB"
+      ],
+      "cons": [
+        "Lotería de componentes: puede llegar con memoria QLC o TLC",
+        "Garantía limitada a 3 años frente a los 5 años de Crucial y WD"
+      ],
+      "analysis": "El Kingston NV3 sustituye al popular NV2 subiendo el listón hasta los 6.000 MB/s de lectura secuencial y 4.000 MB/s de escritura en 1 TB (5.000 MB/s en 2 TB). Sobre el papel supera al Crucial P3 Plus tanto en velocidad pico como en resistencia declarada (320 TBW frente a 220 TBW en 1 TB). Sin embargo, Kingston mantiene su política de componentes variables: dependiendo de la semana de fabricación, tu unidad puede montar controladora Phison E27T o Silicon Motion SM2268XT emparejada con NAND TLC o QLC. Además, la garantía comercial baja a 3 años frente a los 5 años que respaldan a Crucial y Western Digital. Es un excelente disco económico para una PC secundaria, una consola portátil o un portátil antiguo que soporte PCIe 4.0, pero menos predecible que un disco con ficha de NAND cerrada.",
+      "queryES": "Kingston NV3 NVMe SSD",
+      "queryUS": "Kingston NV3 NVMe SSD"
+    },
+    {
+      "name": "Crucial P3",
+      "badge": "Alternativa PCIe 3.0",
+      "bestFor": "Equipos antiguos limitados a PCIe 3.0 o carcasas USB de 10 Gbps",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "54 € – 195 € / USD (1 TB – 4 TB)",
+      "keySpecs": [
+        "Controladora Phison PS5021-E21T limitada a PCIe 3.0",
+        "NAND Micron 176 capas QLC sin DRAM",
+        "220 TBW (1 TB) / 440 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Compatible sin desperdiciar ancho de banda en ranuras PCIe 3.0",
+        "Temperaturas muy contenidas sin necesidad de disipador",
+        "Misma garantía de 5 años y buen precio en 2 TB y 4 TB"
+      ],
+      "cons": [
+        "Mismos defectos de escritura sostenida QLC que el P3 Plus",
+        "A menudo cuesta casi lo mismo que el P3 Plus (mejor comprar el Plus si la diferencia es mínima)"
+      ],
+      "analysis": "El Crucial P3 comparte prácticamente toda la arquitectura interna del P3 Plus, incluida la memoria Micron QLC de 176 capas y la ausencia de DRAM, pero limita su interfaz a PCIe 3.0 x4 con un techo de 3.500 MB/s en lectura y 3.000 MB/s en escritura. ¿Tiene sentido comprarlo frente al P3 Plus? Únicamente si lo encuentras notablemente más barato en una oferta puntual o si va destinado a una carcasa externa USB 3.2 Gen 2 (que hace cuello de botella a unos 1.000 MB/s) o a un portátil PCIe 3.0 donde nunca aprovecharás los 5.000 MB/s del modelo Plus. Como los precios de ambos suelen solaparse con apenas 2 o 4 euros/dólares de diferencia, el P3 Plus suele ser mejor compra por retrocompatibilidad y mayor valor futuro.",
+      "queryES": "Crucial P3 NVMe SSD",
+      "queryUS": "Crucial P3 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-phison-qlc",
+      "heading": "Arquitectura interna: Phison E21T, ausencia de DRAM y memoria Micron QLC",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué el Crucial P3 Plus ofrece 5.000 MB/s a un precio tan bajo hay que mirar sus componentes. Micron empareja su propia memoria NAND QLC de 176 capas con una controladora Phison E21T de cuatro canales fabricada en 12 nm. A diferencia de los SSD de gama alta, prescinde de un chip de memoria DRAM física para almacenar la tabla de mapeo de bloques y utiliza la función Host Memory Buffer (HMB), tomando prestados unos 64 MB de la memoria RAM del PC.",
+        "La memoria QLC (Quad-Level Cell) almacena cuatro bits por celda frente a los tres bits de la tecnología TLC. Esto permite empaquetar 1 TB, 2 TB o 4 TB en un PCB de una sola cara (single-sided) con menos chips y menor coste por gigabyte. El compromiso físico es inevitable: leer y programar dieciséis niveles de voltaje distintos por celda lleva más tiempo y genera mayor desgaste eléctrico que hacerlo en los ocho niveles de una celda TLC."
+      ],
+      "bullets": [
+        "Modelo de 500 GB: rinde sensiblemente menos en escritura (hasta 1.900 MB/s) y tiene solo 110 TBW; conviene evitarlo.",
+        "Modelos de 1 TB y 2 TB: alcanzan los 5.000 MB/s de lectura y 4.200 / 4.200 MB/s de escritura pico.",
+        "Modelo de 4 TB: mantiene 4.800 / 4.100 MB/s y sigue siendo de una sola cara, ideal para portátiles con poco espacio."
+      ]
+    },
+    {
+      "id": "rendimiento-real-cache-slc",
+      "heading": "Rendimiento real y qué ocurre cuando se llena la caché pSLC",
+      "level": 2,
+      "paragraphs": [
+        "En tareas diarias, el Crucial P3 Plus se siente rápido porque la controladora reserva una porción de las celdas QLC para operar en modo pSLC (1 bit por celda). Mientras escribes dentro de ese búfer dinámico —que en un disco vacío de 2 TB puede superar los 250 GB—, el SSD sostiene entre 3.800 y 4.200 MB/s sin despeinarse.",
+        "El problema surge en dos escenarios concretos: cuando transfieres archivos de vídeo o copias de seguridad masivas de golpe, o cuando el disco supera el 75-80 % de su capacidad ocupada y la caché dinámica se encoge drásticamente. Al agotarse el búfer, la controladora debe escribir directamente en QLC nativo y reordenar bloques al vuelo, haciendo que la tasa baje a unos 100–200 MB/s. En videojuegos, navegación o arranque del sistema operativo rara vez notarás esta caída, porque son operaciones dominadas por la lectura aleatoria."
+      ],
+      "callout": {
+        "label": "Dato Técnico Crítico",
+        "text": "Si vas a usar el Crucial P3 Plus en una PlayStation 5, ten en cuenta que la consola no utiliza HMB y que sus 5.000 MB/s quedan ligeramente por debajo de los 5.500 MB/s recomendados por Sony. Aunque los juegos cargan bien en la práctica, necesitarás añadir un disipador M.2 aparte porque el P3 Plus viene desnudo."
+      }
+    },
+    {
+      "id": "temperaturas-y-durabilidad-tbw",
+      "heading": "Temperaturas, consumo y durabilidad (TBW) frente a la competencia",
+      "level": 2,
+      "paragraphs": [
+        "Un punto muy positivo de la controladora Phison E21T y del diseño de una sola cara es su eficiencia térmica. En un PC de sobremesa con flujo de aire básico o en un portátil sin disipador dedicado, el Crucial P3 Plus suele moverse entre 45 °C y 64 °C bajo carga moderada, alejado del estrangulamiento térmico (thermal throttling) que afecta a unidades PCIe 4.0 de gama alta.",
+        "En durabilidad, sin embargo, la ficha técnica marca la distancia con los SSD TLC. Crucial certifica 220 TBW para 1 TB, 440 TBW para 2 TB y 800 TBW para 4 TB. Para un usuario doméstico que escribe 20 GB al día, 220 TBW equivalen a más de 30 años de uso teórico, por lo que no se romperá por jugar. Aun así, frente a los 600 TBW de un WD Blue SN580 de 1 TB, el margen de resistencia es casi tres veces menor si editas contenido o descargas archivos constantemente."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-crucial-p3-plus",
+      "heading": "Veredicto: cuándo comprar el Crucial P3 Plus y cuándo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "El Crucial P3 Plus no es un mal producto, pero depende por completo del precio al que lo encuentres el día de la compra. En capacidades de 1 TB, cuando su precio iguala al de discos TLC como el WD Blue SN580 o el Lexar NM790 en oferta, pierde sentido comprarlo porque sacrificas resistencia y escritura sostenida a cambio de nada.",
+        "Donde sí cobra mucho valor es en su versión de 2 TB o 4 TB cuando cae en campañas como Prime Day o Black Friday como el NVMe PCIe 4.0 más barato de marca fiable. Como segunda unidad para almacenar una biblioteca enorme de Steam, proyectos terminados o máquinas virtuales de consulta ocasional, ofrece una relación capacidad-precio difícil de batir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el Crucial P3 Plus y otros SSD NVMe económicos",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra en Amazon, compara siempre el precio por terabyte frente a un SSD con memoria TLC. Si la diferencia entre el Crucial P3 Plus y un WD Blue SN580 o un Crucial T500 es inferior al 10–15 %, quédate con la unidad TLC: obtendrás el triple de TBW declarados, menos latencia cuando el disco supere el 70 % de llenado y escrituras sostenidas cuatro o cinco veces más rápidas tras llenar la caché.",
+      "Verifica también la ranura M.2 de tu placa base o laptop. Si tu equipo es PCIe 3.0 x4, el Crucial P3 Plus funcionará perfectamente gracias a la retrocompatibilidad, pero quedará limitado a unos 3.500 MB/s reales. Por último, recuerda dejar siempre al menos un 15–20 % de espacio libre en cualquier SSD QLC; cuanto más lleno esté, menor será su caché pSLC y antes aparecerán las caídas de velocidad al copiar archivos grandes o instalar actualizaciones pesadas de juegos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Crucial P3 Plus sirve para PlayStation 5?",
+      "answer": "Sí funciona en PS5 y permite instalar y jugar títulos de nueva generación sin bloqueos de la consola, aunque sus 5.000 MB/s están un poco por debajo de los 5.500 MB/s sugeridos por Sony y requiere comprar un disipador M.2 de aluminio aparte."
+    },
+    {
+      "question": "¿Por qué baja tanto la velocidad del Crucial P3 Plus al copiar archivos grandes?",
+      "answer": "Porque utiliza memoria NAND QLC sin DRAM. Cuando las copias superan el tamaño disponible de su caché rápida pSLC (que además se reduce conforme llenas el disco), la controladora escribe directamente en celdas QLC nativas a unos 100–200 MB/s."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Crucial P3 y el Crucial P3 Plus?",
+      "answer": "Ambos comparten la misma memoria Micron QLC de 176 capas y carecen de DRAM, pero el P3 funciona sobre bus PCIe 3.0 (hasta 3.500 MB/s) mientras que el P3 Plus opera en PCIe 4.0 (hasta 5.000 MB/s)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

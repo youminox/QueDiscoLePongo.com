@@ -1,0 +1,267 @@
+{
+  "id": 30,
+  "slug": "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a un Lenovo (IdeaPad 3, Slim 3, V15, LOQ y Legion)",
+  "metaDescription": "Comprueba si tu Lenovo usa M.2 2242 o 2280, si tiene segunda ranura libre y qué SSD NVMe ofrece mejor batería y temperaturas.",
+  "primaryKeyword": "que ssd ponerle lenovo ideapad slim 3 legion",
+  "secondaryKeywords": [
+    "que ssd ponerle lenovo ideapad slim 3 legion espana",
+    "que ssd ponerle lenovo ideapad slim 3 legion latinoamerica",
+    "comparativa que ssd ponerle lenovo amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "WD_BLACK SN770",
+    "Lexar NM790",
+    "Samsung 990 PRO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (ojo: varios IdeaPad/V15 traen M.2 2242 de fábrica)",
+    "interfaceBus": "PCIe 3.0 x4 / PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "Lenovo IdeaPad 3, Slim 3, V15 G2–G4, LOQ, Legion",
+    "keyAlert": "Verifica en Lenovo PSREF si tu ranura acepta 2280 o está limitada físicamente a 2242"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2481,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar un SSD para un portátil Lenovo, revisa el tamaño físico: los Lenovo LOQ y Legion admiten M.2 2280 estándar en su segunda ranura, mientras que algunos IdeaPad Slim 3 y V15 solo admiten M.2 2242 o traen un soporte que debes mover a la posición 2280. Para IdeaPad 3, Slim 3 y V15, el WD Blue SN580 es el más fresco y eficiente; para Lenovo LOQ y Legion, el Lexar NM790 o el WD_BLACK SN770 ofrecen el mejor rendimiento térmico y en juegos.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 2280 NVMe para portátiles Lenovo",
+    "headers": [
+      "Modelo SSD",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Caché / NAND",
+      "Recomendado para Lenovo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4",
+        "4.150 / 4.150 MB/s",
+        "HMB / 3D TLC",
+        "IdeaPad 3, Slim 3 y V15",
+        "65 € – 120 € / USD"
+      ],
+      [
+        "WD_BLACK SN770",
+        "PCIe 4.0 x4",
+        "5.150 / 4.900 MB/s",
+        "HMB / 3D TLC",
+        "Lenovo LOQ 15/16 y Legion 5",
+        "72 € – 135 € / USD"
+      ],
+      [
+        "Lexar NM790",
+        "PCIe 4.0 x4",
+        "7.400 / 6.500 MB/s",
+        "HMB / 232L TLC",
+        "Legion 5 / Slim 5 / Pro (muy frío)",
+        "78 € – 145 € / USD"
+      ],
+      [
+        "Samsung 990 PRO",
+        "PCIe 4.0 x4",
+        "7.450 / 6.900 MB/s",
+        "DRAM LPDDR4 / V-NAND",
+        "Legion Pro y edición 4K",
+        "98 € – 180 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Ideal para IdeaPad y V15",
+      "bestFor": "Lenovo IdeaPad 3, IdeaPad Slim 3 y Lenovo V15 G2/G3/G4",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (sin DRAM, HMB)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 120 € / USD",
+      "keySpecs": [
+        "Diseño single-sided plano por debajo, clave en ranuras estrechas de Lenovo",
+        "Memoria 3D TLC NAND con 600 TBW (1 TB) y 900 TBW (2 TB)",
+        "Consumo eléctrico mínimo en reposo y cargas ligeras"
+      ],
+      "pros": [
+        "Temperaturas muy bajas en portátiles finos sin ventilación sobre el SSD",
+        "Retrocompatible con ranuras PCIe 3.0 de los Lenovo V15 G2 y IdeaPad 3 antiguos",
+        "Precio equilibrado con 5 años de garantía"
+      ],
+      "cons": [
+        "Solo disponible en formato 2280 (no sirve si tu Slim 3 está limitado a 2242)",
+        "No alcanza los 7.000 MB/s en modelos gaming LOQ/Legion"
+      ],
+      "analysis": "En gamas de entrada y oficina como Lenovo V15 o IdeaPad 3, el espacio interno es reducido y el flujo de aire del ventilador único se concentra casi por completo en el procesador. Instalar un SSD de gama alta con caché DRAM puede elevar las temperaturas de la zona del teclado sin ofrecer ninguna mejora real al abrir documentos, navegar o usar programas de gestión. El WD Blue SN580 resuelve este escenario con una controladora muy eficiente, memoria TLC duradera y un PCB de una sola cara que se asienta plano sobre la placa base. En modelos PCIe 3.0 como el V15 G2 o G3 trabaja al tope del bus (~3.500 MB/s), mientras que en los Slim 3 Gen 8 con ranura 2280 alcanza sus 4.150 MB/s completos cuidando la autonomía de la batería.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Mejor Calidad-Precio Gaming",
+      "bestFor": "Ampliar la segunda ranura de Lenovo LOQ 15/16 y Legion 5",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "72 € – 135 € / USD",
+      "keySpecs": [
+        "Excelente rendimiento en lectura aleatoria 4K para cargas de juegos",
+        "PCB de una sola cara compatible con las ranuras ajustadas del Lenovo LOQ",
+        "Resistencia de 600 TBW por cada terabyte y 5 años de garantía"
+      ],
+      "pros": [
+        "Cuesta menos que los modelos de 7.400 MB/s y carga juegos igual de rápido",
+        "Menor consumo y menor pico térmico que unidades con DRAM dedicada",
+        "Muy estable cuando supera el 75 % de ocupación"
+      ],
+      "cons": [
+        "Sin DRAM física, algo menos rápido en copias continuas de cientos de gigas",
+        "En algunos Legion con placa térmica integrada conviene poner pad de 0,5–1 mm"
+      ],
+      "analysis": "Para quien acaba de comprar un Lenovo LOQ con 512 GB y se queda sin espacio tras instalar tres o cuatro títulos actuales, el WD_BLACK SN770 de 1 TB o 2 TB es la ampliación secundaria más sensata. Los chasis LOQ 15 y Legion Slim 5 aprovechan sus dos ranuras M.2 PCIe 4.0, pero la segunda ranura suele estar cerca de la batería o de los altavoces. Al ser un SSD sin DRAM y de una sola cara, el SN770 mantiene un consumo bajo y evita el calentamiento excesivo que sí sufren unidades más antiguas. En tiempos de carga reales dentro de Windows 11 y juegos con DirectStorage, apenas hay medio segundo de diferencia frente a discos que cuestan 30 euros más.",
+      "queryES": "WD_BLACK SN770 1TB NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Más Frío a 7.400 MB/s",
+      "bestFor": "Lenovo Legion 5, Legion Slim 5, Legion Pro y LOQ en uso intensivo",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "78 € – 145 € / USD",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 de 12 nm extremadamente eficiente",
+        "Memoria YMTC 3D TLC de 232 capas con 1.000 TBW en 1 TB (1.500 TBW en 2 TB)",
+        "Formato single-sided incluso en la versión de 4 TB"
+      ],
+      "pros": [
+        "Alcanza los 7.400 MB/s consumiendo hasta un 40 % menos que SSDs Gen4 con DRAM",
+        "Versión de 4 TB también de una sola cara, ideal para ranuras Legion con límite de grosor",
+        "Relación velocidad-precio difícil de batir en capacidades de 2 TB y 4 TB"
+      ],
+      "cons": [
+        "En escrituras sostenidas de más de 250 GB seguidos baja su velocidad tras agotar caché SLC",
+        "Compra siempre la versión SIN disipador para que quepa dentro del portátil"
+      ],
+      "analysis": "El Lexar NM790 se ha ganado un hueco fijo entre los usuarios de Lenovo Legion por una razón técnica muy concreta: su combinación de controladora Maxio sin DRAM y memoria TLC de 232 capas entrega velocidades máximas de interfaz PCIe 4.0 (7.400 MB/s de lectura) con unas temperaturas sorprendentemente bajas para un portátil. Además, a diferencia de casi todos sus competidores, incluso el modelo de 4 TB es completamente single-sided (chips solo por arriba). Esto es oro puro en portátiles como el Lenovo Legion Slim 5 o Legion Pro 5, donde las chapas metálicas que cubren las ranuras M.2 vienen diseñadas para el grosor exacto de un SSD de una cara. Si buscas 2 TB o 4 TB muy rápidos y frescos sin pagar el sobreprecio del 990 PRO, el NM790 sin disipador es la opción ganadora.",
+      "queryES": "Lexar NM790 2TB sin disipador",
+      "queryUS": "Lexar NM790 2TB NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Tope de Gama Profesional",
+      "bestFor": "Lenovo Legion Pro 5 / Pro 7 para edición de vídeo, 3D y máquinas virtuales",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (con caché DRAM)",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "98 € – 180 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm con caché DRAM LPDDR4 dedicada (1 GB por TB)",
+        "Cerca de 1.400.000 / 1.550.000 IOPS aleatorios",
+        "PCB single-sided en capacidades de 1 TB y 2 TB (4 TB es single-sided de alta densidad)"
+      ],
+      "pros": [
+        "Rendimiento sostenido superior cuando mueves archivos gigantes o trabajas con vídeo RAW",
+        "La caché DRAM dedicada mantiene la latencia mínima en multitarea extrema",
+        "Eficiencia térmica mejorada frente al 980 PRO y 5 años de garantía"
+      ],
+      "cons": [
+        "Es el más caro de los cuatro modelos comparados",
+        "Para ofimática o gaming puro no aprovechas su caché DRAM frente al NM790 o SN770"
+      ],
+      "analysis": "Si utilizas un Lenovo Legion Pro 5 o Pro 7 como estación de trabajo móvil para editar vídeo 4K/6K en DaVinci Resolve, compilar proyectos grandes o ejecutar varias máquinas virtuales a la vez, el Samsung 990 PRO justifica su precio adicional. A diferencia de los modelos HMB sin memoria dedicada, su caché DRAM LPDDR4 acelera las escrituras aleatorias y mantiene una respuesta inmediata incluso cuando el SSD está lleno al 85 % y trabajando bajo cargas continuas. Su diseño single-sided entra sin forzar debajo de las placas térmicas de aluminio que Lenovo incluye de serie en la serie Legion, y la etiqueta trasera de cobre ayuda a repartir el calor hacia el thermal pad del portátil. Asegúrate de actualizar su firmware con Samsung Magician nada más instalarlo.",
+      "queryES": "Samsung 990 PRO 2TB sin disipador",
+      "queryUS": "Samsung 990 PRO 2TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-2242-vs-2280-en-lenovo",
+      "heading": "El detalle crítico en Lenovo: ranuras M.2 2242 frente a 2280",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otras marcas que estandarizaron el formato M.2 2280 hace años, Lenovo utiliza con mucha frecuencia SSDs cortos M.2 2242 (42 mm de largo) de fábrica en sus gamas IdeaPad 3, IdeaPad Slim 3, Lenovo V15 e incluso en la ranura principal de algunos modelos LOQ y Legion.",
+        "Que tu portátil venga con un SSD 2242 puesto no significa automáticamente que no quepa un 2280 (80 mm), pero tampoco garantiza que quepa. En muchos IdeaPad 3 y V15 G3/G4, la placa base tiene dos agujeros para el tornillo (uno a 42 mm y otro a 80 mm), o incluye un pequeño adaptador plástico extensor que se puede retirar para montar un SSD 2280 estándar como el WD Blue SN580.",
+        "Sin embargo, en ciertas variantes recientes del IdeaPad Slim 3 (especialmente modelos de 14 y 15 pulgadas con batería grande de 47 Wh o superior) la batería ocupa físicamente el espacio donde iría la cola del SSD 2280, dejando sitio únicamente para unidades M.2 2242. Comprobar esto antes de comprar te ahorra una devolución segura."
+      ],
+      "bullets": [
+        "IdeaPad 3 (15ITL6, 15ALC6, 15ABA7): suele traer 2242 de fábrica pero la mayoría admite 2280 quitando el extensor, además de hueco SATA 2,5\" en modelos con batería de 38 Wh.",
+        "IdeaPad Slim 3 (Gen 8 / Gen 9): muchas configuraciones admiten SOLO M.2 2242 si montan chasis compacto; verifica tu submodelo exacto.",
+        "Lenovo V15 G2 / G3 / G4: habitualmente 1 ranura M.2 compatible con 2242 y 2280 + bahía SATA 2,5\" opcional (requiere cable flex Lenovo si no vino con HDD).",
+        "Lenovo LOQ 15 / 16 (2023–2025): 2 ranuras M.2 NVMe PCIe 4.0; en algunos LOQ la ranura 1 es 2242 y la ranura 2 libre es 2280 completa.",
+        "Lenovo Legion 5 / Slim 5 / Pro 5: 2 ranuras M.2 2280 PCIe 4.0 (ambas con espacio para SSD single-sided)."
+      ],
+      "callout": {
+        "label": "Cómo comprobarlo en 30 segundos sin abrir",
+        "text": "Busca el código MTM exacto de tu portátil (por ejemplo, 82XQ002PSP, en la pegatina inferior) seguido de 'PSREF' en Google. El PDF oficial de Lenovo PSREF detalla al milímetro si soporta 'M.2 2242 SSD' o 'M.2 2242 / 2280 SSD' y cuántas ranuras tiene."
+      }
+    },
+    {
+      "id": "como-abrir-y-ampliar-loq-y-legion",
+      "heading": "Particularidades al ampliar un Lenovo LOQ o Legion",
+      "level": 2,
+      "paragraphs": [
+        "Los portátiles gaming de Lenovo son de los más cómodos para ampliar almacenamiento, aunque tienen dos detalles que conviene conocer antes de meter el destornillador. En primer lugar, los tornillos traseros de los Legion 5 y LOQ suelen tener dos longitudes distintas (más cortos en el borde delantero bajo el reposamuñecas y más largos en la zona trasera junto a las salidas de aire); colócalos ordenados sobre la mesa para no marcar el plástico al cerrarlo.",
+        "En segundo lugar, muchas versiones de Legion y LOQ traen una chapa metálica disipadora sobre la segunda ranura M.2 vacía, acompañada de una almohadilla térmica azul o gris cubierta por un plástico protector. Antes de atornillar tu nuevo Lexar NM790 o WD_BLACK SN770, retira ese plástico protector de la almohadilla de la tapa para que haga buen contacto térmico con el SSD."
+      ]
+    },
+    {
+      "id": "ssd-single-sided-y-bateria",
+      "heading": "Por qué evitar SSDs con disipador o chips a doble cara en Lenovo",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar en Amazon modelos como el Lexar NM790 o el Samsung 990 PRO verás dos variantes: la versión estándar (placa desnuda con pegatina fina) y la versión 'with Heatsink' pensada para PS5 o PC de sobremesa. Nunca compres la versión con disipador para un portátil Lenovo: es físicamente imposible cerrar la tapa inferior con él puesto.",
+        "Del mismo modo, en la mayoría de Lenovo Legion Slim y LOQ, la segunda ranura M.2 tiene componentes electrónicos o la carcasa de la tarjeta Wi-Fi muy cerca por debajo. Usar SSDs single-sided (con todos los chips en la cara superior) garantiza que el disco entre recto y sin tensiones mecánicas. Todos los modelos de nuestra comparativa cumplen con este requisito."
+      ]
+    },
+    {
+      "id": "cuando-usar-sata-en-ideapad-y-v15",
+      "heading": "¿Vale la pena usar la bahía SATA 2,5\" en los IdeaPad 3 o V15 antiguos?",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un Lenovo IdeaPad 3 o V15 G2/G3 que traía batería pequeña de 38 Wh, es probable que exista un hueco vacío para un disco SATA de 2,5 pulgadas. Sin embargo, si el portátil venía de fábrica solo con un SSD M.2, Lenovo casi nunca incluye el cable flex SATA ni el soporte metálico dentro de la caja.",
+        "En lugar de gastar dinero buscando el cable propietario de Lenovo y añadiendo un SSD SATA limitado a 550 MB/s, casi siempre compensa más cambiar directamente el SSD M.2 principal por un WD Blue SN580 de 1 TB o 2 TB (si tu ranura admite 2280). Obtendrás siete veces más velocidad, menos peso en la mochila y cero cables sueltos en el interior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD correcto para tu modelo de Lenovo",
+    "paragraphs": [
+      "El primer paso obligatorio en Lenovo es confirmar el formato físico (2242 vs 2280) mediante la ficha Lenovo PSREF o quitando la tapa inferior. Si tu IdeaPad Slim 3 o LOQ solo acepta M.2 2242 en esa ranura concreta, descarta cualquier unidad 2280 y busca un modelo 2242 nativo (como el Corsair MP600 Micro o Sabrent Rocket 2242). Si tu equipo admite M.2 2280 —como ocurre en la inmensa mayoría de V15, IdeaPad 3 con extensor y en las segundas ranuras de LOQ y Legion—, tienes acceso a mejores precios, mayor durabilidad y mejores temperaturas.",
+      "Para portátiles de estudio y oficina (IdeaPad 3, Slim 3, V15), el WD Blue SN580 ofrece el punto dulce de fiabilidad TLC y bajo consumo. Para gamers con Lenovo LOQ o Legion, el WD_BLACK SN770 es la opción más racional hasta 2 TB, mientras que el Lexar NM790 destaca si quieres velocidades de 7.400 MB/s con temperaturas contenidas o necesitas saltar a 4 TB en una sola cara. Reserva el Samsung 990 PRO exclusivamente para cargas profesionales continuas con caché DRAM."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todos los Lenovo IdeaPad Slim 3 aceptan SSD M.2 2280?",
+      "answer": "No todos. Algunas generaciones recientes del Lenovo IdeaPad Slim 3 (especialmente modelos de 14\" o variantes de 15\" con batería de mayor capacidad) solo tienen espacio físico para un SSD corto M.2 2242. Otros sí permiten mover el poste de sujeción hasta 2280. Consulta siempre el PDF Lenovo PSREF de tu código MTM antes de comprar."
+    },
+    {
+      "question": "¿Cuántas ranuras SSD tiene un Lenovo LOQ 15 o Legion 5?",
+      "answer": "La práctica totalidad de los Lenovo LOQ 15/16 y Lenovo Legion 5 / Slim 5 / Pro 5 fabricados desde 2021 incorporan dos ranuras M.2 NVMe PCIe 4.0 x4 independientes. Puedes dejar el SSD original con Windows en la ranura 1 y añadir un segundo SSD de 1 TB, 2 TB o 4 TB en la ranura 2 para tus juegos."
+    },
+    {
+      "question": "¿Tengo que desconectar la batería antes de instalar el SSD en mi Lenovo?",
+      "answer": "Sí, es muy recomendable. Una vez abierta la tapa trasera, desconecta el conector de la batería (o activa la opción 'Disable Built-in Battery' en la BIOS de Lenovo antes de apagar el equipo) para evitar cualquier cortocircuito accidental mientras atornillas el SSD."
+    },
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 en un Lenovo V15 G2 o IdeaPad 3 que es PCIe 3.0?",
+      "answer": "Sí, funciona sin problemas gracias a la retrocompatibilidad de PCI Express. El SSD PCIe 4.0 trabajará al máximo permitido por la ranura PCIe 3.0 del portátil (alrededor de 3.500 MB/s), manteniéndose más fresco que trabajando al límite de Gen4."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": 289,
+  "slug": "mejores-ssd-m2-y-sata-mini-pcs-beelink-minisforum-nuc",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Mejores SSD M.2 y SATA 2.5\" para Mini PCs (Beelink, Minisforum, NUC)",
+  "metaDescription": "Los SSD frescos Single-Sided y SATA 7 mm ideales para cajas ultracompactas con ventilación reducida en Mini PCs y Raspberry Pi 5.",
+  "primaryKeyword": "mejores ssd para mini pc beelink minisforum nuc",
+  "secondaryKeywords": [
+    "mejores ssd para mini pc beelink minisforum nuc espana",
+    "mejores ssd para mini pc beelink minisforum nuc latinoamerica",
+    "comparativa mejores ssd para mini amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Lexar NM790",
+    "Samsung 870 EVO",
+    "Crucial P310 2230"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (1 cara), M.2 2230 y SATA 2.5\" (7 mm)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe / SATA III 6 Gbps",
+    "compatibleSystems": "Beelink SER/EQ, Minisforum UM/HX, ASUS/Intel NUC, Raspberry Pi 5",
+    "keyAlert": "Evita SSD de doble cara (double-sided) o con disipador alto: en Mini PCs suelen chocar con la placa o la tapa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "11 min de lectura",
+  "wordCount": 2122,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un Mini PC Beelink, Minisforum o Intel/ASUS NUC, el mejor equilibrio térmico y de precio es el WD Blue SN580 (M.2 2280 de una sola cara y bajo consumo), mientras que el Lexar NM790 destaca si buscas 7.400 MB/s con temperaturas muy contenidas. Para la bahía secundaria SATA de 7 mm, el Samsung 870 EVO sigue siendo el estándar más fiable, y el Crucial P310 2230 cubre Mini PCs ultracompactos y Raspberry Pi 5.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores SSD para Mini PCs Beelink, Minisforum, NUC y Raspberry Pi 5",
+    "headers": [
+      "Modelo",
+      "Formato y Caras",
+      "Interfaz / Bus",
+      "Lectura / Escritura",
+      "Consumo y Calor",
+      "Uso Ideal en Mini PC"
+    ],
+    "rows": [
+      [
+        "WD Blue SN580",
+        "M.2 2280 (Single-Sided)",
+        "PCIe 4.0 x4 NVMe",
+        "4.150 / 4.150 MB/s",
+        "Muy bajo (~3,5 W pico)",
+        "Unidad principal equilibrada y fresca 24/7"
+      ],
+      [
+        "Lexar NM790",
+        "M.2 2280 (Single-Sided)",
+        "PCIe 4.0 x4 NVMe",
+        "7.400 / 6.500 MB/s",
+        "Bajo (~4,2 W pico)",
+        "Edición, gaming ligero y máximo rendimiento sin sobrecalentarse"
+      ],
+      [
+        "Samsung 870 EVO",
+        "SATA 2.5\" (7 mm)",
+        "SATA III 6 Gbps",
+        "560 / 530 MB/s",
+        "Mínimo (<2,5 W)",
+        "Bahía secundaria de tapa inferior en Mini PCs para biblioteca y backups"
+      ],
+      [
+        "Crucial P310 2230",
+        "M.2 2230 (Single-Sided)",
+        "PCIe 4.0 x4 NVMe",
+        "7.100 / 6.000 MB/s",
+        "Muy bajo (~3,3 W pico)",
+        "NUC ultracortos, SteamOS boxes y Raspberry Pi 5 con HAT NVMe"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN580 (1 TB / 2 TB)",
+      "badge": "Mejor Calidad-Precio Térmica",
+      "bestFor": "Mini PCs Beelink EQ/SER y NUC que funcionan muchas horas seguidas con flujo de aire limitado",
+      "interfaceSpec": "M.2 2280 (una sola cara) · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 130 € / USD",
+      "keySpecs": [
+        "Memoria BiCS5 112-layer TLC NAND sin DRAM (arquitectura HMB)",
+        "Diseño single-sided plano compatible con almohadillas térmicas de tapa",
+        "Resistencia de 600 TBW en 1 TB y 900 TBW en 2 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Apenas supera los 55-60 °C dentro de chasis cerrados sin ventilador dedicado en el SSD",
+        "Memoria TLC que mantiene buena velocidad tras agotar la caché SLC",
+        "Compatible incluso con Mini PCs limitados a PCIe 3.0 o ranuras secundarias"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s de modelos PCIe 4.0 de gama alta",
+        "Sin caché DRAM física, aunque HMB compensa en Windows y Linux"
+      ],
+      "analysis": "El WD Blue SN580 es la recomendación más sensata para el 85 % de los usuarios de Mini PCs. En una caja de apenas 12 x 12 centímetros como un Beelink SER5, SER7 o un Intel NUC, el calor acumulado cerca de la memoria RAM y el procesador suele provocar estrangulamiento térmico en SSD agresivos de 7.000 MB/s con DRAM. El SN580 evita ese problema gracias a una controladora SanDisk de muy bajo consumo que ronda los 3,5 W en carga real. Al ser completamente plano por la cara trasera (single-sided), encaja sin doblar la placa base sobre soportes bajos y aprovecha al máximo la almohadilla térmica que muchos Beelink y Minisforum incluyen en la tapa metálica inferior.",
+      "queryES": "WD Blue SN580 1TB 2TB NVMe M2",
+      "queryUS": "WD Blue SN580 1TB 2TB NVMe SSD"
+    },
+    {
+      "name": "Lexar NM790 (1 TB / 2 TB / 4 TB)",
+      "badge": "Ganador en Rendimiento Fresco",
+      "bestFor": "Mini PCs potentes (Minisforum UM790/HX99G, Beelink SER8) para edición, máquinas virtuales y juegos",
+      "interfaceSpec": "M.2 2280 (una sola cara) · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "80 € – 260 € / USD",
+      "keySpecs": [
+        "Controladora Maxio MAP1602A de 12 nm sin DRAM + HMB",
+        "Memoria YMTC 232-layer 3D TLC NAND de alta densidad",
+        "Hasta 1.000 TBW en 1 TB y 1.500 TBW en 2 TB (5 años de garantía)"
+      ],
+      "pros": [
+        "Rinde al nivel de SSD tope de gama consumiendo casi la mitad de energía",
+        "Formato de una sola cara incluso en las versiones de 2 TB y 4 TB",
+        "Resistencia TBW superior a la media para servidores domésticos o Proxmox"
+      ],
+      "cons": [
+        "La versión con disipador incluido no cabe en la mayoría de Mini PCs; compra la versión sin disipador",
+        "Su precio suele ser algo superior al del SN580"
+      ],
+      "analysis": "El Lexar NM790 ha revolucionado el almacenamiento en equipos compactos porque rompe el mito de que 7.400 MB/s implican temperaturas de 80 °C. Su controladora Maxio MAP1602 fabricada en 12 nm prescinde de chip DRAM dedicado, lo que elimina una fuente importante de calor y reduce el consumo pico por debajo de los 4,5 W. Además, incluso el modelo de 4 TB mantiene todos los chips en la cara superior (single-sided), algo crítico en Mini PCs donde otra ranura M.2 o componentes SMD quedan justo debajo del zócalo. Para un servidor doméstico con Proxmox, Docker o edición 4K en un Minisforum, es la mejor opción rápida sin riesgo de throttling.",
+      "queryES": "Lexar NM790 1TB 2TB 4TB sin disipador",
+      "queryUS": "Lexar NM790 1TB 2TB 4TB NVMe SSD"
+    },
+    {
+      "name": "Samsung 870 EVO (1 TB / 2 TB / 4 TB)",
+      "badge": "Mejor SSD SATA 2.5\" Secundario",
+      "bestFor": "Aprovechar el cable flex SATA de la tapa inferior en Mini PCs Beelink, Minisforum o NUC altos",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5 pulgadas (7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "85 € – 290 € / USD",
+      "keySpecs": [
+        "Memoria Samsung V-NAND TLC con caché DRAM LPDDR4 dedicada",
+        "Chasis metálico ultrafino de 7 mm de grosor",
+        "Hasta 2.400 TBW en la variante de 4 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Estabilidad sostenida perfecta para copias de seguridad, Plex o máquinas virtuales",
+        "Genera poquísimo calor y no sobrecarga el bus PCIe ni las líneas térmicas del chasis",
+        "Compatible con cualquier bahía 2.5\" de Mini PCs y NAS compactos"
+      ],
+      "cons": [
+        "Limitado a ~550 MB/s por el estándar SATA III",
+        "Más caro por gigabyte que algunos SSD NVMe económicos"
+      ],
+      "analysis": "Muchos Mini PCs como los Beelink SER5/EQ12 o los modelos de gama 'Tall' de Intel NUC incluyen en la tapa inferior un soporte con cable plano SATA para instalar un disco de 2,5 pulgadas y 7 mm de grosor. Si colocas ahí un HDD mecánico, añadirás vibraciones y zumbido constante sobre tu escritorio; en cambio, el Samsung 870 EVO ofrece silencio absoluto, consumo mínimo y una fiabilidad sobresaliente gracias a su memoria TLC y su caché DRAM real. Es la pareja ideal para dejar el M.2 NVMe reservado al sistema operativo y usar el SATA para bibliotecas multimedia, fotos o máquinas virtuales.",
+      "queryES": "Samsung 870 EVO 1TB 2TB 4TB SATA",
+      "queryUS": "Samsung 870 EVO 1TB 2TB 4TB SATA 2.5 SSD"
+    },
+    {
+      "name": "Crucial P310 2230 (1 TB / 2 TB)",
+      "badge": "Especial Ultracompactos y Pi 5",
+      "bestFor": "Mini PCs con ranura corta M.2 2230, adaptadores Wi-Fi a NVMe y Raspberry Pi 5",
+      "interfaceSpec": "M.2 2230 (una sola cara) · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.100 / 6.000 MB/s",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Formato ultracorto de 22 x 30 mm de una sola cara",
+        "Controladora Phison E27T eficiente de bajo consumo",
+        "Compatible con placas HAT+ M.2 de Raspberry Pi 5 y consolas portátiles"
+      ],
+      "pros": [
+        "Cabe donde un 2280 estándar es físicamente imposible de atornillar",
+        "Velocidades PCIe 4.0 muy altas para su diminuto PCB",
+        "Fácil disponibilidad en 1 TB y 2 TB"
+      ],
+      "cons": [
+        "Usa memoria QLC, menos indicada para escrituras masivas continuas de cientos de GB",
+        "Menor resistencia TBW (220 TBW en 1 TB) que los modelos TLC 2280"
+      ],
+      "analysis": "No todos los Mini PCs admiten el formato largo M.2 2280. Algunos modelos ultracompactos, cajas personalizadas y sobre todo los populares kits HAT+ NVMe para Raspberry Pi 5 están limitados a unidades cortas M.2 2230 o 2242. El Crucial P310 2230 resuelve esa limitación física entregando hasta 7.100 MB/s en bus PCIe 4.0 (y saturando sin esfuerzo el enlace PCIe 2.0/3.0 de la Raspberry Pi 5) con un consumo muy contenido que evita cuelgues por caída de tensión en el puerto GPIO o PCIe FPC. Si tu Mini PC sí tiene espacio 2280, elige el SN580 o el NM790; si estás atado a 2230, el P310 es la apuesta más rápida.",
+      "queryES": "Crucial P310 2230 1TB 2TB",
+      "queryUS": "Crucial P310 1TB 2TB 2230 NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mini-pc-necesita-ssd-especifico",
+      "heading": "Por qué un Mini PC no tolera cualquier SSD M.2 convencional",
+      "level": 2,
+      "paragraphs": [
+        "En una torre ATX de escritorio hay espacio de sobra y ventiladores de 120 mm empujando aire frío sobre la placa base. En un Mini PC de Beelink, Minisforum o ASUS NUC ocurre todo lo contrario: la placa base está comprimida en poco más de diez centímetros, con el disipador tipo turbina centrado en la CPU y la bahía de almacenamiento encerrada en la cara inferior sin flujo de aire directo.",
+        "Si instalas un SSD PCIe 4.0 o 5.0 antiguo de alto consumo (6 W a 9 W) pensado para sobremesa, la controladora alcanzará los 75-85 °C en pocos minutos al copiar archivos grandes o actualizar juegos. Al llegar a ese umbral, el firmware activa el thermal throttling y recorta la velocidad a menos de 500 MB/s, además de calentar los módulos de memoria RAM SO-DIMM vecinos."
+      ],
+      "bullets": [
+        "Prioriza siempre SSD sin DRAM de última generación con controladora de 12 nm o inferior (como WD Blue SN580 o Lexar NM790): consumen casi la mitad de vatios que un diseño clásico con DRAM.",
+        "Comprueba que el SSD sea single-sided (chips solo en la cara superior) para que apoye plano sobre el conector M.2 y haga contacto limpio con el thermal pad de la tapa."
+      ]
+    },
+    {
+      "id": "compatibilidad-beelink-minisforum-nuc-pi5",
+      "heading": "Compatibilidad por marca: Beelink, Minisforum, NUC y Raspberry Pi 5",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, abre la tapa inferior de tu Mini PC o consulta la ficha técnica exacta de tu generación, ya que las configuraciones cambian incluso dentro de la misma familia. Muchos Beelink recientes (como SER7 o SER8) han eliminado la bahía SATA de 2,5 pulgadas para ofrecer dos ranuras M.2 2280 PCIe 4.0, mientras que modelos económicos como los EQ12 o SER5 mantienen una ranura M.2 2280 y un conector flex para SATA 2.5 pulgadas de 7 mm.",
+        "En Raspberry Pi 5, la interfaz PCIe expuesta mediante cable plano FPC trabaja oficialmente a PCIe 2.0 x1 (y permite forzar PCIe 3.0 x1 en config.txt), por lo que la velocidad real máxima rondará los 420 a 850 MB/s. Ahí lo más importante no es la velocidad pico del SSD, sino que la controladora no tenga incompatibilidades de enumeración en Linux ARM64 y que el formato físico (2230 o 2242) encaje en tu placa HAT."
+      ],
+      "callout": {
+        "label": "Ojo con los disipadores altos",
+        "text": "Nunca compres la versión con disipador grueso de fábrica (como Samsung 990 PRO Heatsink o Lexar NM790 Heatsink) para un Mini PC. La tapa inferior no cerrará y podrías dañar el conector M.2 al atornillarla. Usa únicamente láminas finas de cobre/grafeno o el thermal pad incluido en la caja del Mini PC."
+      }
+    },
+    {
+      "id": "m2-sata-vs-nvme-en-mini-pcs",
+      "heading": "Cómo distinguir si tu ranura M.2 secundaria acepta SATA o solo NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al ampliar un Mini PC antiguo o un Intel NUC de generaciones pasadas es confundir el protocolo de la segunda ranura M.2. Algunas placas integran una ranura M.2 Key-M exclusiva para NVMe y otra ranura corta (2242 o 2280) que solo admite M.2 SATA (Key-B+M), o viceversa.",
+        "En los Mini PCs modernos con procesadores AMD Ryzen 5000/6000/7000/8000 o Intel Core de 12ª a 14ª generación (y N100/N95), las ranuras M.2 suelen ser exclusivamente NVMe PCIe, aunque modelos económicos con Intel N100 a veces cablean la ranura M.2 principal a PCIe 3.0 x1 o x2. Incluso en ese caso, un WD Blue SN580 funciona sin problemas gracias a la retrocompatibilidad total del estándar PCIe."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir el SSD correcto para tu Mini PC",
+    "paragraphs": [
+      "Define primero el uso real del equipo. Si vas a utilizar el Mini PC como ordenador de escritorio diario, centro multimedia HTPC o servidor doméstico ligero con Docker y Home Assistant, el WD Blue SN580 de 1 TB o 2 TB te dará capacidad sobrada, temperaturas muy bajas y memoria TLC duradera sin pagar sobreprecio por velocidades que no notarás en el día a día.",
+      "Si tu Mini PC monta un procesador potente como un Ryzen 7 7840HS o Ryzen 9 y vas a editar vídeo 4K, compilar código o mover máquinas virtuales pesadas, da el salto al Lexar NM790 sin disipador: mantendrás los 7.400 MB/s con un consumo eléctrico sorprendentemente bajo y el doble de resistencia TBW.",
+      "Por último, aprovecha la bahía SATA de 2,5 pulgadas únicamente si tu chasis trae el cable flex incluido y necesitas ampliar con 2 TB o 4 TB silenciosos mediante un Samsung 870 EVO, evitando discos mecánicos que vibran y sufren más con el calor interno del Mini PC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 como el WD Blue SN580 en un Mini PC PCIe 3.0?",
+      "answer": "Sí, el estándar PCIe es totalmente retrocompatible. Un SSD PCIe 4.0 funcionará sin errores en una ranura PCIe 3.0, limitando su velocidad máxima al techo del bus de tu Mini PC (alrededor de 3.500 MB/s en x4 o ~1.700 MB/s en x2) y funcionando todavía más fresco."
+    },
+    {
+      "question": "¿Cabrá un disco duro SATA de 9,5 mm en un Mini PC Beelink o NUC?",
+      "answer": "En la inmensa mayoría de Mini PCs modernos no cabe. Las tapas inferiores con soporte para 2,5 pulgadas están diseñadas estrictamente para unidades ultrafinas de 7 mm de altura, como el Samsung 870 EVO o SSD SATA estándar."
+    },
+    {
+      "question": "¿Necesito añadir un disipador de aluminio al SSD dentro de un Mini PC?",
+      "answer": "No uses disipadores gruesos de torre ni de PS5 porque no cerrará la carcasa. Si tu Mini PC no trae ya una almohadilla térmica (thermal pad) pegada en la tapa metálica inferior, basta con colocar una lámina adhesiva fina de grafeno o un disipador plano de cobre de 1 a 1,5 mm de grosor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

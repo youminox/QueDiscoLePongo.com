@@ -1,0 +1,207 @@
+{
+  "id": 64,
+  "slug": "instalador-windows-11-no-detecta-ssd-nvme-driver-intel-vmd-rst",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "El Instalador de Windows 11 No Detecta mi SSD NVMe (Intel VMD / RST)",
+  "metaDescription": "Solución inmediata para laptops HP, ASUS, Acer, Lenovo y Dell con CPU Intel 11ª–14ª gen: cargar el driver F6flpy o desactivar VMD en BIOS.",
+  "primaryKeyword": "instalador windows 11 no detecta ssd nvme intel vmd",
+  "secondaryKeywords": [
+    "instalador windows 11 no detecta ssd nvme intel vmd paso a paso",
+    "instalador windows 11 no detecta ssd nvme intel vmd espana latinoamerica",
+    "guia instalador windows 11 no"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Kingston NV3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / M.2 2230 NVMe",
+    "interfaceBus": "PCIe 3.0 / 4.0 / 5.0 NVMe bajo Intel VMD",
+    "compatibleSystems": "Laptops y PC Intel Core 11.ª, 12.ª, 13.ª, 14.ª Gen y Core Ultra",
+    "keyAlert": "La ISO oficial de Windows 11 no incluye el controlador Intel VMD (RST) de fábrica; la pantalla de discos sale vacía."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si el instalador de Windows 11 muestra la lista de discos vacía en una laptop o PC con procesador Intel moderno (11.ª a 14.ª generación o Core Ultra), tu SSD no está dañado: falta el controlador Intel VMD / RST. Tienes dos soluciones rápidas: descargar el driver F6flpy-x64 y cargarlo desde el USB pulsando 'Cargar controlador', o entrar en la BIOS y desactivar 'Intel VMD Controller'.",
+  "products": [
+    {
+      "name": "WD Blue SN580 1TB PCIe 4.0 NVMe",
+      "badge": "SSD Fiable para Laptops Intel",
+      "bestFor": "Reemplazar o ampliar el SSD principal en portátiles HP, ASUS, Lenovo y Dell",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 82 € / $64 – $79 USD",
+      "keySpecs": [
+        "Memoria NAND BiCS5 TLC de alta durabilidad",
+        "Controladora eficiente de bajo consumo sin DRAM",
+        "600 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Temperaturas muy contenidas dentro de chasis portátiles",
+        "Compatible con controladoras Intel VMD y modo AHCI/NVMe estándar",
+        "Excelente relación capacidad-precio"
+      ],
+      "cons": [
+        "No incluye tornillo M.2 en la caja",
+        "Requiere cargar el driver RST si VMD está activo en la BIOS"
+      ],
+      "analysis": "Al cambiar el SSD de fábrica de un portátil Intel reciente por un WD Blue SN580, muchos usuarios creen que la unidad nueva vino defectuosa porque el USB de Windows 11 no la muestra. El problema es puramente de software del instalador; al cargar el driver F6flpy o pasar la controladora a AHCI/NVMe, el SN580 aparece al instante.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Kingston NV3 1TB PCIe 4.0 NVMe",
+      "badge": "Opción Económica Gen4",
+      "bestFor": "Ampliación rápida y económica de portátiles y PC de escritorio modernos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280)",
+      "speedReadWrite": "6.000 / 4.000 MB/s",
+      "priceRange": "58 € – 72 € / $59 – $72 USD",
+      "keySpecs": [
+        "Diseño de una sola cara (single-sided)",
+        "Hasta 6.000 MB/s de lectura secuencial",
+        "320 TBW (1TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio muy accesible para presupuestos ajustados",
+        "Encaja sin problemas en ranuras M.2 estrechas de laptops",
+        "Muy bajo consumo en reposo"
+      ],
+      "cons": [
+        "Resistencia TBW inferior a alternativas TLC como el SN580",
+        "También depende del driver Intel VMD durante la instalación limpia"
+      ],
+      "analysis": "El Kingston NV3 es otro candidato habitual cuando se reinstala Windows 11 desde cero tras ampliar un portátil económico. Al igual que cualquier unidad NVMe conectada a puertos gestionados por Intel VMD, necesita el controlador RST o el cambio en BIOS para ser visible en el asistente.",
+      "queryES": "Kingston NV3 1TB NVMe",
+      "queryUS": "Kingston NV3 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocurre-error-intel-vmd-windows-11",
+      "heading": "Por qué el instalador de Windows 11 no ve tu SSD NVMe en equipos Intel",
+      "level": 2,
+      "paragraphs": [
+        "Desde los procesadores Intel Core de 11.ª generación (Tiger Lake) en adelante —incluyendo 12.ª, 13.ª, 14.ª generación y los nuevos Core Ultra—, los fabricantes de portátiles como HP, ASUS, Acer, Lenovo, MSI y Dell activan de fábrica una tecnología llamada Intel VMD (Volume Management Device), heredera de Intel Rapid Storage Technology (RST).",
+        "Intel VMD oculta el SSD NVMe detrás de un controlador RAID/almacenamiento propio de Intel para gestionar energía y arreglos de discos. El inconveniente aparece cuando creas un USB booteable con la imagen ISO oficial de Microsoft: Windows 11 trae drivers genéricos NVMe, pero no incluye el controlador propietario de Intel VMD. Por eso, al llegar a la pantalla '¿Dónde quieres instalar Windows?', el recuadro aparece completamente vacío o muestra un aviso pidiendo un controlador de medios."
+      ],
+      "bullets": [
+        "No es un fallo del SSD nuevo ni del puerto M.2 de tu portátil.",
+        "Tampoco es un defecto del pendrive USB de instalación.",
+        "En la BIOS sí verás el SSD listado, lo que confirma que la conexión física es correcta."
+      ],
+      "callout": {
+        "label": "Dos Caminos Válidos",
+        "text": "Puedes resolverlo en 2 minutos cargando el driver oficial de Intel en el mismo USB de Windows 11 (método recomendado) o desactivando Intel VMD directamente en la BIOS."
+      }
+    },
+    {
+      "id": "metodo-1-cargar-driver-intel-rst-f6flpy",
+      "heading": "Método 1 (Recomendado): cargar el driver Intel VMD / RST (F6flpy) en el USB",
+      "level": 2,
+      "paragraphs": [
+        "Este método mantiene intacta la configuración original de fábrica de tu portátil y no requiere tocar ajustes avanzados en la BIOS. Solo necesitas otro ordenador con acceso a internet para descargar y descomprimir el controlador en el mismo pendrive de Windows 11 (o en un segundo USB).",
+        "Importante: no copies el archivo .exe descargado sin más; el instalador de Windows 11 únicamente lee archivos .inf y .sys descomprimidos."
+      ],
+      "bullets": [
+        "1. Descarga el controlador: busca en la web oficial de soporte de tu portátil (o en Intel) el paquete 'Intel Rapid Storage Technology (RST) Driver' —suele llamarse F6flpy-x64 (VMD).zip— correspondiente a tu generación de CPU (11.ª–14.ª gen).",
+        "2. Descomprime la carpeta: extrae todo el contenido del archivo .zip (o ejecuta el .exe con el parámetro -extractdrivers si es un instalador de Intel) y copia la carpeta extraída con archivos .inf dentro de tu USB de Windows 11, por ejemplo en una carpeta llamada 'DriversRST'.",
+        "3. Carga el driver en la instalación: arranca tu portátil desde el USB, avanza hasta la pantalla vacía donde pide elegir disco y haz clic en 'Cargar controlador' (Load driver) abajo a la izquierda.",
+        "4. Selecciona la carpeta: pulsa 'Examinar', abre tu USB, entra en 'DriversRST' (verás subcarpetas como VMD) y acepta. Aparecerá 'Intel RST VMD Controller'; selecciónalo y pulsa Siguiente.",
+        "5. Instala Windows: tras unos segundos cargando, tu SSD NVMe y todas sus particiones aparecerán mágicamente en la lista listos para formatear e instalar."
+      ]
+    },
+    {
+      "id": "metodo-2-desactivar-intel-vmd-en-bios",
+      "heading": "Método 2 (Sin otro PC): desactivar Intel VMD Controller en la BIOS",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes otro ordenador a mano para descargar el driver F6flpy, puedes desactivar Intel VMD en la BIOS para que el SSD NVMe quede expuesto directamente al controlador genérico de Microsoft incluido en Windows 11. En la mayoría de laptops domésticas este cambio no afecta negativamente al rendimiento diario del SSD.",
+        "Ten en cuenta que algunas marcas ocultan la opción VMD tras una combinación de teclas en la BIOS (por ejemplo, Ctrl + S en muchos portátiles Acer dentro de la pestaña Main). Consulta la siguiente tabla rápida según la marca de tu equipo:"
+      ],
+      "table": {
+        "caption": "Cómo localizar y desactivar Intel VMD / RST según fabricante de laptop",
+        "headers": [
+          "Marca de equipo",
+          "Tecla acceso BIOS",
+          "Ruta habitual de la opción VMD / SATA"
+        ],
+        "rows": [
+          [
+            "ASUS (VivoBook / TUF / ROG)",
+            "F2 o Supr",
+            "Advanced Mode (F7) > Advanced > VMD setup menu > Enable VMD controller: Disabled"
+          ],
+          [
+            "Acer (Aspire / Nitro / Predator)",
+            "F2",
+            "Pestaña Main > pulsar Ctrl + S para revelar opciones ocultas > VMD Controller: Disabled"
+          ],
+          [
+            "Lenovo (IdeaPad / Legion / ThinkPad)",
+            "F2 o botón Novo",
+            "Configuration > Storage / Controller Mode > cambiar de RST a AHCI"
+          ],
+          [
+            "HP (Pavilion / Victus / Envy)",
+            "F10 o Esc",
+            "Configuration / System Options > desactivar Intel VMD o cambiar a AHCI (algunos modelos lo bloquean)"
+          ],
+          [
+            "Dell (Inspiron / XPS / Latitude)",
+            "F2",
+            "Storage > SATA/NVMe Operation > cambiar de RAID On a AHCI/NVMe"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Advertencia si ya tienes Windows instalado",
+        "text": "Si tu equipo ya tiene un Windows funcionando en modo VMD/RAID y solo quieres añadir otro disco o reparar, NO cambies a AHCI en la BIOS sin activar antes el arranque seguro de Windows, o dará pantallazo azul INACCESSIBLE_BOOT_DEVICE."
+      }
+    },
+    {
+      "id": "errores-comunes-al-cargar-controlador",
+      "heading": "Errores habituales al cargar el controlador y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente ocurre al dejar marcada la casilla 'Ocultar los controladores que no son compatibles con el hardware de este equipo' cuando usas una versión de driver RST incorrecta para tu generación de procesador. Si usas un procesador Intel de 12.ª o 13.ª generación y descargas un driver F6flpy antiguo diseñado para 10.ª generación, Windows no detectará el controlador VMD correcto.",
+        "Asegúrate también de que tu USB de Windows 11 fue creado en formato GPT/UEFI (con la herramienta oficial Media Creation Tool o Rufus) y de que el puerto USB donde conectas el pendrive funciona sin cortes. En portátiles con puertos USB 3.2 azules o USB-C, a veces cambiar al puerto USB del otro lado soluciona errores de lectura del archivo .inf durante el asistente."
+      ],
+      "bullets": [
+        "Verifica la versión del driver: CPU 11.ª gen usa RST 18.x; CPU 12.ª–14.ª gen suele usar RST 19.x o 20.x.",
+        "Extrae los archivos del .exe oficial de Intel con comando: SetupRST.exe -extractdrivers SetupRST_extracted.",
+        "Una vez instalado Windows 11, instala el paquete completo de Intel RST desde Windows Update o la web del fabricante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo velocidad en mi SSD NVMe si desactivo Intel VMD en la BIOS?",
+      "answer": "No. En un portátil o PC doméstico con un solo SSD NVMe, desactivar Intel VMD y usar el controlador NVMe nativo de Microsoft ofrece exactamente las mismas velocidades secuenciales y aleatorias que permite tu SSD y tu puerto PCIe. Intel VMD solo aporta ventaja en configuraciones RAID con múltiples discos."
+    },
+    {
+      "question": "¿Por qué HP o Dell no me dejan desactivar VMD en algunos portátiles?",
+      "answer": "Ciertos modelos de gama de consumo de HP bloquean la opción de cambiar el modo de controladora en la BIOS para simplificar la configuración de fábrica. En esos casos concretos, el Método 1 (cargar el driver F6flpy-x64 descomprimido en el USB durante la instalación) es obligatorio y funciona el 100% de las veces."
+    },
+    {
+      "question": "¿Este problema también ocurre con procesadores AMD Ryzen?",
+      "answer": "En equipos AMD Ryzen es rarísimo que el instalador de Windows 11 oculte el SSD NVMe, salvo que hayas activado manualmente AMD RAID (RAIDXpert2) en la BIOS. Si solo tienes un SSD NVMe en modo estándar AHCI/NVMe, Windows 11 lo detecta de inmediato sin drivers adicionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

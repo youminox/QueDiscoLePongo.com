@@ -1,0 +1,182 @@
+{
+  "id": 244,
+  "slug": "temperaturas-ssd-bahia-ps5-tapa-ventilada-o-original",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Temperaturas del SSD en PS5: ¿Disipador Normal o Tapa Ventilada?",
+  "metaDescription": "Qué ocurre realmente con el flujo de aire de la turbina de PS5 al cambiar la cubierta metálica de la ranura M.2.",
+  "primaryKeyword": "temperatura ssd ps5 tapa ventilada o original",
+  "secondaryKeywords": [
+    "temperatura ssd ps5 tapa ventilada o original paso a paso",
+    "temperatura ssd ps5 tapa ventilada o original espana latinoamerica",
+    "guia temperatura ssd ps5 tapa"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "Sabrent PS5 M.2 Heatsink"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Bahía M.2 2280/22110 (altura máx. 11,25 mm)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "PS5 Fat (Chasis A/B/C), PS5 Slim, PS5 Pro",
+    "keyAlert": "Sony exige mantener cerrada la bahía M.2 para conservar la presión negativa que refrigera la placa base y el propio SSD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la gran mayoría de SSD PCIe 4.0 en PS5, usar un buen disipador interno de perfil bajo (como el be quiet! MC1 Pro) y dejar puesta la tapa metálica original de Sony es la opción más segura y equilibrada. Las tapas ventiladas perforadas pueden bajar ligeramente la temperatura de la controladora, pero alteran el túnel de presión negativa diseñado por Sony para enfriar la consola.",
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Mejor Disipador Interno",
+      "bestFor": "Enfriar cualquier SSD M.2 2280 dentro de PS5 manteniendo la tapa original de Sony",
+      "interfaceSpec": "Compatible con M.2 2280 (single y double-sided)",
+      "speedReadWrite": "Disipación pasiva con heatpipe de cobre",
+      "priceRange": "15 € – 22 € / USD",
+      "keySpecs": [
+        "Heatpipe de cobre integrado sobre bloque de aluminio anodizado negro",
+        "Altura total de 10 mm (cabe bajo la tapa oficial de 11,25 mm)",
+        "Incluye almohadillas térmicas de 0,5 mm y 1 mm para ambas caras"
+      ],
+      "pros": [
+        "Encaja perfectamente cerrando la tapa metálica original de PS5 Fat, Slim y Pro",
+        "Reduce entre 15 °C y 25 °C frente a un SSD desnudo",
+        "Compatible con SSD de doble cara gracias a sus dos grosores de thermal pad"
+      ],
+      "cons": [
+        "Requiere un destornillador fino para fijar sus cuatro tornillos laterales",
+        "No sirve si el SSD ya trae un disipador preinstalado pegado con adhesivo fuerte"
+      ],
+      "analysis": "El be quiet! MC1 Pro es una de las soluciones más eficaces para quienes compran un SSD M.2 sin disipador de fábrica. Al integrar un tubo de calor (heatpipe) de cobre dentro de una altura de apenas 10 mm, reparte el calor de la controladora por toda la superficie de aluminio sin impedir que la cubierta metálica original de Sony cierre al ras.",
+      "queryES": "be quiet MC1 Pro M.2 PS5",
+      "queryUS": "be quiet MC1 Pro M.2 heatsink"
+    },
+    {
+      "name": "Sabrent PS5 M.2 Heatsink",
+      "badge": "Tapa-Disipador Sellada",
+      "bestFor": "Usuarios de PS5 Fat que buscan máxima masa térmica sustituyendo la tapa original",
+      "interfaceSpec": "Sustitución directa de la tapa M.2 de PS5 (2280)",
+      "speedReadWrite": "Bloque CNC de aluminio de gran superficie",
+      "priceRange": "20 € – 28 € / USD",
+      "keySpecs": [
+        "Actúa simultáneamente como disipador y cubierta sellada de la bahía",
+        "Construcción sólida en aluminio mecanizado CNC con almohadilla térmica gruesa",
+        "Aprovecha directamente la corriente de aire de la turbina de PS5"
+      ],
+      "pros": [
+        "No deja huecos abiertos que rompan el vacío del conducto de ventilación",
+        "Superficie de disipación mucho mayor que cualquier disipador interno convencional",
+        "Instalación muy limpia con un solo tornillo de tapa"
+      ],
+      "cons": [
+        "Diseñado específicamente para el chasis de PS5 original (no compatible con PS5 Slim/Pro)",
+        "Solo permite usar SSD sin disipador previo instalado"
+      ],
+      "analysis": "A diferencia de las tapas chinas llenas de agujeros, el disipador Sabrent para PS5 sustituye la chapa metálica original por un bloque macizo con aletas que mantiene sellada la cavidad. De este modo absorbe el calor directamente desde el SSD hacia el exterior de la bahía aprovechando la succión del ventilador centrífugo sin desviar el flujo de aire.",
+      "queryES": "Sabrent PS5 M.2 Heatsink",
+      "queryUS": "Sabrent PS5 M.2 Heatsink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-flujo-aire-bahia-ps5",
+      "heading": "Cómo funciona realmente el flujo de aire en la bahía M.2 de PS5",
+      "level": 2,
+      "paragraphs": [
+        "Para entender si conviene usar una tapa ventilada o la tapa original, primero hay que observar cómo refrigera Sony la PlayStation 5. La consola utiliza un gran ventilador tipo turbina (blower) que genera presión negativa en el interior del chasis, aspirando aire fresco desde las rejillas superiores y frontales para arrastrarlo a través de los disipadores de la APU, la fuente de alimentación y las memorias GDDR6.",
+        "La bahía de expansión M.2 forma parte de ese circuito de vacío. Justo en un extremo de la ranura existe una pequeña abertura comunicada con la cámara del ventilador: cuando la tapa metálica original está atornillada, el aire entra de forma controlada por la hendidura opuesta, barre longitudinalmente las aletas del disipador del SSD y es succionado hacia la turbina."
+      ],
+      "bullets": [
+        "Con tapa original cerrada: se mantiene la presión negativa constante y el aire pasa a alta velocidad sobre el disipador.",
+        "Sin tapa (bahía abierta): el ventilador aspira aire por el camino de menor resistencia, reduciendo el flujo en zonas profundas de la placa.",
+        "Con tapa ventilada perforada: entra más aire directo sobre el SSD, pero puede crear turbulencias y restar succión en otros puntos."
+      ]
+    },
+    {
+      "id": "comparativa-termica-tapa-original-vs-ventilada",
+      "heading": "Tapa original, tapa ventilada o disipador-tapa sellado: qué ocurre con las temperaturas",
+      "level": 2,
+      "paragraphs": [
+        "Diversas pruebas térmicas con sondas en juegos exigentes y copias masivas de 100 GB muestran resultados reveladores. Un SSD PCIe 4.0 moderno (como WD_BLACK SN850X o Samsung 990 PRO) con un buen disipador interno de aluminio y la tapa original cerrada suele estabilizarse entre 52 °C y 62 °C en la controladora, muy lejos del umbral de estrangulamiento térmico (75-80 °C).",
+        "Al sustituir la tapa metálica de Sony por una tapa perforada de terceros, la temperatura puntual de la controladora del SSD puede bajar entre 3 °C y 6 °C en ciertos escenarios, pero el flujo de aire alrededor de la placa base y los chips NAND más alejados pierde direccionalidad. Por el contrario, una solución sellada de alta masa térmica (como el bloque de Sabrent en PS5 Fat) logra bajar hasta 8-12 °C sin romper el sellado del conducto."
+      ],
+      "table": {
+        "caption": "Comportamiento térmico aproximado de un SSD Gen4 en PS5 según la configuración de tapa",
+        "headers": [
+          "Configuración de Bahía M.2",
+          "Temp. Controladora SSD",
+          "Presión Negativa PS5",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "SSD sin disipador + Tapa original",
+            "75 °C – 85 °C (Riesgo throttling)",
+            "Intacta",
+            "No recomendado; incumple requisitos de Sony"
+          ],
+          [
+            "Disipador interno (MC1 Pro) + Tapa original",
+            "52 °C – 62 °C",
+            "Intacta (100 % diseño Sony)",
+            "Opción más equilibrada y compatible (Fat, Slim y Pro)"
+          ],
+          [
+            "Tapa ventilada perforada genérica",
+            "50 °C – 58 °C",
+            "Alterada (fuga de vacío)",
+            "Innecesaria si ya tienes un buen disipador"
+          ],
+          [
+            "Tapa-disipador sellada (Sabrent PS5)",
+            "46 °C – 55 °C",
+            "Intacta (sellado hermético)",
+            "Excelente en PS5 Fat para cargas extremas"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Importante en PS5 Slim y PS5 Pro",
+        "text": "Tanto PS5 Slim como PS5 Pro mantienen la bahía M.2 cerrada con una tapa metálica más compacta bajo la cubierta plástica lateral. No compres tapas-disipador diseñadas para PS5 Fat (como el Sabrent antiguo) porque los puntos de anclaje del tornillo no coinciden."
+      }
+    },
+    {
+      "id": "cuando-si-vigilar-el-calor-del-ssd-en-ps5",
+      "heading": "Cuándo importa de verdad bajar unos grados extra el SSD en PlayStation 5",
+      "level": 2,
+      "paragraphs": [
+        "Durante las sesiones normales de juego, el SSD de PS5 realiza mayoritariamente lecturas rápidas e intermitentes, por lo que apenas genera calor sostenido. El verdadero estrés térmico aparece cuando descargas e instalas juegos de 100-150 GB seguidos, o cuando mueves toda tu biblioteca desde el almacenamiento interno hacia la unidad M.2.",
+        "Si vives en una zona muy calurosa sin aire acondicionado o tienes la consola dentro de un mueble con poca ventilación trasera, notarás la mayor diferencia simplemente asegurando dos detalles: usar un disipador con buena almohadilla térmica (thermal pad) que haga contacto firme con la controladora, y limpiar el polvo acumulado en las entradas de aire de la turbina cada seis meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Anula la garantía de Sony usar una tapa ventilada o un disipador de terceros en PS5?",
+      "answer": "No, instalar un SSD M.2 con disipador de terceros no anula la garantía de la consola. Sin embargo, si necesitas enviar la PS5 al servicio técnico oficial de Sony, debes retirar el SSD adicional y volver a colocar la tapa metálica original de la bahía."
+    },
+    {
+      "question": "¿Puedo dejar la bahía M.2 de PS5 sin ninguna tapa para que respire mejor el SSD?",
+      "answer": "No es recomendable. Sony indica explícitamente en su guía oficial que la cubierta metálica de la ranura debe volver a colocarse siempre, ya que actúa como conducto de aire para forzar el paso de la corriente de refrigeración a lo largo de la bahía y evitar puntos muertos de calor."
+    },
+    {
+      "question": "¿Cuál es la temperatura máxima segura para un SSD NVMe dentro de PS5?",
+      "answer": "La mayoría de fabricantes establecen 70 °C como límite operativo óptimo y activan el recorte térmico (throttling) entre 75 °C y 82 °C. Mientras tu SSD cuente con un disipador de aluminio decente y la tapa original cerrada, trabajará cómodamente por debajo de los 65 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 294,
+  "slug": "hibernacion-discos-nas-dejar-girando-24-7-o-suspender",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Hibernación en NAS: ¿Dejar los Discos Girando 24/7 o Suspenderlos?",
+  "metaDescription": "Impacto de los ciclos de arranque/parada (Start/Stop Count y Load/Unload) en el desgaste del motor frente al ahorro eléctrico real.",
+  "primaryKeyword": "hibernacion discos nas 24 7 o suspender",
+  "secondaryKeywords": [
+    "hibernacion discos nas 24 7 o suspender paso a paso",
+    "hibernacion discos nas 24 7 o suspender espana latinoamerica",
+    "guia hibernacion discos nas 24"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Seagate IronWolf"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" CMR para NAS (Synology, QNAP, TrueNAS)",
+    "interfaceBus": "SATA III 6 Gbps · Operación continua 24/7",
+    "compatibleSystems": "Synology DSM, QNAP QTS/QuTS, TrueNAS, Unraid",
+    "keyAlert": "Arrancar y detener un disco NAS varias veces al día desgasta más el motor y los cabezales que dejarlo girando 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1414,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un NAS de uso diario con Docker, Plex, copias automáticas o acceso en red frecuente, es mejor desactivar la hibernación y dejar los discos NAS CMR girando 24/7. El ahorro eléctrico de suspenderlos apenas suma 2 a 3 € al año por disco, mientras que los arranques repetidos aumentan el desgaste mecánico del motor. Solo conviene hibernar o programar el apagado si usas el NAS únicamente como respaldo frío una o dos veces por semana.",
+  "products": [
+    {
+      "name": "WD Red Plus 4 TB / 8 TB (CMR)",
+      "badge": "Referencia Silenciosa para NAS 24/7",
+      "bestFor": "NAS domésticos y de oficina Synology o QNAP funcionando de forma continua",
+      "interfaceSpec": "SATA III 6 Gbps · 3.5\" CMR · 5.400 / 5.640 RPM",
+      "speedReadWrite": "175 – 215 MB/s según capacidad",
+      "priceRange": "115 € – 225 € / USD",
+      "keySpecs": [
+        "Grabación magnética convencional (CMR) apta para reconstrucciones RAID",
+        "Firmware NASware 3.0 con control de vibración rotacional y MTBF de 1 millón de horas",
+        "Consumo en reposo girando (idle) de apenas 3,1 W a 4,8 W según capacidad"
+      ],
+      "pros": [
+        "Bajo consumo eléctrico en giro continuo gracias a sus 5.400–5.640 RPM",
+        "Muy silencioso y fresco en cabinas de 2 a 4 bahías",
+        "Diseñado específicamente para soportar operación 24/7 sin ciclos de aparcado agresivos"
+      ],
+      "cons": [
+        "Velocidad secuencial ligeramente inferior a modelos de 7.200 RPM en archivos grandes",
+        "Garantía estándar de 3 años (frente a 5 años de la gama Red Pro)"
+      ],
+      "analysis": "El WD Red Plus es uno de los discos más eficientes para mantener girando las 24 horas en un NAS doméstico. Al trabajar a 5.400 o 5.640 RPM en lugar de 7.200 RPM, su consumo en reposo activo ronda los 3,5 W en las versiones de 4 TB a 8 TB, manteniendo temperaturas muy contenidas incluso sin forzar la hibernación.",
+      "queryES": "WD Red Plus 4TB NAS CMR",
+      "queryUS": "WD Red Plus 4TB NAS CMR"
+    },
+    {
+      "name": "Seagate IronWolf 4 TB / 8 TB (CMR)",
+      "badge": "Mejor Telemetría en Synology y QNAP",
+      "bestFor": "Servidores NAS multiusuario con acceso constante y monitorización IronWolf Health",
+      "interfaceSpec": "SATA III 6 Gbps · 3.5\" CMR · 5.400 / 7.200 RPM",
+      "speedReadWrite": "180 – 250 MB/s según capacidad",
+      "priceRange": "110 € – 230 € / USD",
+      "keySpecs": [
+        "Tecnología AgileArray con sensores de vibración rotacional en todas las capacidades desde 4 TB",
+        "Carga de trabajo nominal de 180 TB/año y soporte nativo IronWolf Health Management",
+        "Hasta 600.000 ciclos de carga/descarga de cabezales (Load/Unload)"
+      ],
+      "pros": [
+        "Integración directa de diagnósticos avanzados dentro de Synology DSM y QNAP QTS",
+        "Excelente rendimiento sostenido en transferencias simultáneas de varios usuarios",
+        "Incluye 3 años de servicio de recuperación de datos Rescue Data Recovery"
+      ],
+      "cons": [
+        "Los modelos de 8 TB en adelante giran a 7.200 RPM y son algo más audibles en salón",
+        "Ligero incremento de consumo y temperatura frente a discos de 5.400 RPM"
+      ],
+      "analysis": "Seagate IronWolf está pensado para permanecer en línea las 24 horas en entornos compartidos. Su integración con Synology y QNAP permite vigilar de cerca no solo la temperatura, sino el comportamiento mecánico real ante arranques y paradas.",
+      "queryES": "Seagate IronWolf 4TB NAS CMR",
+      "queryUS": "Seagate IronWolf 4TB NAS CMR"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desgaste-mecanico-start-stop-vs-giro-continuo",
+      "heading": "Qué sufre más: girar en vacío 24/7 o arrancar y parar cada hora",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un disco duro mecánico está encendido pero sin leer ni escribir (estado idle), sus platos giran a velocidad constante sobre un cojinete fluido (FDB) con una fricción mínima y los cabezales flotan sobre un colchón de aire sin tocar la superficie magnética. En ese estado, el desgaste del motor es prácticamente nulo y la temperatura se mantiene estable.",
+        "El momento más estresante para la mecánica de un disco duro ocurre durante el arranque (spin-up) y la parada. Al arrancar desde cero, el motor consume un pico de corriente de hasta 2 amperios en el raíl de 12 V para vencer la inercia de los platos, y los cabezales deben salir de su rampa de estacionamiento y volar sobre la pista correcta. Repetir ese ciclo diez o quince veces al día dispara los contadores SMART críticos y acelera la fatiga térmica por dilatación y contracción del chasis."
+      ],
+      "bullets": [
+        "SMART ID 04 (Start_Stop_Count): registra cuántas veces el motor del eje ha arrancado y detenido por completo. Los discos NAS suelen estar garantizados para unos 50.000 ciclos.",
+        "SMART ID 193 (Load_Cycle_Count): mide cuántas veces los cabezales se aparcan en la rampa. Aunque soportan entre 300.000 y 600.000 ciclos, un NAS mal configurado puede sumar miles de ciclos al mes."
+      ]
+    },
+    {
+      "id": "cuanto-ahorras-realmente-en-la-factura-de-la-luz",
+      "heading": "Cálculo real: cuánto dinero ahorras hibernando frente al coste de un disco",
+      "level": 2,
+      "paragraphs": [
+        "El argumento principal para activar la hibernación suele ser el ahorro eléctrico, pero al hacer los números reales la diferencia es mucho menor de lo que parece. Un disco NAS moderno de 3,5 pulgadas y 5.400 RPM consume alrededor de 4 W girando en reposo y unos 0,5 W cuando hiberna. La diferencia neta es de apenas 3,5 vatios.",
+        "Si un NAS de 2 bahías consiguiera mantener ambos discos hibernando durante 12 horas al día todo el año (algo difícil en la práctica), el ahorro total sería de unos 30 kWh anuales. Con una tarifa eléctrica media de 0,15 €/kWh (o equivalente en USD), ahorrarías unos 4,50 € al año en total —unos 2,25 € por disco—. Por el contrario, acortar la vida útil de un disco de 150 € o 200 € por someterlo a miles de arranques en frío nunca compensa económicamente."
+      ],
+      "callout": {
+        "label": "Por qué tu NAS se despierta solo aunque actives la hibernación",
+        "text": "En Synology DSM y QNAP QTS, servicios como Docker, Plex, Synology Drive, QuickConnect, tareas de indexación, logs del sistema o simples difusiones SMB de ordenadores Windows despiertan los discos cada 20 o 40 minutos. Eso provoca el peor escenario posible: hibernar y volver a arrancar constantemente."
+      }
+    },
+    {
+      "id": "comparativa-escenarios-nas-24-7-vs-hibernacion",
+      "heading": "Cuándo dejar los discos 24/7, cuándo hibernar y cuándo apagar el NAS",
+      "level": 2,
+      "paragraphs": [
+        "La decisión correcta depende exclusivamente del patrón de uso de tu servidor. No tiene sentido aplicar la misma regla a un NAS que ejecuta contenedores las 24 horas que a un equipo secundario que solo recibe una copia semanal."
+      ],
+      "table": {
+        "caption": "Recomendación según el tipo de uso de tu servidor NAS",
+        "headers": [
+          "Escenario de uso del NAS",
+          "Configuración recomendada",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Uso diario, Docker, Plex, Time Machine o descargas",
+            "Girando 24/7 (hibernación desactivada)",
+            "Evita despertares constantes cada hora y mantiene baja la latencia de respuesta"
+          ],
+          [
+            "NAS en oficina de lunes a viernes (nadie accede de noche)",
+            "Apagado programado nocturno o fin de semana",
+            "1 solo ciclo de arranque al día (365/año) es seguro y ahorra energía real de todo el equipo"
+          ],
+          [
+            "NAS secundario solo para backup frío semanal",
+            "Encendido programado o Wake-on-LAN",
+            "Se enciende únicamente durante la ventana de copia y permanece apagado el resto del tiempo"
+          ],
+          [
+            "Cámaras de videovigilancia (NVR)",
+            "Girando 24/7 obligatorio",
+            "La escritura de vídeo es continua; nunca debe entrar en suspensión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-configurar-hibernacion-si-la-necesitas",
+      "heading": "Si decides usar hibernación o apagado programado, hazlo con estos valores",
+      "level": 2,
+      "paragraphs": [
+        "Si tu NAS solo sirve carpetas compartidas puntuales durante el día y no tiene paquetes activos en segundo plano, puedes probar la hibernación configurando un tiempo de espera largo: nunca bajes de 30 o 60 minutos de inactividad. Configurar 10 o 15 minutos es una trampa segura que dispara los ciclos de arranque.",
+        "Después de activar la hibernación durante una semana, entra en el Administrador de almacenamiento de tu NAS y revisa los atributos SMART de tus discos. Anota el valor de Start_Stop_Count (ID 04) hoy y compáralo siete días después. Si el contador ha subido más de 15 o 20 ciclos en una semana, algo está despertando el volumen en segundo plano: en ese caso, desactiva la hibernación de discos y pasa a un encendido/apagado programado si quieres ahorrar electricidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los discos de escritorio normales aguantan igual de bien el uso 24/7 en un NAS?",
+      "answer": "No. Los discos domésticos económicos de escritorio (como WD Blue o Seagate Barracuda) suelen tener un aparcado agresivo de cabezales tras pocos segundos de inactividad (IntelliPark/APM), carecen de sensores de vibración rotacional y muchas variantes actuales usan tecnología SMR, que sufre caídas graves de rendimiento en RAID. Para funcionar 24/7 en un NAS usa siempre discos CMR específicos como WD Red Plus o Seagate IronWolf."
+    },
+    {
+      "question": "¿Un SAI o UPS ayuda si dejo el NAS encendido 24/7?",
+      "answer": "Sí, es casi imprescindible. El mayor riesgo para un disco girando las 24 horas no es el giro continuo, sino un corte eléctrico brusco mientras escribe metadatos del sistema de archivos o del arreglo RAID. Un SAI conectado por USB al NAS ordenará un apagado limpio automático si se va la luz."
+    },
+    {
+      "question": "¿Es malo apagar el NAS manualmente todas las noches?",
+      "answer": "Apagar el NAS una vez al día mediante su programación automática (por ejemplo, de 01:00 a 08:00) genera solo 365 ciclos de arranque al año, una cifra perfectamente asumible para cualquier disco NAS certificado para 50.000 ciclos. Es mucho más sano para los discos que suspenderlos y despertarlos diez veces al día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

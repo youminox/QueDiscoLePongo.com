@@ -1,0 +1,219 @@
+{
+  "id": 150,
+  "slug": "cuantos-terabytes-necesito-camaras-seguridad-30-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Cuántos TB Necesitas para 4, 8 o 16 Cámaras de Seguridad (30 Días)",
+  "metaDescription": "Tabla de cálculo en 1080p y 4K comparando compresión H.264 frente a H.265 a 15 y 30 fps para elegir la capacidad exacta de tu grabador.",
+  "primaryKeyword": "cuantos tb necesito camaras seguridad 30 dias",
+  "secondaryKeywords": [
+    "cuantos tb necesito camaras seguridad 30 dias paso a paso",
+    "cuantos tb necesito camaras seguridad 30 dias espana latinoamerica",
+    "guia cuantos tb necesito camaras"
+  ],
+  "amazonBrandsModels": [
+    "WD Purple",
+    "Seagate SkyHawk"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" CMR Vigilancia 24/7",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "Grabadores NVR, DVR, CCTV y NAS",
+    "keyAlert": "Un disco de 4 TB ofrece ~3,63 TiB reales; añade siempre un 15 % de margen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1561,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar 30 días continuos (24/7) en 1080p con compresión H.265 a 15 fps necesitas un disco de 2 TB para 4 cámaras, 4 TB para 8 cámaras y 6 TB para 16 cámaras. Si grabas en 4K H.265 a 30 fps, el requisito sube a 12 TB para 4 cámaras y 24 TB para 8 cámaras.",
+  "products": [
+    {
+      "name": "WD Purple 4TB / 8TB (Serie Vigilancia)",
+      "badge": "Estándar NVR/DVR",
+      "bestFor": "Sistemas de 4 a 16 cámaras 24/7 con grabación continua",
+      "interfaceSpec": "SATA III 6 Gbps (3.5\" CMR)",
+      "speedReadWrite": "150 – 215 MB/s sostenidos",
+      "priceRange": "105 € – 230 € / USD",
+      "keySpecs": [
+        "Tecnología AllFrame para evitar pérdida de fotogramas",
+        "Carga de trabajo nominal de 180 TB/año (360 TB/año en Pro)",
+        "Grabación magnética convencional CMR optimizada para flujos múltiples"
+      ],
+      "pros": [
+        "Soporta hasta 64 flujos HD simultáneos sin caídas",
+        "Bajo consumo eléctrico y térmica contenida en cajas cerradas",
+        "Garantía limitada de 3 años (5 años en gama Purple Pro)"
+      ],
+      "cons": [
+        "No está pensado para uso como disco principal de PC con Windows",
+        "Ruido de búsqueda audible en grabadores sin amortiguación"
+      ],
+      "analysis": "El WD Purple es la referencia directa en grabadores DVR y NVR domésticos y comerciales. A diferencia de un disco de escritorio convencional, su firmware prioriza la escritura secuencial constante y permite corregir errores ligeros sin detener la grabación de vídeo. En capacidades de 4 TB a 8 TB utiliza grabación CMR, evitando los cuellos de botella de los discos SMR cuando varias cámaras escriben a la vez.",
+      "queryES": "WD Purple 4TB disco duro vigilancia",
+      "queryUS": "WD Purple 4TB surveillance hard drive"
+    },
+    {
+      "name": "Seagate SkyHawk 4TB / 8TB",
+      "badge": "Alternativa Directa",
+      "bestFor": "Grabadores NVR multi-bahía y cámaras 4K con analítica IA",
+      "interfaceSpec": "SATA III 6 Gbps (3.5\" CMR)",
+      "speedReadWrite": "180 – 210 MB/s sostenidos",
+      "priceRange": "100 € – 225 € / USD",
+      "keySpecs": [
+        "Firmware ImagePerfect optimizado para 90 % escritura / 10 % lectura",
+        "Sensores de vibración rotacional (RV) en capacidades de 4 TB o más",
+        "Incluye 3 años de servicio Rescue Data Recovery en la mayoría de regiones"
+      ],
+      "pros": [
+        "Excelente estabilidad en chasis NVR con varios discos cercanos",
+        "Recuperación de datos de fábrica incluida en modelos recientes",
+        "Soporte para 64 cámaras HD en continuo sin microcortes"
+      ],
+      "cons": [
+        "Los modelos antiguos de 2 TB pueden variar en caché según revisión",
+        "Más sensible a fuentes de alimentación deficientes en grabadores baratos"
+      ],
+      "analysis": "El Seagate SkyHawk compite frente a frente con el WD Purple y destaca especialmente cuando instalas dos o más discos dentro del mismo grabador gracias a sus sensores de vibración rotacional. Su firmware ImagePerfect está calibrado para minimizar los saltos de fotogramas en escenas con mucho movimiento, donde el bitrate variable de las cámaras IP se dispara de forma repentina.",
+      "queryES": "Seagate SkyHawk 4TB disco duro vigilancia",
+      "queryUS": "Seagate SkyHawk 4TB surveillance hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-bitrate-dias",
+      "heading": "La fórmula real para calcular los TB de tus cámaras de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño del archivo de vídeo no depende directamente de los megapíxeles de la cámara, sino de la tasa de bits (bitrate) configurada en tu grabador NVR o DVR. Una cámara 1080p mal comprimida puede ocupar más espacio que una cámara 4K moderna usando un códec eficiente. Para saber cuántos terabytes necesitas para 30 días de grabación continua (24 horas), la cuenta parte de los megabits por segundo (Mbps) de cada flujo.",
+        "Cada 1 Mbps de bitrate constante equivale a 0,125 MB por segundo, lo que genera 450 MB por hora, 10,8 GB al día y exactamente 324 GB cada 30 días por cámara. A esa cifra hay que añadirle un margen técnico del 10 % al 15 % porque los fabricantes de discos duros miden en terabytes decimales (1 TB = 1.000 GB), mientras que los grabadores muestran el espacio en tebibytes binarios (1 TiB = 1.024 GiB). Por ejemplo, un disco etiquetado como 4 TB solo entrega unos 3,63 TiB útiles tras el formateo."
+      ],
+      "bullets": [
+        "Bitrate típico 1080p H.265 a 15 fps: 1 Mbps (~324 GB/mes por cámara).",
+        "Bitrate típico 1080p H.264 a 30 fps: 4 Mbps (~1,3 TB/mes por cámara).",
+        "Bitrate típico 4K (8 MP) H.265 a 15 fps: 4 Mbps (~1,3 TB/mes por cámara).",
+        "Bitrate típico 4K (8 MP) H.265 a 30 fps: 8 Mbps (~2,6 TB/mes por cámara)."
+      ],
+      "callout": {
+        "label": "Dato clave de capacidad",
+        "text": "Si tu cálculo arroja 3,7 TB necesarios, un disco de 4 TB se quedará corto y solo guardará unos 28 días antes de sobrescribir el vídeo más antiguo. En ese escenario debes saltar al modelo de 6 TB."
+      }
+    },
+    {
+      "id": "tabla-capacidad-4-8-16-camaras",
+      "heading": "Tabla comparativa para 4, 8 y 16 cámaras durante 30 días (24/7)",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla muestra el consumo real estimado para grabación continua 24/7 durante un mes completo (30 días) y el disco comercial recomendado tras descontar la pérdida decimal del formateo y dejar un margen de seguridad para picos de movimiento."
+      ],
+      "table": {
+        "caption": "Capacidad recomendada en TB para 30 días de grabación continua 24/7",
+        "headers": [
+          "Resolución y Códec",
+          "FPS / Bitrate",
+          "4 Cámaras (Disco)",
+          "8 Cámaras (Disco)",
+          "16 Cámaras (Disco)"
+        ],
+        "rows": [
+          [
+            "1080p H.265",
+            "15 fps (1 Mbps)",
+            "1,3 TB (Disco 2 TB)",
+            "2,6 TB (Disco 4 TB)",
+            "5,2 TB (Disco 6 TB)"
+          ],
+          [
+            "1080p H.265",
+            "30 fps (2 Mbps)",
+            "2,6 TB (Disco 4 TB)",
+            "5,2 TB (Disco 6 TB)",
+            "10,4 TB (Disco 12 TB)"
+          ],
+          [
+            "1080p H.264",
+            "15 fps (2 Mbps)",
+            "2,6 TB (Disco 4 TB)",
+            "5,2 TB (Disco 6 TB)",
+            "10,4 TB (Disco 12 TB)"
+          ],
+          [
+            "1080p H.264",
+            "30 fps (4 Mbps)",
+            "5,2 TB (Disco 6 TB)",
+            "10,4 TB (Disco 12 TB)",
+            "20,7 TB (2x 12 TB)"
+          ],
+          [
+            "4K (8 MP) H.265",
+            "15 fps (4 Mbps)",
+            "5,2 TB (Disco 6 TB)",
+            "10,4 TB (Disco 12 TB)",
+            "20,7 TB (2x 12 TB)"
+          ],
+          [
+            "4K (8 MP) H.265",
+            "30 fps (8 Mbps)",
+            "10,4 TB (Disco 12 TB)",
+            "20,7 TB (2x 12 TB)",
+            "41,5 TB (4x 12 TB)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h264-vs-h265-y-fps",
+      "heading": "H.264 frente a H.265 y la diferencia entre 15 y 30 fps",
+      "level": 2,
+      "paragraphs": [
+        "Activar el códec H.265 (HEVC) o las variantes inteligentes como H.265+ reduce prácticamente a la mitad el almacenamiento requerido frente al veterano H.264 manteniendo la misma nitidez en matrículas y rostros. Si tu grabador y tus cámaras soportan H.265, activarlo es la forma más barata de duplicar los días de retención sin cambiar de disco duro.",
+        "En cuanto a los fotogramas por segundo, en videovigilancia fija no necesitas 30 fps salvo en accesos con vehículos en movimiento rápido o cajas registradoras. Bajar de 30 fps a 15 fps recorta el bitrate entre un 35 % y un 45 % con una fluidez más que suficiente para identificar personas caminando, permitiéndote ahorrar un escalón entero de capacidad en tu disco."
+      ],
+      "bullets": [
+        "Grabación por detección de movimiento: si una oficina o almacén solo tiene actividad 8 horas al día, el consumo baja entre un 50 % y un 65 % respecto al modo 24/7.",
+        "VBR frente a CBR: el bitrate variable (VBR) ahorra espacio de noche si la escena está estática, pero en calles con tráfico constante es mejor calcular con CBR.",
+        "Sub-stream (flujo secundario): los grabadores guardan un pequeño flujo paralelo para ver desde el móvil; suma apenas un 5 % extra al total."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-hdd-escritorio-o-smr",
+      "heading": "Por qué no debes instalar un disco de PC normal ni un modelo SMR",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al montar un kit de 4 u 8 cámaras es reutilizar un disco duro de PC de sobremesa (como un Seagate Barracuda o un WD Blue de 3.5 pulgadas) para ahorrar unos euros. Estos discos están diseñados para ciclos de trabajo de 8 horas diarias con ráfagas cortas de lectura y escritura, no para soportar escritura continua las 24 horas del día dentro de un grabador con ventilación limitada.",
+        "Además, muchos discos económicos modernos emplean tecnología SMR (Shingled Magnetic Recording), donde las pistas magnéticas se solapan como tejas. Cuando el disco de vigilancia se llena y empieza a sobrescribir las grabaciones de hace 30 días, un disco SMR colapsa su velocidad de escritura y provoca saltos de segundos enteros en el vídeo. Exige siempre discos CMR específicos para vigilancia (WD Purple o Seagate SkyHawk) y comprueba antes en el manual de tu NVR cuál es la capacidad máxima admitida por bahía, ya que algunos grabadores antiguos tienen un límite de 6 TB u 8 TB por puerto SATA."
+      ],
+      "callout": {
+        "label": "Revisa tu grabador antes de comprar",
+        "text": "Los grabadores DVR analógicos económicos de hace más de 5 años suelen limitar cada bahía SATA a 6 TB u 8 TB. Si necesitas 12 TB o más, verifica en la ficha técnica del fabricante si acepta discos de alta capacidad."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días graba un disco de 4 TB con 4 cámaras de seguridad?",
+      "answer": "Con 4 cámaras en resolución 1080p y compresión H.265 a 15 fps en modo continuo 24/7, un disco de 4 TB (~3,63 TiB reales) almacena alrededor de 84 días de historial. Si las mismas 4 cámaras graban en 4K H.265 a 15 fps, ese disco de 4 TB cubrirá aproximadamente 21 días antes de empezar a sobrescribir."
+    },
+    {
+      "question": "¿Qué pasa cuando el disco duro del grabador se llena por completo?",
+      "answer": "Todos los grabadores DVR y NVR funcionan en bucle circular (sobrescritura automática). Al alcanzarse el 100 % de la capacidad del disco, el sistema borra automáticamente los bloques de vídeo más antiguos (por ejemplo, el día 1) para seguir grabando el día actual sin interrupciones ni alertas de error."
+    },
+    {
+      "question": "¿Puedo poner un SSD SATA en lugar de un HDD en mi grabador de cámaras?",
+      "answer": "Técnicamente funciona en la mayoría de grabadores, pero no es recomendable para grabación continua 24/7. La escritura constante de varias cámaras agota rápidamente los ciclos TBW de la memoria flash de un SSD doméstico, y el coste por terabyte de un SSD de 4 TB u 8 TB triplica al de un WD Purple o SkyHawk diseñado para este fin."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

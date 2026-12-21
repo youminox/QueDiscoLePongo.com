@@ -1,0 +1,185 @@
+{
+  "id": 36,
+  "slug": "diferencia-ssd-sata-7mm-y-hdd-9-5mm-espaciador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "SSD SATA de 7 mm vs Discos de 9.5 mm: Cuándo Usar Espaciador",
+  "metaDescription": "Por qué los SSD modernos son más finos que los discos mecánicos clásicos y cómo fijarlos sin holgura en portátiles antiguos.",
+  "primaryKeyword": "ssd sata 7mm vs 9 5mm espaciador",
+  "secondaryKeywords": [
+    "ssd sata 7mm vs 9 5mm espaciador paso a paso",
+    "ssd sata 7mm vs 9 5mm espaciador espana latinoamerica",
+    "guia ssd sata 7mm vs"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial MX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5 pulgadas (7 mm vs 9.5 mm de altura)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "Laptops antiguas, PS3/PS4, Carcasas 2.5\"",
+    "keyAlert": "Los conectores SATA quedan alineados abajo; los 2,5 mm de diferencia solo importan si el portátil sujeta el disco por presión"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1327,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todos los SSD SATA de 2,5 pulgadas actuales miden 7 mm de grosor, mientras que muchos discos duros mecánicos antiguos de portátiles miden 9,5 mm. Como el conector SATA está alineado con la base inferior, un SSD de 7 mm encaja perfectamente en cualquier bahía de 9,5 mm; solo necesitas el marco espaciador de 2,5 mm si tu laptop o carcasa sujeta el disco por presión sin tornillos.",
+  "products": [
+    {
+      "name": "Crucial MX500 1TB SATA 2.5\"",
+      "badge": "Incluye Espaciador de 9,5 mm",
+      "bestFor": "Portátiles antiguos con bahías sin tornillos o consolas PS3/PS4",
+      "interfaceSpec": "SATA III 6 Gbps (7 mm + adaptador a 9,5 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "75 € – 95 € / USD",
+      "keySpecs": [
+        "Memoria Micron TLC NAND con caché DRAM integrada",
+        "Incluye marco espaciador adhesivo de 7 mm a 9,5 mm en la caja",
+        "360 TBW de resistencia en 1 TB y cifrado por hardware"
+      ],
+      "pros": [
+        "Viene de serie con el espaciador plástico de 2,5 mm listo para pegar",
+        "Rendimiento muy consistente gracias a su caché DRAM",
+        "Carcasa metálica robusta que ayuda a disipar el calor"
+      ],
+      "cons": [
+        "Stock cada vez más escaso frente a modelos más recientes",
+        "Resistencia TBW algo inferior al Samsung 870 EVO"
+      ],
+      "analysis": "El Crucial MX500 es uno de los pocos SSD SATA modernos que sigue incluyendo en la caja el marco adaptador de 7 mm a 9,5 mm. Si vas a actualizar un portátil antiguo cuya bahía presiona el disco con la propia tapa inferior, o una carcasa externa pensada para HDD gruesos, ese detalle te evita tener que improvisar suplementos o comprar un espaciador aparte.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB SATA 2.5 SSD"
+    },
+    {
+      "name": "Samsung 870 EVO 1TB SATA 2.5\"",
+      "badge": "Referencia SATA 7 mm",
+      "bestFor": "Portátiles con jaula metálica atornillada y PC de escritorio",
+      "interfaceSpec": "SATA III 6 Gbps (7 mm de altura)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "80 € – 100 € / USD",
+      "keySpecs": [
+        "Formato estándar ultrafino de 7 mm (100 x 69,85 x 6,8 mm)",
+        "Orificios de tornillo laterales e inferiores estandarizados",
+        "600 TBW de resistencia y 5 años de garantía"
+      ],
+      "pros": [
+        "La máxima durabilidad y estabilidad sostenida en formato SATA",
+        "Encaja sin problemas tanto en ultrabooks finos como en bahías de 9,5 mm",
+        "Compatible con todos los soportes estándar de 2,5 pulgadas"
+      ],
+      "cons": [
+        "No incluye marco espaciador de 9,5 mm en el paquete estándar",
+        "Precio ligeramente superior a gamas básicas"
+      ],
+      "analysis": "El Samsung 870 EVO mide 6,8 mm reales (clasificado como 7 mm) y prescinde del espaciador en la caja porque el 95 % de los equipos actuales fijan el disco mediante tornillos laterales o una bandeja metálica. En cualquier portátil que atornille el disco a un caddy interno o soporte metálico, encaja al milímetro sin necesidad de añadir ningún suplemento.",
+      "queryES": "Samsung 870 EVO 1TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA III SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-7mm-y-95mm",
+      "heading": "Por Qué los HDD Clásicos Medían 9,5 mm y los SSD Miden 7 mm",
+      "level": 2,
+      "paragraphs": [
+        "En el formato estándar de 2,5 pulgadas, tanto el ancho (69,85 mm) como el largo (100 mm) y la posición exacta del conector SATA son idénticos en todos los discos fabricados en las últimas dos décadas. Lo único que cambia es la altura o grosor: 7 mm, 9,5 mm e incluso 12,5 mm o 15 mm en discos duros mecánicos antiguos de gran capacidad.",
+        "Un disco duro mecánico (HDD) necesitaba 9,5 mm de altura para alojar en su interior dos o más platos magnéticos giratorios, el motor y el brazo actuador. Cuando los fabricantes empezaron a crear portátiles más delgados alrededor de 2012, redujeron la bahía a 7 mm. Los SSD no tienen piezas móviles y su placa de circuito apenas ocupa unos milímetros, por lo que estandarizarlos en 7 mm permite instalarlos tanto en equipos ultrafinos como en portátiles antiguos más gruesos."
+      ]
+    },
+    {
+      "id": "como-alinea-conector-sata",
+      "heading": "El Secreto de la Alineación: Por Qué Encajan Sin Forzar Nada",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios temen que un SSD de 7 mm quede flotando en el aire o no coincida con el conector de la placa base de un portátil diseñado para un HDD de 9,5 mm. Sin embargo, el estándar SFF-8223 dicta que la distancia desde la base inferior del disco hasta los pines del conector SATA y hasta los cuatro agujeros inferiores de los tornillos es exactamente la misma en modelos de 7 mm y de 9,5 mm.",
+        "Esto significa que los 2,5 milímetros de diferencia siempre están en la parte superior del chasis del disco, nunca debajo. Cuando deslizas un SSD de 7 mm en un conector de 9,5 mm, los contactos entran en línea recta sin doblar nada; simplemente queda un pequeño hueco vacío de 2,5 mm por encima de la etiqueta del SSD."
+      ],
+      "callout": {
+        "label": "Regla de Oro Antes de Comprar",
+        "text": "Un SSD de 7 mm entra en una bahía de 9,5 mm, pero un disco duro de 9,5 mm NO cabe en una bahía de 7 mm. Si vas a reemplazar un HDD por un SSD SATA moderno de 7 mm, el grosor nunca te impedirá instalarlo."
+      }
+    },
+    {
+      "id": "tabla-cuando-usar-espaciador",
+      "heading": "Cuándo Necesitas el Espaciador de 2,5 mm y Cuándo Sobra",
+      "level": 2,
+      "paragraphs": [
+        "Ese hueco superior de 2,5 milímetros es completamente inofensivo si el disco está atornillado al chasis, pero puede causar desconexiones si la laptop sujeta el disco únicamente por presión. Revisa cómo va fijado tu disco actual antes de cerrar la tapa."
+      ],
+      "table": {
+        "caption": "Casos reales de instalación de un SSD SATA de 7 mm en bahías de 9,5 mm",
+        "headers": [
+          "Sistema de sujeción de tu equipo",
+          "¿Necesitas espaciador?",
+          "Motivo técnico",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Jaula o soporte metálico con 4 tornillos laterales",
+            "No",
+            "Los tornillos inferiores laterales alinean el SSD al conector",
+            "Atornillar el SSD de 7 mm directamente al soporte"
+          ],
+          [
+            "Bahía sin tornillos (sujeción por tapa o gomas)",
+            "Sí",
+            "Sin grosor extra el SSD puede moverse al transportar el portátil",
+            "Pegar marco espaciador de 2,5 mm en la cara superior"
+          ],
+          [
+            "Carcasa externa USB de 2,5\" para HDD",
+            "Recomendable",
+            "Evita que el SSD baile dentro y fuerce el conector SATA interno",
+            "Usar espaciador o tira fina de espuma EVA en la tapa"
+          ],
+          [
+            "Consola PS3 / PS4 o PC de escritorio",
+            "No",
+            "Usan bandeja con tornillos que fijan el disco desde abajo/lados",
+            "Atornillar directamente sin añadir suplementos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-seguras-sin-espaciador",
+      "heading": "Qué Hacer si tu SSD No Trae Espaciador y Tu Bahía Tiene Holgura",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día casi ningún fabricante (salvo excepciones como Crucial en la serie MX500) incluye el marco de plástico de 2,5 mm en la caja para ahorrar costes y residuos. Si abres tu portátil viejo o una carcasa externa antigua y notas que el SSD queda suelto tras conectarlo, no cierres el equipo dejando peso sobre el conector SATA.",
+        "La solución más limpia es comprar un espaciador de plástico adhesivo de 7 mm a 9,5 mm (cuestan apenas 3 euros/dólares) o pegar dos pequeñas tiras de goma EVA o cinta de espuma de doble cara de unos 2 mm de grosor en la parte superior del SSD (la cara de la etiqueta). Evita usar cartón grueso sin fijar o materiales conductores como papel de aluminio; un suplemento ligero de espuma mantiene la presión justa contra la tapa sin generar calor ni cortocircuitos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo un espaciador sobre el SSD se calentará más?",
+      "answer": "No de forma problemática en un SSD SATA. A diferencia de los NVMe PCIe 4.0 de alta velocidad, los SSD SATA de 2,5 pulgadas consumen apenas entre 2 y 3 vatios bajo carga máxima y rara vez superan los 45–50 °C. Un marco de plástico hueco en los bordes no afecta a su ventilación."
+    },
+    {
+      "question": "¿Puedo poner un SSD de 7 mm en un Caddy adaptador de lector de DVD de 9,5 mm?",
+      "answer": "Sí, sin problema. La gran mayoría de los Caddys de 9,5 mm y 12,7 mm cuentan con cuatro tornillos laterales o una pestaña trasera que inmoviliza el SSD de 7 mm por la base. Si el Caddy no trae tornillos, incluye habitualmente unas almohadillas de goma para evitar holguras."
+    },
+    {
+      "question": "¿Cómo sé si el disco duro actual de mi portátil es de 7 mm o de 9,5 mm sin medirlo?",
+      "answer": "Puedes buscar el número de modelo exacto que aparece en el Administrador de Tareas de Windows dentro de la web del fabricante. Por ejemplo, muchos HDD de 500 GB antiguos (como los Seagate Momentus o WD Blue clásicos) eran de 9,5 mm, mientras que los modelos Slim posteriores pasaron a 7 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

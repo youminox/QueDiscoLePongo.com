@@ -1,0 +1,261 @@
+{
+  "id": 275,
+  "slug": "mejores-discos-duros-empresariales-exos-ultrastar-plex",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Mejores Discos Duros Empresariales (Exos y Ultrastar) para Plex y Servidores",
+  "metaDescription": "Máxima relación precio/TB en capacidades de 12 TB a 22 TB con helio y 5 años de garantía: Seagate Exos X18/X20, WD Ultrastar y Toshiba MG.",
+  "primaryKeyword": "mejores discos duros empresariales exos ultrastar",
+  "secondaryKeywords": [
+    "mejores discos duros empresariales exos ultrastar espana",
+    "mejores discos duros empresariales exos ultrastar latinoamerica",
+    "comparativa mejores discos duros empresariales amazon"
+  ],
+  "amazonBrandsModels": [
+    "Seagate Exos X18",
+    "Seagate Exos X20",
+    "WD Ultrastar DC HC550",
+    "Toshiba MG09"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3,5\" Empresarial (Sellado con Helio)",
+    "interfaceBus": "SATA III 6 Gbps (7.200 RPM · CMR)",
+    "compatibleSystems": "Servidores Plex, NAS Synology/QNAP, TrueNAS, Unraid, PC Torre",
+    "keyAlert": "Los modelos empresariales son más ruidosos que los NAS domésticos y algunos Ultrastar requieren cuidado con el pin 3 de alimentación SATA (PWDIS)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "13 min de lectura",
+  "wordCount": 2532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas el menor coste por terabyte en capacidades de 14 TB a 20 TB para un servidor Plex, TrueNAS o Unraid, el Seagate Exos X18 de 16 TB o 18 TB suele liderar en relación precio/TB y compatibilidad directa sin problemas de pines de corriente. Si priorizas la menor tasa de fallos documentada en centros de datos, el WD Ultrastar DC HC550 y el Toshiba MG09 son alternativas sobresalientes con 5 años de garantía.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores discos duros empresariales de helio en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidades clave",
+      "Velocidad / Caché",
+      "Carga anual / MTBF",
+      "Ruido aprox.",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Seagate Exos X18",
+        "10 TB – 18 TB (CMR)",
+        "7.200 RPM · 256 MB · ~270 MB/s",
+        "550 TB/año · 2,5M h",
+        "28 / 30 dBA",
+        "260 € – 340 €"
+      ],
+      [
+        "Seagate Exos X20",
+        "18 TB – 20 TB (CMR)",
+        "7.200 RPM · 256 MB · ~285 MB/s",
+        "550 TB/año · 2,5M h",
+        "28 / 32 dBA",
+        "320 € – 410 €"
+      ],
+      [
+        "WD Ultrastar DC HC550",
+        "16 TB – 18 TB (CMR)",
+        "7.200 RPM · 512 MB · ~269 MB/s",
+        "550 TB/año · 2,5M h",
+        "20 / 36 dBA",
+        "290 € – 370 €"
+      ],
+      [
+        "Toshiba MG09",
+        "12 TB – 18 TB (FC-MAMR CMR)",
+        "7.200 RPM · 512 MB · ~281 MB/s",
+        "550 TB/año · 2,5M h",
+        "20 / 34 dBA",
+        "255 € – 335 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Seagate Exos X18 (16 TB / 18 TB)",
+      "badge": "Mejor Precio por TB",
+      "bestFor": "Servidores Plex domésticos, Unraid y cajas NAS donde prima maximizar terabytes por euro o dólar",
+      "interfaceSpec": "SATA III 6 Gbps · 3,5\" · CMR con Helio",
+      "speedReadWrite": "270 MB/s sostenidos (7.200 RPM)",
+      "priceRange": "260 € – 340 € / USD",
+      "keySpecs": [
+        "Grabación magnética convencional (CMR) pura de 9 platos sellados con helio",
+        "Carga nominal de 550 TB/año y MTBF de 2,5 millones de horas",
+        "256 MB de caché DRAM con sensores de vibración rotacional (RV) integrados"
+      ],
+      "pros": [
+        "Suele ofrecer el precio por terabyte más bajo entre discos de 16 TB y 18 TB",
+        "No sufre incompatibilidad del pin 3 de alimentación SATA (PWDIS) en fuentes antiguas",
+        "Excelente rendimiento secuencial sostenido para múltiples streams 4K en Plex"
+      ],
+      "cons": [
+        "Los clics del actuador durante búsquedas intensas son claramente audibles en un dormitorio",
+        "Algunas unidades OEM de terceros en Amazon no incluyen garantía directa del fabricante"
+      ],
+      "analysis": "El Seagate Exos X18 se ha convertido en el estándar de facto entre quienes montan bibliotecas masivas de Plex, Jellyfin o arreglos ZFS en casa. A diferencia de los discos NAS domésticos de gama media como los IronWolf de 5.400 RPM, el X18 está diseñado para operar 24/7 en racks de centros de datos con un límite de carga de 550 TB anuales, diez veces más que un disco de escritorio y el triple que un disco NAS básico. En pruebas reales de transferencia secuencial mantiene entre 260 y 270 MB/s en la zona exterior del plato, lo que permite reconstrucciones de RAID o paridad mucho más rápidas. Otra ventaja práctica frente a ciertos modelos de WD es que las versiones SATA estándar del Exos X18 funcionan sin necesidad de tapar el pin 3 del conector de corriente en fuentes de alimentación antiguas o adaptadores Molex-SATA. Su único peaje es acústico: a 7.200 RPM con cabezales empresariales agresivos, se escucha trabajar cuando está en el salón.",
+      "queryES": "Seagate Exos X18 16TB 18TB SATA",
+      "queryUS": "Seagate Exos X18 16TB 18TB Enterprise HDD"
+    },
+    {
+      "name": "WD Ultrastar DC HC550 (16 TB / 18 TB)",
+      "badge": "Máxima Fiabilidad Histórica",
+      "bestFor": "Arrays RAID críticos, servidores TrueNAS ZFS y usuarios que buscan tasas mínimas de fallo",
+      "interfaceSpec": "SATA III 6 Gbps · 3,5\" · EAMR CMR con Helio",
+      "speedReadWrite": "269 MB/s sostenidos (7.200 RPM)",
+      "priceRange": "290 € – 370 € / USD",
+      "keySpecs": [
+        "Tecnología EAMR (Energy-Assisted Magnetic Recording) y actuador de doble etapa TSA",
+        "512 MB de caché DRAM y carga de trabajo de 550 TB/año",
+        "Consumo muy contenido en reposo (~5,6 W) gracias al sellado con helio"
+      ],
+      "pros": [
+        "Tasas anualizadas de fallo (AFR) excepcionalmente bajas según reportes de Backblaze",
+        "Caché de 512 MB que suaviza lecturas concurrentes de metadatos y carátulas",
+        "Construcción heredada de la división HGST, referente en entornos corporativos"
+      ],
+      "cons": [
+        "Algunas variantes OEM incorporan Power Disable (PWDIS) en el pin 3 SATA",
+        "Golpeteo de cabezales notable (36 dBA en búsqueda) si no se aísla con gomas"
+      ],
+      "analysis": "El WD Ultrastar DC HC550 recoge el legado directo de HGST y es uno de los discos duros más respetados en granjas de almacenamiento como Backblaze. Frente a gamas domésticas como WD Red Pro, el HC550 suele costar lo mismo o incluso menos en capacidades de 16 TB y 18 TB, pero ofrece el mismo hardware de centro de datos con grabación CMR asistida por energía (EAMR) y 512 MB de búfer. En servidores Plex con docenas de usuarios simultáneos o contenedores Docker leyendo pequeñas bases de datos, ese extra de caché y su actuador de triple etapa ayudan a mantener tiempos de acceso estables. Conviene revisar la etiqueta y la ficha del vendedor antes de conectarlo a una fuente de alimentación antigua: algunos números de serie del HC550 implementan la función Power Disable (PWDIS) en el pin 3 de 3,3 V del conector SATA, lo que impide que el disco gire salvo que uses un adaptador sin cable de 3,3 V o aísles dicho pin con cinta Kapton.",
+      "queryES": "WD Ultrastar DC HC550 18TB SATA",
+      "queryUS": "WD Ultrastar DC HC550 18TB SATA HDD"
+    },
+    {
+      "name": "Toshiba MG09 (16 TB / 18 TB)",
+      "badge": "Alternativa Silenciosa en Reposo",
+      "bestFor": "Quienes buscan fiabilidad empresarial con un perfil térmico y de precio muy equilibrado",
+      "interfaceSpec": "SATA III 6 Gbps · 3,5\" · FC-MAMR CMR con Helio",
+      "speedReadWrite": "268 – 281 MB/s sostenidos (7.200 RPM)",
+      "priceRange": "255 € – 335 € / USD",
+      "keySpecs": [
+        "Grabación magnética asistida por microondas (FC-MAMR) de 9 discos CMR",
+        "512 MB de caché DRAM y tecnología Persistent Write Cache",
+        "Soporte para 550 TB/año y 2,5 millones de horas de MTTF"
+      ],
+      "pros": [
+        "A menudo se encuentra entre 10 y 25 euros más barato que WD y Seagate",
+        "Excelente eficiencia térmica bajo carga continua en cajas con flujo de aire moderado",
+        "No requiere trucos con el pin 3 de alimentación en la mayoría de placas y fuentes"
+      ],
+      "cons": [
+        "Soporte y tramitación de garantía RMA directa algo menos ágil para particulares fuera de distribuidores oficiales",
+        "Nivel sonoro bajo carga de escritura aleatoria similar al de sus rivales de 7.200 RPM"
+      ],
+      "analysis": "La serie Toshiba MG09 suele pasar desapercibida frente al marketing de Seagate y Western Digital, pero en rendimiento bruto y estabilidad compite de tú a tú con ambos. Emplea tecnología FC-MAMR (grabación asistida por microondas controlada por flujo) sobre platos CMR reales, lo que le permite alcanzar los 18 TB con una densidad de pista muy estable y velocidades sostenidas que rondan los 268 a 281 MB/s. En cajas NAS compactas de cuatro u ocho bahías, los MG09 destacan por mantenerse uno o dos grados más frescos que otros discos de 7.200 RPM gracias a una gestión energética muy afinada. Además, su caché de escritura persistente protege los datos en tránsito frente a cortes eléctricos imprevistos si se combina con un SAI. Es una compra inteligente cuando el Exos X18 o el Ultrastar suben de precio en Amazon.",
+      "queryES": "Toshiba MG09 18TB SATA disco duro",
+      "queryUS": "Toshiba MG09 18TB Enterprise HDD"
+    },
+    {
+      "name": "Seagate Exos X20 (18 TB / 20 TB)",
+      "badge": "Máxima Densidad por Bahía",
+      "bestFor": "NAS con pocas bahías libres donde necesitas exprimir cada ranura hasta 20 TB",
+      "interfaceSpec": "SATA III 6 Gbps · 3,5\" · CMR con Helio",
+      "speedReadWrite": "285 MB/s sostenidos (7.200 RPM)",
+      "priceRange": "320 € – 410 € / USD",
+      "keySpecs": [
+        "Hasta 20 TB en 10 platos sellados con helio y tecnología TDMR",
+        "285 MB/s de transferencia secuencial máxima sostenida",
+        "Garantía estándar de 5 años en unidades retail y carga de 550 TB/año"
+      ],
+      "pros": [
+        "El más rápido del grupo en lecturas y copias secuenciales de grandes archivos MKV",
+        "Permite escalar capacidad en NAS de 2 o 4 bahías sin comprar un chasis nuevo",
+        "Compatibilidad probada con Synology, QNAP, TrueNAS y controladoras HBA LSI"
+      ],
+      "cons": [
+        "Coste por terabyte ligeramente superior al del Exos X18 de 16 TB",
+        "Vibra algo más que modelos de menos platos si la bandeja del NAS es de plástico fino"
+      ],
+      "analysis": "Cuando tu servidor NAS o caja ITX ya tiene casi todas las bahías ocupadas, pasar de 16 TB a 20 TB por ranura evita el gasto de comprar una unidad de expansión o migrar a una torre más grande. El Seagate Exos X20 introduce diez platos en el mismo chasis de 3,5 pulgadas sellado con helio y eleva la velocidad secuencial sostenida hasta unos 285 MB/s. En un servidor Plex o de copias de seguridad, eso se traduce en transferencias locales que saturan sin esfuerzo enlaces de red de 2,5 GbE con un solo disco. Su comportamiento térmico se mantiene en torno a 36–42 °C con un ventilador frontal suave, aunque conviene atornillarlo firmemente con arandelas de goma para amortiguar la resonancia propia de diez platos girando a 7.200 RPM.",
+      "queryES": "Seagate Exos X20 20TB SATA",
+      "queryUS": "Seagate Exos X20 20TB Enterprise HDD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-discos-empresariales-superan-nas-domesticos",
+      "heading": "Por qué un disco empresarial suele ser mejor compra que un disco NAS doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios que montan un servidor Plex o un NAS doméstico dan por hecho que deben comprar gamas etiquetadas como NAS, como WD Red Plus o Seagate IronWolf. Sin embargo, al superar la barrera de los 12 TB, la economía de escala cambia por completo: las líneas empresariales de centro de datos (Exos, Ultrastar y Toshiba MG) se fabrican en volúmenes masivos y con frecuencia cuestan entre un 15 % y un 30 % menos por terabyte en Amazon.",
+        "Más allá del precio, la diferencia técnica es contundente. Un disco NAS de entrada suele certificar cargas de 180 TB al año y garantías de 3 años, mientras que un Exos o un Ultrastar está validado para 550 TB anuales, funcionamiento continuo al 100 % del ciclo de trabajo, sensores avanzados de vibración rotacional para chasis densos y 5 años de garantía oficial en unidades retail."
+      ],
+      "bullets": [
+        "Todos los modelos analizados aquí usan grabación CMR pura, evitando las caídas de rendimiento de los discos SMR en RAID.",
+        "El sellado con helio reduce la fricción interna del aire, bajando el consumo eléctrico a unos 5–6 W en reposo y unos 8–9 W en lectura.",
+        "Incluyen controles de recuperación de errores limitados en tiempo (TLER / ERC), imprescindibles para que una controladora RAID o ZFS no expulse el disco del array."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Un servidor Plex dedicado a reproducción multimedia pasa el 90 % de su tiempo leyendo archivos grandes de forma secuencial. Incluso una unidad de 5.400 RPM sobra para varios streams 4K, pero los 7.200 RPM de un Exos o Ultrastar recortan horas enteras al reconstruir un RAID degradado."
+      }
+    },
+    {
+      "id": "ruido-vibraciones-y-pin-3-pwdis",
+      "heading": "Ruido, vibraciones y el famoso problema del pin 3 (PWDIS)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de llenar tu PC de escritorio o tu NAS doméstico con discos empresariales, debes asumir dos compromisos reales. El primero es el ruido: los Exos y Ultrastar no están pensados para estar junto al monitor en un estudio silencioso. El giro a 7.200 RPM genera un zumbido grave constante y el movimiento del actuador produce golpeteos secos cada pocos segundos cuando el sistema indexa archivos o escanea metadatos.",
+        "El segundo aspecto técnico afecta sobre todo a algunas variantes del WD Ultrastar DC HC550: la especificación SATA 3.3 incluye la función Power Disable (PWDIS) en el pin 3 del conector de alimentación. Si conectas un disco con PWDIS a una fuente de alimentación ATX antigua que suministra 3,3 V fijos por ese pin, el disco interpreta la señal como una orden de apagado permanente y ni siquiera arranca el motor."
+      ],
+      "bullets": [
+        "Solución rápida al PWDIS: usar un adaptador Molex a SATA de buena calidad (que solo lleva 5 V y 12 V, sin cable naranja de 3,3 V) o cubrir los pines 1-3 con una tira estrecha de cinta Kapton aislante.",
+        "En backplanes modernos de servidores, cajas Synology/QNAP actuales o fuentes ATX recientes sin línea de 3,3 V en los conectores SATA, el disco arranca con total normalidad.",
+        "Para reducir vibraciones en torres de PC económicas, utiliza siempre tornillos con arandelas de silicona y deja al menos una bahía libre entre discos si no hay flujo de aire directo."
+      ]
+    },
+    {
+      "id": "oem-vs-retail-garantia-amazon",
+      "heading": "Cómo evitar unidades OEM sin garantía oficial al comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar discos Seagate Exos, WD Ultrastar o Toshiba MG en Amazon España o Estados Unidos, es habitual encontrar precios muy tentadores vendidos por terceros en bolsas antiestáticas sin caja comercial. Muchas de estas unidades son discos OEM extraídos de lotes para integradores de servidores o equipos reacondicionados con los valores SMART borrados.",
+        "El problema de un disco OEM puro es que, al introducir el número de serie en la web de garantía de Seagate o Western Digital, el sistema indica que debes tramitar la garantía a través del integrador original y no directamente con la marca. Si compras a un vendedor externo desconocido y falla a los dos años, podrías quedarte sin cobertura."
+      ],
+      "bullets": [
+        "Prioriza productos vendidos y enviados directamente por Amazon o distribuidores autorizados de la marca.",
+        "Nada más recibir el disco, introduce su número de serie en la herramienta oficial de verificación de garantía del fabricante.",
+        "Ejecuta siempre una lectura de valores SMART y un test de superficie completo durante la ventana de devolución de 30 días para descartar daños por golpes en el transporte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu disco duro empresarial según tu servidor",
+    "paragraphs": [
+      "La elección entre Seagate Exos, WD Ultrastar y Toshiba MG rara vez se decide por diferencias de velocidad, ya que todos rinden entre 265 y 285 MB/s secuenciales y saturan sin problemas una red doméstica Gigabit o 2,5 GbE. El criterio decisivo debe ser el precio por terabyte en el momento de la compra, la capacidad que necesitas por bahía y la compatibilidad física de tu equipo.",
+      "Si estás montando un servidor Plex en un PC torre o en Unraid y quieres el mejor equilibrio de coste, apunta a capacidades de 16 TB o 18 TB en el Seagate Exos X18 o el Toshiba MG09, donde el precio por terabyte suele tocar suelo. Si utilizas un NAS compacto de dos o cuatro bahías y no quieres quedarte corto en un año, el salto al Seagate Exos X20 de 20 TB te dará un margen enorme sin cambiar de chasis. Por último, si tu prioridad absoluta es la reputación de fiabilidad en arreglos ZFS exigentes y no te importa comprobar si tu fuente entrega 3,3 V en el conector SATA, el WD Ultrastar DC HC550 sigue siendo una apuesta maestra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los discos Seagate Exos o WD Ultrastar en un NAS Synology o QNAP?",
+      "answer": "Sí, funcionan perfectamente a nivel eléctrico y de protocolo SATA en prácticamente cualquier NAS Synology, QNAP, Asustor o Terramaster. Aunque algunos modelos no figuren en las listas oficiales más recientes de Synology (que priorizan sus propios discos de marca), solo mostrarán un aviso informativo no bloqueante y operarán con total normalidad en RAID o SHR."
+    },
+    {
+      "question": "¿Cuánta diferencia de ruido hay frente a un WD Red Plus o IronWolf?",
+      "answer": "La diferencia es apreciable en habitaciones silenciosas. Un WD Red Plus de 5.400 RPM apenas se oye a un metro, mientras que un Exos o Ultrastar de 7.200 RPM produce un murmullo continuo y clics secos al buscar datos. Si el servidor estará en un armario, garaje o pasillo, no molesta; junto al escritorio puede resultar incómodo."
+    },
+    {
+      "question": "¿Necesito refrigeración especial para discos de helio de 16 TB a 20 TB?",
+      "answer": "No necesitas refrigeración extrema, pero sí un flujo de aire suave y constante. Aunque el helio reduce el calor frente a discos de aire de 7.200 RPM, siguen disipando entre 7 y 9 W bajo carga. Un ventilador frontal de bajas revoluciones mantiene los discos entre 34 °C y 42 °C, muy por debajo del límite recomendado de 55–60 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "diferencia-discos-duros-cmr-y-smr-nas-raid",
+    "como-saber-si-disco-duro-wd-seagate-toshiba-es-cmr-o-smr"
+  ]
+}

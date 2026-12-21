@@ -1,0 +1,177 @@
+{
+  "id": 82,
+  "slug": "como-cambiar-ssd-2230-steam-deck-lcd-oled",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Cambiar el SSD M.2 2230 de Steam Deck LCD y OLED Paso a Paso",
+  "metaDescription": "Activar modo Battery Storage en BIOS, retirar la tarjeta microSD antes de abrir, reutilizar la funda ESD y reinstalar SteamOS desde USB.",
+  "primaryKeyword": "como cambiar ssd steam deck paso a paso",
+  "secondaryKeywords": [
+    "como cambiar ssd steam deck paso a paso paso a paso",
+    "como cambiar ssd steam deck paso a paso espana latinoamerica",
+    "guia como cambiar ssd steam"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770M",
+    "iFixit Essential Electronics Toolkit"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2230 (una sola cara)",
+    "interfaceBus": "PCIe 3.0 x4 NVMe (admite Gen4 retrocompatible)",
+    "compatibleSystems": "Steam Deck LCD (64/256/512 GB) y Steam Deck OLED",
+    "keyAlert": "Retira la tarjeta microSD ANTES de abrir la carcasa o la partirás por la mitad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar el SSD de la Steam Deck LCD u OLED lleva unos 20 minutos: primero activa el Battery Storage Mode en la BIOS y retira la tarjeta microSD; después abre los ocho tornillos traseros, levanta el escudo metálico, intercambia el SSD M.2 2230 reutilizando su funda térmica/ESD y reinstala SteamOS desde un pendrive USB-C.",
+  "products": [
+    {
+      "name": "WD_BLACK SN770M",
+      "badge": "SSD 2230 Recomendado",
+      "bestFor": "Ampliar Steam Deck LCD u OLED a 1 TB o 2 TB con máxima fiabilidad",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2230)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "85 € – 175 € / USD",
+      "keySpecs": [
+        "Formato exacto M.2 2230 single-sided",
+        "Controladora sin DRAM de bajo consumo con HMB",
+        "Memoria NAND TLC de alta durabilidad (hasta 600 TBW)"
+      ],
+      "pros": [
+        "Encaja dentro de la funda protectora original sin forzar el escudo",
+        "Compatible tanto con la Steam Deck LCD como con el modelo OLED",
+        "Garantía oficial de 5 años en España y América"
+      ],
+      "cons": [
+        "La Steam Deck limita el bus a PCIe 3.0 (~3.500 MB/s), aunque el disco es Gen4",
+        "Precio superior al de un SSD 2280 convencional"
+      ],
+      "analysis": "El WD_BLACK SN770M de 1 TB o 2 TB es la opción más segura para actualizar cualquier Steam Deck. Aunque la consola opera internamente a PCIe 3.0 x4, la eficiencia energética y la memoria TLC de una sola cara del SN770M evitan picos de calor sobre el chip Wi-Fi cercano y permiten reutilizar sin dificultad la funda metálica antiestática de serie.",
+      "queryES": "WD BLACK SN770M 1TB 2230",
+      "queryUS": "WD_BLACK SN770M 1TB 2230"
+    },
+    {
+      "name": "iFixit Essential Electronics Toolkit",
+      "badge": "Kit de Apertura Seguro",
+      "bestFor": "Evitar pasar de rosca los tornillos traseros de la Steam Deck",
+      "interfaceSpec": "Puntas de precisión PH0 / PH1 / T6 + púas de apertura",
+      "speedReadWrite": "Herramienta manual",
+      "priceRange": "29 € – 35 € / USD",
+      "keySpecs": [
+        "Puntas magnetizadas de acero S2 de ajuste exacto",
+        "Incluye ventosa, pinzas anguladas y púas plásticas",
+        "Estuche rígido con bandeja magnética para tornillos"
+      ],
+      "pros": [
+        "Evita redondear los tornillos autorroscantes de la Steam Deck LCD",
+        "Púas de plástico blando que no marcan los bordes de la carcasa",
+        "Pinzas de precisión ideales para desconectar el cable de la batería"
+      ],
+      "cons": [
+        "Coste superior a un destornillador genérico de ferretería"
+      ],
+      "analysis": "Uno de los problemas más habituales al abrir una Steam Deck es dañar las cabezas de los tornillos traseros por usar un destornillador barato mal calibrado. El kit de iFixit incluye las puntas exactas (Phillips #0/#1 para LCD y Torx T6 para la OLED) junto con púas plásticas para liberar las pestañas sin arañar el chasis.",
+      "queryES": "iFixit Essential Electronics Toolkit",
+      "queryUS": "iFixit Essential Electronics Toolkit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-diferencias-lcd-vs-oled",
+      "heading": "Preparación previa: Battery Storage Mode, microSD y diferencias LCD vs OLED",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo tornillo, debes preparar la consola para evitar cortocircuitos o daños físicos irreversibles. Descarga la batería por debajo del 25 % si es posible, apaga la Steam Deck por completo (no la dejes en suspensión) y entra en la BIOS manteniendo pulsado el botón de subir volumen (+) mientras presionas encendido. Dentro de Setup Utility > Power, selecciona 'Battery Storage Mode' y confirma: la consola se apagará y no volverá a encender hasta que conectes el cargador al terminar.",
+        "El segundo paso obligatorio consiste en expulsar la tarjeta microSD de la ranura inferior. Cientos de usuarios olvidan retirarla y, al hacer palanca para separar la tapa trasera, parten la tarjeta por la mitad dejando el fragmento atascado dentro del lector. Además, ten en cuenta qué tornillos lleva tu modelo antes de empezar."
+      ],
+      "table": {
+        "caption": "Diferencias clave al abrir Steam Deck LCD frente a Steam Deck OLED",
+        "headers": [
+          "Característica",
+          "Steam Deck LCD",
+          "Steam Deck OLED"
+        ],
+        "rows": [
+          [
+            "Tornillos de la carcasa trasera",
+            "8 tornillos Phillips #1 / #0 (autorroscantes en plástico)",
+            "8 tornillos Torx T6 (roscan en insertos metálicos)"
+          ],
+          [
+            "Escudo térmico (EMI Shield)",
+            "Lámina metálica con 3 tornillos y cinta aluminio",
+            "Lámina negra con 2 tornillos; más fácil de retirar"
+          ],
+          [
+            "Cable de la batería",
+            "Pestaña con tirador transparente sin cinta extra",
+            "Misma ubicación; acceso más despejado"
+          ],
+          [
+            "Tipo de SSD compatible",
+            "M.2 2230 NVMe single-sided",
+            "M.2 2230 NVMe single-sided"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "apertura-e-intercambio-del-ssd",
+      "heading": "Apertura de la carcasa e intercambio del SSD M.2 2230",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la consola boca abajo sobre una superficie suave para proteger los joysticks. Retira los ocho tornillos traseros (los cuatro exteriores son más largos que los cuatro interiores; ordénalos aparte para no confundirlos al montar). Inserta una púa de plástico por la zona superior junto al gatillo R1/L1 y deslízala suavemente por todo el perímetro hasta soltar los clips.",
+        "Una vez retirada la tapa, localiza el escudo metálico en el centro. En la Steam Deck LCD debes despegar con cuidado el pequeño trozo de cinta plateada que oculta uno de los tornillos del escudo; en la OLED basta con quitar sus dos tornillos. Con el escudo fuera, desconecta con unas pinzas plásticas el conector de la batería tirando horizontalmente de su pestaña para trabajar con total seguridad."
+      ],
+      "bullets": [
+        "Desatornilla el SSD original M.2 2230 y retíralo en ángulo de 20 grados.",
+        "Desliza con delicadeza la funda protectora metálica (ESD/térmica) del disco antiguo y colócala en el nuevo SSD.",
+        "Si la funda queda muy justa en un SSD nuevo, no la fuerces hasta rasgarla; puedes abrirla ligeramente por la unión y cerrarla con cinta Kapton.",
+        "Inserta el nuevo SSD 2230, atorníllalo firme pero sin pasarte, reconecta la batería, reinstala el escudo y cierra la tapa trasera."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En la Steam Deck LCD, al volver a colocar los tornillos autorroscantes en el plástico, gíralos primero media vuelta en sentido contrario hasta notar un pequeño clic; así aprovecharás la rosca original sin debilitar el chasis."
+      }
+    },
+    {
+      "id": "reinstalacion-de-steamos-desde-usb",
+      "heading": "Cómo reinstalar SteamOS desde un pendrive USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Con la consola cerrada, conecta el cargador oficial para sacar la batería del modo almacenamiento. Necesitarás un pendrive USB de al menos 8 GB (y un adaptador USB-A a USB-C si no es nativo) en el que hayas grabado previamente la imagen oficial de recuperación de SteamOS usando Rufus (Windows) o BalenaEtcher (macOS/Linux).",
+        "Conecta el pendrive al puerto USB-C superior de la Steam Deck, mantén pulsado el botón de bajar volumen (-) y presiona el botón de encendido hasta escuchar el pitido del Boot Manager. Selecciona el pendrive en la lista (EFI USB Device). Tras un par de minutos cargando el entorno de escritorio temporal, haz doble clic en el icono 'Re-image Steam Deck', confirma y espera unos 10 minutos a que se complete la instalación limpia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo la garantía de Valve si cambio el SSD de la Steam Deck?",
+      "answer": "En la Unión Europea y Estados Unidos, abrir el equipo y sustituir el SSD no anula automáticamente la garantía del resto del hardware, salvo que provoques un daño físico directo durante el proceso (como romper el conector de la batería o pasar un tornillo). Conserva el SSD original por si alguna vez debes tramitar un RMA."
+    },
+    {
+      "question": "¿Puedo clonar mi SSD antiguo para no volver a descargar los juegos?",
+      "answer": "Sí. Si dispones de una carcasa externa M.2 NVMe a USB-C, puedes conectar el nuevo SSD fuera de la consola, arrancar la Steam Deck en modo escritorio o usar Clonezilla desde USB para clonar todas las particiones exactamente igual y expandir la partición /home al nuevo tamaño."
+    },
+    {
+      "question": "¿Afecta a la batería poner un SSD PCIe 4.0 en la Steam Deck?",
+      "answer": "El impacto en autonomía es mínimo (apenas unos minutos de diferencia), especialmente en modelos modernos optimizados como el WD_BLACK SN770M o el Sabrent Rocket 2230, ya que el controlador de la consola limita el enlace a PCIe 3.0 x4 y reduce su consumo pico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": 251,
+  "slug": "mejores-ssd-m2-pcie-3-0-placas-sin-gen4",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD M.2 PCIe 3.0 para Placas y Laptops sin Gen4",
+  "metaDescription": "Qué NVMe comprar hoy para exprimir los 3.500 MB/s de una placa PCIe 3.0 sin malgastar dinero: Samsung 970 EVO Plus, WD SN580, Lexar NM620 y Crucial P3.",
+  "primaryKeyword": "mejores ssd m2 pcie 3 0",
+  "secondaryKeywords": [
+    "mejores ssd m2 pcie 3 0 espana",
+    "mejores ssd m2 pcie 3 0 latinoamerica",
+    "comparativa mejores ssd m2 pcie amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 970 EVO Plus",
+    "WD Blue SN580",
+    "Lexar NM620",
+    "Crucial P3"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una cara / single-sided)",
+    "interfaceBus": "PCIe 3.0 x4 NVMe (y Gen4 retrocompatible)",
+    "compatibleSystems": "Placas B450/B360/H410, portátiles Intel 8ª-10ª gen y Ryzen 3000/4000",
+    "keyAlert": "El bus PCIe 3.0 x4 limita la velocidad secuencial real a ~3.500 MB/s aunque instales un SSD Gen4"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 2047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para exprimir una ranura M.2 PCIe 3.0 sin pagar de más, el WD Blue SN580 es hoy la compra más inteligente: aunque es PCIe 4.0, cuesta menos que muchos Gen3 antiguos, satura los 3.500 MB/s del bus y usa memoria TLC de alta durabilidad. Si buscas caché DRAM física para edición pesada o servidor doméstico, el Samsung 970 EVO Plus sigue siendo la referencia clásica.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD M.2 NVMe para plataformas PCIe 3.0",
+    "headers": [
+      "Modelo",
+      "Interfaz / Caché",
+      "Memoria NAND",
+      "Lectura / Escritura máx.",
+      "TBW (1 TB)"
+    ],
+    "rows": [
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4 (retrocompat. 3.0) / HMB",
+        "BiCS5 TLC 112 capas",
+        "4.150 / 4.150 MB/s (3.500 en Gen3)",
+        "600 TBW"
+      ],
+      [
+        "Samsung 970 EVO Plus",
+        "PCIe 3.0 x4 / DRAM LPDDR4",
+        "V-NAND TLC 92/96 capas",
+        "3.500 / 3.300 MB/s",
+        "600 TBW"
+      ],
+      [
+        "Lexar NM620",
+        "PCIe 3.0 x4 / HMB",
+        "3D TLC",
+        "3.500 / 3.000 MB/s",
+        "500 TBW"
+      ],
+      [
+        "Crucial P3",
+        "PCIe 3.0 x4 / HMB",
+        "Micron QLC 176 capas",
+        "3.500 / 3.000 MB/s",
+        "220 TBW"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes quieren saturar PCIe 3.0 con memoria TLC moderna al menor precio posible",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (retrocompatible PCIe 3.0 x4)",
+      "speedReadWrite": "4.150 / 4.150 MB/s (~3.500 MB/s en Gen3)",
+      "priceRange": "62 € – 105 € / USD",
+      "keySpecs": [
+        "Controladora Western Digital Polaris 3 sin DRAM con nCache 4.0 y HMB",
+        "Memoria NAND 3D TLC BiCS5 de 112 capas en formato de una cara",
+        "600 TBW en 1 TB, 900 TBW en 2 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura por completo el techo real de 3.500 MB/s de cualquier placa PCIe 3.0",
+        "Consumo muy bajo y temperaturas contenidas en portátiles sin disipador",
+        "Si actualizas placa base en el futuro, ya dispones de un SSD Gen4"
+      ],
+      "cons": [
+        "Sin DRAM dedicada (recurre a HMB, aunque suficiente para gaming y oficina)",
+        "Cae a ~600-800 MB/s tras agotar la caché SLC en copias continuas de cientos de gigas"
+      ],
+      "analysis": "Aunque nació como unidad PCIe 4.0 de entrada, el WD Blue SN580 se ha convertido en el rey práctico para placas PCIe 3.0 porque los fabricantes han dejado de producir obleas antiguas y muchos Gen3 veteranos subieron de precio por escasez de stock. Al pincharlo en una placa B450, Z390 o en un portátil de hace cuatro años, negocia automáticamente el enlace PCIe 3.0 x4 y entrega en torno a 3.500 MB/s sostenidos tanto en lectura como en escritura mientras dura su amplia caché nCache 4.0. Además, su diseño de una sola cara evita problemas de altura en laptops ultradelgados y mantiene temperaturas muy moderadas bajo carga.",
+      "queryES": "WD Blue SN580 SSD NVMe M.2",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    },
+    {
+      "name": "Samsung 970 EVO Plus",
+      "badge": "Mejor con Caché DRAM",
+      "bestFor": "Estaciones de trabajo PCIe 3.0, edición de vídeo y uso intensivo de escrituras",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.3",
+      "speedReadWrite": "3.500 / 3.300 MB/s",
+      "priceRange": "85 € – 145 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Phoenix (o Elpis en lotes recientes) con 1 GB DRAM por TB",
+        "Memoria Samsung V-NAND 3-bit MLC (TLC)",
+        "600 TBW en 1 TB, 1.200 TBW en 2 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Caché DRAM física que mantiene la velocidad y latencia estables bajo carga pesada",
+        "Escritura sostenida tras llenar la caché SLC muy superior a modelos económicos",
+        "Software Samsung Magician completo para clonación y diagnóstico"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el SN580 o el NM620 por unidad de almacenamiento",
+        "Tiende a calentarse más en laptops compactos sin flujo de aire"
+      ],
+      "analysis": "El Samsung 970 EVO Plus es un clásico indiscutible del estándar PCIe 3.0 y sigue brillando cuando el escenario exige algo más que cargar juegos o navegar. Su principal baza frente a las alternativas sin DRAM radica en su memoria caché LPDDR4 integrada y una escritura directa sobre celdas TLC que ronda los 1.500 a 1.700 MB/s incluso después de agotar el búfer TurboWrite. Esto marca la diferencia si trabajas con proyectos de Premiere, bases de datos locales o máquinas virtuales en un equipo Gen3. Solo conviene vigilar su precio en Amazon: si cuesta mucho más que un Gen4 con DRAM, revisa primero el coste antes de comprarlo.",
+      "queryES": "Samsung 970 EVO Plus SSD NVMe",
+      "queryUS": "Samsung 970 EVO Plus NVMe SSD"
+    },
+    {
+      "name": "Lexar NM620",
+      "badge": "Mejor Económico TLC",
+      "bestFor": "Actualizaciones de presupuesto ajustado que no quieren renunciar a memoria TLC",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.4",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "55 € – 95 € / USD",
+      "keySpecs": [
+        "Controladora Innogrit IG5216 o Maxio sin DRAM con HMB",
+        "Memoria NAND 3D TLC",
+        "500 TBW en 1 TB y 5 años de garantía limitada"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a alternativas QLC del mismo rango",
+        "Buena resistencia de 500 TBW en 1 TB gracias a sus celdas TLC",
+        "Consumo reducido apto para portátiles antiguos"
+      ],
+      "cons": [
+        "Rendimiento aleatorio 4K algo por debajo de Samsung y WD",
+        "Posibles variaciones de controladora según lote de fabricación"
+      ],
+      "analysis": "El Lexar NM620 ocupa un lugar muy atractivo en el segmento económico porque mantiene memoria 3D TLC allí donde muchos rivales de precio similar recortan hacia QLC. Alcanza picos de 3.500 MB/s en lectura y hasta 3.000 MB/s en escritura dentro de su caché SLC, cifras más que sobradas para revivir un sobremesa con placa B360 o un portátil Ryzen 4000 con disco lento. Sus 500 TBW en la variante de 1 TB doblan con creces la resistencia declarada del Crucial P3, convirtiéndolo en una opción sensata si el presupuesto manda pero buscas fiabilidad a medio plazo.",
+      "queryES": "Lexar NM620 SSD NVMe M.2",
+      "queryUS": "Lexar NM620 NVMe SSD"
+    },
+    {
+      "name": "Crucial P3",
+      "badge": "Almacenamiento Secundario Barato",
+      "bestFor": "Segundo SSD para biblioteca de juegos, archivos multimedia y lectura frecuente",
+      "interfaceSpec": "PCIe 3.0 x4 NVMe 1.4",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "52 € – 92 € / USD",
+      "keySpecs": [
+        "Controladora Phison E21T sin DRAM con soporte HMB",
+        "Memoria Micron 3D QLC de 176 capas",
+        "220 TBW en 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Fácil de encontrar en ofertas agresivas en capacidades de 1 TB, 2 TB y 4 TB",
+        "Muy fresco y eficiente energéticamente en portátiles",
+        "Respaldo sólido de Micron con software Acronis incluido"
+      ],
+      "cons": [
+        "Celdas QLC con solo 220 TBW en 1 TB (menos de la mitad que un TLC)",
+        "La velocidad de escritura cae drásticamente (~100-150 MB/s) al saturar la caché SLC"
+      ],
+      "analysis": "El Crucial P3 cumple muy bien si entiendes sus límites desde el principio. Utiliza memoria QLC de 176 capas, lo que permite a Micron ofrecer capacidades de 1 TB y 2 TB a precios muy bajos, con lecturas secuenciales rápidas de hasta 3.500 MB/s para cargar niveles de juegos o abrir archivos grandes. Sin embargo, cuando copias archivos pesados de forma continua y se llena su caché SLC dinámica, la escritura sostenida cae por debajo de la de un disco duro mecánico moderno. Por ello es excelente como segunda unidad de almacenamiento o biblioteca de Steam, pero menos recomendable como disco de trabajo intenso.",
+      "queryES": "Crucial P3 SSD NVMe M.2",
+      "queryUS": "Crucial P3 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limite-real-pcie-3-0-y-retrocompatibilidad-gen4",
+      "heading": "El techo real de PCIe 3.0 x4 y por qué un Gen4 barato suele ser mejor compra",
+      "level": 2,
+      "paragraphs": [
+        "Una ranura M.2 conectada a cuatro carriles PCIe 3.0 ofrece un ancho de banda teórico de 3,94 GB/s. Tras descontar la sobrecarga del protocolo PCIe y la codificación, el límite práctico en pruebas reales como CrystalDiskMark se sitúa entre 3.400 y 3.550 MB/s. Ningún SSD del mercado, por rápido que sea en la caja, superará esa barrera física en una placa base Intel de 8ª, 9ª o 10ª generación ni en una AMD B450.",
+        "La sorpresa para muchos compradores llega al revisar precios en Amazon: los SSD exclusivamente PCIe 3.0 de gama alta han dejado de fabricarse en masa, por lo que sus últimas unidades suelen venderse caras. Como el estándar PCIe es totalmente retrocompatible, un SSD PCIe 4.0 moderno y económico como el WD Blue SN580 funciona sin adaptadores ni configuraciones extra en tu ranura Gen3, entregando el 100 % de los 3.500 MB/s permitidos por tu placa y dejándote preparado para un futuro cambio de equipo."
+      ],
+      "callout": {
+        "label": "Advertencia de Compatibilidad",
+        "text": "Antes de comprar, confirma en el manual de tu placa o portátil que la ranura M.2 soporta protocolo NVMe (PCIe) y no únicamente M.2 SATA. Los modelos de esta comparativa son NVMe y no funcionarán en ranuras exclusivas SATA."
+      }
+    },
+    {
+      "id": "tlc-vs-qlc-y-dram-vs-hmb",
+      "heading": "TLC frente a QLC y caché DRAM frente a HMB en equipos antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir un SSD para un PC o portátil que ya tiene unos años, la durabilidad y la estabilidad importan más que la cifra máxima en la etiqueta. La memoria TLC (3 bits por celda) soporta más ciclos de borrado y mantiene velocidades de escritura decentes cuando el disco supera el 70 % de ocupación. La memoria QLC (4 bits por celda), presente en modelos como el Crucial P3, reduce el coste por gigabyte, pero penaliza tanto la resistencia TBW como la velocidad tras llenar la caché rápida.",
+        "Respecto a la caché DRAM, las controladoras modernas sin DRAM compensan su ausencia mediante HMB (Host Memory Buffer), reservando entre 32 MB y 64 MB de la RAM principal del sistema para alojar el mapa de bloques. Para arrancar Windows, ofimática y videojuegos, HMB funciona casi igual que la DRAM física; solo notarás la ventaja de la DRAM dedicada en el Samsung 970 EVO Plus si mueves archivos masivos a diario o usas el SSD en un NAS o servidor casero sin soporte HMB en Linux antiguo."
+      ],
+      "bullets": [
+        "Elige TLC (WD SN580, Samsung 970 EVO Plus, Lexar NM620) si el SSD será el disco principal del sistema operativo.",
+        "Reserva los modelos QLC (Crucial P3) para almacenamiento secundario de juegos o archivos que se leen mucho y se reescriben poco.",
+        "Ten en cuenta que la tecnología HMB requiere Windows 10/11 o kernels Linux recientes; en sistemas muy antiguos o carcasas USB externas, un SSD con DRAM sufre menos caídas de rendimiento."
+      ]
+    },
+    {
+      "id": "temperaturas-y-factor-forma-en-laptops",
+      "heading": "Temperaturas y formato de una cara en portátiles y placas sin disipador",
+      "level": 2,
+      "paragraphs": [
+        "Muchas placas base PCIe 3.0 económicas y casi todos los portátiles de entre 2017 y 2021 carecen de disipador metálico para la ranura M.2. En estas condiciones, un SSD de dos caras (con chips de memoria en ambos lados del PCB) puede chocar contra componentes de la placa base del portátil o doblarse ligeramente al apretar el tornillo de fijación.",
+        "Los cuatro modelos analizados en esta guía utilizan diseño M.2 2280 de una sola cara (single-sided) en sus versiones de hasta 1 TB y 2 TB, lo que garantiza un montaje plano y seguro en cualquier ultrabook. Además, al operar limitados a velocidades PCIe 3.0, tanto el WD Blue SN580 como el Lexar NM620 generan menos calor que las unidades Gen4 de gama extrema, evitando el estrangulamiento térmico (thermal throttling) en chasis cerrados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor SSD M.2 para tu equipo PCIe 3.0",
+    "paragraphs": [
+      "Empieza definiendo el papel que cumplirá la unidad. Si va a alojar Windows, programas principales y juegos competitivos, prioriza memoria NAND TLC con al menos 500 TBW por cada terabyte: aquí el WD Blue SN580 suele ofrecer la mejor relación entre precio, frescura y rendimiento sostenido. Si el presupuesto es muy ajustado y encuentras el Lexar NM620 bastante más barato, también te dará una experiencia sólida con células TLC.",
+      "Evalúa después si necesitas caché DRAM física. Para edición de vídeo 4K, compilación pesada o clonación frecuente de máquinas virtuales, el Samsung 970 EVO Plus justifica su sobrecoste si lo encuentras en oferta. Por el contrario, si buscas simplemente ampliar un segundo puerto M.2 con 2 TB para tu biblioteca de Steam sin gastar demasiado, el Crucial P3 cumple su cometido siempre que mantengas al menos un 15 % de espacio libre para que su caché SLC dinámica no se asfixie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo instalar un SSD PCIe 4.0 como el WD Blue SN580 en una placa base PCIe 3.0?",
+      "answer": "Sí, sin ningún problema. El estándar PCIe es totalmente retrocompatible en ambos sentidos. Al instalar un SSD Gen4 en una ranura M.2 Gen3, el sistema negociará automáticamente la conexión a PCIe 3.0 x4 y el disco funcionará con total estabilidad a una velocidad máxima cercana a los 3.500 MB/s."
+    },
+    {
+      "question": "¿Notaré diferencia en juegos entre 3.500 MB/s (PCIe 3.0) y 7.000 MB/s (PCIe 4.0)?",
+      "answer": "En la gran mayoría de videojuegos actuales la diferencia en tiempos de carga es inferior a un segundo o dos. Los juegos dependen mucho más de la lectura aleatoria 4K y de la descompresión por CPU que de la velocidad secuencial máxima, por lo que un buen SSD PCIe 3.0 sigue ofreciendo una experiencia prácticamente idéntica."
+    },
+    {
+      "question": "¿Qué capacidad conviene comprar hoy para un equipo PCIe 3.0?",
+      "answer": "El punto óptimo actual es 1 TB, ya que los modelos de 500 GB cuestan proporcionalmente mucho más por gigabyte y se llenan rápido con el sistema operativo y tres o cuatro juegos actuales. Si tu equipo tiene una sola ranura M.2 y trabajas con muchos archivos, valora directamente el salto a 2 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

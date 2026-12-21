@@ -1,0 +1,195 @@
+{
+  "id": 250,
+  "slug": "archivo-paginacion-pagefile-en-ssd-nvme-o-segundo-disco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Archivo de Paginación (`pagefile.sys`): ¿Dejarlo en el SSD o Moverlo?",
+  "metaDescription": "Por qué desactivar la memoria virtual causa cierres inesperados de juegos y por qué mantenerla en tu SSD NVMe no acorta su vida útil.",
+  "primaryKeyword": "donde poner archivo paginacion pagefile ssd",
+  "secondaryKeywords": [
+    "donde poner archivo paginacion pagefile ssd paso a paso",
+    "donde poner archivo paginacion pagefile ssd espana latinoamerica",
+    "guia donde poner archivo paginacion"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD_BLACK SN770"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe / SATA 2.5\"",
+    "interfaceBus": "PCIe 4.0 x4 / PCIe 3.0 x4 / SATA III",
+    "compatibleSystems": "PC de escritorio y laptops con Windows 10 / 11",
+    "keyAlert": "Desactivar pagefile.sys provoca cierres por límite de confirmación (Commit Limit) incluso con 32 GB de RAM"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1393,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes dejar el archivo de paginación (pagefile.sys) en tu SSD NVMe principal del sistema operativo y configurado en modo automático por Windows. Moverlo a un disco duro mecánico degrada la fluidez del PC por la latencia, y desactivarlo provoca cierres inesperados en juegos y aplicaciones exigentes. El desgaste diario sobre las celdas TLC modernas es despreciable frente a su resistencia TBW.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Referencia NVMe con DRAM",
+      "bestFor": "Equipos de trabajo, edición y gaming intenso con alta demanda de E/S",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "105 € – 175 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Pascal con caché DRAM LPDDR4",
+        "Memoria V-NAND TLC de 176 capas",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Latencia aleatoria ultrabaja ideal si Windows recurre a paginación",
+        "Gestión térmica mejorada con recubrimiento de níquel"
+      ],
+      "cons": [
+        "Precio superior frente a opciones sin DRAM",
+        "Requiere placa o laptop con ranura PCIe 4.0 para su velocidad tope"
+      ],
+      "analysis": "Para usuarios que compilan código, editan vídeo en 4K o ejecutan simuladores pesados, la caché DRAM dedicada del Samsung 990 PRO mantiene tiempos de respuesta mínimos en accesos aleatorios 4K. Si el sistema necesita volcar páginas de memoria inactivas al archivo de paginación, la transición pasa prácticamente inadvertida y su resistencia de 600 TBW por cada terabyte absorbe años de uso continuo sin inmutarse.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Mejor Calidad-Precio NVMe",
+      "bestFor": "PCs gaming y portátiles Windows que buscan equilibrio entre velocidad y coste",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "72 € – 130 € / USD",
+      "keySpecs": [
+        "Controladora WD in-house sin DRAM con soporte HMB (Host Memory Buffer)",
+        "Memoria BiCS5 TLC de 112 capas",
+        "600 TBW en versión de 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Excelente rendimiento en lecturas y escrituras aleatorias para gaming",
+        "Consumo eléctrico contenido ideal para laptops"
+      ],
+      "cons": [
+        "Sin caché DRAM física (usa una fracción mínima de la RAM vía HMB)",
+        "La caché SLC puede saturarse en transferencias sostenidas muy largas"
+      ],
+      "analysis": "El WD_BLACK SN770 demuestra que no necesitas el SSD más caro del mercado para alojar Windows y el archivo de paginación con total solvencia. Al utilizar memoria TLC de buena durabilidad y aprovechar HMB para las tablas de asignación, ofrece una respuesta ágil cuando el sistema gestiona memoria virtual, manteniendo 600 TBW de resistencia en su variante de 1 TB.",
+      "queryES": "WD BLACK SN770 SSD NVMe",
+      "queryUS": "WD BLACK SN770 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-realmente-pagefile-sys",
+      "heading": "Qué hace realmente pagefile.sys y por qué desactivarlo rompe juegos",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que el archivo de paginación solo entra en juego cuando la memoria RAM física se llena al 100 %. En realidad, el gestor de memoria de Windows utiliza pagefile.sys como respaldo para toda la memoria confirmada (Commit Charge) que reservan los programas, aunque no la estén utilizando activamente en ese instante.",
+        "Muchos motores gráficos modernos, editores de vídeo y máquinas virtuales solicitan grandes bloques de memoria virtual al arrancar. Si desactivas el archivo de paginación por completo, el límite de confirmación (Commit Limit) queda restringido estrictamente a tu RAM física instalada. En cuanto los procesos acumulan reservas que rozan ese techo, Windows deniega la asignación y el juego o programa se cierra de golpe con errores de falta de memoria, incluso teniendo varios gigabytes libres en el Administrador de tareas."
+      ],
+      "bullets": [
+        "Respaldo de páginas privadas inactivas para liberar RAM física hacia caché de archivos y aplicaciones activas.",
+        "Garantía de límite de confirmación estable en títulos exigentes con Unreal Engine, Star Citizen o suites de Adobe.",
+        "Requisito obligatorio si necesitas generar volcados de memoria (crash dumps) para diagnosticar pantallazos azules (BSOD)."
+      ]
+    },
+    {
+      "id": "desgaste-ssd-nvme-mito-o-realidad",
+      "heading": "Mito del desgaste en SSD NVMe: las cifras reales de TBW",
+      "level": 2,
+      "paragraphs": [
+        "El temor a que pagefile.sys destruya un SSD proviene de la época de las primeras unidades con memoria MLC/TLC sin controladoras maduras y equipos con apenas 2 GB o 4 GB de RAM que paginaban de forma constante. Hoy en día, con 16 GB o 32 GB de memoria principal, la actividad de escritura dirigida específicamente al archivo de paginación suele representar una fracción mínima del tráfico diario del disco.",
+        "Un SSD NVMe actual de 1 TB con memoria TLC ofrece normalmente 600 TBW (terabytes escritos garantizados). Para alcanzar esa cifra en cinco años tendrías que escribir más de 328 GB cada día sin descanso. En un uso normal, la caché del navegador, las descargas de actualizaciones de juegos de 80 GB o el archivo de hibernación (hiberfil.sys) generan muchísimo más desgaste que la memoria virtual."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Si realmente quieres ahorrar escrituras innecesarias en tu SSD sin comprometer la estabilidad de Windows, desactiva la hibernación (powercfg -h off en símbolo del sistema si no la usas) antes que tocar el archivo de paginación."
+      }
+    },
+    {
+      "id": "ssd-principal-segundo-ssd-o-hdd",
+      "heading": "Comparativa de ubicaciones: SSD NVMe principal vs. segundo disco",
+      "level": 2,
+      "paragraphs": [
+        "Elegir dónde alojar pagefile.sys depende directamente de la velocidad aleatoria y la latencia del medio de almacenamiento. El archivo de paginación trabaja con bloques pequeños (4 KB) de forma aleatoria, exactamente el escenario donde los discos duros mecánicos sufren más por el movimiento físico de los cabezales.",
+        "Si dispones de un segundo SSD NVMe o SATA de buena calidad, mover allí el archivo de paginación apenas aporta una ventaja perceptible frente a dejarlo en la unidad principal del sistema, ya que las controladoras NVMe modernas gestionan colas de comandos paralelas con extrema eficiencia. En cambio, moverlo a un HDD tradicional introduce tirones evidentes en el escritorio y en juegos."
+      ],
+      "table": {
+        "caption": "Impacto según la ubicación elegida para pagefile.sys",
+        "headers": [
+          "Ubicación del pagefile.sys",
+          "Latencia aleatoria 4K",
+          "Impacto en fluidez del sistema",
+          "Veredicto técnico"
+        ],
+        "rows": [
+          [
+            "SSD NVMe principal (C:)",
+            "0,02 – 0,05 ms",
+            "Nulo; transición imperceptible en uso real",
+            "Opción recomendada por defecto"
+          ],
+          [
+            "Segundo SSD SATA 2.5\" o NVMe",
+            "0,04 – 0,15 ms",
+            "Muy bueno; útil solo si C: está casi lleno",
+            "Alternativa válida si falta espacio en C:"
+          ],
+          [
+            "Disco duro mecánico (HDD 3.5\"/2.5\")",
+            "8,0 – 15,0 ms",
+            "Microcortes, carga lenta al alternar ventanas",
+            "Evitar siempre salvo emergencia sin espacio"
+          ],
+          [
+            "Desactivado por completo",
+            "N/A",
+            "Cierres inesperados de juegos y falta de volcados",
+            "Desaconsejado incluso con 32 o 64 GB de RAM"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-configurar-archivo-paginacion-windows",
+      "heading": "Cómo verificar y configurar la memoria virtual paso a paso en Windows",
+      "level": 2,
+      "paragraphs": [
+        "En la inmensa mayoría de PCs de escritorio y portátiles modernos, dejar que Windows administre automáticamente el tamaño del archivo de paginación en la unidad C: es la decisión más equilibrada. El sistema asigna un tamaño inicial moderado (a menudo entre 1 GB y 4 GB según la RAM) y lo expande solo si alguna aplicación exige mayor límite de confirmación.",
+        "Solo conviene fijar un tamaño manual personalizado si tienes un SSD principal muy justo de capacidad (por ejemplo, una unidad de 256 GB casi al límite) y quieres evitar que Windows expanda el archivo inesperadamente, o si una aplicación profesional concreta exige un mínimo garantizado."
+      ],
+      "bullets": [
+        "Pulsa Windows + R, escribe sysdm.cpl y presiona Enter para abrir Propiedades del sistema.",
+        "Ve a la pestaña Opciones avanzadas, entra en Configuración dentro de Rendimiento y abre la pestaña Opciones avanzadas.",
+        "Haz clic en Cambiar en el apartado Memoria virtual y verifica que la casilla Administrar automáticamente el tamaño del archivo de paginación para todas las unidades esté marcada.",
+        "Si necesitas moverlo a un segundo SSD por falta de espacio en C:, desmarca la casilla automática, selecciona C: -> Sin archivo de paginación -> Establecer, y luego selecciona tu segundo SSD -> Tamaño administrado por el sistema -> Establecer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si tengo 32 GB o 64 GB de RAM, ¿puedo desactivar el archivo de paginación?",
+      "answer": "No es recomendable. Aunque tu memoria física rara vez se llene, Windows y muchos programas reservan memoria virtual por adelantado. Sin pagefile.sys el límite de confirmación coincide con tu RAM física, lo que puede provocar cierres repentinos en juegos pesados, máquinas virtuales o editores gráficos cuando la memoria confirmada alcanza ese tope."
+    },
+    {
+      "question": "¿Cuánto espacio ocupa pagefile.sys en mi SSD?",
+      "answer": "Con la administración automática activada, Windows suele mantener el archivo entre 1,5 GB y 8 GB en equipos con 16 GB o 32 GB de RAM en uso normal. Solo crecerá temporalmente si ejecutas cargas de trabajo que demanden mucha memoria virtual simultánea, reduciéndose de nuevo tras reiniciar."
+    },
+    {
+      "question": "¿Es mejor poner el pagefile en un segundo SSD NVMe que en el disco principal?",
+      "answer": "En rendimiento real no notarás diferencia apreciable porque las interfaces PCIe 3.0 y 4.0 manejan miles de operaciones simultáneas sin saturarse. Solo compensa moverlo a un segundo SSD si tu unidad principal C: tiene menos de 15 % de espacio libre y necesitas liberar gigabytes críticos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "be-quiet-mc1-pro-disipador-m2-analisis",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear"
+  ]
+}

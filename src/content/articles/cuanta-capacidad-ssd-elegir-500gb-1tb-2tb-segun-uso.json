@@ -1,0 +1,192 @@
+{
+  "id": 272,
+  "slug": "cuanta-capacidad-ssd-elegir-500gb-1tb-2tb-segun-uso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "¿500 GB, 1 TB o 2 TB? Cuánta Capacidad de SSD Necesitas Hoy",
+  "metaDescription": "Desglose real de espacio ocupado por Windows 11, Office, juegos modernos y fotografía para elegir la capacidad con mejor precio por GB.",
+  "primaryKeyword": "cuanta capacidad ssd elegir 500gb 1tb 2tb",
+  "secondaryKeywords": [
+    "cuanta capacidad ssd elegir 500gb 1tb 2tb paso a paso",
+    "cuanta capacidad ssd elegir 500gb 1tb 2tb espana latinoamerica",
+    "guia cuanta capacidad ssd elegir"
+  ],
+  "amazonBrandsModels": [
+    "Kingston NV3",
+    "Samsung 870 EVO"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe / SATA 2,5 pulgadas",
+    "interfaceBus": "PCIe 4.0 x4 NVMe / SATA III 6 Gbps",
+    "compatibleSystems": "PC, Laptops Windows, Mac y equipos antiguos",
+    "keyAlert": "Un SSD de 500 GB ofrece solo ~465 GiB reales y pierde rendimiento al superar el 80 % de llenado; 1 TB es el punto dulce actual por precio por GB."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de usuarios, 1 TB es hoy la capacidad mínima recomendable por su equilibrio entre espacio libre y precio por gigabyte. Un SSD de 500 GB (apenas 465 GiB reales) solo compensa en equipos de oficina o navegación web sin juegos pesados, mientras que 2 TB es la elección ideal si instalas varios títulos AAA actuales, editas vídeo 4K o trabajas con bibliotecas RAW.",
+  "products": [
+    {
+      "name": "Kingston NV3 PCIe 4.0 NVMe (1 TB / 2 TB)",
+      "badge": "Mejor Precio por GB (NVMe)",
+      "bestFor": "PCs y laptops modernos con ranura M.2 que buscan 1 TB o 2 TB económicos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "Hasta 6.000 / 5.000 MB/s",
+      "priceRange": "58 € – 120 € / USD",
+      "keySpecs": [
+        "Disponible en cortes de 500 GB, 1 TB, 2 TB y 4 TB",
+        "Diseño de una sola cara compatible con portátiles finos",
+        "Bajo consumo energético y buena caché SLC dinámica"
+      ],
+      "pros": [
+        "Excelente relación precio por gigabyte en las versiones de 1 TB y 2 TB",
+        "Salto de velocidad notable frente a discos PCIe 3.0 antiguos",
+        "Temperaturas contenidas para uso general y gaming"
+      ],
+      "cons": [
+        "Sin caché DRAM dedicada (usa HMB)",
+        "Algunos lotes emplean memoria QLC, con menor resistencia TBW que gamas Pro"
+      ],
+      "analysis": "El Kingston NV3 demuestra por qué comprar 500 GB ha dejado de tener sentido económico: la diferencia de precio entre la versión de 500 GB y la de 1 TB suele ser de apenas 15 o 20 euros/dólares. Por muy poco dinero extra duplicas el espacio útil y obtienes mayor durabilidad total (TBW).",
+      "queryES": "Kingston NV3 1TB NVMe",
+      "queryUS": "Kingston NV3 1TB PCIe 4.0 NVMe SSD"
+    },
+    {
+      "name": "Samsung 870 EVO SATA 2,5\" (500 GB / 1 TB / 2 TB)",
+      "badge": "Referencia SATA Fiable",
+      "bestFor": "Revivir portátiles y PCs antiguos sin ranura M.2 NVMe",
+      "interfaceSpec": "SATA III 6 Gbps (2,5 pulgadas)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "55 € – 170 € / USD",
+      "keySpecs": [
+        "Memoria V-NAND TLC con caché DRAM LPDDR4 dedicada",
+        "Resistencia sobresaliente: 300 TBW (500 GB), 600 TBW (1 TB) y 1.200 TBW (2 TB)",
+        "Garantía limitada de 5 años y software Samsung Magician"
+      ],
+      "pros": [
+        "Velocidad sostenida constante incluso en discos bastante llenos gracias a su DRAM",
+        "Compatibilidad universal con cualquier portátil o sobremesa con bahía de 2,5\"",
+        "Fiabilidad probada como disco principal de sistema operativo"
+      ],
+      "cons": [
+        "Precio superior al de alternativas NVMe equivalentes",
+        "Limitado por el bus SATA III a ~560 MB/s"
+      ],
+      "analysis": "Si tu ordenador solo admite discos SATA de 2,5 pulgadas, el Samsung 870 EVO sigue siendo la referencia más sólida del mercado. Gracias a su caché DRAM dedicada y celdas TLC, mantiene una agilidad excelente incluso cuando superas el 70 % de ocupación, especialmente en los modelos de 1 TB y 2 TB.",
+      "queryES": "Samsung 870 EVO 1TB SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA 2.5 SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "espacio-real-disponible-gb-vs-gib",
+      "heading": "Cuánto espacio real queda libre en un SSD de 500 GB, 1 TB o 2 TB",
+      "level": 2,
+      "paragraphs": [
+        "El primer choque al instalar un SSD nuevo es comprobar que Windows muestra menos gigabytes de los que prometía la caja. Esto ocurre porque los fabricantes miden en sistema decimal (1 TB = 1.000 GB), mientras que Windows calcula en binario (GiB, donde 1.000 GB equivalen a 931 GiB). Si a esa conversión le restamos el peso del sistema operativo, los archivos de paginación, la hibernación y las actualizaciones acumuladas, el margen útil real se reduce bastante.",
+        "Además, un SSD necesita espacio libre para funcionar con agilidad. La mayoría de unidades modernas reservan una parte de sus celdas libres como caché SLC dinámica para acelerar las escrituras y ejecutar la recolección de basura (TRIM). Si llenas un SSD por encima del 80-85 % de su capacidad, sus velocidades de escritura pueden caer en picado y aumentará el desgaste de las celdas."
+      ],
+      "table": {
+        "caption": "Capacidad anunciada vs espacio real útil tras instalar Windows 11 y programas básicos",
+        "headers": [
+          "Capacidad Comercial",
+          "Espacio Real en Windows (GiB)",
+          "Tras Windows 11 + Office + Apps (~85 GB)",
+          "Margen Seguro Recomendado (80 % máx.)"
+        ],
+        "rows": [
+          [
+            "250 GB / 256 GB",
+            "~232 – 238 GiB",
+            "~145 GiB libres",
+            "~100 GiB útiles (obsoleto)"
+          ],
+          [
+            "500 GB / 512 GB",
+            "~465 – 476 GiB",
+            "~380 GiB libres",
+            "~290 GiB útiles"
+          ],
+          [
+            "1 TB",
+            "~931 GiB",
+            "~845 GiB libres",
+            "~660 GiB útiles"
+          ],
+          [
+            "2 TB",
+            "~1.862 GiB",
+            "~1.775 GiB libres",
+            "~1.400 GiB útiles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "desglose-uso-oficina-gaming-creacion",
+      "heading": "Desglose por perfiles de uso: oficina, gaming y creación de contenido",
+      "level": 2,
+      "paragraphs": [
+        "Para un usuario de ofimática, navegación web, correo, suites como Microsoft 365 y almacenamiento en la nube (Google Drive o OneDrive con archivos bajo demanda), un SSD de 500 GB sigue siendo suficiente. Si tu portátil viejo llevaba un disco duro mecánico de 500 GB y apenas ocupabas 180 GB, pasar a un SSD de 500 GB revivirá el equipo sin problema.",
+        "Sin embargo, en cuanto entra en juego el gaming moderno o la fotografía, 500 GB se quedan pequeños en cuestión de días. Un solo título AAA actual como Call of Duty, Baldur's Gate 3 o Starfield ocupa entre 110 y 180 GB. En un disco de 500 GB (290 GiB útiles respetando el margen de seguridad), apenas caben dos juegos grandes junto a Windows. Con 1 TB puedes mantener instalados entre cinco y siete juegos pesados más tus programas diarios sin agobios.",
+        "El salto a 2 TB está justificado en tres escenarios claros: jugadores que alternan varios títulos competitivos y de mundo abierto sin querer desinstalar constantemente, editores de vídeo 4K (donde una sola hora de metraje ProRes o H.265 de alta tasa supera los 60-150 GB) y fotógrafos que guardan catálogos Lightroom con miles de archivos RAW de 40-60 MB cada uno."
+      ],
+      "bullets": [
+        "500 GB: estudiantes, navegación, ofimática, streaming y archivos en la nube.",
+        "1 TB: el estándar universal actual para portátiles personales, gaming moderado y uso mixto.",
+        "2 TB: jugadores exigentes, edición de vídeo 4K, máquinas virtuales, diseño 3D y fotografía RAW."
+      ]
+    },
+    {
+      "id": "precio-por-gb-y-durabilidad-tbw",
+      "heading": "Por qué el SSD de 1 TB tiene mejor precio por GB y dura más años",
+      "level": 2,
+      "paragraphs": [
+        "Al fabricar un SSD, el coste de la placa PCB, la controladora, los conectores y el empaquetado es prácticamente fijo independientemente de si lleva 500 GB o 1 TB de memoria NAND. Por eso, en las tiendas suele ocurrir que un SSD de 500 GB cuesta entre 40 y 48 €, mientras que el mismo modelo en versión de 1 TB cuesta entre 58 y 68 €: pagas un 35 % más para recibir el doble de capacidad útil.",
+        "Además, la capacidad influye directamente en la resistencia del disco, medida en TBW (terabytes escritos). Al tener el doble de bloques de memoria donde repartir los ciclos de escritura (wear leveling), un SSD de 1 TB suele ofrecer exactamente el doble de TBW garantizados que su hermano de 500 GB (por ejemplo, 600 TBW frente a 300 TBW) y mantiene velocidades de escritura sostenidas más altas."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Portátiles",
+        "text": "Si tu laptop solo tiene una ranura M.2 y debes reemplazar el disco único, elige 1 TB o 2 TB directamente. Ahorrar 20 euros hoy comprando 500 GB te obligará a clonar y cambiar el disco entero dentro de un año."
+      }
+    },
+    {
+      "id": "cuando-combinar-ssd-principal-y-segundo-disco",
+      "heading": "Alternativa inteligente: SSD principal de 1 TB más segundo disco de archivo",
+      "level": 2,
+      "paragraphs": [
+        "En PCs de sobremesa con dos o tres ranuras M.2 (o puertos SATA libres), no necesitas gastar de golpe en un único SSD de 4 TB de gama alta. Una estrategia muy rentable consiste en montar un SSD NVMe rápido de 1 TB (como el Kingston NV3 o un modelo con DRAM) para Windows, programas y juegos activos, y añadir un segundo SSD económico de 2 TB o un HDD CMR de 4 TB para copias de seguridad, descargas y biblioteca multimedia.",
+        "Esta separación también facilita la vida si alguna vez necesitas formatear o reinstalar el sistema operativo: tus proyectos, fotos y juegos secundarios quedan intactos en la segunda unidad sin tener que mover cientos de gigabytes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un SSD de 2 TB es más rápido que uno de 500 GB?",
+      "answer": "En la mayoría de gamas, sí. Los modelos de 1 TB y 2 TB aprovechan todos los canales paralelos de la controladora y disponen de una caché SLC dinámica mucho mayor, lo que se traduce en escrituras sostenidas bastante más rápidas que las versiones de 250 o 500 GB."
+    },
+    {
+      "question": "¿Cuánto espacio libre debo dejar siempre en mi SSD para que no vaya lento?",
+      "answer": "Lo recomendable es mantener al menos entre un 15 % y un 20 % de espacio libre (unos 150 GB en un disco de 1 TB o unos 75 GB en uno de 500 GB). Así la controladora puede gestionar la caché SLC y el desgaste de celdas sin pérdidas de velocidad."
+    },
+    {
+      "question": "¿Merece la pena comprar un SSD de 250 GB hoy en día?",
+      "answer": "Solo para ordenadores secundarios muy básicos, servidores Linux ligeros o cajas de oficina donde únicamente se usa navegador web. En precio por gigabyte es muy poco rentable frente a 500 GB o 1 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "samsung-870-qvo-ssd-sata-analisis"
+  ]
+}

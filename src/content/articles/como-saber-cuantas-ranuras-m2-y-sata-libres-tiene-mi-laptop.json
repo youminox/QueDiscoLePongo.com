@@ -1,0 +1,178 @@
+{
+  "id": 43,
+  "slug": "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Saber Cuántas Ranuras M.2 y SATA Libres Tiene tu Laptop",
+  "metaDescription": "Métodos fiables con Crucial Scanner, HWiNFO y manuales oficiales de mantenimiento para conocer tus ranuras vacías antes de comprar.",
+  "primaryKeyword": "como saber cuantas ranuras m2 tiene mi laptop",
+  "secondaryKeywords": [
+    "como saber cuantas ranuras m2 tiene mi laptop paso a paso",
+    "como saber cuantas ranuras m2 tiene mi laptop espana latinoamerica",
+    "guia como saber cuantas ranuras"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 / M.2 2242 / M.2 2230 / SATA 2.5\"",
+    "interfaceBus": "PCIe 3.0 x4 / PCIe 4.0 x4 NVMe / SATA III",
+    "compatibleSystems": "Laptops Windows (HP, Lenovo, Dell, ASUS, Acer, MSI)",
+    "keyAlert": "Una bahía SATA 2.5\" vacía en el chasis puede no incluir el cable flex ni el soporte metálico si tu equipo vino de fábrica solo con M.2."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cuántas ranuras M.2 y SATA libres tiene tu laptop sin abrirla, combina tres métodos: consulta el manual oficial de mantenimiento (Service Manual o PSREF) buscando el modelo exacto de tu portátil, ejecuta Crucial System Scanner para verificar configuraciones por placa base y usa HWiNFO64 para confirmar si tu SSD actual es NVMe o SATA y qué generación PCIe soporta.",
+  "products": [
+    {
+      "name": "WD Blue SN580 NVMe SSD (1 TB / 2 TB)",
+      "badge": "Equilibrio Térmico en Laptops",
+      "bestFor": "Portátiles delgados y de oficina con ranura M.2 2280 PCIe 3.0 o 4.0",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280 (retrocompatible PCIe 3.0)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 125 € / USD",
+      "keySpecs": [
+        "Diseño de una sola cara (single-sided) compatible con portátiles ultrafinos",
+        "Bajo consumo energético sin necesidad de disipador grueso",
+        "Controladora Western Digital + memoria BiCS5 TLC y garantía de 5 años"
+      ],
+      "pros": [
+        "Al tener chips en una sola cara, encaja en ranuras secundarias muy pegadas a la placa",
+        "No dispara las temperaturas ni activa los ventiladores en reposo",
+        "Funciona sin problemas tanto en ranuras PCIe 4.0 como en laptops PCIe 3.0"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s de modelos de gama alta para edición 4K pesada",
+        "Carece de caché DRAM dedicada (usa HMB en Windows)"
+      ],
+      "analysis": "El WD Blue SN580 es uno de los SSD más seguros cuando amplías un portátil porque su formato de una sola cara evita roces físicos con componentes de la placa base. Además, su eficiencia energética protege la autonomía de la batería frente a unidades PCIe 4.0 de alto consumo que se calientan en exceso dentro de chasis estrechos.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Lexar NM790 M.2 2280 PCIe 4.0 (1 TB / 2 TB)",
+      "badge": "Alto Rendimiento y Bajo Consumo",
+      "bestFor": "Laptops gaming y estaciones de trabajo que admiten M.2 2280 PCIe 4.0",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe M.2 2280",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 145 € / USD",
+      "keySpecs": [
+        "Controladora Maxiotech MAP1602 de 12 nm altamente eficiente",
+        "PCB de una sola cara en versiones de 1 TB y 2 TB",
+        "Hasta 1.500 TBW de durabilidad en la versión de 2 TB"
+      ],
+      "pros": [
+        "Velocidad de gama alta manteniendo temperaturas sorprendentemente bajas en laptops",
+        "Diseño sin DRAM optimizado con HMB que consume muy poca batería",
+        "Excelente relación entre rendimiento por euro/dólar y fiabilidad"
+      ],
+      "cons": [
+        "La versión de 4 TB puede ser algo más gruesa por densidad NAND",
+        "No incluye tornillo de montaje M.2 en la caja"
+      ],
+      "analysis": "Si confirmas que tu portátil tiene una ranura M.2 2280 PCIe 4.0 x4 libre (muy habitual en Lenovo LOQ, Legion, HP Victus o ASUS TUF), el Lexar NM790 entrega velocidades de más de 7.000 MB/s sin el calor excesivo de otros competidores con DRAM. Es ideal como segunda unidad para juegos o proyectos pesados.",
+      "queryES": "Lexar NM790 1TB NVMe",
+      "queryUS": "Lexar NM790 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "manual-oficial-fabricante",
+      "heading": "Método 1: El manual oficial de mantenimiento (el método 100 % definitivo)",
+      "level": 2,
+      "paragraphs": [
+        "Windows no puede detectar una ranura M.2 vacía porque no hay ningún dispositivo conectado a sus pines eléctricos. Por eso, la fuente más fiable antes de gastar dinero es el manual técnico oficial de tu modelo exacto de portátil.",
+        "Busca en Google la marca y el código completo de tu laptop (que aparece en la pegatina inferior o en la BIOS) seguido de «Hardware Maintenance Manual», «Service Manual» o «PSREF». En Lenovo, el portal PSREF detalla cuántas ranuras M.2 trae la placa, si son 2242 o 2280 y si hay bahía de 2,5 pulgadas. En HP y Dell, sus guías de servicio muestran diagramas exactos de la placa base.",
+        "Presta especial atención a las notas al pie de página: muchos portátiles económicos comparten espacio físico entre la batería grande y la bahía SATA de 2,5 pulgadas. Si tu modelo trae la batería de mayor capacidad (por ejemplo, 56 Wh o 70 Wh), el hueco del disco SATA suele quedar ocupado por la propia batería."
+      ],
+      "table": {
+        "caption": "Comparativa de herramientas para verificar ranuras de almacenamiento en laptops",
+        "headers": [
+          "Método",
+          "Qué revela con exactitud",
+          "Limitación principal"
+        ],
+        "rows": [
+          [
+            "Manual de servicio / PSREF",
+            "Número total de ranuras M.2, largos (2280/2242) y bahías SATA",
+            "Requiere buscar el código exacto del submodelo en la etiqueta inferior"
+          ],
+          [
+            "Crucial System Scanner",
+            "Configuración máxima de almacenamiento y RAM compatible",
+            "En modelos muy nuevos o ediciones regionales puede no distinguir subvariantes"
+          ],
+          [
+            "HWiNFO64 (Windows)",
+            "Disco actual instalado, interfaz real (NVMe/SATA) y generación PCIe",
+            "No muestra ranuras físicas vacías ni el largo máximo soportado"
+          ],
+          [
+            "Inspección visual interna",
+            "Si tienes tornillo M.2 y cable flex SATA realmente instalados",
+            "Exige retirar la tapa inferior con destornillador de precisión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "crucial-system-scanner-y-hwinfo",
+      "heading": "Método 2: Crucial System Scanner y HWiNFO64 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si no encuentras el manual técnico, descarga la herramienta gratuita Crucial System Scanner desde la web oficial de Crucial. Al ejecutarla, lee el identificador exacto de la placa base (SMBIOS) y abre una página web indicándote qué unidades tienes ocupadas y cuántas ranuras de ampliación admite ese chasis.",
+        "Para complementar esa información, instala HWiNFO64 (versión portable gratuita). Al abrirlo en modo «Solo resumen» (Summary-only), fíjate en el recuadro inferior izquierdo llamado «Drives». Allí verás el modelo exacto de tu SSD actual, si funciona por protocolo NVMe o SATA, y el ancho de enlace PCIe (por ejemplo, PCIe 3.0 x4 o PCIe 4.0 x4).",
+        "Conocer la generación PCIe de tu equipo evita gastar de más: si tu portátil solo soporta PCIe 3.0, un SSD PCIe 4.0 funcionará sin problemas gracias a la retrocompatibilidad, pero quedará limitado a unos 3.500 MB/s."
+      ],
+      "callout": {
+        "label": "Cuidado con el Tamaño 2242",
+        "text": "Algunos portátiles modernos (como ciertos Lenovo IdeaPad Slim o ThinkPad) incluyen una ranura principal M.2 2242 en lugar de 2280. Comprar un SSD estándar de 80 mm sin comprobarlo hará que choque contra la batería o la carcasa."
+      }
+    },
+    {
+      "id": "trampas-comunes-bahia-sata-y-tornillos",
+      "heading": "Tres detalles físicos que debes revisar antes de comprar el SSD",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el manual confirma que tu laptop tiene una bahía SATA de 2,5 pulgadas libre o una segunda ranura M.2, conviene tener en cuenta tres detalles prácticos habituales en portátiles modernos:"
+      ],
+      "bullets": [
+        "Cable flex SATA ausente: muchos portátiles que se venden de serie solo con un SSD M.2 dejan el hueco físico de 2,5 pulgadas vacío, pero el fabricante no incluye en la caja el pequeño cable plano (flex) ni el marco metálico para sujetar un SSD SATA. Si no los tienes, deberás pedir el repuesto específico por número de pieza.",
+        "SSD de una cara frente a doble cara: la mayoría de ranuras M.2 en laptops tienen muy poca altura libre sobre la placa base. Elige siempre SSD de una sola cara (single-sided) como el WD Blue SN580 o Lexar NM790 de 1–2 TB.",
+        "Tornillo M.2 faltante: algunas marcas no dejan atornillado el pequeño tornillo M2x3 mm en la ranura secundaria vacía. Revisa antes de cerrar la compra si necesitarás un kit económico de tornillos M.2."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Administrador de tareas de Windows me dice cuántas ranuras M.2 libres tengo?",
+      "answer": "No. En la pestaña Rendimiento > Disco del Administrador de tareas solo aparecen las unidades conectadas y activas en ese momento. A diferencia de la memoria RAM (donde Windows suele mostrar «Ranuras usadas: 1 de 2»), en almacenamiento no existe un contador fiable de zócalos M.2 vacíos."
+    },
+    {
+      "question": "¿Qué hago si mi laptop solo tiene una ranura M.2 y ya está ocupada?",
+      "answer": "Puedes sustituir el SSD actual por uno de mayor capacidad (por ejemplo, pasar de 512 GB a 2 TB). Para no reinstalar Windows desde cero, compra una carcasa externa USB-C para M.2 NVMe de unos 15–20 €, clona tu disco antiguo al nuevo con software gratuito como Macrium Reflect o Hasleo Disk Clone, y luego haz el cambio físico."
+    },
+    {
+      "question": "¿Puedo poner un SSD M.2 NVMe en una ranura que antes tenía un M.2 SATA?",
+      "answer": "Depende del cableado de la placa base. Algunas ranuras antiguas en portátiles de hace 6 o 7 años solo están cableadas para bus SATA (M.2 SATA con dos muescas B+M) y no reconocen un SSD NVMe. En portátiles fabricados a partir de 2019–2020 casi todas las ranuras M.2 son NVMe PCIe; consúltalo siempre en el manual del modelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": 1,
+  "slug": "mejores-ssd-m2-nvme-calidad-precio",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD M.2 NVMe Calidad-Precio en Amazon (PCIe 4.0)",
+  "metaDescription": "Ranking verificado de los mejores discos SSD M.2 NVMe calidad-precio en Amazon: Samsung 990 PRO, WD_BLACK SN850X, Lexar NM790 y Kingston NV3.",
+  "primaryKeyword": "mejores ssd m2 nvme calidad precio",
+  "secondaryKeywords": [
+    "mejores ssd m2 nvme calidad precio espana",
+    "mejores ssd m2 nvme calidad precio latinoamerica",
+    "comparativa mejores ssd m2 nvme amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD_BLACK SN850X",
+    "Lexar NM790",
+    "Kingston NV3",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (una y doble cara)",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4 / 2.0",
+    "compatibleSystems": "PC de escritorio, Laptops, PS5",
+    "keyAlert": "Verifica si tu placa o portátil incluye disipador térmico; los modelos de 7.000+ MB/s lo necesitan bajo carga sostenida."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "12 min de lectura",
+  "wordCount": 2477,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-ssd-m2-nvme-calidad-precio.webp",
+  "imageAlt": "Comparativa de discos SSD M.2 NVMe PCIe 4.0 calidad-precio sobre placa base de PC",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si buscas el mejor equilibrio entre velocidad real, durabilidad y precio, el Lexar NM790 ofrece rendimiento de gama alta (7.400 MB/s) sin caché DRAM dedicada a un coste muy inferior. Para cargas profesionales pesadas y máxima consistencia con caché DRAM, el Samsung 990 PRO y el WD_BLACK SN850X lideran la tabla, mientras el Crucial T500 destaca en eficiencia térmica para laptops.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores SSD M.2 NVMe PCIe 4.0 calidad-precio",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Memoria y Caché",
+      "Resistencia (1 TB / 2 TB)",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Lexar NM790",
+        "7.400 / 6.500 MB/s",
+        "TLC 232 capas + HMB",
+        "1.000 / 1.500 TBW",
+        "Mejor calidad-precio general y laptops"
+      ],
+      [
+        "Samsung 990 PRO",
+        "7.450 / 6.900 MB/s",
+        "TLC 176 capas + DRAM LPDDR4",
+        "600 / 1.200 TBW",
+        "Edición 4K, gaming exigente y SO principal"
+      ],
+      [
+        "WD_BLACK SN850X",
+        "7.300 / 6.600 MB/s",
+        "TLC 112 capas + DRAM DDR4",
+        "600 / 1.200 TBW",
+        "PC gaming y ampliación PS5"
+      ],
+      [
+        "Crucial T500",
+        "7.300 / 6.800 MB/s",
+        "TLC 232 capas + DRAM LPDDR4",
+        "600 / 1.200 TBW",
+        "Portátiles potentes y baja temperatura"
+      ],
+      [
+        "Kingston NV3",
+        "6.000 / 5.000 MB/s",
+        "3D NAND (TLC/QLC) + HMB",
+        "320 / 640 TBW",
+        "Presupuesto ajustado y biblioteca de juegos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar NM790",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios de PC, laptops y PS5 que buscan velocidades tope sin pagar sobrecoste de DRAM",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "75 € – 145 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Maxio MAP1602A de 12 nm",
+        "NAND 3D TLC de 232 capas sin DRAM (HMB)",
+        "Hasta 1.000 TBW (1 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento secuencial y aleatorio al nivel de unidades mucho más caras",
+        "Consumo energético muy bajo y temperaturas contenidas en portátiles",
+        "Cifra de resistencia TBW superior a la media del segmento"
+      ],
+      "cons": [
+        "Carece de cifrado hardware TCG Opal",
+        "Sin DRAM física, pierde algo de ritmo en escrituras aleatorias masivas continuas"
+      ],
+      "analysis": "El Lexar NM790 demostró que un diseño DRAM-less bien ejecutado puede competir cara a cara con los referentes históricos del mercado. Gracias a la combinación de la controladora Maxio MAP1602A y memoria NAND TLC de 232 capas, alcanza hasta 7.400 MB/s en lectura secuencial y mantiene tasas de transferencia sostenidas sorprendentemente estables dentro de su generosa caché pSLC dinámica. Su gran ventaja práctica radica en la eficiencia térmica: consume menos energía bajo carga que la mayoría de unidades con caché DRAM dedicada, por lo que resulta una apuesta segura tanto en portátiles delgados con poca ventilación como en la bahía interna de PlayStation 5 (existe variante con disipador incluido). Además, sus 1.000 TBW en la versión de 1 TB duplican casi las cifras de modelos económicos básicos, ofreciendo margen de sobra para años de uso intenso.",
+      "queryES": "Lexar NM790 SSD NVMe PCIe 4.0",
+      "queryUS": "Lexar NM790 NVMe SSD PCIe 4.0"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Máximo Rendimiento",
+      "bestFor": "Creadores de contenido, workstation y gaming de gama alta con caché DRAM",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 175 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm",
+        "V-NAND 3-bit TLC + caché DRAM LPDDR4 (1 GB por TB)",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Líder absoluto en operaciones aleatorias 4K (IOPS) y latencia mínima",
+        "Software Samsung Magician excelente para diagnóstico, firmware y clonación",
+        "Control térmico muy superior frente a la generación anterior 980 PRO"
+      ],
+      "cons": [
+        "Precio habitual más elevado por gigabyte",
+        "Requiere actualizar firmware nada más instalarlo si procede de lotes antiguos"
+      ],
+      "analysis": "El Samsung 990 PRO es la referencia cuando el presupuesto permite priorizar la consistencia bajo cargas mixtas pesadas. Su controladora propietaria Pascal fabricada en 8 nm exprime prácticamente el techo teórico del bus PCIe 4.0 x4, rozando los 7.450 MB/s en lectura y 6.900 MB/s en escritura, pero donde realmente marca diferencias frente a unidades sin DRAM es en las lecturas y escrituras aleatorias 4K. Esto se traduce en compilaciones de código más ágiles, líneas de tiempo fluidas en edición de vídeo 4K/8K y tiempos de carga mínimos en juegos con DirectStorage. Al incorporar 1 GB de caché DRAM LPDDR4 por cada terabyte de capacidad, evita caídas bruscas cuando el disco supera el 75 % de ocupación. En Amazon suele encontrarse tanto sin disipador como en versión Heatsink lista para PS5.",
+      "queryES": "Samsung 990 PRO SSD NVMe M2",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN850X",
+      "badge": "Favorito Gaming",
+      "bestFor": "PC de escritorio gaming y ampliación oficial de almacenamiento en PlayStation 5",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "85 € – 160 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora propietaria WD/SanDisk de 8 canales",
+        "NAND 3D TLC BiCS5 + caché DRAM DDR4",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento sostenido muy sólido incluso en copias de archivos de decenas de gigabytes",
+        "Compatible de forma nativa con PS5 en versión con disipador",
+        "Suele bajar con frecuencia en ofertas de Amazon frente al Samsung 990 PRO"
+      ],
+      "cons": [
+        "Consume y calienta algo más que el Lexar NM790 o el Crucial T500",
+        "La versión de 1 TB reduce la escritura secuencial máxima a 6.300 MB/s"
+      ],
+      "analysis": "El WD_BLACK SN850X es el rival histórico directo del Samsung 990 PRO y, en muchas campañas de descuento, una compra más inteligente por euro o dólar invertido. Monta una controladora de ocho canales con memoria TLC y caché DRAM DDR4 dedicada, lo que garantiza una respuesta inmediata en títulos pesados y transferencias sostenidas de grandes bibliotecas de Steam. Mediante el panel WD Dashboard permite activar el modo Game Mode 2.0, optimizando la carga predictiva de activos y reduciendo la latencia en Windows. Eso sí, al ser un disco orientado al máximo rendimiento bruto, tiende a alcanzar temperaturas cercanas a los 70-75 °C bajo estrés continuo si no cuenta con flujo de aire o disipador en la placa base, por lo que en sobremesa conviene aprovechar el escudo térmico del puerto M.2.",
+      "queryES": "WD BLACK SN850X SSD NVMe",
+      "queryUS": "WD_BLACK SN850X NVMe SSD"
+    },
+    {
+      "name": "Crucial T500",
+      "badge": "Top Eficiencia con DRAM",
+      "bestFor": "Laptops de alto rendimiento y usuarios que quieren DRAM física sin calor excesivo",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.300 / 6.800 MB/s",
+      "priceRange": "85 € – 160 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E25 de 4 canales",
+        "Micron NAND 3D TLC de 232 capas + DRAM LPDDR4",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Excelente relación rendimiento por vatio consumido",
+        "Caché DRAM física con una de las memorias TLC más rápidas del mercado",
+        "Rendimiento en carga de juegos y aplicaciones de productividad sobresaliente"
+      ],
+      "cons": [
+        "Tras agotar la caché pSLC en escrituras continuas de +150 GB baja más rápido que el SN850X",
+        "La versión de 4 TB llegó más tarde y suele tener stock más limitado"
+      ],
+      "analysis": "El Crucial T500 combina la madura controladora Phison E25 con las obleas Micron TLC de 232 capas, logrando un equilibrio muy atractivo para quienes exigen caché DRAM física pero no quieren sacrificar autonomía ni temperaturas en un portátil. En pruebas de escritorio reales y tiempos de carga de videojuegos, compite tú a tú con el Samsung 990 PRO consumiendo menos energía en reposo y bajo cargas moderadas. Su único punto débil aparece en escenarios de escritura secuencial extrema que superen la capacidad de su caché pSLC: al usar cuatro canales en lugar de ocho, la velocidad directa sobre la NAND cae por debajo de modelos de ocho canales, aunque rara vez un usuario doméstico o gamer copia más de 150 GB de golpe sin pausas.",
+      "queryES": "Crucial T500 SSD NVMe M2",
+      "queryUS": "Crucial T500 Gen4 NVMe SSD"
+    },
+    {
+      "name": "Kingston NV3",
+      "badge": "Opción Económica",
+      "bestFor": "Ampliar portátiles antiguos o PCs con presupuesto ajustado para juegos y archivos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "6.000 / 5.000 MB/s",
+      "priceRange": "55 € – 115 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Diseño DRAM-less con Host Memory Buffer (HMB)",
+        "Memoria 3D NAND (hardware variable según lote, frecuente QLC)",
+        "320 TBW (1 TB) / 640 TBW (2 TB) y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio de entrada muy competitivo en Amazon tanto en 1 TB como en 2 TB",
+        "Salto enorme frente al viejo Kingston NV2 en velocidad secuencial",
+        "Formato de una sola cara compatible con laptops ultradelgados"
+      ],
+      "cons": [
+        "Resistencia TBW y garantía (3 años) inferiores a los modelos TLC de gama media-alta",
+        "Posibilidad de recibir memoria QLC con caídas notables de escritura al llenarse"
+      ],
+      "analysis": "El Kingston NV3 reemplaza al popular NV2 subiendo el listón hasta los 6.000 MB/s en lectura y 5.000 MB/s en escritura (4.000 MB/s en el modelo de 1 TB). Es una alternativa honesta para dar vida a un equipo de uso diario o montar una segunda unidad dedicada exclusivamente a instalar videojuegos, donde predominan las lecturas sobre las escrituras constantes. Conviene tener presente dos detalles técnicos antes de comprarlo: Kingston no garantiza un único proveedor de controladora ni de memoria NAND (puede montar TLC o QLC según lote de fabricación), y su garantía se queda en 3 años con 320 TBW por cada terabyte. Si la diferencia de precio frente al Lexar NM790 es pequeña, merece la pena estirar el presupuesto; si encuentras el NV3 en oferta agresiva, cumple sobradamente para uso general.",
+      "queryES": "Kingston NV3 SSD NVMe",
+      "queryUS": "Kingston NV3 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-determina-calidad-precio-nvme",
+      "heading": "Qué determina la verdadera calidad-precio en un SSD M.2 NVMe",
+      "level": 2,
+      "paragraphs": [
+        "Mirar únicamente el número gigante de megabytes por segundo en la caja es el error más común al comprar almacenamiento. Dos unidades PCIe 4.0 pueden anunciar 7.000 MB/s en lectura secuencial y comportarse de forma completamente distinta cuando copias una carpeta pesada, editas vídeo o llenas el disco al 80 % de su capacidad.",
+        "La calidad-precio real nace de cuatro piezas internas: el tipo de memoria NAND (TLC frente a QLC), la presencia o ausencia de caché DRAM dedicada, la eficiencia térmica de la controladora y la cifra de resistencia garantizada en terabytes escritos (TBW). Un disco económico con memoria QLC puede resultar barato hoy, pero sufrir frenazos por debajo de 200 MB/s si realizas instalaciones grandes cuando queda poco espacio libre."
+      ],
+      "bullets": [
+        "Memoria TLC vs QLC: la TLC almacena 3 bits por celda, ofrece mayor durabilidad y mantiene velocidades de escritura muy superiores tras agotar la caché rápida.",
+        "DRAM vs HMB: la caché DRAM acelera el mapa de direcciones interno bajo cargas intensas; los discos modernos con HMB usan una pequeña fracción de tu RAM con resultados excelentes para gaming y uso general.",
+        "Garantía y TBW: busca al menos 600 TBW por cada terabyte y 5 años de garantía del fabricante en discos principales."
+      ]
+    },
+    {
+      "id": "rendimiento-real-pc-gaming-y-ps5",
+      "heading": "Rendimiento real en PC gaming, laptops y PlayStation 5",
+      "level": 2,
+      "paragraphs": [
+        "En juegos de PC actuales, la diferencia de tiempos de carga entre un buen SSD NVMe PCIe 4.0 de 5.000 MB/s y el modelo tope de 7.450 MB/s suele moverse entre medio segundo y un segundo y medio. Donde sí se nota la arquitectura interna es al descargar e instalar parches grandes desde conexiones de fibra de 1 Gbps o al ejecutar aplicaciones profesionales con miles de archivos pequeños.",
+        "Para PlayStation 5, Sony exige un mínimo de 5.500 MB/s en lectura secuencial, formato M.2 2280 (entre otros tamaños admitidos) y disipador térmico obligatorio. Modelos como el Lexar NM790, el WD_BLACK SN850X o el Samsung 990 PRO cumplen y superan con holgura ese umbral en la consola."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vas a instalar el SSD en un portátil o laptop, prioriza unidades de una sola cara (componentes solo en el lado superior) como el Lexar NM790 o el Crucial T500. Muchos ultrabooks no tienen espacio físico para discos de doble cara y podrían doblar la placa del SSD al apretar el tornillo."
+      }
+    },
+    {
+      "id": "disipador-y-compatibilidad-pcie",
+      "heading": "Compatibilidad PCIe 3.0, 4.0, 5.0 y control de temperaturas",
+      "level": 2,
+      "paragraphs": [
+        "El estándar PCIe es retrocompatible en ambas direcciones. Puedes instalar cualquiera de estos SSD PCIe 4.0 en una placa base o portátil con ranura PCIe 3.0; funcionará sin problemas, aunque su velocidad máxima quedará limitada al techo de la ranura (unos 3.500 MB/s reales), lo cual sigue siendo rapidísimo para cualquier sistema operativo.",
+        "En cuanto a temperaturas, las controladoras de alto rendimiento superan con facilidad los 70 °C durante copias largas si están desnudas. A partir de esa barrera entra en acción el thermal throttling, reduciendo la velocidad para proteger los chips. Si tu placa base de sobremesa trae placa metálica disipadora con almohadilla térmica, retira el plástico protector de la almohadilla y colócala encima del SSD; si es para PS5, compra la versión con disipador integrado o añade uno de perfil bajo de aluminio."
+      ]
+    },
+    {
+      "id": "capacidad-recomendada-1tb-2tb",
+      "heading": "Por qué 1 TB o 2 TB marcan el punto óptimo hoy",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un SSD NVMe de 500 GB ya casi nunca compensa en términos de coste por gigabyte. La diferencia de precio frente a 1 TB suele ser mínima y los discos de menor capacidad traen menos canales NAND activos, menor caché pSLC y la mitad de resistencia TBW.",
+        "Con juegos actuales que superan con facilidad los 100 GB cada uno, el formato de 1 TB es el mínimo recomendable para un equipo principal, mientras que las unidades de 2 TB ofrecen hoy el mejor precio por gigabyte de todo el catálogo en Amazon y evitan tener que gestionar espacio constantemente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el SSD M.2 NVMe adecuado según tu equipo",
+    "paragraphs": [
+      "Antes de añadir el disco al carrito, comprueba dos datos físicos de tu equipo: qué generación PCIe soporta la ranura M.2 libre (en muchos portátiles hay dos ranuras, una PCIe 4.0 y otra PCIe 3.0) y qué tamaño máximo admite, siendo M.2 2280 (22 mm de ancho por 80 mm de largo) el estándar universal en PC de escritorio, consolas PS5 y la inmensa mayoría de laptops de 14 pulgadas en adelante. Si tienes una consola portátil tipo Steam Deck o ROG Ally, necesitarás formatos más cortos como M.2 2230 que quedan fuera de este ranking estándar.",
+      "Una vez confirmada la compatibilidad física, decide según tu carga de trabajo real. Si buscas el mejor equilibrio general para jugar, trabajar y estudiar sin gastar de más, el Lexar NM790 de 1 TB o 2 TB es la compra más racional. Si editas vídeo pesado, manejas bases de datos locales o quieres la máxima estabilidad de caché DRAM, apuesta por el Samsung 990 PRO o el WD_BLACK SN850X según cuál esté mejor de precio en ese momento. Por último, si tu prioridad es la autonomía y bajas temperaturas en un portátil fino con caché DRAM, el Crucial T500 brilla por eficiencia, reservando el Kingston NV3 únicamente para presupuestos ajustados o almacenamiento secundario de juegos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD M.2 NVMe PCIe 4.0 en un PC o laptop PCIe 3.0?",
+      "answer": "Sí, es totalmente compatible. El puerto M.2 NVMe funciona con retrocompatibilidad automática: el SSD trabajará a la velocidad máxima que permita tu ranura PCIe 3.0 (alrededor de 3.500 MB/s) y podrás aprovechar sus 7.000 MB/s si en el futuro trasladas el disco a un equipo más moderno."
+    },
+    {
+      "question": "¿Es obligatorio usar disipador en un SSD PCIe 4.0?",
+      "answer": "En PlayStation 5 es obligatorio por indicación de Sony. En PC de escritorio es muy recomendable si supera los 5.000 MB/s, aunque la mayoría de placas base actuales ya incluyen uno integrado. En laptops delgados no suele caber un disipador grueso, por lo que conviene elegir modelos frescos como el Lexar NM790 o usar láminas térmicas finas de grafeno o cobre si el chasis lo permite."
+    },
+    {
+      "question": "¿Se nota mucha diferencia entre un SSD con caché DRAM y uno HMB como el Lexar NM790?",
+      "answer": "En Windows, arranque de aplicaciones y carga de videojuegos la diferencia es prácticamente imperceptible. La caché DRAM dedicada marca ventaja principalmente en profesionales que mueven archivos enormes de forma continua, renderizan vídeo pesado o mantienen el disco muy lleno de forma habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis",
+    "diferencia-ssd-m2-nvme-y-m2-sata-muescas"
+  ]
+}

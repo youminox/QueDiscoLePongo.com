@@ -1,0 +1,273 @@
+{
+  "id": 105,
+  "slug": "samsung-990-evo-plus-vs-samsung-990-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-nvme-m2",
+  "title": "Samsung 990 EVO Plus vs 990 PRO: Diferencias Reales",
+  "metaDescription": "Caché HMB eficiente frente a DRAM dedicada: comparamos ambos SSD de Samsung en laptops, gaming y edición para no pagar de más.",
+  "primaryKeyword": "samsung 990 evo plus vs 990 pro",
+  "secondaryKeywords": [
+    "samsung 990 evo plus vs 990 pro espana",
+    "samsung 990 evo plus vs 990 pro latinoamerica",
+    "comparativa samsung 990 evo plus amazon"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 EVO Plus",
+    "Samsung 990 PRO",
+    "WD Blue SN580",
+    "Crucial T500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280",
+    "interfaceBus": "PCIe 4.0 x4 (EVO Plus también PCIe 5.0 x2)",
+    "compatibleSystems": "PC de escritorio, Laptops Windows, PS5 (con disipador)",
+    "keyAlert": "990 EVO Plus usa caché HMB (sin DRAM); 990 PRO integra caché DRAM LPDDR4 dedicada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "12 min de lectura",
+  "wordCount": 2405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Samsung 990 EVO Plus iguala casi por completo al 990 PRO en lectura secuencial (7.250 MB/s frente a 7.450 MB/s) pero consume menos energía y cuesta menos gracias a su diseño sin DRAM (HMB) y su controladora de 5 nm. Elige el 990 EVO Plus para portátiles, gaming y uso general; compra el 990 PRO solo si editas vídeo 4K/8K pesado, manejas máquinas virtuales o necesitas máxima estabilidad en escrituras sostenidas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Samsung 990 EVO Plus vs 990 PRO y rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Caché",
+      "TBW (1 TB)",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Samsung 990 EVO Plus",
+        "PCIe 4.0 x4 / 5.0 x2",
+        "7.250 / 6.300 MB/s",
+        "HMB (sin DRAM)",
+        "600 TBW",
+        "Laptops, gaming y PC general"
+      ],
+      [
+        "Samsung 990 PRO",
+        "PCIe 4.0 x4",
+        "7.450 / 6.900 MB/s",
+        "DRAM LPDDR4 dedicada",
+        "600 TBW",
+        "Edición pro, IA local y PS5"
+      ],
+      [
+        "Crucial T500",
+        "PCIe 4.0 x4",
+        "7.400 / 7.000 MB/s",
+        "DRAM LPDDR4 dedicada",
+        "600 TBW",
+        "Alternativa gama alta con DRAM"
+      ],
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4",
+        "4.150 / 4.150 MB/s",
+        "HMB (sin DRAM)",
+        "600 TBW",
+        "Presupuesto ajustado fiable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 990 EVO Plus",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Laptops modernos, PC gaming y usuarios que buscan eficiencia térmica sin pagar sobrecoste",
+      "interfaceSpec": "PCIe 4.0 x4 / PCIe 5.0 x2 NVMe 2.0",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "79 € – 155 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung Piccolo (5 nm)",
+        "Memoria Samsung V-NAND TLC de 236 capas (V8) + HMB",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) / 2.400 TBW (4 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Eficiencia energética sobresaliente gracias al nodo de 5 nm: alarga la batería en portátiles",
+        "Velocidad secuencial de gama alta que supera los 7.000 MB/s sin requerir DRAM dedicada",
+        "Disponible hasta 4 TB con etiqueta térmica de cobre que disipa bien en chasis delgados"
+      ],
+      "cons": [
+        "En escrituras continuas masivas (más de 150 GB seguidos) cae más rápido al saturarse la caché SLC",
+        "Menor rendimiento aleatorio en colas de trabajo muy profundas frente al 990 PRO"
+      ],
+      "analysis": "El Samsung 990 EVO Plus corrige por completo las limitaciones del 990 EVO original. Al incorporar la nueva V-NAND V8 de 236 capas junto con la controladora Piccolo fabricada en 5 nm, alcanza 7.250 MB/s de lectura y 6.300 MB/s de escritura consumiendo bastante menos energía que los SSD PCIe 4.0 clásicos con DRAM. En cargas de Windows 11, apertura de programas de productividad y tiempos de carga en videojuegos modernos, la diferencia frente al 990 PRO es prácticamente imperceptible y suele medirse en décimas de segundo. Su punto fuerte real está en portátiles ultrafinos y mini PC, donde las temperaturas se mantienen contenidas sin necesidad de disipadores metálicos voluminosos. Además, su interfaz dual permite funcionar tanto en ranuras PCIe 4.0 x4 convencionales como en placas base modernas con carriles PCIe 5.0 x2 sin perder ancho de banda.",
+      "queryES": "Samsung 990 EVO Plus SSD NVMe",
+      "queryUS": "Samsung 990 EVO Plus NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 PRO",
+      "badge": "Ganador en Rendimiento Sostenido",
+      "bestFor": "Creadores de contenido 4K/8K, estaciones de trabajo, PS5 y usuarios exigentes con caché DRAM",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "95 € – 185 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung Pascal (8 nm)",
+        "Memoria V-NAND TLC de 176 capas + 1 GB/2 GB/4 GB DRAM LPDDR4",
+        "600 TBW por cada TB y 5 años de garantía (versión con y sin disipador)"
+      ],
+      "pros": [
+        "Hasta 1.400K / 1.550K IOPS aleatorios: respuesta instantánea bajo multitarea extrema",
+        "Caché DRAM dedicada que mantiene escrituras sostenidas mucho más estables tras llenar el búfer SLC",
+        "Opción oficial con disipador térmico listo para instalar directamente en PS5"
+      ],
+      "cons": [
+        "Precio habitualmente entre 15 y 35 euros/dólares superior al EVO Plus",
+        "Mayor consumo bajo carga sostenida que exige buen flujo de aire o disipador en PC"
+      ],
+      "analysis": "El Samsung 990 PRO sigue siendo la referencia absoluta en el bus PCIe 4.0 x4 cuando el flujo de trabajo no perdona caídas de velocidad. Su controladora Pascal de 8 canales acompañada de memoria DRAM LPDDR4 dedicada (1 GB por cada TB de capacidad) evita que la unidad tenga que consultar la memoria RAM del sistema para ubicar las tablas de asignación FTL. Esto se traduce en transferencias de archivos gigantescos, compilación de proyectos pesados, renderizado de vídeo en DaVinci Resolve o Adobe Premiere y ejecución simultánea de máquinas virtuales sin tirones ni latencias erráticas. Si además buscas ampliar una PlayStation 5, su variante Heatsink encaja a la perfección bajo la tapa metálica de la consola y supera con holgura el requisito de 5.500 MB/s de Sony.",
+      "queryES": "Samsung 990 PRO SSD NVMe",
+      "queryUS": "Samsung 990 PRO NVMe SSD"
+    },
+    {
+      "name": "Crucial T500",
+      "badge": "Rival Directo",
+      "bestFor": "Quienes quieren caché DRAM dedicada y rendimiento de 990 PRO a menor precio en ofertas",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 160 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Phison E25 de 4 canales",
+        "Micron NAND TLC de 232 capas + DRAM LPDDR4 dedicada",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Rendimiento paralelo al 990 PRO con excelente eficiencia térmica gracias a la NAND de 232 capas",
+        "Incluye DRAM física a un coste que suele situarse entre el 990 EVO Plus y el 990 PRO",
+        "Disponible también en variante con disipador compatible con PS5"
+      ],
+      "cons": [
+        "Al saturar por completo su caché pSLC en copias de más de 200 GB la velocidad cae más que en el 990 PRO",
+        "No ofrece versión de 4 TB en su catálogo estándar"
+      ],
+      "analysis": "El Crucial T500 es el competidor más serio para ambos modelos de Samsung cuando aparece rebajado en Amazon. Combina la alta densidad de la memoria Micron de 232 capas con caché DRAM física y una controladora Phison E25 muy eficiente en consumo. En videojuegos y aplicaciones de productividad iguala al 990 PRO consumiendo menos vatios bajo cargas mixtas, posicionándose como un punto medio muy inteligente cuando el 990 PRO sube de precio o falta stock.",
+      "queryES": "Crucial T500 SSD NVMe",
+      "queryUS": "Crucial T500 NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Alternativa Económica",
+      "bestFor": "Ampliaciones económicas de laptops y PC de oficina o gaming casual",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "62 € – 120 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Western Digital de 4 canales",
+        "Kioxia/WD BiCS5 TLC de 112 capas + HMB (sin DRAM)",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Muy fresco y fiable incluso sin disipador en portátiles antiguos o compactos",
+        "Precio notablemente inferior manteniendo memoria TLC duradera (no QLC)",
+        "Búfer nCache 4.0 ágil para cargas cotidianas y gaming"
+      ],
+      "cons": [
+        "Velocidad máxima limitada a 4.150 MB/s, no apto para aprovechar ranuras de 7.000 MB/s",
+        "No cumple la recomendación oficial de velocidad de Sony para PS5"
+      ],
+      "analysis": "Si tu ordenador solo necesita un segundo SSD para almacenar bibliotecas de juegos o quieres revivir un portátil PCIe 3.0 o 4.0 sin gastar lo que cuestan los modelos de gama alta, el WD Blue SN580 cumple con nota. Aunque es más lento sobre el papel que el 990 EVO Plus, utiliza memoria TLC fiable de larga duración y mantiene temperaturas muy bajas sin necesitar disipación activa.",
+      "queryES": "WD Blue SN580 SSD NVMe",
+      "queryUS": "WD Blue SN580 NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-cache",
+      "heading": "Arquitectura interna: HMB de 5 nm frente a DRAM dedicada de 8 nm",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia técnica fundamental entre el Samsung 990 EVO Plus y el Samsung 990 PRO no está en el tope de velocidad secuencial que ves impreso en la caja, sino en cómo gestionan el mapa de direcciones de tus archivos y en el nodo de fabricación de su controladora principal.",
+        "El 990 EVO Plus estrena la controladora Piccolo fabricada en litografía avanzada de 5 nanómetros junto con memoria V-NAND V8 de 236 capas. Prescinde de chip DRAM externo y utiliza Host Memory Buffer (HMB), reservando unos 64 MB de la memoria RAM principal de tu ordenador a través del bus PCIe. Por el contrario, el 990 PRO monta la controladora Pascal de 8 nm (con 8 canales internos) acoplada a un chip físico LPDDR4 de 1 GB por cada terabyte de capacidad instalado.",
+        "En la práctica diaria, ese chip físico de memoria DRAM le da al 990 PRO una ventaja clara cuando el sistema realiza miles de operaciones aleatorias simultáneas o cuando la unidad supera el 75 % de su capacidad ocupada, ya que la controladora accede al mapa de bloques en nanosegundos sin tener que cruzar el bus PCIe hacia la RAM del procesador."
+      ],
+      "bullets": [
+        "Menor latencia en el 990 PRO: al tener la tabla FTL dentro del propio SSD, accede a miles de archivos pequeños sin depender del bus PCIe hacia la RAM.",
+        "Menor consumo en el 990 EVO Plus: eliminar el chip DRAM y pasar a 5 nm reduce el consumo eléctrico en reposo y bajo carga moderada, clave en laptops.",
+        "Compatibilidad PCIe 5.0 x2: el 990 EVO Plus puede operar a 7.250 MB/s tanto en ranuras PCIe 4.0 x4 como en placas base modernas con carriles PCIe 5.0 x2."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Si instalas el Samsung 990 EVO Plus en una carcasa externa USB-C, la tecnología HMB no funciona a través de USB. Para uso externo frecuente o como disco principal de servidor, un SSD con DRAM como el 990 PRO rinde de forma más consistente."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-temperaturas",
+      "heading": "Velocidad en gaming, edición de vídeo y control térmico",
+      "level": 2,
+      "paragraphs": [
+        "En juegos modernos (incluidos títulos compatibles con DirectStorage), arranque de Windows 11 o apertura de suites ofimáticas, la diferencia práctica entre 7.250 MB/s y 7.450 MB/s es prácticamente nula. Ambos abren niveles en exactamente el mismo tiempo y ofrecen una fluidez sobresaliente que supera con creces cualquier cuello de botella habitual.",
+        "Donde el Samsung 990 PRO marca distancia real es en escrituras continuas de gran volumen. Cuando copias una carpeta de 250 GB de vídeo sin comprimir o descomprimes archivos pesados de manera simultánea, la caché SLC dinámica del 990 EVO Plus termina llenándose antes y su velocidad cae por debajo de los 1.500 MB/s. El 990 PRO sostiene tasas más altas durante más tiempo y mantiene IOPS aleatorios superiores en lecturas y escrituras mixtas.",
+        "En el apartado térmico, el 990 EVO Plus juega con una ventaja enorme para portátiles y mini PC. Al carecer de chip DRAM adicional y utilizar transistores de 5 nm, disipa menos calor en chasis estrechos donde apenas entra aire fresco, retrasando o evitando por completo el estrangulamiento térmico."
+      ],
+      "bullets": [
+        "En portátiles delgados sin disipador metálico, el 990 EVO Plus suele trabajar entre 6 °C y 10 °C más fresco que el 990 PRO bajo estrés.",
+        "En PS5, ambos superan el mínimo exigido de 5.500 MB/s, aunque el 990 PRO ya se vende con disipador oficial premontado de fábrica.",
+        "La etiqueta trasera revestida de cobre de Samsung ayuda, pero en sobremesa conviene usar siempre el disipador M.2 de la placa base."
+      ]
+    },
+    {
+      "id": "durabilidad-y-capacidades",
+      "heading": "Durabilidad TBW, garantía y versiones de capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores asumen que por pertenecer a la gama 'EVO' el 990 EVO Plus dura menos que el 'PRO', pero en especificaciones oficiales ambos emplean memoria NAND TLC de alta calidad y ofrecen exactamente los mismos índices de resistencia: 600 TBW para 1 TB, 1.200 TBW para 2 TB y 2.400 TBW para 4 TB, respaldados por 5 años de garantía limitada de Samsung.",
+        "Recuerda mantener actualizado el firmware mediante el software Samsung Magician en Windows nada más instalar cualquiera de los dos modelos. El 990 PRO tuvo en sus primeras tiradas de 2022 un fallo de desgaste prematuro en los contadores S.M.A.R.T. que fue corregido definitivamente mediante actualización de firmware; todas las unidades nuevas vienen actualizadas de fábrica, pero verificarlo toma menos de un minuto."
+      ],
+      "bullets": [
+        "1 TB (600 TBW): equivale a escribir más de 328 GB diarios todos los días durante 5 años sin agotar la garantía.",
+        "2 TB (1.200 TBW): el punto dulce actual en relación precio por gigabyte y mayor margen de caché SLC.",
+        "4 TB (2.400 TBW): ideal si trabajas con bibliotecas de audio, proyectos de vídeo o decenas de juegos AAA pesados."
+      ]
+    },
+    {
+      "id": "cuando-comprar-cada-uno",
+      "heading": "Veredicto final: cuándo elegir el 990 EVO Plus y cuándo el 990 PRO",
+      "level": 2,
+      "paragraphs": [
+        "La decisión se resume en evaluar si tu presupuesto y tu carga de trabajo diaria justifican pagar el extra por la memoria DRAM dedicada. Para el 85 % de los usuarios —jugadores de PC, estudiantes, programadores con proyectos estándar y dueños de portátiles Windows—, el Samsung 990 EVO Plus entrega prácticamente el mismo rendimiento real que el 990 PRO gastando menos dinero y generando menos calor dentro del equipo.",
+        "Reserva el Samsung 990 PRO para estaciones de edición de vídeo 4K/8K con líneas de tiempo multicámara, flujos de trabajo con múltiples máquinas virtuales activas, servidores domésticos exigentes o si encuentras su versión con disipador en oferta directa para ampliar tu PlayStation 5."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu SSD Samsung en Amazon",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, comprueba qué ranura M.2 tienes disponible en tu ordenador o laptop. Si tu equipo es antiguo y solo soporta PCIe 3.0 x4, cualquiera de los dos funcionará sin problemas gracias a la retrocompatibilidad del estándar NVMe, pero ambos quedarán limitados a unos 3.500 MB/s máximos; en ese escenario no merece la pena pagar el sobrecoste del 990 PRO y el 990 EVO Plus (o incluso el WD Blue SN580) será una inversión mucho más sensata.",
+      "Verifica también la capacidad que necesitas a medio plazo: si vas a clonar tu disco actual o instalar videojuegos modernos que superan los 120 GB cada uno, el salto a 2 TB suele ofrecer mejor coste por gigabyte y mayor velocidad sostenida que la versión de 1 TB, ya que hay más chips NAND trabajando en paralelo y el búfer SLC dinámico es el doble de grande.",
+      "Por último, revisa la refrigeración de tu ranura: si tu placa base no incluye disipador metálico para el puerto M.2 y vas a elegir el 990 PRO para tareas pesadas, añade un disipador sencillo de aluminio de unos 10 euros o compra directamente la variante Heatsink para evitar estrangulamiento térmico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 990 EVO Plus sirve para PS5?",
+      "answer": "Sí, es compatible con PS5, PS5 Slim y PS5 Pro porque cumple el formato M.2 2280 PCIe 4.0 x4 y supera ampliamente los 5.500 MB/s recomendados por Sony. Eso sí, como no incluye disipador metálico de serie, debes comprar un disipador de perfil bajo aparte antes de instalarlo en la consola."
+    },
+    {
+      "question": "¿Se nota la falta de DRAM del 990 EVO Plus en Windows y juegos?",
+      "answer": "En uso cotidiano, arranque del sistema y tiempos de carga de videojuegos no se nota diferencia frente al 990 PRO. La caché HMB utiliza una pequeña fracción de la RAM del sistema de forma muy eficiente. Solo notarás ventaja en el 990 PRO al copiar cientos de gigabytes seguidos o en cargas profesionales de servidor."
+    },
+    {
+      "question": "¿Cuál se calienta menos en una laptop o portátil?",
+      "answer": "El Samsung 990 EVO Plus se calienta menos. Su controladora de 5 nanómetros y la ausencia de un chip DRAM adicional reducen el consumo eléctrico y la emisión térmica, ayudando a que los ventiladores del portátil trabajen menos y la batería rinda mejor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

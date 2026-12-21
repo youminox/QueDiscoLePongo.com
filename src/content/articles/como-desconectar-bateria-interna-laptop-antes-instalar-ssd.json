@@ -1,0 +1,185 @@
+{
+  "id": 46,
+  "slug": "como-desconectar-bateria-interna-laptop-antes-instalar-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Cómo Desconectar la Batería de tu Laptop Antes de Instalar un SSD",
+  "metaDescription": "Guía anti-cortocircuito para desactivar la batería desde la BIOS o soltar su conector con espátula plástica antes de tocar la placa base.",
+  "primaryKeyword": "desconectar bateria interna laptop instalar ssd",
+  "secondaryKeywords": [
+    "desconectar bateria interna laptop instalar ssd paso a paso",
+    "desconectar bateria interna laptop instalar ssd espana latinoamerica",
+    "guia desconectar bateria interna laptop"
+  ],
+  "amazonBrandsModels": [
+    "iFixit Essential Electronics Toolkit",
+    "WD Blue SN580"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Laptops con batería interna integrada (Li-Ion / Li-Po)",
+    "interfaceBus": "Conector de batería en placa / Modo Servicio BIOS",
+    "compatibleSystems": "Lenovo, HP, Dell, ASUS, Acer, MSI, MacBook",
+    "keyAlert": "Nunca uses destornilladores metálicos para hacer palanca en el conector de la batería"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de instalar un SSD en un portátil con batería interna, apaga Windows por completo (no en suspensión), desconecta el cargador y desactiva la batería desde la BIOS (Disable Built-in Battery, disponible en Lenovo y muchos Dell) o suelta físicamente su conector de la placa base empujando con una espátula de plástico. Después, mantén pulsado el botón de encendido 15 segundos para descargar los condensadores.",
+  "products": [
+    {
+      "name": "iFixit Essential Electronics Toolkit",
+      "badge": "Kit Anti-Cortocircuitos",
+      "bestFor": "Abrir portátiles modernos sin mellar plásticos ni provocar cortocircuitos al soltar conectores",
+      "interfaceSpec": "16 puntas de precisión + púas y espátula plástica (spudger)",
+      "speedReadWrite": "N/A (Herramienta física)",
+      "priceRange": "25 € – 32 € / USD",
+      "keySpecs": [
+        "Puntas Phillips #000, #00, #0 y Torx T5 habituales en laptops",
+        "Espátula de plástico antiestática (spudger) y púas de apertura",
+        "Pinzas de precisión anguladas y ventosa"
+      ],
+      "pros": [
+        "Incluye la espátula plástica clave para desconectar la batería con seguridad",
+        "Puntas endurecidas que no redondean los diminutos tornillos M.2",
+        "Estuche magnético que organiza los tornillos por tamaño al desmontar"
+      ],
+      "cons": [
+        "Precio superior al de kits genéricos de bazar",
+        "No incluye pulsera antiestática dedicada"
+      ],
+      "analysis": "Gran parte de las averías al instalar un SSD en un portátil ocurren por usar un destornillador metálico para hacer palanca en la batería o por barrer la cabeza del tornillo M.2 con una punta inadecuada. El Essential Electronics Toolkit de iFixit reúne exactamente las puntas finas (PH0, PH00, T5) y las herramientas plásticas necesarias para trabajar sin riesgos sobre la placa base.",
+      "queryES": "iFixit Essential Electronics Toolkit",
+      "queryUS": "iFixit Essential Electronics Toolkit"
+    },
+    {
+      "name": "WD Blue SN580 1 TB NVMe PCIe 4.0",
+      "badge": "SSD Recomendado para Portátil",
+      "bestFor": "Ampliación limpia y de bajo consumo tras desconectar con seguridad la batería interna",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 80 € / USD",
+      "keySpecs": [
+        "Formato de una sola cara (single-sided) compatible con portátiles finos",
+        "Consumo eléctrico moderado para proteger la autonomía",
+        "600 TBW y 5 años de garantía"
+      ],
+      "pros": [
+        "Al tener chips solo por una cara, no choca con componentes bajo el zócalo M.2",
+        "Temperaturas estables incluso sin disipador grueso",
+        "Compatible con ranuras PCIe 3.0 y 4.0"
+      ],
+      "cons": [
+        "No incluye el tornillo M.2 (usa el que ya trae tu placa base)",
+        "Sin DRAM dedicada"
+      ],
+      "analysis": "Una vez asegurada la placa sin corriente eléctrica, el WD Blue SN580 encaja sin complicaciones en casi cualquier laptop gracias a su diseño de una sola cara (single-sided). Su eficiencia térmica evita que el ventilador del portátil trabaje de más tras la actualización.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-obligatorio-cortar-corriente",
+      "heading": "Por qué nunca debes instalar un SSD con la batería conectada",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el portátil parezca apagado, mientras la batería interna siga conectada a la placa base hay líneas de alimentación activas (como los raíles principales de 19V/12V o 3.3V Always-On) recorriendo el circuito. Si durante el montaje cae un tornillo M.2 sobre una resistencia cercana o rozas un condensador con el destornillador metálico, basta una fracción de segundo para quemar un fusible o el controlador de alimentación.",
+        "Además, el Inicio Rápido de Windows suele dejar el equipo en un estado de hibernación híbrida en lugar de un apagado eléctrico total. Por eso, cortar el paso de energía de la batería y descargar la energía residual es el paso más importante de toda la operación."
+      ],
+      "bullets": [
+        "Evitas cortocircuitos accidentales si se resbala un tornillo metálico sobre la placa.",
+        "Impides picos de corriente al insertar en ángulo el SSD M.2 de 3,3V.",
+        "Proteges la retroiluminación de la pantalla, un circuito especialmente sensible a chispazos en laptops."
+      ]
+    },
+    {
+      "id": "metodo-bios-vs-desconexion-fisica",
+      "heading": "Opción A (BIOS) vs Opción B (Conector físico): cuál usar",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de la marca de tu equipo, existen dos métodos válidos para dejar la placa base sin corriente. El primero es la desconexión lógica desde la BIOS (muy cómoda porque ni siquiera tocas el conector de la batería) y el segundo es el método universal de desconectar el cable físicamente una vez retirada la tapa trasera."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para aislar la batería interna según fabricante",
+        "headers": [
+          "Método",
+          "Marcas compatibles habituales",
+          "Cómo se activa / realiza",
+          "Cómo vuelve a encender después"
+        ],
+        "rows": [
+          [
+            "Desactivación por BIOS (Disable Built-in Battery)",
+            "Lenovo (IdeaPad, ThinkPad, Legion, LOQ), algunos Dell",
+            "Entrar en BIOS -> Configuration/Power -> Disable Built-in Battery -> Guardar y salir",
+            "Conectar el cargador AC a la corriente; la batería se reactiva sola"
+          ],
+          [
+            "Desconexión física del conector en placa",
+            "HP, ASUS, Acer, MSI, Dell, Gigabyte (Universal)",
+            "Retirar tapa trasera -> deslizar o levantar suavemente el conector con espátula plástica",
+            "Volver a encajar el conector firmemente antes de cerrar la tapa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-seguro-con-espatula",
+      "heading": "Paso a paso para soltar el conector sin romperlo",
+      "level": 2,
+      "paragraphs": [
+        "Si tu portátil no dispone de opción de desconexión en BIOS, tendrás que soltar el cable de la batería manualmente tras retirar la cubierta inferior. Nunca tires de los cables de colores con los dedos o podrías arrancar los terminales metálicos del cabezal plástico.",
+        "Identifica primero el tipo de conector que usa tu equipo: en la mayoría de laptops modernos es un cabezal rectangular ancho que se desliza hacia atrás (en paralelo a la placa base) o un conector tipo Lego que se levanta hacia arriba en vertical."
+      ],
+      "bullets": [
+        "Apaga el equipo por completo (en Windows, mantén pulsada la tecla Shift mientras haces clic en Apagar) y desenchufa el cargador y cualquier dispositivo USB.",
+        "Toca una superficie metálica conectada a tierra (como el chasis de un PC o un grifo) para descargar electricidad estática de tu cuerpo.",
+        "Retira la tapa trasera y localiza la batería negra rectangular; sigue su mazo de cables hasta el conector blanco o negro en la placa.",
+        "Usa una espátula de plástico (spudger) o tus uñas para empujar alternativamente ambos extremos plásticos del conector hacia afuera (o hacia arriba si es tipo clip vertical).",
+        "Con la batería ya desconectada, mantén presionado el botón de encendido del portátil durante 15 segundos para vaciar la carga residual de los condensadores."
+      ],
+      "callout": {
+        "label": "Precaución Crítica",
+        "text": "Si ves un pequeño clip metálico plateado cubriendo el conector de la batería (habitual en algunos ASUS ROG o Dell), primero desliza ese seguro metálico hacia atrás un par de milímetros con la espátula plástica antes de intentar levantar el conector."
+      }
+    },
+    {
+      "id": "comprobacion-final-antes-de-cerrar",
+      "heading": "Qué revisar tras instalar el SSD y reconectar la batería",
+      "level": 2,
+      "paragraphs": [
+        "Una vez atornillado el nuevo SSD M.2 NVMe (o fijado el disco SATA de 2,5\" con su cable flex), vuelve a encajar el conector de la batería asegurándote de que entra recto y hasta el fondo. Antes de poner los 8 o 10 tornillos de la tapa inferior, apoya la tapa sin atornillar, conecta el cargador si usaste el modo BIOS y pulsa el botón de encendido.",
+        "Es completamente normal que el portátil tarde entre 15 y 30 segundos extra en el primer arranque tras desconectar la batería o incluso se reinicie una vez mientras la placa reentrena la memoria y detecta el nuevo almacenamiento. Entra en la BIOS (F2, F10 o Supr según marca) para confirmar que el SSD aparece listado y, solo entonces, apaga y termina de atornillar la carcasa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borran mis datos o la configuración de Windows si desconecto la batería interna?",
+      "answer": "No. Tus archivos están guardados en la memoria no volátil del disco y no dependen de la batería. Lo único que puede ocurrir en algunos portátiles antiguos sin pila CMOS dedicada es que se reinicie la hora del sistema o la BIOS vuelva a sus valores por defecto al arrancar."
+    },
+    {
+      "question": "¿Qué hago si el conector de la batería está muy duro y no sale?",
+      "answer": "Verifica primero hacia qué dirección debe salir observando las guías laterales: unos se deslizan en horizontal hacia la batería y otros se levantan hacia arriba. Haz fuerza suave y alterna entre el borde izquierdo y el derecho del conector plástico con un spudger, nunca tirando de los cables."
+    },
+    {
+      "question": "Si desactivo la batería desde la BIOS en mi Lenovo, ¿también tengo que soltar el cable?",
+      "answer": "No es obligatorio porque el modo Disable Built-in Battery corta electrónicamente el circuito hasta que conectes el cargador. No obstante, asegúrate de no presionar accidentalmente el botón de encendido mientras trabajas y descarga igualmente la energía residual manteniendo el botón pulsado 10 segundos tras apagar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+    "que-ssd-ponerle-lenovo-ideapad-slim-3-v15-loq-legion"
+  ]
+}

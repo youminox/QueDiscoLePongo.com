@@ -1,0 +1,262 @@
+{
+  "id": 265,
+  "slug": "thermalright-hr-09-2280-disipador-m2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Thermalright HR-09 2280: Análisis del Disipador de Torre M.2",
+  "metaDescription": "Análisis del potente disipador de aletas Thermalright HR-09 para placas PC PCIe 4.0/5.0: reducción térmica récord y altura libre bajo la gráfica.",
+  "primaryKeyword": "thermalright hr 09 2280 analisis",
+  "secondaryKeywords": [
+    "thermalright hr 09 2280 analisis espana",
+    "thermalright hr 09 2280 analisis latinoamerica",
+    "comparativa thermalright hr 09 2280 amazon"
+  ],
+  "amazonBrandsModels": [
+    "Thermalright HR-09 2280",
+    "Thermalright HR-10",
+    "be quiet! MC1 Pro",
+    "Arctic M2 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (single y double-sided)",
+    "interfaceBus": "Torre pasiva con 1 heatpipe de 6 mm",
+    "compatibleSystems": "PC de sobremesa ATX / mATX (ranuras despejadas)",
+    "keyAlert": "Altura total de 48 mm: incompatible con PS5, portátiles y ranuras M.2 cubiertas por la tarjeta gráfica."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "12 min de lectura",
+  "wordCount": 2426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Thermalright HR-09 2280 es uno de los disipadores pasivos M.2 más efectivos para PC de escritorio gracias a su torre de 32 aletas de aluminio y su heatpipe de cobre de 6 mm, capaz de rebajar entre 22 °C y 30 °C la temperatura de SSDs PCIe 4.0 y 5.0 bajo escritura sostenida. Su única limitación real es física: mide 48 mm de alto, por lo que exige espacio libre sobre la ranura y no cabe en PS5 ni bajo la tarjeta gráfica.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Thermalright HR-09 2280 frente a sus principales alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Diseño térmico",
+      "Altura total",
+      "Compatibilidad SSD",
+      "Apto para PS5",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Thermalright HR-09 2280",
+        "Torre 32 aletas + 1 heatpipe 6 mm",
+        "48 mm",
+        "Single y Double-sided",
+        "No (solo PC torre)",
+        "14 € – 20 € / USD"
+      ],
+      [
+        "Thermalright HR-10 2280",
+        "Torre compacta + 4 heatpipes 5 mm",
+        "43,7 mm",
+        "Single y Double-sided",
+        "No (solo PC torre)",
+        "18 € – 25 € / USD"
+      ],
+      [
+        "be quiet! MC1 Pro",
+        "Bloque aluminio + 1 heatpipe",
+        "12 mm",
+        "Single y Double-sided",
+        "Sí (ajuste exacto)",
+        "16 € – 22 € / USD"
+      ],
+      [
+        "Arctic M2 Pro",
+        "Bloque aluminio anodizado",
+        "10,2 mm",
+        "Single y Double-sided",
+        "Sí (cumple Sony)",
+        "8 € – 12 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermalright HR-09 2280",
+      "badge": "Ganador / Protagonista",
+      "bestFor": "PC de escritorio con ranura M.2 superior despejada y SSDs PCIe 4.0/5.0 calientes",
+      "interfaceSpec": "M.2 2280 pasivo tipo torre con heatpipe AGHP",
+      "speedReadWrite": "Reducción térmica de 22–30 °C en carga sostenida",
+      "priceRange": "14 € – 20 € / USD",
+      "keySpecs": [
+        "32 aletas de aluminio con 1 heatpipe de cobre niquelado de 6 mm",
+        "Almohadillas térmicas Extreme Odyssey de 14,8 W/mK incluidas",
+        "Dimensiones: 79 mm x 24 mm x 48 mm (compatible con SSDs de una y dos caras)"
+      ],
+      "pros": [
+        "Superficie de disipación muy superior a los escudos planos de placa base",
+        "Aprovecha el flujo de aire frontal de la caja para enfriar sin ventiladores ruidosos",
+        "Pads térmicos de alta conductividad incluidos de serie para ambas caras del PCB"
+      ],
+      "cons": [
+        "Sus 48 mm de altura chocan con tarjetas gráficas si la ranura M.2 está debajo del PCIe x16",
+        "Puede interferir con disipadores de CPU de doble torre muy anchos en placas Micro-ATX"
+      ],
+      "analysis": "El Thermalright HR-09 2280 traslada la arquitectura clásica de un disipador de procesador al formato M.2 2280. En lugar de un bloque macizo que se satura tras cinco minutos de transferencias pesadas, emplea una base metálica conectada mediante un tubo de calor (heatpipe) de 6 mm a una torre de 32 láminas finas de aluminio. Cuando el flujo de aire de los ventiladores frontales del gabinete atraviesa esas láminas, el calor se evacua de forma continua. En pruebas sostenidas con unidades exigentes PCIe 4.0 y los primeros modelos PCIe 5.0 sin ventilador, la controladora pasa de superar los 80 °C (umbral de estrangulamiento térmico) a estabilizarse entre 49 °C y 56 °C. Además, su sistema de sujeción atornillado con cuna inferior metálica evita las gomas elásticas baratas y ejerce una presión uniforme sobre los pads Extreme Odyssey de 14,8 W/mK.",
+      "queryES": "Thermalright HR-09 2280 disipador SSD M.2",
+      "queryUS": "Thermalright HR-09 2280 M.2 heatsink"
+    },
+    {
+      "name": "Thermalright HR-10 2280",
+      "badge": "Evolución Multi-Heatpipe",
+      "bestFor": "SSDs PCIe 5.0 extremos o cajas con flujo de aire moderado que requieren mayor transferencia térmica",
+      "interfaceSpec": "M.2 2280 pasivo tipo torre con 4 heatpipes",
+      "speedReadWrite": "Reducción térmica de 25–34 °C en carga sostenida",
+      "priceRange": "18 € – 25 € / USD",
+      "keySpecs": [
+        "4 heatpipes de 5 mm con tecnología AGHP",
+        "Altura ligeramente menor: 43,7 mm (versión pasiva)",
+        "Base de cobre/aluminio con doble pad térmico de 14,8 W/mK"
+      ],
+      "pros": [
+        "Cuadruplica el número de heatpipes para repartir picos térmicos extremos",
+        "4,3 mm más bajo que el HR-09 estándar, facilitando el margen junto al disipador de CPU"
+      ],
+      "cons": [
+        "Precio algo superior y peso mayor sobre el conector M.2 si no se atornilla bien",
+        "Sigue siendo incompatible con PS5 y ranuras bajo la GPU"
+      ],
+      "analysis": "El Thermalright HR-10 2280 refina la fórmula del HR-09 reduciendo unos milímetros la altura total hasta los 43,7 mm mientras multiplica la capacidad de transporte térmico gracias a cuatro heatpipes de 5 mm. En SSDs PCIe 4.0 convencionales la diferencia frente al HR-09 apenas es de 2 o 3 °C, pero en unidades PCIe 5.0 que superan los 10 W de consumo sostenido, el HR-10 tarda más en saturarse y mantiene la controladora alejada del recorte de velocidad. Existe también una variante HR-10 2280 PRO con un pequeño ventilador PWM de 30 mm integrado para quienes no tienen buen flujo de aire en el chasis, aunque para la mayoría de PCs bien ventilados el modelo pasivo resulta más silencioso y libre de mantenimiento.",
+      "queryES": "Thermalright HR-10 2280 disipador M.2",
+      "queryUS": "Thermalright HR-10 2280 M.2 heatsink"
+    },
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Mejor Perfil Bajo / PS5",
+      "bestFor": "Bahía de expansión de PlayStation 5 y ranuras M.2 con espacio vertical limitado",
+      "interfaceSpec": "M.2 2280 pasivo de perfil bajo con 1 heatpipe",
+      "speedReadWrite": "Reducción térmica de 18–25 °C en carga sostenida",
+      "priceRange": "16 € – 22 € / USD",
+      "keySpecs": [
+        "Altura total de solo 12 mm con heatpipe integrada",
+        "Acabado anodizado negro compatible con PS5",
+        "Bandeja inferior metálica y tornillos laterales"
+      ],
+      "pros": [
+        "Cabe dentro de PlayStation 5 permitiendo cerrar la tapa metálica de expansión",
+        "Rendimiento muy sólido para su tamaño compacto gracias a la heatpipe"
+      ],
+      "cons": [
+        "Menor superficie de aletas que el HR-09 en sesiones de edición de vídeo largas",
+        "Sus 12 mm siguen siendo excesivos para portátiles o ranuras muy pegadas a la GPU"
+      ],
+      "analysis": "Cuando el Thermalright HR-09 2280 queda descartado por altura, el be quiet! MC1 Pro es la alternativa lógica. Con apenas 12 mm de perfil total, sustituye las aletas altas por un bloque fresado de aluminio atravesado por una heatpipe que distribuye el calor de la controladora hacia los extremos del SSD. Es uno de los pocos disipadores con heatpipe que cumple con las tolerancias de Sony para la bahía interna de PS5, y en PC de escritorio funciona muy bien en ranuras secundarias donde no cabe una torre de 48 mm. No alcanza la capacidad bruta de enfriamiento del HR-09 en un banco de pruebas abierto, pero reduce entre 18 y 25 °C frente a un SSD desnudo.",
+      "queryES": "be quiet MC1 Pro disipador M.2",
+      "queryUS": "be quiet MC1 Pro M.2 heatsink"
+    },
+    {
+      "name": "Arctic M2 Pro",
+      "badge": "Mejor Económico",
+      "bestFor": "SSDs PCIe 3.0 o Gen4 eficientes en PC y PS5 con presupuesto ajustado",
+      "interfaceSpec": "M.2 2280 pasivo compacto de aluminio",
+      "speedReadWrite": "Reducción térmica de 12–18 °C en carga sostenida",
+      "priceRange": "8 € – 12 € / USD",
+      "keySpecs": [
+        "Altura compacta de 10,2 mm",
+        "Incluye dos almohadillas térmicas Arctic TP-3",
+        "Compatible con SSDs single-sided y double-sided"
+      ],
+      "pros": [
+        "Excelente relación rendimiento-precio por debajo de los 12 euros o dólares",
+        "Perfil de 10,2 mm compatible con prácticamente cualquier consola PS5 o ranura secundaria"
+      ],
+      "cons": [
+        "Sin heatpipe: se satura antes que el HR-09 o el MC1 Pro en escrituras de 200 GB",
+        "No está pensado para SSDs PCIe 5.0 de gama alta"
+      ],
+      "analysis": "El Arctic M2 Pro demuestra que no siempre hace falta una torre de casi cinco centímetros para proteger un SSD. Por la mitad de precio que las soluciones con heatpipe, ofrece un cuerpo de aluminio anodizado con pequeñas estrías superiores y dos pads térmicos Arctic TP-3 de gran calidad. En unidades PCIe 3.0 o en SSDs PCIe 4.0 de consumo contenido (como un WD Blue SN580 o un Crucial P3 Plus), rebaja la temperatura lo suficiente como para evitar caídas de rendimiento en juegos o copias habituales de archivos. Solo se queda corto frente al Thermalright HR-09 2280 cuando montamos unidades entusiastas de 7.400 MB/s bajo cargas profesionales continuas.",
+      "queryES": "Arctic M2 Pro disipador SSD",
+      "queryUS": "Arctic M2 Pro heatsink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-aletas-y-heatpipe",
+      "heading": "Arquitectura de torre: por qué 32 aletas superan al disipador de tu placa base",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de placas base modernas de gama media y alta incluyen escudos térmicos planos de aluminio integrados sobre las ranuras M.2. Aunque son estéticos y bastan para un uso ofimático o gaming ligero, su masa térmica es limitada y carecen de aletas reales que interactúen con el aire en movimiento dentro de la torre. Tras copiar 100 o 150 GB de golpe, ese trozo plano de aluminio se calienta por completo y deja de absorber energía con rapidez.",
+        "El Thermalright HR-09 2280 rompe esa limitación copiando el principio de los disipadores de CPU. Su base metálica recoge el calor de la controladora y los chips NAND a través de un pad térmico Extreme Odyssey de 14,8 W/mK, lo transfiere a una heatpipe de cobre niquelado de 6 mm y lo reparte verticalmente por 32 aletas de aluminio separadas entre sí. Esa enorme superficie de contacto con el aire permite que los ventiladores delanteros del chasis disipen el calor de forma continua sin que el bloque llegue a saturarse."
+      ],
+      "bullets": [
+        "Heatpipe de 6 mm con tecnología AGHP (Anti-Gravity Heat Pipe) para rendir igual en placas montadas en vertical u horizontal.",
+        "Base y cuna trasera metálicas que aportan rigidez al PCB del SSD 2280 y evitan deformaciones.",
+        "Acabado niquelado y negro anodizado (según versión) resistente a la oxidación y discreto en montajes oscuros."
+      ]
+    },
+    {
+      "id": "rendimiento-termico-y-throttling",
+      "heading": "Rendimiento térmico real en SSDs PCIe 4.0 y 5.0",
+      "level": 2,
+      "paragraphs": [
+        "Los SSDs NVMe modernos no sufren tanto en las memorias NAND (que incluso prefieren trabajar templadas) como en la controladora principal. Cuando una controladora Phison E18, E26 o Samsung Pascal alcanza los 78–85 °C, el firmware reduce drásticamente las frecuencias de reloj para evitar daños, provocando caídas de velocidad desde 7.000 MB/s hasta menos de 1.500 MB/s.",
+        "En escenarios de escritura sostenida superior a 150 GB o renderizado de vídeo 4K directo sobre el disco, el HR-09 2280 logra recortar entre 22 °C y 30 °C respecto a un SSD sin disipador, y entre 10 °C y 14 °C frente al escudo plano estándar de muchas placas base B650 o Z790. En unidades PCIe 4.0 rápidas como un WD_BLACK SN850X o un Kingston KC3000, esto significa mantener temperaturas de 50–56 °C en la controladora sin necesidad de añadir ningún ventilador ruidoso."
+      ],
+      "callout": {
+        "label": "Dato clave para PCIe 5.0",
+        "text": "Si vas a usar el Thermalright HR-09 2280 en un SSD PCIe 5.0 (12.000–14.000 MB/s), asegúrate de que tu caja tenga al menos un ventilador frontal metiendo aire directo hacia la zona del procesador y la gráfica; en chasis totalmente cerrados sin flujo de aire, un bloque pasivo tarda más en evacuar el calor acumulado."
+      }
+    },
+    {
+      "id": "compatibilidad-fisica-y-altura-48mm",
+      "heading": "El gran filtro antes de comprar: sus 48 mm de altura libre",
+      "level": 2,
+      "paragraphs": [
+        "El punto donde más usuarios fallan al comprar el Thermalright HR-09 2280 no es el rendimiento, sino el espacio físico dentro del PC. Sus dimensiones son de 79 mm de largo, 24 mm de ancho y 48 mm de altura total desde la base. Esa altura equivale casi a dos dedos y medio de grosor sobre la placa base.",
+        "Por este motivo, el HR-09 2280 está pensado principalmente para la ranura M.2 principal situada encima del primer puerto PCIe x16 (entre el procesador y la tarjeta gráfica). Aun así, conviene verificar dos detalles antes de pedirlo: primero, que el disipador de torre de tu CPU (como un Noctua NH-D15 o un Thermalright Phantom Spirit) no sobresalga por encima de la ranura M.2; y segundo, si lo quieres poner en una ranura M.2 inferior, que la tarjeta gráfica no ocupe ese espacio con su disipador de 2,5 o 3 slots."
+      ],
+      "bullets": [
+        "PlayStation 5: Incompatible. La bahía M.2 de PS5 admite un máximo aproximado de 11,25 mm de altura total (contando el PCB del SSD).",
+        "Portátiles y Mini PC: Incompatible por completo debido al grosor del chasis.",
+        "Placas base con bloque M.2 integrado con cierre rápido: deberás retirar el escudo de fábrica de la placa para atornillar el conjunto del HR-09."
+      ]
+    },
+    {
+      "id": "instalacion-paso-a-paso-single-double-sided",
+      "heading": "Instalación correcta en SSDs de una o dos caras",
+      "level": 2,
+      "paragraphs": [
+        "Thermalright incluye en la caja dos almohadillas térmicas de alto rendimiento (Extreme Odyssey) y una bandeja inferior metálica. Un error clásico al montar disipadores de este tipo es olvidar retirar el plástico protector transparente de ambas caras de cada pad térmico, lo que actúa como aislante y empeora las temperaturas.",
+        "Si tu SSD es single-sided (todos los chips en la cara superior y la parte trasera plana), coloca el pad inferior en la cuna metálica, apoya el SSD encima y pon el segundo pad sobre la controladora y las memorias antes de cerrar la torre superior con los cuatro tornillos laterales. Si es double-sided (chips en ambos lados, habitual en modelos de 2 TB, 4 TB y 8 TB), presiona suavemente al atornillar en cruz para que el contacto sea firme pero sin doblar el circuito impreso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Thermalright HR-09 2280 y cuándo elegir otro modelo",
+    "paragraphs": [
+      "El Thermalright HR-09 2280 es la compra más inteligente si tienes un PC de sobremesa con refrigeración líquida AIO (que deja totalmente despejada la zona superior de la placa base) o un disipador de aire compacto, y utilizas un SSD NVMe PCIe 4.0 rápido o PCIe 5.0 para edición de vídeo, cargas de trabajo pesadas o sesiones largas de gaming. Por menos de 20 euros o dólares ofrece una capacidad térmica que supera a la mayoría de disipadores incluidos de serie en placas base de 250 euros.",
+      "Por el contrario, debes descartarlo inmediatamente si buscas refrigerar un SSD para PlayStation 5, si la única ranura M.2 libre de tu placa base queda tapada por la tarjeta gráfica, o si tu disipador de CPU gigante invade el espacio sobre el primer puerto M.2. En esos escenarios, un perfil bajo con heatpipe como el be quiet! MC1 Pro (12 mm) o una opción económica como el Arctic M2 Pro (10,2 mm) te ahorrarán devoluciones y problemas de montaje. Recuerda también comprobar si ya existe la versión HR-09 PRO (que sube a 74 mm de altura con doble heatpipe) para no confundir medidas si tu caja es estrecha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Thermalright HR-09 2280 cabe en PlayStation 5?",
+      "answer": "No. La bahía de expansión M.2 de PS5 exige que el SSD con disipador no supere los 11,25 mm de grosor total para poder cerrar la tapa metálica de protección. El Thermalright HR-09 2280 mide 48 mm de altura, por lo que sobresale casi cuatro veces más de lo permitido. Para PS5 necesitas modelos de perfil bajo como el be quiet! MC1 Pro o el Arctic M2 Pro."
+    },
+    {
+      "question": "¿Debo quitar la pegatina de cobre o grafeno que trae mi SSD de fábrica?",
+      "answer": "No es obligatorio y en muchos modelos puede invalidar la garantía si se rompe el sello. Las pegatinas finas que incluyen Samsung, WD o Kingston suelen incorporar una lámina conductora de cobre o grafeno diseñada para transferir calor hacia el pad térmico superior. Simplemente asegúrate de que la superficie esté limpia y coloca el pad térmico del HR-09 directamente encima."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el HR-09 2280 estándar y el HR-09 2280 PRO?",
+      "answer": "El HR-09 2280 estándar mide 48 mm de altura, cuenta con 1 heatpipe de 6 mm y 32 aletas de aluminio, siendo suficiente para casi cualquier SSD PCIe 4.0 y muchos PCIe 5.0. La versión HR-09 2280 PRO crece hasta los 74 mm de altura, incorpora 2 heatpipes de 6 mm y 33 aletas más anchas, ofreciendo un par de grados extra pero con mayor riesgo de chocar con el disipador de la CPU."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear",
+    "clonar-windows-vs-instalacion-limpia-al-estrenar-ssd"
+  ]
+}

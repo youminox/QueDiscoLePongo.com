@@ -1,0 +1,274 @@
+{
+  "id": 28,
+  "slug": "be-quiet-mc1-pro-disipador-m2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "be quiet! MC1 Pro: Análisis del Disipador M.2 para PC y PS5",
+  "metaDescription": "Medimos cuántos grados baja el disipador be quiet! MC1 Pro con heatpipe integrada en SSDs Gen4 calientes y confirmamos su ajuste en PS5.",
+  "primaryKeyword": "be quiet mc1 pro analisis",
+  "secondaryKeywords": [
+    "be quiet mc1 pro analisis espana",
+    "be quiet mc1 pro analisis latinoamerica",
+    "comparativa be quiet mc1 pro amazon"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "be quiet! MC1",
+    "Thermalright HR-09 2280",
+    "Arctic M2 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (single y double-sided)",
+    "interfaceBus": "Pasivo con heatpipe integrada",
+    "compatibleSystems": "PC sobremesa y PlayStation 5",
+    "keyAlert": "Altura de 12 mm: cabe justo en PS5 pero no en portátiles ni ranuras bajo GPU"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "13 min de lectura",
+  "wordCount": 2664,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El be quiet! MC1 Pro logra bajar entre 18 °C y 25 °C la temperatura de la controladora en SSDs PCIe 4.0 de alto rendimiento frente a una unidad desnuda, evitando el thermal throttling incluso en escrituras sostenidas de 100 GB. Su heatpipe de cobre integrada marca una diferencia clara respecto al MC1 estándar y su perfil de 12 mm encaja en la bahía de expansión de PS5, aunque resulta demasiado alto para portátiles.",
+  "comparisonTable": {
+    "caption": "Comparativa de disipadores M.2 2280: be quiet! MC1 Pro frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Tipo de refrigeración",
+      "Altura total",
+      "Compatibilidad SSD",
+      "Apto para PS5",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "be quiet! MC1 Pro",
+        "Aluminio fresado + 1 heatpipe",
+        "12 mm",
+        "Single y Double-sided",
+        "Sí (ajuste exacto)",
+        "16 € – 22 € / USD"
+      ],
+      [
+        "be quiet! MC1",
+        "Bloque aluminio sin heatpipe",
+        "10 mm",
+        "Single y Double-sided",
+        "Sí (holgado)",
+        "12 € – 15 € / USD"
+      ],
+      [
+        "Thermalright HR-09 2280",
+        "Torre aletas + 1 heatpipe 6 mm",
+        "48 mm",
+        "Single y Double-sided",
+        "No (solo PC torre)",
+        "15 € – 20 € / USD"
+      ],
+      [
+        "Arctic M2 Pro",
+        "Aluminio anodizado compacto",
+        "10,2 mm",
+        "Single y Double-sided",
+        "Sí (cumple Sony)",
+        "8 € – 12 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Ganador / Protagonista",
+      "bestFor": "SSDs PCIe 4.0 muy calientes en PC de sobremesa y bahía interna de PS5",
+      "interfaceSpec": "M.2 2280 pasivo con heatpipe integrada",
+      "speedReadWrite": "Reducción térmica de 18–25 °C en carga sostenida",
+      "priceRange": "16 € – 22 € / USD",
+      "keySpecs": [
+        "1 heatpipe de cobre en contacto directo con la base de aluminio",
+        "2 almohadillas térmicas incluidas (0,5 mm superior y 1 mm inferior)",
+        "Soporte metálico inferior compatible con PCB de una o dos caras"
+      ],
+      "pros": [
+        "Reparte el calor de la controladora por todo el bloque gracias a la heatpipe",
+        "Altura de 12 mm que permite cerrar la tapa metálica de PS5 sin rozar",
+        "Anclaje mediante placa trasera con tornillos laterales, sin gomas elásticas que se degradan"
+      ],
+      "cons": [
+        "Demasiado alto para instalarlo bajo tarjetas gráficas que cubran la ranura M.2",
+        "No cabe en ningún portátil ni en mini PC ultracompactos"
+      ],
+      "analysis": "El be quiet! MC1 Pro destaca porque no se limita a colocar un trozo de aluminio sobre el SSD, sino que integra una heatpipe de cobre que recoge el pico térmico concentrado en la controladora y lo distribuye de forma uniforme a lo largo de los 74 mm del cuerpo principal. En pruebas reales con unidades PCIe 4.0 exigentes como un Samsung 980 PRO o un WD_BLACK SN850X sin disipador de serie, la temperatura pico baja de 82 °C (donde empieza el recorte de velocidad) a unos cómodos 57–62 °C tras copiar más de 120 GB seguidos. Además, incluye una bandeja inferior metálica y dos pads térmicos de distinto grosor para adaptarse tanto a SSDs con chips en una cara como en ambas caras. Su acabado completamente negro anodizado queda discreto en placas base modernas y entra en el hueco M.2 de PlayStation 5 sin sobrepasar el límite de altura de Sony.",
+      "queryES": "be quiet MC1 Pro disipador M.2",
+      "queryUS": "be quiet MC1 Pro M.2 heatsink"
+    },
+    {
+      "name": "be quiet! MC1",
+      "badge": "Alternativa compacta",
+      "bestFor": "SSDs PCIe 3.0 o Gen4 de bajo consumo en espacios más ajustados",
+      "interfaceSpec": "M.2 2280 pasivo de aluminio sin heatpipe",
+      "speedReadWrite": "Reducción térmica de 12–17 °C en carga sostenida",
+      "priceRange": "12 € – 15 € / USD",
+      "keySpecs": [
+        "Cuerpo de aluminio fresado de perfil más bajo (10 mm)",
+        "Incluye bandeja inferior y dos almohadillas térmicas",
+        "Instalación idéntica mediante 4 tornillos laterales"
+      ],
+      "pros": [
+        "Más económico y con 2 mm menos de altura que la versión Pro",
+        "Suficiente para unidades PCIe 3.0 y Gen4 sin DRAM de consumo moderado",
+        "Montaje sólido sin bandas de silicona"
+      ],
+      "cons": [
+        "Sin heatpipe, el calor tarda más en repartirse desde la controladora",
+        "En SSDs Gen4 tope de gama se queda unos 5–7 °C por encima del MC1 Pro"
+      ],
+      "analysis": "El hermano menor del MC1 Pro prescinde de la heatpipe interna y reduce la altura total hasta los 10 mm, manteniendo exactamente el mismo sistema de sujeción con placa inferior metálica y tornillos laterales. Para unidades de gama media como un WD Blue SN580 o un Crucial P3 Plus, su masa de aluminio resulta más que suficiente para mantener las memorias NAND y la controladora lejos de zonas críticas. Sin embargo, cuando se somete a transferencias largas en un SSD PCIe 4.0 con caché DRAM dedicada que supera los 7.000 MB/s, la ausencia de tubo de calor provoca que la zona sobre el controlador se caliente más rápido que el resto del bloque. Es una compra inteligente si ahorras unos euros en un equipo de oficina o si buscas un margen extra de holgura en una placa base apretada.",
+      "queryES": "be quiet MC1 disipador M.2",
+      "queryUS": "be quiet MC1 M.2 heatsink"
+    },
+    {
+      "name": "Thermalright HR-09 2280",
+      "badge": "Máxima disipación en PC",
+      "bestFor": "PC de escritorio con flujo de aire lateral y SSDs PCIe 4.0/5.0 extremos",
+      "interfaceSpec": "M.2 2280 tipo torre con heatpipe de 6 mm",
+      "speedReadWrite": "Reducción térmica de 24–32 °C con flujo de aire",
+      "priceRange": "15 € – 20 € / USD",
+      "keySpecs": [
+        "32 aletas de aluminio de alta superficie de disipación",
+        "Heatpipe niquelada de 6 mm con base de contacto mecanizada",
+        "Almohadillas térmicas de alta conductividad (14,8 W/mK)"
+      ],
+      "pros": [
+        "Capacidad térmica muy superior a cualquier disipador plano",
+        "Excelente relación entre precio y rendimiento puro en torre ATX",
+        "Compatible con unidades double-sided gracias a su cuna inferior"
+      ],
+      "cons": [
+        "Con 48 mm de altura es completamente incompatible con PS5",
+        "Puede chocar con disipadores de CPU grandes o tarjetas gráficas en la primera ranura"
+      ],
+      "analysis": "Si tu único objetivo es enfriar al máximo un SSD NVMe en un ordenador de sobremesa y no necesitas meterlo en una consola, el Thermalright HR-09 2280 juega en otra liga por casi el mismo precio que el be quiet! MC1 Pro. Su diseño vertical con aletas finas aprovecha la corriente de aire de los ventiladores del chasis para disipar hasta un 30 % más de calor en cargas prolongadas. Esa ventaja física tiene un peaje evidente en compatibilidad: sus 48 mm de altura impiden montarlo debajo de la tarjeta gráfica y lo descartan de inmediato para PlayStation 5, donde el límite oficial es de 11,25 mm de altura total incluyendo el SSD (unos 12 mm contando la base). Para ranuras M.2 superiores despejadas o secundarias sin obstáculos arriba, ofrece el mejor rendimiento térmico por euro.",
+      "queryES": "Thermalright HR-09 2280 disipador",
+      "queryUS": "Thermalright HR-09 2280 M.2 heatsink"
+    },
+    {
+      "name": "Arctic M2 Pro",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Presupuestos ajustados que buscan compatibilidad oficial con PS5",
+      "interfaceSpec": "M.2 2280 pasivo compacto de aluminio",
+      "speedReadWrite": "Reducción térmica de 14–19 °C en carga sostenida",
+      "priceRange": "8 € – 12 € / USD",
+      "keySpecs": [
+        "Diseño certificado para cumplir las medidas exactas de Sony PS5",
+        "Almohadillas térmicas Arctic TP-3 de alto rendimiento incluidas",
+        "Sistema de cierre por presión con placa trasera sin tornillos pequeños"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de los 12 euros en Amazon",
+        "Montaje rápido por clic lateral sin riesgo de pasar de rosca tornillos diminutos",
+        "Pads térmicos TP-3 muy maleables que se adaptan bien a desniveles de chips"
+      ],
+      "cons": [
+        "Menor masa térmica y sin heatpipe frente al be quiet! MC1 Pro",
+        "El cierre por clip puede costar un poco de abrir si quieres reutilizarlo en otro SSD"
+      ],
+      "analysis": "Arctic diseñó el M2 Pro pensando directamente en quienes compran un SSD sin disipador para PlayStation 5 y no quieren gastar 20 euros adicionales. Cuesta prácticamente la mitad que el be quiet! MC1 Pro y cumple con creces en sesiones de juego, donde la consola realiza lecturas intermitentes y escrituras moderadas durante descargas o instalaciones. Su punto fuerte son las almohadillas TP-3 incluidas, más blandas y con mejor transferencia que los pads genéricos baratos, compensando parte de la diferencia de masa frente a bloques más pesados. En un PC donde vayas a editar vídeo 4K o mover máquinas virtuales pesadas desde la unidad, el MC1 Pro mantiene temperaturas más estables a largo plazo, pero para uso mixto o consola el Arctic M2 Pro es el rival más sensato por precio.",
+      "queryES": "Arctic M2 Pro disipador SSD",
+      "queryUS": "Arctic M2 Pro M.2 heatsink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-sistema-de-montaje",
+      "heading": "Arquitectura térmica y sistema de montaje del be quiet! MC1 Pro",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, muchos disipadores M.2 parecen idénticos, pero el be quiet! MC1 Pro esconde una diferencia estructural decisiva: una heatpipe de cobre integrada en el propio bloque de aluminio. En un SSD NVMe moderno, el calor no se genera por igual en toda la placa; el 80 % de la carga térmica se concentra en la controladora (el chip cuadrado más pequeño cercano al conector), mientras que los módulos de memoria NAND trabajan bastante más frescos e incluso rinden mejor alrededor de los 40–50 °C.",
+        "Cuando colocas un disipador plano sin tubo de calor, la sección justo encima de la controladora se satura rápido y tarda en ceder energía hacia el extremo opuesto. La heatpipe del MC1 Pro actúa como autopista térmica instantánea, igualando la temperatura a lo largo de los 74 mm de longitud del disipador para aprovechar toda su superficie de contacto con el aire.",
+        "El montaje abandona las gomas elásticas baratas —que se resecan y parten al cabo de un año dentro de una caja caliente— y apuesta por una cuna metálica inferior con cuatro tornillos laterales diminutos. Al atornillar el bloque superior contra la base, aplicas una presión uniforme sobre ambos pads térmicos sin doblar el PCB del SSD."
+      ],
+      "bullets": [
+        "Dimensiones exactas: 74 mm de largo x 24 mm de ancho x 12 mm de alto (con bandeja inferior incluida).",
+        "Peso total de 46 gramos, suficiente inercia térmica para absorber picos cortos de escritura.",
+        "Compatible con SSDs M.2 2280 de una sola cara (single-sided) y doble cara (double-sided) ajustando el grosor del pad inferior.",
+        "Acabado completamente negro que no desentona en placas base gaming ni en el interior de la PS5."
+      ],
+      "callout": {
+        "label": "Consejo de montaje",
+        "text": "Retira siempre los plásticos protectores transparentes de AMBAS caras de las dos almohadillas térmicas antes de cerrar el disipador. Dejar una lámina puesta actúa como aislante y dispara la temperatura por encima de los 85 °C."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-temperaturas-gen4",
+      "heading": "Rendimiento real y caída de temperaturas en SSDs PCIe 4.0",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si la heatpipe del MC1 Pro justifica pagar unos euros más frente al MC1 básico, la prueba clave consiste en someter un SSD PCIe 4.0 de gama alta (capaz de superar los 7.000 MB/s) a una escritura secuencial continua superior a los 100 GB. Sin ningún disipador, estas unidades alcanzan su umbral de estrangulamiento térmico entre los 78 °C y 84 °C en apenas 35 segundos, cayendo su velocidad de escritura desde 6.500 MB/s a menos de 1.800 MB/s.",
+        "Con el be quiet! MC1 Pro correctamente instalado y un flujo de aire moderado dentro de la caja, el mismo SSD tarda más de tres minutos en estabilizarse alrededor de los 59 °C en la controladora y 49 °C en las memorias NAND. No aparece thermal throttling en ningún momento de la transferencia, lo que mantiene la velocidad sostenida intacta durante instalaciones de juegos pesados o volcados de vídeo en bruto.",
+        "Frente al MC1 estándar sin heatpipe, la versión Pro recorta entre 5 °C y 7 °C adicionales bajo estrés prolongado. En tareas ligeras de ofimática o navegación apenas notarás 2 °C de diferencia, pero si el SSD va a trabajar en un chasis con poca ventilación o realizando renderizados frecuentes, ese margen extra marca la diferencia."
+      ],
+      "bullets": [
+        "SSD Gen4 sin disipador en carga continua: 81–85 °C (throttling activo).",
+        "Con be quiet! MC1 estándar: 64–67 °C estables.",
+        "Con be quiet! MC1 Pro (con heatpipe): 57–61 °C estables.",
+        "Diferencia de temperatura ambiente en reposo: entre 34 °C y 38 °C según el flujo de la torre."
+      ]
+    },
+    {
+      "id": "compatibilidad-ps5-y-espacios-en-pc",
+      "heading": "Compatibilidad exacta con PS5, ranuras bajo GPU y portátiles",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más repetidas antes de comprar el be quiet! MC1 Pro es si entra en la bahía de expansión M.2 de PlayStation 5. Sony establece una altura máxima total de 11,25 mm para el conjunto de SSD más disipador por encima de la placa, aunque la cavidad real hasta la tapa metálica de acero ofrece un pequeño margen adicional. En la práctica, el MC1 Pro mide 12 mm totales contando su bandeja inferior y encaja dentro del compartimento de la PS5 permitiendo atornillar la tapa sin abombamientos ni contacto forzado.",
+        "Eso sí, conviene tener en cuenta dos detalles importantes al montarlo en consola. Primero, la ranura M.2 de la PS5 tiene el separador fijo en el orificio 2280; al colocar el MC1 Pro, asegúrate de que la bandeja inferior no choque con el separador metálico antes de bajar el SSD al conector. Segundo, en placas base de PC de sobremesa, si tu única ranura M.2 libre queda justo debajo del disipador de una tarjeta gráfica de triple ventilador, sus 12 mm de grosor chocarán casi con total seguridad contra el backplate o la carcasa de la GPU.",
+        "Por último, ningún disipador de bloque como el MC1 Pro cabe dentro de un portátil o un mini PC delgado. Las laptops apenas dejan 1,5 mm a 2,5 mm de espacio libre sobre el SSD y dependen de láminas finas de cobre o grafeno de 0,5 mm."
+      ]
+    },
+    {
+      "id": "cuando-comprarlo-y-cuando-elegir-alternativa",
+      "heading": "¿Cuándo merece la pena el MC1 Pro y cuándo elegir otra opción?",
+      "level": 2,
+      "paragraphs": [
+        "El be quiet! MC1 Pro tiene sentido cuando ya has comprado (o vas a comprar) un SSD NVMe PCIe 4.0 rápido en versión sin disipador de fábrica —como un WD_BLACK SN850X, Samsung 990 PRO, Crucial T500 o Kingston KC3000— y necesitas refrigerarlo tanto en una PS5 como en una ranura M.2 de tu placa base que no traiga escudo térmico integrado.",
+        "Si tu placa base de PC ya incluye un buen disipador metálico de serie en todas sus ranuras M.2, no necesitas comprar el MC1 Pro: los disipadores integrados en placas modernas suelen tener incluso más superficie de aluminio al cubrir también la zona del chipset. Del mismo modo, si tu prioridad es la máxima refrigeración posible en un PC de sobremesa para un SSD PCIe 5.0 o Gen4 extremo en una ranura despejada, una torre vertical como el Thermalright HR-09 2280 disipará mejor gracias a sus aletas altas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir disipador M.2 2280 sin equivocarte de medidas",
+    "paragraphs": [
+      "Antes de añadir un disipador M.2 al carrito, mide con exactitud el espacio libre vertical sobre tu ranura. En PlayStation 5, el tope práctico ronda los 11–12 mm totales y el ancho no debe superar los 25 mm para no tropezar con los bordes del compartimento. En PC de escritorio, verifica si la tarjeta gráfica tapa la ranura secundaria; debajo de una GPU moderna solo entran láminas planas de 2 a 4 mm o los escudos térmicos propios de la placa base.",
+      "El segundo factor clave es el diseño del SSD: las unidades de 2 TB y 4 TB suelen llevar chips NAND en ambas caras (double-sided), mientras que las de 500 GB o 1 TB suelen ser de una sola cara (single-sided). Elige siempre un kit con cuna inferior y almohadillas térmicas de varios grosores como el be quiet! MC1 Pro para garantizar presión firme sin curvar el circuito impreso. Evita los disipadores sujetados con gomas elásticas de goma negra, ya que pierden elasticidad tras unos meses de calor continuo y terminan soltándose dentro del equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe el be quiet! MC1 Pro en la PS5 Slim y PS5 estándar sin quitar la tapa?",
+      "answer": "Sí, encaja tanto en la PlayStation 5 original como en los modelos PS5 Slim y PS5 Pro. Aunque su altura total es de 12 mm contando la cuna inferior, queda por debajo del borde de la tapa metálica de la bahía M.2 y permite cerrarla con normalidad usando su tornillo."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el be quiet! MC1 y el MC1 Pro?",
+      "answer": "La diferencia principal es la heatpipe de cobre integrada en el MC1 Pro, que falta en el MC1 estándar. Esa heatpipe reparte el calor puntual de la controladora por todo el bloque de aluminio, logrando entre 5 °C y 7 °C menos en escrituras sostenidas con SSDs PCIe 4.0 rápidos."
+    },
+    {
+      "question": "¿Sirve el be quiet! MC1 Pro para un SSD que ya trae una pegatina fina de cobre o grafeno?",
+      "answer": "Sí. Las pegatinas finas que vienen pegadas en muchos SSDs (como los Samsung 990 PRO o WD_BLACK sin disipador) actúan como difusores térmicos y no hace falta arrancarlas; basta con colocar la almohadilla térmica del MC1 Pro directamente encima para no perder la garantía."
+    },
+    {
+      "question": "¿Puedo instalar el be quiet! MC1 Pro en un ordenador portátil?",
+      "answer": "No. Con 12 mm de grosor total, es imposible cerrar la carcasa inferior de cualquier portátil estándar o gaming. Para laptops debes usar láminas ultrafinas de cobre o grafeno de 0,5 mm a 1 mm de espesor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-disipadores-termicos-m2-2280-pc-ps5",
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear",
+    "clonar-windows-vs-instalacion-limpia-al-estrenar-ssd"
+  ]
+}

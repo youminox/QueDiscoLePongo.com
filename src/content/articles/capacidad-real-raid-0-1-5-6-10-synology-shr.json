@@ -1,0 +1,217 @@
+{
+  "id": 104,
+  "slug": "capacidad-real-raid-0-1-5-6-10-synology-shr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "RAID 0, 1, 5, 6, 10 y Synology SHR: Cuántos TB Útiles te Quedan",
+  "metaDescription": "Fórmulas claras y tabla de capacidad utilizable y tolerancia a fallos de disco para diseñar tu NAS sin perder espacio ni seguridad.",
+  "primaryKeyword": "calculadora capacidad raid 1 5 6 synology shr",
+  "secondaryKeywords": [
+    "calculadora capacidad raid 1 5 6 synology shr paso a paso",
+    "calculadora capacidad raid 1 5 6 synology shr espana latinoamerica",
+    "guia calculadora capacidad raid 1"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Seagate IronWolf"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "NAS 2, 4, 6 u 8 bahías (Discos 3.5\" CMR)",
+    "interfaceBus": "SATA III 6 Gbps / Software RAID (mdadm / Btrfs / ZFS)",
+    "compatibleSystems": "Synology DSM, QNAP QTS/QuTS hero, TrueNAS, TerraMaster y UGREEN NAS",
+    "keyAlert": "Un disco etiquetado como 4 TB entrega 3,63 TiB reales en el sistema operativo; además, RAID 5/6 exige siempre discos CMR para evitar expulsiones durante reconstrucciones."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1678,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la capacidad utilizable de tu NAS con discos iguales de tamaño D y N bahías: RAID 0 suma N × D (sin tolerancia a fallos); RAID 1 conserva solo 1 × D; RAID 5 y Synology SHR ofrecen (N − 1) × D con fallo de 1 disco; RAID 6 y SHR-2 ofrecen (N − 2) × D con fallo de 2 discos; y RAID 10 entrega (N / 2) × D. Si mezclas discos de distintos tamaños, solo Synology SHR aprovecha la capacidad extra.",
+  "products": [
+    {
+      "name": "WD Red Plus 3.5\" NAS (4 TB / 8 TB / 12 TB)",
+      "badge": "Estándar CMR Silencioso",
+      "bestFor": "NAS domésticos y de oficina en salón o despacho con arreglos RAID 1, RAID 5 o Synology SHR",
+      "interfaceSpec": "SATA III 6 Gbps (CMR)",
+      "speedReadWrite": "175 – 215 MB/s",
+      "priceRange": "115 € – 260 € / USD",
+      "keySpecs": [
+        "Grabación CMR pura en todas las capacidades",
+        "Firmware NASware 3.0 con control de recuperación de errores TLER",
+        "5.400 RPM en 4–6 TB y 7.200 RPM en 8 TB o más; 3 años de garantía"
+      ],
+      "pros": [
+        "Reconstrucción estable en RAID 5 y SHR sin expulsiones por latencia SMR",
+        "Nivel de ruido y consumo eléctrico muy contenidos en los cortes de 4 TB y 6 TB",
+        "Carga nominal de 180 TB/año preparada para operación 24/7"
+      ],
+      "cons": [
+        "Más caro por terabyte que un disco de escritorio convencional",
+        "Las versiones de 8 TB en adelante giran a 7.200 RPM y son algo más audibles"
+      ],
+      "analysis": "El WD Red Plus es la base más equilibrada para montar un volumen RAID 5 o Synology SHR de 4 bahías. A diferencia del WD Red estándar (que introdujo discos SMR), toda la gama Red Plus garantiza grabación magnética convencional CMR y control TLER, evitando que una unidad quede marcada como defectuosa durante las largas horas de reconstrucción tras sustituir un disco averiado.",
+      "queryES": "WD Red Plus 4TB disco duro NAS CMR",
+      "queryUS": "WD Red Plus 4TB NAS Internal Hard Drive"
+    },
+    {
+      "name": "Seagate IronWolf 3.5\" NAS (4 TB / 8 TB / 12 TB)",
+      "badge": "Alto Rendimiento + Rescue",
+      "bestFor": "NAS Synology/QNAP de 4 a 8 bahías con múltiples usuarios y acceso frecuente",
+      "interfaceSpec": "SATA III 6 Gbps (CMR)",
+      "speedReadWrite": "180 – 210 MB/s",
+      "priceRange": "115 € – 265 € / USD",
+      "keySpecs": [
+        "100 % CMR en toda la gama con sensores de vibración rotacional (RV) desde 4 TB",
+        "Integración nativa IronWolf Health Management en Synology DSM y QNAP",
+        "3 años de garantía más 3 años de servicio de recuperación de datos Rescue"
+      ],
+      "pros": [
+        "Incluye plan de recuperación de datos en laboratorio de fábrica sin coste extra",
+        "Sensores RV que compensan vibraciones en cajas de 4 o más discos",
+        "Monitorización predictiva avanzada dentro de Synology DSM"
+      ],
+      "cons": [
+        "Ligero zumbido mecánico más perceptible en modelos de 8 TB o superiores",
+        "Los modelos de 4 TB giran a 5.400 RPM (suficiente para Gigabit, justo para 10GbE)"
+      ],
+      "analysis": "El Seagate IronWolf compite tú a tú con el WD Red Plus añadiendo dos extras muy prácticos: el panel predictivo IronWolf Health Management en Synology/QNAP y el servicio Rescue de recuperación de datos durante tres años. En arreglos RAID 5 o RAID 6 con múltiples bahías, sus sensores de vibración rotacional mantienen la estabilidad mecánica cuando todos los cabezales leen paridad de forma simultánea.",
+      "queryES": "Seagate IronWolf 4TB disco duro NAS",
+      "queryUS": "Seagate IronWolf 4TB NAS Internal Hard Drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formulas-y-tabla-capacidad-util-raid",
+      "heading": "Tabla maestra de capacidad utilizable y tolerancia a fallos por nivel RAID",
+      "level": 2,
+      "paragraphs": [
+        "Cuando diseñas un NAS de 2, 4 o 6 bahías, el error más habitual es multiplicar el número de discos por su capacidad comercial y asumir que dispondrás de todo ese espacio. Cada nivel RAID sacrifica una fracción exacta de almacenamiento para almacenar espejos completos o bloques matemáticos de paridad que permitan sobrevivir a la muerte física de uno o dos discos sin perder tus archivos.",
+        "En la siguiente tabla comparamos la fórmula matemática, el espacio útil real en un ejemplo clásico de 4 discos de 4 TB (16 TB brutos en caja) y cuántos discos pueden romperse simultáneamente sin destruir el volumen:"
+      ],
+      "table": {
+        "caption": "Capacidad utilizable, paridad y tolerancia a fallos en un NAS de 4 discos x 4 TB (16 TB brutos)",
+        "headers": [
+          "Nivel RAID",
+          "Mínimo de discos",
+          "Fórmula (discos iguales N x D)",
+          "Espacio útil (4 x 4 TB)",
+          "Fallo máximo tolerado",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "RAID 0 (Striping)",
+            "2",
+            "N × D",
+            "16 TB (14,5 TiB)",
+            "0 discos (pierdes todo si falla 1)",
+            "Caché temporal, nunca datos importantes"
+          ],
+          [
+            "RAID 1 (Espejo)",
+            "2",
+            "1 × D",
+            "4 TB (3,63 TiB)",
+            "N − 1 discos (hasta 3 en 4 bahías)",
+            "NAS de 2 bahías doméstico o de oficina"
+          ],
+          [
+            "RAID 5 (Paridad simple)",
+            "3",
+            "(N − 1) × D",
+            "12 TB (10,9 TiB)",
+            "1 disco cualquiera",
+            "Equilibrio capacidad/seguridad en 3–5 bahías"
+          ],
+          [
+            "RAID 6 (Doble paridad)",
+            "4",
+            "(N − 2) × D",
+            "8 TB (7,27 TiB)",
+            "2 discos simultáneos",
+            "NAS de 6+ bahías o discos >12 TB"
+          ],
+          [
+            "RAID 10 (Espejo + Striping)",
+            "4 (par)",
+            "(N / 2) × D",
+            "8 TB (7,27 TiB)",
+            "1 por cada espejo (máx. 2)",
+            "Bases de datos, máquinas virtuales, alta E/S"
+          ],
+          [
+            "Synology SHR (1 disco fallo)",
+            "2",
+            "(N − 1) × D (si son iguales)",
+            "12 TB (10,9 TiB)",
+            "1 disco cualquiera",
+            "Mejor opción en NAS Synology, sobre todo con discos mixtos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-synology-shr-gana-con-discos-mixtos",
+      "heading": "Por qué Synology SHR supera al RAID 5 clásico cuando mezclas capacidades",
+      "level": 2,
+      "paragraphs": [
+        "El RAID 5 tradicional tiene una limitación rígida: si combinas discos de distinto tamaño, toda la matriz se recorta al tamaño del disco más pequeño. Imagina que instalas en un NAS estándar dos discos de 4 TB y dos discos de 8 TB en RAID 5. El sistema ignorará los 4 TB extra de cada disco grande, calculando (4 − 1) × 4 TB = 12 TB útiles y dejando 8 TB desperdiciados sin poder usarse.",
+        "Synology Hybrid RAID (SHR) soluciona este problema dividiendo internamente los discos en particiones lógicas y creando varios subarreglos RAID en segundo plano. Con esa misma combinación (4 TB + 4 TB + 8 TB + 8 TB), SHR crea un bloque RAID 5 de 4 TB en los cuatro discos (12 TB útiles) y un bloque RAID 1 espejo con los 4 TB sobrantes de los dos discos de 8 TB (+4 TB útiles). El resultado final sube a 16 TB aprovechables manteniendo intacta la tolerancia a la pérdida de cualquier disco individual."
+      ],
+      "callout": {
+        "label": "Regla de oro al ampliar un volumen SHR",
+        "text": "Si empiezas un Synology SHR con discos pequeños y quieres ir ampliándolo en el futuro, cualquier disco nuevo que añadas o sustituyas debe ser igual o mayor que el disco más grande ya presente en el almacenamiento. Nunca podrás añadir un disco de 2 TB a un volumen SHR que ya contiene discos de 4 TB y 8 TB."
+      }
+    },
+    {
+      "id": "el-misterio-tb-vs-tib-y-espacio-sistema",
+      "heading": "El «descuento» invisible: TB comerciales vs TiB reales y sobrecarga del sistema",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando aplicas bien la fórmula de RAID 5 o SHR, al encender tu NAS verás menos espacio del esperado. Esto ocurre por la diferencia matemática entre terabytes decimales (TB, usados por los fabricantes de discos en base 10: 1 TB = 1.000.000.000.000 bytes) y tebibytes binarios (TiB, usados por Linux, Synology DSM, QNAP y TrueNAS en base 2).",
+        "Cada terabyte comercial equivale exactamente a 0,909 TiB reales. Así, un disco de 4 TB muestra 3,63 TiB en pantalla; uno de 8 TB muestra 7,27 TiB; y uno de 16 TB muestra 14,55 TiB. A esa cifra hay que restarle además entre un 2 % y un 4 % que el sistema de archivos (Btrfs en Synology o ZFS en TrueNAS) reserva para metadatos, partición de sistema operativo DSM/QTS e instantáneas (snapshots)."
+      ],
+      "bullets": [
+        "Ejemplo real en 4 × 4 TB RAID 5: 12 TB teóricos × 0,909 = 10,91 TiB brutos, que tras reserva Btrfs quedan en unos 10,4 TiB disponibles para tus carpetas compartidas.",
+        "En NAS ZFS (TrueNAS): evita superar el 80 % de ocupación total del pool para no degradar el rendimiento de escritura por fragmentación.",
+        "Discos grandes (>12 TB) en RAID 5: si falla un disco, reconstruir 12 o 16 TB tarda entre 24 y 48 horas de estrés continuo; en arreglos de 5 o más bahías con discos enormes, valora saltar a RAID 6 o SHR-2."
+      ]
+    },
+    {
+      "id": "raid-no-es-copia-de-seguridad",
+      "heading": "Por qué un RAID 1, 5 o SHR jamás sustituye a una copia de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Confundir redundancia RAID con backup es el error que más datos destruye en oficinas y hogares. El RAID protege exclusivamente contra la muerte física de uno o dos discos duros para que tu NAS siga funcionando sin interrupciones mientras compras el recambio.",
+        "Si borras una carpeta importante por accidente, si un ransomware cifra tus archivos compartidos o si una subida de tensión quema la placa base y los cuatro discos del NAS a la vez, el arreglo RAID replicará ese borrado o cifrado al instante en todas las unidades. Mantén siempre la regla 3-2-1: tus datos críticos en el NAS, una copia en un disco duro externo USB desconectado y, si es posible, una copia cifrada en la nube o en un segundo NAS remoto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pasar de RAID 1 a RAID 5 o de SHR a SHR-2 sin perder los datos?",
+      "answer": "Sí, en sistemas como Synology DSM y QNAP puedes migrar de un volumen de 2 discos (RAID 1 o SHR) a un volumen de 3 o más discos (RAID 5 o SHR) en caliente sin borrar tus archivos, siempre que añadas discos compatibles. Del mismo modo, puedes pasar de SHR (1 disco de fallo) a SHR-2 (2 discos de fallo) añadiendo bahías libres, aunque el proceso tarda varios días."
+    },
+    {
+      "question": "¿Qué pasa si se estropea un disco en RAID 5 y falla un segundo disco mientras se reconstruye?",
+      "answer": "En RAID 5 o Synology SHR estándar (tolerancia de 1 disco), si un segundo disco falla antes de que termine la reconstrucción del primero, el volumen entero queda destruido y se pierden todos los datos. Por eso en NAS de 6 u 8 bahías o con discos de más de 12 TB se recomienda usar RAID 6 o SHR-2."
+    },
+    {
+      "question": "¿Por qué no debo usar discos duros SMR baratos en RAID 5 o Synology SHR?",
+      "answer": "Durante la reconstrucción de un RAID 5, el disco nuevo recibe varios terabytes de escritura continua. Los discos SMR (como los Seagate BarraCuda estándar) saturan su caché, dejan de responder durante segundos y la controladora RAID los expulsa del arreglo como si estuvieran averiados. Usa siempre discos CMR como WD Red Plus o Seagate IronWolf."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

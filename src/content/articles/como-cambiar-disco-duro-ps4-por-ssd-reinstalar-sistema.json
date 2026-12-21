@@ -1,0 +1,199 @@
+{
+  "id": 180,
+  "slug": "como-cambiar-disco-duro-ps4-por-ssd-reinstalar-sistema",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Cambiar el Disco Duro de PS4 / Slim / Pro por un SSD SATA",
+  "metaDescription": "Guía paso a paso de respaldo de partidas, cambio físico del carrito 2.5\" y creación del USB oficial de reinstalación completa del sistema.",
+  "primaryKeyword": "como cambiar disco duro ps4 por ssd",
+  "secondaryKeywords": [
+    "como cambiar disco duro ps4 por ssd paso a paso",
+    "como cambiar disco duro ps4 por ssd espana latinoamerica",
+    "guia como cambiar disco duro"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD SATA 2.5\" (7 mm / máx. 9.5 mm)",
+    "interfaceBus": "SATA II 3 Gbps (Fat/Slim) · SATA III 6 Gbps (Pro)",
+    "compatibleSystems": "PS4 Original, PS4 Slim, PS4 Pro",
+    "keyAlert": "Necesitas el archivo completo PS4UPDATE.PUP (~1 GB), no el de actualización"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sustituir el disco duro mecánico de 5.400 rpm de tu PlayStation 4 por un SSD SATA de 2.5 pulgadas reduce los tiempos de carga entre un 30 % y un 55 % y elimina los tirones en la interfaz. Solo necesitas un SSD de entre 250 GB y 4 TB (altura máxima de 9.5 mm), un destornillador Phillips #1 y una memoria USB de al menos 2 GB para reinstalar el sistema operativo oficial de Sony.",
+  "products": [
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Máxima Fiabilidad y Caché DRAM",
+      "bestFor": "Usuarios de PS4 Pro y jugadores intensivos que instalan y borran juegos pesados con frecuencia",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5\" (7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "79 € – 145 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché DRAM LPDDR4",
+        "Memoria V-NAND 3-bit MLC (TLC) de alta resistencia",
+        "600 TBW en versión de 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Mantiene velocidades estables incluso al instalar parches de 80 GB seguidos",
+        "Caché DRAM dedicada que alarga la vida útil de la memoria flash",
+        "Excelente compatibilidad sin errores de detección en PS4 Fat, Slim y Pro"
+      ],
+      "cons": [
+        "Precio ligeramente superior frente a modelos económicos sin DRAM",
+        "En PS4 Fat y Slim no aprovecharás los 560 MB/s pico por el límite SATA II"
+      ],
+      "analysis": "El Samsung 870 EVO es la referencia más sólida para actualizar una PS4 Pro, donde el bus SATA III permite exprimir sus 560 MB/s de lectura secuencial y recortar a la mitad las pantallas de carga en títulos de mundo abierto. Al contar con caché DRAM dedicada y celdas TLC de alta resistencia, no sufre caídas bruscas de escritura cuando descargas actualizaciones masivas o copias juegos completos, evitando cuellos de botella tras llenar más del 70 % de la unidad.",
+      "queryES": "samsung 870 evo 1tb ssd sata",
+      "queryUS": "samsung 870 evo 1tb sata ssd"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Actualizar PS4 Original o PS4 Slim con presupuesto ajustado",
+      "interfaceSpec": "SATA III 6 Gbps · 2.5\" (7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "55 € – 105 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Diseño DRAM-less con caché SLC dinámica",
+        "Memoria Micron 3D NAND",
+        "360 TBW en versión de 1 TB y 3 años de garantía"
+      ],
+      "pros": [
+        "Precio imbatible por gigabyte para revivir una consola antigua",
+        "Consumo eléctrico muy bajo y mínima generación de calor dentro del chasis",
+        "Sobra rendimiento para saturar el bus SATA II de PS4 Fat y Slim"
+      ],
+      "cons": [
+        "Sin DRAM física: la escritura sostenida baja si copias más de 40 GB de golpe",
+        "En modelos recientes de 1 TB y 2 TB suele montar NAND QLC"
+      ],
+      "analysis": "Si tienes una PS4 estándar o una PS4 Slim, gastar de más en un SSD de gama alta no te dará mayor velocidad de lectura porque el puerto interno SATA II limita el tráfico real a unos 280 MB/s. El Crucial BX500 ofrece tiempos de acceso instantáneos frente al disco duro original de 5.400 rpm por una fracción del precio. Es ideal para cargas rápidas en menús, texturas y partidas, siempre que no necesites copiar cientos de gigabytes sin pausa cada semana.",
+      "queryES": "crucial bx500 1tb ssd sata",
+      "queryUS": "crucial bx500 1tb sata ssd"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-y-diferencias-ps4",
+      "heading": "Qué SSD sirve para PS4, Slim y Pro: requisitos físicos y límites de bus",
+      "level": 2,
+      "paragraphs": [
+        "Todas las variantes de PlayStation 4 aceptan discos de 2.5 pulgadas con interfaz SATA y un grosor máximo de 9.5 milímetros. Como prácticamente cualquier SSD moderno de 2.5 pulgadas mide 7 milímetros de alto, encajará sin problema en el soporte metálico original (caddy) usando los mismos cuatro tornillos laterales.",
+        "En capacidad, el sistema operativo exige un mínimo de 160 GB y soporta unidades internas de hasta 8 TB, aunque el punto dulce está en 1 TB o 2 TB. Conviene recordar una diferencia técnica importante entre modelos: la PS4 original y la PS4 Slim integran un bus SATA II (3 Gbps), mientras que la PS4 Pro incorpora SATA III (6 Gbps). Aun con ese límite en los modelos base, el salto de un disco duro mecánico a un SSD se nota muchísimo porque las consolas leen miles de archivos pequeños aleatorios y el SSD elimina la latencia mecánica del cabezal."
+      ],
+      "bullets": [
+        "Factor de forma obligatorio: SATA 2.5 pulgadas (no sirven discos M.2 NVMe ni SATA M.2).",
+        "Capacidad recomendada: 1 TB (deja ~860 GB libres tras el sistema) o 2 TB (~1.77 TB libres).",
+        "Herramientas necesarias: destornillador de estrella fino Phillips #1 (PH1) y un pendrive USB 3.0 o 2.0 de mínimo 2 GB."
+      ],
+      "table": {
+        "caption": "Comparativa técnica del almacenamiento interno según modelo de PlayStation 4",
+        "headers": [
+          "Modelo de Consola",
+          "Bus Interno",
+          "Velocidad Teórica Máx.",
+          "Acceso a la Bahía 2.5\"",
+          "SSD Recomendado"
+        ],
+        "rows": [
+          [
+            "PS4 Original (Fat)",
+            "SATA II (3 Gbps)",
+            "~300 MB/s (~280 MB/s reales)",
+            "Tapa superior izquierda deslizante (sin tornillo externo)",
+            "Crucial BX500 / Kingston A400"
+          ],
+          [
+            "PS4 Slim",
+            "SATA II (3 Gbps)",
+            "~300 MB/s (~280 MB/s reales)",
+            "Tapa trasera derecha tras retirar pequeña cubierta plástica",
+            "Crucial BX500 / WD Blue SA510"
+          ],
+          [
+            "PS4 Pro",
+            "SATA III (6 Gbps)",
+            "~600 MB/s (~550 MB/s reales)",
+            "Tapa trasera derecha junto a la rejilla de ventilación",
+            "Samsung 870 EVO / Crucial MX500"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "respaldo-partidas-y-datos",
+      "heading": "Paso 1: Cómo hacer copia de seguridad de tus partidas y capturas antes de abrir",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar el disco interno implica partir desde cero con un SSD vacío, pero no perderás tus juegos digitales ni tus trofeos porque están vinculados a tu cuenta de PlayStation Network. Lo único que debes proteger antes de apagar la consola son tus partidas guardadas locales y las capturas de pantalla o vídeos que quieras conservar.",
+        "Si tienes suscripción activa a PlayStation Plus, entra en Ajustes > Gestión de los datos guardados de la aplicación > Datos guardados en el almacenamiento del sistema > Subir al almacenamiento online y selecciona todos tus juegos. Si no usas PS Plus, conecta un pendrive formateado en exFAT o FAT32 y elige Copiar al dispositivo de almacenamiento USB. Como alternativa completa, puedes conectar un disco duro externo grande y usar Ajustes > Sistema > Hacer copia de seguridad y restaurar para clonar juegos instalados y ajustes, aunque suele ser mucho más rápido volver a descargar los juegos por red tras instalar el SSD."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Desconecta el cable de alimentación eléctrica de la consola antes de retirar la tapa de la bahía del disco. Nunca realices el cambio con la PS4 en Modo Reposo."
+      }
+    },
+    {
+      "id": "preparar-usb-reinstalacion",
+      "heading": "Paso 2: Preparar el pendrive con el archivo completo de reinstalación oficial",
+      "level": 2,
+      "paragraphs": [
+        "Este es el paso donde ocurren casi todos los errores. Sony publica dos archivos distintos en su web de soporte: el archivo de actualización estándar (unos 450–500 MB) y el archivo de reinstalación del software del sistema PS4 (alrededor de 1 GB a 1.1 GB). Como el SSD nuevo está completamente en blanco, necesitas obligatoriamente el archivo completo de reinstalación.",
+        "Formatea tu memoria USB en un PC o Mac usando el sistema de archivos exFAT o FAT32 (tabla de particiones MBR). Dentro de la raíz del pendrive, crea una carpeta llamada exactamente PS4 en mayúsculas; dentro de ella, crea otra carpeta llamada UPDATE también en mayúsculas, y pega allí el archivo descargado verificando que su nombre exacto sea PS4UPDATE.PUP sin paréntesis ni números añadidos por el navegador."
+      ],
+      "bullets": [
+        "Ruta exacta en el pendrive: USB:\\PS4\\UPDATE\\PS4UPDATE.PUP",
+        "Tamaño aproximado correcto: superior a 950 MB (si pesa ~480 MB, descargaste el archivo equivocado).",
+        "Evita pendrives con particiones ocultas de cifrado o formato NTFS, ya que la BIOS de la PS4 no los leerá."
+      ]
+    },
+    {
+      "id": "cambio-fisico-ssd-y-modo-seguro",
+      "heading": "Paso 3: Cambio físico del carrito 2.5\" e instalación desde el Modo Seguro",
+      "level": 2,
+      "paragraphs": [
+        "Con la consola totalmente apagada y desenchufada, retira la cubierta plástica de la bahía según tu modelo de PS4. Verás un único tornillo marcado con los símbolos de PlayStation que sujeta el carrito metálico (caddy). Retíralo con un destornillador PH1 aplicando buena presión vertical para no pasar la cabeza del tornillo, que suele ser de metal blando.",
+        "Tira de la pestaña para extraer el soporte, quita los cuatro tornillos laterales que sujetan el disco duro mecánico viejo (procura no perder las arandelas de goma negras antivibración) y atornilla en su lugar el nuevo SSD SATA. Vuelve a introducir el carrito hasta el fondo, coloca el tornillo principal de fijación y cierra la tapa plástica.",
+        "Ahora conecta el mando DualShock 4 por cable USB (un cable que transmita datos, no solo de carga), inserta el pendrive preparado en el otro puerto USB y mantén pulsado el botón de encendido de la consola durante unos 7 segundos hasta escuchar un segundo pitido. La PS4 arrancará en Modo Seguro. Selecciona la opción 7: Inicializar PS4 (reinstalar software del sistema), acepta el formateo del SSD y espera unos 10 minutos a que la consola reinicie con el sistema limpio. Finalmente, inicia sesión con tu cuenta y restaura tus partidas desde la nube o desde el USB."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Guarda el disco duro original en una caja o úsalo en una carcasa USB 3.0 externa de 2.5\": la propia PS4 te permitirá formatearlo como almacenamiento ampliado para guardar juegos de PS4."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo la garantía de Sony por cambiar el disco duro de la PS4?",
+      "answer": "No. Sony diseñó la bahía del disco duro de PS4, PS4 Slim y PS4 Pro para que el usuario pueda sustituirla libremente sin tocar ningún sello de garantía ni abrir la carcasa principal de la placa base."
+    },
+    {
+      "question": "¿Qué hago si la PS4 dice que no encuentra el archivo de actualización en el USB?",
+      "answer": "Comprueba tres cosas: que el pendrive esté en FAT32 o exFAT con esquema MBR (no GPT), que las carpetas se llamen exactamente PS4 y UPDATE en mayúsculas, y que hayas descargado el archivo completo de reinstalación (~1 GB) y no el de actualización (~480 MB)."
+    },
+    {
+      "question": "¿Puedo usar un SSD NVMe M.2 en PS4 con un adaptador?",
+      "answer": "No. La bahía interna de PS4 solo admite unidades SATA de 2.5 pulgadas. Si tienes un SSD M.2 NVMe, únicamente podrías usarlo por fuera dentro de una carcasa USB como almacenamiento externo para juegos, pero nunca como disco interno del sistema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

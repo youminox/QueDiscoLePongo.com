@@ -1,0 +1,196 @@
+{
+  "id": 53,
+  "slug": "como-elegir-carcasa-m2-nvme-sata-o-dual-protocol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carcasas-adaptadores-clonacion",
+  "title": "Carcasa M.2 Solo NVMe, Solo SATA o Dual Protocol: Cómo Elegir",
+  "metaDescription": "Evita comprar una caja incompatible con tu SSD reciclado entendiendo las muescas y por qué los chips duales RTL9210B son la compra más segura.",
+  "primaryKeyword": "carcasa m2 nvme o sata dual cual elegir",
+  "secondaryKeywords": [
+    "carcasa m2 nvme o sata dual cual elegir paso a paso",
+    "carcasa m2 nvme o sata dual cual elegir espana latinoamerica",
+    "guia carcasa m2 nvme o"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN CM559 10Gbps",
+    "Sabrent EC-SNVE"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD M.2 2230 / 2242 / 2260 / 2280",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps) / PCIe NVMe y SATA",
+    "compatibleSystems": "Windows, macOS, Linux, PS5, Steam Deck, Android",
+    "keyAlert": "Una carcasa 'solo NVMe' NO reconoce un SSD M.2 SATA aunque el conector encaje físicamente; en caso de duda, elige chip dual RTL9210B."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si vas a reciclar un SSD M.2 antiguo o no estás 100 % seguro de si es NVMe o SATA, compra una carcasa Dual Protocol basada en el controlador Realtek RTL9210B: acepta ambos tipos de disco y alcanza hasta 1.000 MB/s por USB 3.2 Gen 2. Las carcasas 'solo NVMe' no leen discos M.2 SATA (y viceversa), aunque muchos encajen físicamente en la ranura.",
+  "products": [
+    {
+      "name": "UGREEN CM559 Carcasa M.2 NVMe y SATA 10Gbps",
+      "badge": "Mejor Dual Protocol Calidad-Precio",
+      "bestFor": "Reciclar cualquier SSD M.2 (NVMe o SATA) de un portátil o PC con buena disipación",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.000 / 950 MB/s (NVMe) | 540 / 500 MB/s (SATA)",
+      "priceRange": "20 € – 29 € / USD",
+      "keySpecs": [
+        "Controlador dual Realtek RTL9210B (NVMe PCIe + SATA AHCI)",
+        "Compatible con formatos 2230, 2242, 2260 y 2280",
+        "Chasis de aluminio con almohadilla térmica de silicona incluida"
+      ],
+      "pros": [
+        "Reconoce tanto SSD M.2 NVMe (M-Key) como M.2 SATA (B+M Key) sin configuraciones",
+        "Incluye cable USB-C a USB-C y cable USB-C a USB-A en la caja",
+        "Excelente estabilidad térmica y bajo consumo en reposo gracias al RTL9210B"
+      ],
+      "cons": [
+        "Requiere usar el destornillador o sistema de fijación incluido al cambiar de disco",
+        "Limitada a 10 Gbps (1.000 MB/s), no aprovecha velocidades de 20 o 40 Gbps"
+      ],
+      "analysis": "La UGREEN CM559 es el ejemplo perfecto de por qué las carcasas duales de 10 Gbps han desplazado a las cajas de protocolo único en el segmento doméstico. Al integrar el chip Realtek RTL9210B dentro de un cuerpo de aluminio con thermal pad, evita las desconexiones por calor típicas de chips más antiguos y te garantiza que nunca te equivocarás de estándar al reciclar un SSD.",
+      "queryES": "UGREEN CM559 carcasa M2 NVMe SATA",
+      "queryUS": "UGREEN M.2 NVMe SATA enclosure 10Gbps"
+    },
+    {
+      "name": "Sabrent EC-SNVE Tool-Free Dual NVMe/SATA",
+      "badge": "Sin Herramientas (Tool-Free)",
+      "bestFor": "Técnicos y usuarios que intercambian varios SSD M.2 con frecuencia para clonar o recuperar datos",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) Tipo-C",
+      "speedReadWrite": "1.000 / 950 MB/s (NVMe) | 550 / 500 MB/s (SATA)",
+      "priceRange": "28 € – 36 € / USD",
+      "keySpecs": [
+        "Diseño abatible 100 % sin tornillos con pestillo de aluminio",
+        "Chip dual RTL9210B compatible con NVMe y SATA en 2230/2242/2260/2280",
+        "Cuerpo macizo de aluminio fresado que actúa como disipador"
+      ],
+      "pros": [
+        "Permite montar o cambiar un SSD en 10 segundos sin destornillador",
+        "Muy robusta y con excelente contacto térmico en la tapa superior",
+        "Soporte UASP y TRIM funcional tanto en Windows como en macOS/Linux"
+      ],
+      "cons": [
+        "Ligeramente más pesada y voluminosa que las carcasas delgadas de bolsillo",
+        "Precio algo superior a modelos básicos con tornillos"
+      ],
+      "analysis": "La Sabrent EC-SNVE destaca cuando necesitas abrir la carcasa a menudo para clonar discos de portátiles, rescatar datos de equipos averiados o alternar entre varios SSD M.2. Su mecanismo sin herramientas sujeta con firmeza desde discos diminutos 2230 (como los de Steam Deck) hasta los clásicos 2280, manteniendo el chip RTL9210B fresco incluso en clonaciones completas.",
+      "queryES": "Sabrent EC-SNVE carcasa M2 dual",
+      "queryUS": "Sabrent EC-SNVE tool-free M.2 NVMe SATA enclosure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-trampa-de-las-muescas-m-key-y-b-m-key",
+      "heading": "La trampa de las muescas: por qué un SSD que encaja puede no funcionar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran una carcasa externa M.2 basándose solo en la forma del conector y descubren que el ordenador no detecta el disco. El motivo es que el formato físico M.2 comparte el mismo tamaño de placa para dos protocolos eléctricos completamente incompatibles entre sí: PCIe NVMe y SATA III.",
+        "Visualmente, puedes identificar el tipo de SSD fijándote en las muescas (cortes) de los pines dorados. Los SSD NVMe modernos tienen una sola muesca en el lado derecho (conector M-Key). Los SSD M.2 SATA antiguos suelen tener dos muescas (conector B+M Key). Sin embargo, aquí está la trampa: algunos SSD NVMe PCIe x2 económicos (como modelos OEM antiguos) también usan dos muescas B+M Key, y las ranuras M-Key de muchas carcasas 'solo NVMe' aceptan físicamente un SSD B+M Key SATA sin emitir señal alguna."
+      ],
+      "callout": {
+        "label": "Cómo verificar tu SSD",
+        "text": "Lee la etiqueta del disco antes de comprar la caja: si pone 'SATA', '6Gb/s' o 'AHCI', es M.2 SATA. Si pone 'NVMe', 'PCIe' o 'Gen3/Gen4', es NVMe. Si la etiqueta está borrada y tiene dos muescas, busca el número de modelo en Google."
+      }
+    },
+    {
+      "id": "comparativa-solo-nvme-solo-sata-dual",
+      "heading": "Solo NVMe vs Solo SATA vs Dual Protocol: comparativa directa",
+      "level": 2,
+      "paragraphs": [
+        "Salvo que busques específicamente velocidades extremas de 20 Gbps o 40 Gbps (USB4) con un SSD NVMe nuevo, la diferencia de precio entre una carcasa de protocolo único de 10 Gbps y una carcasa Dual Protocol es mínima (apenas 3 a 6 euros/dólares).",
+        "Esta tabla resume qué ofrece cada tipo de carcasa y cuándo merece la pena elegirla:"
+      ],
+      "table": {
+        "caption": "Comparativa de carcasas M.2 según su protocolo soportado",
+        "headers": [
+          "Tipo de carcasa",
+          "Discos compatibles",
+          "Velocidad máxima real",
+          "Chips habituales",
+          "¿Para quién es?"
+        ],
+        "rows": [
+          [
+            "Solo M.2 SATA",
+            "Únicamente M.2 SATA (B+M / B Key)",
+            "500 – 550 MB/s (USB 3.2 Gen 1/2)",
+            "JMicron JMS578 / ASMedia ASM235CM",
+            "Solo si ya tienes un SSD SATA y la caja cuesta menos de 12 €"
+          ],
+          [
+            "Solo M.2 NVMe (10 Gbps)",
+            "Únicamente NVMe PCIe (M-Key)",
+            "950 – 1.050 MB/s (USB 3.2 Gen 2)",
+            "JMicron JMS583 / ASMedia ASM2362",
+            "Quien ya sabe con certeza que su disco es NVMe"
+          ],
+          [
+            "Dual Protocol (10 Gbps)",
+            "Ambos: M.2 NVMe y M.2 SATA",
+            "1.000 MB/s (NVMe) / 550 MB/s (SATA)",
+            "Realtek RTL9210B",
+            "La compra más segura para reciclar discos y técnicos"
+          ],
+          [
+            "Solo NVMe (20 / 40 Gbps)",
+            "Únicamente NVMe PCIe (M-Key)",
+            "2.000 – 3.800 MB/s (Gen 2x2 / USB4)",
+            "ASMedia ASM2364 / ASM2464PD",
+            "Edición de vídeo 4K/8K con SSD PCIe 4.0 nuevos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-chip-rtl9210b-es-el-estandar",
+      "heading": "Por qué el controlador Realtek RTL9210B es la apuesta más segura",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de toda carcasa M.2 hay un pequeño chip puente que traduce las señales del SSD hacia el puerto USB-C. Durante años, los chips populares como el JMicron JMS583 sufrían desconexiones aleatorias en macOS, alto consumo en reposo y temperaturas elevadas que terminaban provocando cierres de copia.",
+        "La llegada del Realtek RTL9210B cambió el panorama. Además de ser nativamente compatible con ambos protocolos (detecta automáticamente si has pinchado un NVMe PCIe o un SATA AHCI), destaca por su eficiencia energética: entra en modo de reposo profundo tras unos minutos de inactividad, genera bastante menos calor y ofrece soporte sólido para UASP y comandos TRIM en Windows, Linux y Mac."
+      ]
+    },
+    {
+      "id": "tamanos-2230-2242-2280-y-disipacion",
+      "heading": "Tamaños físicos (2230 a 2280) y la importancia del thermal pad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar tu compra, comprueba la longitud del SSD que vas a instalar. Los cuatro dígitos del estándar M.2 indican el ancho y el largo en milímetros: 2280 significa 22 mm de ancho por 80 mm de largo (el estándar en PC y portátiles modernos). Sin embargo, si estás reciclando el disco original de una Steam Deck, ASUS ROG Ally, Microsoft Surface o ciertos ThinkPad compactos, tendrás un SSD 2230 o 2242.",
+        "Asegúrate de que la carcasa disponga de orificios o topes de goma para sujetar discos cortos (2230/2242) y no solo 2280. Por último, evita las carcasas de plástico cerradas si vas a usar un SSD NVMe rápido: un NVMe PCIe 3.0 o 4.0 puede superar los 75 °C en pocos minutos de copia continua. Elige siempre un chasis de aluminio y coloca la almohadilla térmica de silicona haciendo contacto firme entre el controlador del SSD y la tapa metálica."
+      ],
+      "bullets": [
+        "2280 (80 mm): soportado por el 100 % de las carcasas M.2 estándar.",
+        "2230 / 2242 (30 y 42 mm): verifica explícitamente que la bandeja interna incluya el anclaje intermedio.",
+        "Almohadilla térmica (thermal pad): retira ambos plásticos protectores antes de cerrar la carcasa para que transfiera el calor al aluminio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una carcasa Dual Protocol es más lenta que una carcasa solo NVMe de 10 Gbps?",
+      "answer": "No. En puertos USB 3.2 Gen 2 (10 Gbps), una carcasa Dual Protocol con chip RTL9210B ofrece exactamente los mismos 950-1.050 MB/s con un SSD NVMe que una carcasa exclusiva para NVMe. La diferencia solo existe si das el salto a carcasas de 20 Gbps o USB4 de 40 Gbps, que sí son exclusivamente NVMe."
+    },
+    {
+      "question": "¿Sirve una carcasa M.2 USB-C para un SSD NVMe con disipador grueso de PS5?",
+      "answer": "No. La gran mayoría de carcasas M.2 portátiles tienen un grosor interno justo para SSD desnudos (de una o dos caras) más una almohadilla térmica fina de 0,5 a 1 mm. Si tu SSD trae un disipador metálico grueso preinstalado, no cerrará la tapa a menos que retires primero el disipador."
+    },
+    {
+      "question": "¿Puedo clonar mi portátil usando una carcasa M.2 Dual Protocol por USB?",
+      "answer": "Sí, es uno de sus usos más prácticos. Colocas el SSD nuevo dentro de la carcasa USB-C, ejecutas el software de clonación (Macrium Reflect, Clonezilla o Acronis) desde el sistema actual, y luego intercambias físicamente los discos dentro del portátil dejando el antiguo como almacenamiento externo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carcasas-externas-m2-nvme-sata-usb-c",
+    "mejores-bases-clonadoras-discos-duros-ssd",
+    "sabrent-cable-usb-sata-ec-sshd-analisis",
+    "chips-controladores-carcasas-m2-rtl9210b-jms583-asm2464pd"
+  ]
+}

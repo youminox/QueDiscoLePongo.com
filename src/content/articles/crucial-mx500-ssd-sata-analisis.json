@@ -1,0 +1,265 @@
+{
+  "id": 107,
+  "slug": "crucial-mx500-ssd-sata-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "Crucial MX500 SATA 2.5\": Análisis del Clásico con Caché DRAM",
+  "metaDescription": "Análisis completo del Crucial MX500: memoria Micron TLC, caché DRAM dedicada, protección contra cortes de energía y comparativa contra el Samsung 870 EVO.",
+  "primaryKeyword": "crucial mx500 analisis",
+  "secondaryKeywords": [
+    "crucial mx500 analisis espana",
+    "crucial mx500 analisis latinoamerica",
+    "comparativa crucial mx500 analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "Crucial MX500",
+    "Samsung 870 EVO",
+    "Crucial BX500",
+    "Kingston KC600"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SATA 2.5\" (7 mm, incluye adaptador a 9,5 mm)",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "Laptops antiguos/modernos, PC de sobremesa, PS4, Mac antiguos",
+    "keyAlert": "Incluye caché DRAM DDR3L dedicada y protección ante cortes de luz (PLP parcial)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 2016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Crucial MX500 sigue siendo uno de los mejores SSD SATA de 2.5 pulgadas para revivir laptops y PC sin ranura M.2 porque mantiene memoria Micron 3D TLC, caché DRAM dedicada y protección integrada contra pérdida de energía. Si lo encuentras más barato que el Samsung 870 EVO, es la compra más inteligente en relación fiabilidad-precio; evita confundirlo con el Crucial BX500 económico, que carece de DRAM.",
+  "comparisonTable": {
+    "caption": "Crucial MX500 frente a sus principales rivales SATA 2.5\" en Amazon",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Tipo de NAND",
+      "Caché DRAM",
+      "TBW (1 TB) / Garantía",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Crucial MX500",
+        "560 / 510 MB/s",
+        "Micron 3D TLC",
+        "Sí (DDR3L)",
+        "360 TBW / 5 años",
+        "Mejor calidad-precio con DRAM"
+      ],
+      [
+        "Samsung 870 EVO",
+        "560 / 530 MB/s",
+        "Samsung V-NAND TLC",
+        "Sí (LPDDR4)",
+        "600 TBW / 5 años",
+        "Mayor resistencia TBW"
+      ],
+      [
+        "Kingston KC600",
+        "550 / 520 MB/s",
+        "3D TLC",
+        "Sí (DDR3L)",
+        "600 TBW / 5 años",
+        "Alternativa sólida con cifrado"
+      ],
+      [
+        "Crucial BX500",
+        "540 / 500 MB/s",
+        "TLC / QLC (según lote)",
+        "No (DRAM-less)",
+        "360 TBW / 3 años",
+        "Solo como almacenamiento secundario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crucial MX500",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Revivir laptops y PC antiguos como disco principal del sistema operativo",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "58 € – 125 € / USD (500 GB – 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2258 / SM2259",
+        "Memoria Micron 3D TLC NAND + caché DRAM dedicada",
+        "Protección integrada contra pérdida de energía y 5 años de garantía"
+      ],
+      "pros": [
+        "Caché DRAM física que evita ralentizaciones al instalar actualizaciones de Windows o abrir múltiples apps",
+        "Carcasa de aluminio robusta y espaciador de 9,5 mm incluido para portátiles muy antiguos",
+        "Protección contra cortes de luz para evitar corrupción de la tabla de datos en apagones"
+      ],
+      "cons": [
+        "Índice de resistencia TBW algo inferior al Samsung 870 EVO (360 TBW frente a 600 TBW en 1 TB)",
+        "Disponibilidad decreciente en algunas capacidades al ser un modelo veterano de catálogo"
+      ],
+      "analysis": "El Crucial MX500 lleva años consolidado como el estándar de referencia para actualizar portátiles y ordenadores de escritorio con interfaz SATA. Su mayor virtud frente a los SSD baratos actuales es que conserva una arquitectura completa con chip DRAM dedicado y memoria Micron 3D TLC auténtica. Esto significa que, incluso cuando llenas el disco al 80 % de su capacidad o Windows descarga parches grandes en segundo plano, el sistema no se queda congelado ni sufre microcortes. Además, incorpora condensadores de protección contra pérdida de energía (Integrated Power Loss Immunity) que salvaguardan los datos en tránsito si se va la luz de golpe, una característica rarísima en unidades de consumo. Su grosor de 7 mm con adaptador incluido garantiza compatibilidad física total en prácticamente cualquier equipo.",
+      "queryES": "Crucial MX500 SSD SATA",
+      "queryUS": "Crucial MX500 SATA SSD"
+    },
+    {
+      "name": "Samsung 870 EVO",
+      "badge": "Máxima Resistencia",
+      "bestFor": "Usuarios que buscan la mayor durabilidad TBW posible en formato SATA 2.5\"",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "72 € – 155 € / USD (1 TB – 2 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX",
+        "V-NAND 3-bit MLC (TLC) + DRAM LPDDR4 dedicada",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Resistencia TBW líder en su clase (casi el doble que el MX500 en 1 TB)",
+        "Velocidad sostenida ligeramente superior tras agotar la caché TurboWrite",
+        "Software Samsung Magician muy completo para monitorización y clonación"
+      ],
+      "cons": [
+        "Precio habitualmente entre un 15 % y un 25 % más alto que el Crucial MX500",
+        "No incluye adaptador de 9,5 mm en la caja"
+      ],
+      "analysis": "El Samsung 870 EVO es el único SSD SATA de consumo que supera al MX500 en resistencia bruta y consistencia tras escrituras prolongadas. Su controladora MKX gestiona con gran soltura cargas pesadas y sus 600 TBW por cada terabyte ofrecen un margen enorme. Si la diferencia de precio en Amazon es mínima (menos de 10 euros o dólares), merece la pena dar el salto al 870 EVO.",
+      "queryES": "Samsung 870 EVO SSD SATA",
+      "queryUS": "Samsung 870 EVO SATA SSD"
+    },
+    {
+      "name": "Kingston KC600",
+      "badge": "Alternativa Sólida",
+      "bestFor": "Equipos de oficina o usuarios que necesitan cifrado hardware y caché DRAM",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "550 / 520 MB/s",
+      "priceRange": "68 € – 138 € / USD (512 GB – 2 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259",
+        "Memoria 3D TLC + caché DRAM DDR3L",
+        "600 TBW (1 TB) y cifrado completo TCG Opal 2.0 / AES-256"
+      ],
+      "pros": [
+        "Comparte la misma plataforma fiable SM2259 con DRAM que el MX500",
+        "Ofrece 600 TBW en la versión de 1 TB y cifrado por hardware robusto",
+        "Buena disponibilidad en tiendas de España y Latinoamérica"
+      ],
+      "cons": [
+        "Suele costar algo más que el MX500 sin aportar ventajas en uso doméstico",
+        "No incluye espaciador de plástico en la versión básica suelta"
+      ],
+      "analysis": "El Kingston KC600 es el equivalente directo del MX500 dentro del catálogo de Kingston (no confundir bajo ningún concepto con el Kingston A400 económico). Emplea la misma controladora SM2259 con memoria TLC y DRAM física, ofreciendo 600 TBW en 1 TB y soporte completo de cifrado. Excelente opción si el MX500 está agotado.",
+      "queryES": "Kingston KC600 SSD SATA",
+      "queryUS": "Kingston KC600 SATA SSD"
+    },
+    {
+      "name": "Crucial BX500",
+      "badge": "Alternativa Económica",
+      "bestFor": "Almacenamiento secundario de archivos o portátiles muy básicos con presupuesto mínimo",
+      "interfaceSpec": "SATA III 6 Gbps (2.5 pulgadas, 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "35 € – 95 € / USD (480 GB – 2 TB)",
+      "keySpecs": [
+        "Controladora sin DRAM (DRAM-less)",
+        "NAND TLC o QLC según capacidad y revisión de fabricación",
+        "360 TBW (1 TB) y 3 años de garantía limitada"
+      ],
+      "pros": [
+        "Precio muy accesible para sustituir discos duros mecánicos viejos",
+        "Consumo muy bajo en reposo"
+      ],
+      "cons": [
+        "Sin DRAM: se vuelve lento en escrituras largas o cuando supera el 70 % de llenado",
+        "Carcasa de plástico y solo 3 años de garantía frente a los 5 del MX500"
+      ],
+      "analysis": "Muchos usuarios compran el BX500 creyendo que es idéntico al MX500 por ahorrar unos euros, pero la diferencia en fluidez bajo Windows 10/11 es muy notable tras unos meses de uso. Sin caché DRAM ni tecnología de protección ante apagones, el BX500 solo es recomendable como disco secundario o en presupuestos muy ajustados.",
+      "queryES": "Crucial BX500 SSD SATA",
+      "queryUS": "Crucial BX500 SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-proteccion-energia",
+      "heading": "Arquitectura interna: por qué la caché DRAM importa tanto en SATA",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los SSD NVMe modernos que pueden usar la memoria RAM del ordenador mediante HMB, el protocolo SATA III no soporta HMB. Esto significa que cualquier SSD SATA sin chip DRAM propio (como el BX500 o el Kingston A400) tiene que guardar y consultar la tabla de mapas de archivos dentro de la misma memoria flash lenta.",
+        "El Crucial MX500 integra un chip físico de memoria DDR3L (normalmente de 512 MB en el modelo de 500 GB o 1 GB en el de 1 TB) junto a la controladora Silicon Motion SM2258/SM2259 y memoria Micron 3D TLC. Gracias a esta arquitectura completa, la respuesta al abrir el navegador con decenas de pestañas, compilar documentos o instalar parches grandes de Windows se mantiene instantánea incluso cuando el disco está casi lleno.",
+        "Además, Micron añade condensadores dedicados en la placa para su sistema Integrated Power Loss Immunity: si sufres un corte repentino de electricidad mientras escribes datos en el búfer, la unidad tiene energía residual suficiente para guardar la tabla de asignación antes de apagarse, reduciendo drásticamente el riesgo de corrupción del sistema de archivos."
+      ],
+      "bullets": [
+        "Protección contra cortes de energía (PLP): protege los datos que ya están en tránsito hacia la NAND si se desconecta la batería o hay un apagón.",
+        "Cifrado por hardware AES de 256 bits compatible con BitLocker de Windows (eDrive) y TCG Opal 2.0.",
+        "Caché SLC dinámica inteligente que acelera la escritura diaria a los 510 MB/s máximos del bus SATA."
+      ],
+      "callout": {
+        "label": "Diferencia Crucial",
+        "text": "Nunca confundas MX500 con BX500. El MX500 tiene carcasa metálica, 5 años de garantía, DRAM dedicada y protección ante apagones. El BX500 es plástico, 3 años de garantía y sin DRAM."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-temperaturas",
+      "heading": "Rendimiento real al revivir un PC o laptop y comportamiento térmico",
+      "level": 2,
+      "paragraphs": [
+        "El bus SATA III tiene un techo físico alrededor de 560 MB/s. El Crucial MX500 satura prácticamente ese límite en lecturas secuenciales (560 MB/s) y escrituras (510 MB/s). Si vienes de un disco duro mecánico de 5.400 o 7.200 RPM (que apenas rinde a 80-130 MB/s y tiene latencias de varios milisegundos por el movimiento del cabezal), el cambio es radical: Windows pasa de tardar más de un minuto en arrancar a estar operativo en 12-15 segundos.",
+        "En cuanto a temperaturas, su carcasa metálica de aluminio disipa bien el calor generado por la controladora Silicon Motion, aunque en portátiles muy cerrados bajo copias continuas de más de 100 GB seguidos puede rondar los 60-65 °C sin llegar a sufrir caídas severas de rendimiento."
+      ],
+      "bullets": [
+        "Lectura aleatoria 4K cercana a 95.000 IOPS: clave para que las aplicaciones pesadas y el sistema operativo respondan al instante.",
+        "Si copias un archivo único de 60 GB de golpe, tras llenar el búfer SLC la velocidad estabilizada ronda los 300-400 MB/s, muy por encima de los 50-80 MB/s de un SSD sin DRAM."
+      ]
+    },
+    {
+      "id": "capacidades-y-durabilidad",
+      "heading": "Versiones disponibles, TBW real y compatibilidad física",
+      "level": 2,
+      "paragraphs": [
+        "El Crucial MX500 se comercializa en capacidades de 250 GB, 500 GB, 1 TB, 2 TB y 4 TB. Hoy en día la versión de 250 GB carece de sentido económico porque cuesta casi lo mismo que la de 500 GB y se llena enseguida; el punto óptimo de precio por gigabyte está en 1 TB y 2 TB.",
+        "Sus cifras oficiales de durabilidad son de 180 TBW para 500 GB, 360 TBW para 1 TB, 700 TBW para 2 TB y 1.000 TBW para 4 TB, todas cubiertas por 5 años de garantía limitada. Aunque el Samsung 870 EVO ofrece 600 TBW en 1 TB, para un usuario doméstico que escribe 30-50 GB diarios, los 360 TBW del MX500 equivalen a más de 19 años de uso continuo sin agotar la resistencia garantizada."
+      ]
+    },
+    {
+      "id": "para-quien-conviene",
+      "heading": "Para quién es el Crucial MX500 y cuándo elegir otro SSD",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Crucial MX500 si quieres actualizar una laptop antigua sin ranura M.2, una PlayStation 4 (el salto frente al HDD original en tiempos de carga y texturas es enorme), un iMac antiguo o un PC de sobremesa con puertos SATA libres donde instalarás el sistema operativo principal.",
+        "No compres un SSD SATA 2.5\" si tu ordenador o portátil moderno tiene una ranura M.2 NVMe libre: por el mismo precio o incluso menos, un SSD NVMe como el WD Blue SN580 o el Samsung 990 EVO Plus es entre 7 y 12 veces más rápido y no requiere cables de datos ni alimentación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir y montar el Crucial MX500",
+    "paragraphs": [
+      "Antes de comprar el Crucial MX500 en Amazon, verifica primero si tu equipo admite SSD M.2 NVMe. Muchos portátiles fabricados desde 2017 incluyen una ranura M.2 vacía junto al hueco del disco de 2.5 pulgadas; si es tu caso, instala el sistema operativo en un M.2 NVMe y deja el SATA solo si necesitas almacenamiento masivo adicional para archivos o juegos.",
+      "Si tu equipo solo tiene bahía SATA de 2.5 pulgadas, el MX500 viene con formato ultrafino de 7 mm e incluye en la caja un marco espaciador adhesivo de plástico para adaptarlo sin holguras a bahías antiguas de 9,5 mm. Al instalarlo, recuerda comprobar en la BIOS que el controlador SATA esté configurado en modo AHCI (y no en IDE heredado) para aprovechar la cola de comandos NCQ y el comando TRIM.",
+      "Una vez instalado Windows, descarga la utilidad gratuita Crucial Storage Executive para verificar que el firmware está al día y comprobar la salud S.M.A.R.T. de la unidad de forma periódica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor: Crucial MX500 o Samsung 870 EVO?",
+      "answer": "El Samsung 870 EVO es ligeramente superior sobre el papel porque ofrece mayor resistencia (600 TBW frente a 360 TBW en 1 TB) y mantiene mejor la velocidad tras escrituras masivas. Sin embargo, en uso cotidiano rinden igual; si el Crucial MX500 cuesta al menos un 15 % menos, es mejor compra."
+    },
+    {
+      "question": "¿El Crucial MX500 sirve para PS4 y PS4 Pro?",
+      "answer": "Sí, es totalmente compatible con PS4 Fat, Slim y Pro. Tiene el grosor estándar de 7 mm (cabe en la bandeja metálica de Sony sin forzar nada) y reduce drásticamente los tiempos de carga y texturas en juegos pesados en comparación con el disco mecánico de serie."
+    },
+    {
+      "question": "¿Necesito un cable SATA aparte para instalarlo en un PC de escritorio?",
+      "answer": "Sí. Como ocurre con casi todos los SSD internos, la caja del Crucial MX500 incluye únicamente la unidad y el espaciador de 9,5 mm. Si vas a añadirlo como disco secundario en un PC de sobremesa, necesitarás un cable de datos SATA III y un conector libre de alimentación SATA de tu fuente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

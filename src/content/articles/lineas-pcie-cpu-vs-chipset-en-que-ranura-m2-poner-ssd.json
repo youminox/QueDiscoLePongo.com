@@ -1,0 +1,190 @@
+{
+  "id": 158,
+  "slug": "lineas-pcie-cpu-vs-chipset-en-que-ranura-m2-poner-ssd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-nvme-m2",
+  "title": "En Qué Ranura M.2 de la Placa Base Poner el SSD Principal",
+  "metaDescription": "Diferencias entre la ranura M.2 conectada directo a la CPU y las secundarias del chipset en latencia, ancho de banda y puertos SATA compartidos.",
+  "primaryKeyword": "en que ranura m2 poner ssd principal cpu chipset",
+  "secondaryKeywords": [
+    "en que ranura m2 poner ssd principal cpu chipset paso a paso",
+    "en que ranura m2 poner ssd principal cpu chipset espana latinoamerica",
+    "guia en que ranura m2"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 990 PRO",
+    "WD_BLACK SN850X"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "Ranuras M.2 2280 (Key M)",
+    "interfaceBus": "Líneas PCIe 4.0 / 5.0 CPU vs Chipset (PCH)",
+    "compatibleSystems": "Placas base PC Intel y AMD (ATX, mATX, ITX)",
+    "keyAlert": "Instala siempre el SSD del sistema operativo en la ranura M2_1 superior conectada directo al procesador para evitar latencia extra y cuellos de botella"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes instalar tu SSD NVMe principal (el que lleva Windows y tus programas) en la ranura M.2 más cercana al zócalo del procesador, normalmente etiquetada como M2_1 o M2A_CPU. Esa ranura se comunica mediante 4 líneas PCIe directas con la CPU, eliminando el paso por el chipset y evitando compartir ancho de banda con puertos USB, red o discos SATA.",
+  "products": [
+    {
+      "name": "Samsung 990 PRO 2 TB",
+      "badge": "Referencia PCIe 4.0 para Ranura M2_1 CPU",
+      "bestFor": "Ranura principal M2_1 en PC de edición, IA y gaming exigente",
+      "interfaceSpec": "M.2 2280 · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.450 / 6.900 MB/s",
+      "priceRange": "155 € – 185 € / USD (2 TB)",
+      "keySpecs": [
+        "Controladora Samsung Pascal de 8 nm con caché DRAM LPDDR4",
+        "1.200 TBW de resistencia en 2 TB y 5 años de garantía",
+        "Altísimo rendimiento en lectura aleatoria 4K (hasta 1.600K IOPS)"
+      ],
+      "pros": [
+        "Aprovecha al máximo las líneas directas de la CPU con latencia mínima",
+        "Excelente eficiencia energética y térmica frente a otros tope de gama"
+      ],
+      "cons": [
+        "En una ranura secundaria PCIe 3.0 quedaría capado a la mitad (~3.500 MB/s)",
+        "Precio superior al de unidades sin DRAM"
+      ],
+      "analysis": "El Samsung 990 PRO está diseñado para vivir en la ranura M2_1 conectada directo al procesador. Su fuerte no son solo los 7.450 MB/s secuenciales, sino sus altísimas operaciones aleatorias 4K de baja profundidad de cola, que es precisamente donde el enlace directo CPU-NVMe marca una respuesta más rápida al cargar proyectos pesados y sistemas operativos.",
+      "queryES": "Samsung 990 PRO 2TB NVMe",
+      "queryUS": "Samsung 990 PRO 2TB NVMe SSD"
+    },
+    {
+      "name": "WD_BLACK SN850X 2 TB",
+      "badge": "Alternativa Gaming y Rendimiento Puro",
+      "bestFor": "Ranura principal M2_1 en equipos gaming con DirectStorage",
+      "interfaceSpec": "M.2 2280 · PCIe 4.0 x4 NVMe",
+      "speedReadWrite": "7.300 / 6.600 MB/s",
+      "priceRange": "145 € – 175 € / USD (2 TB)",
+      "keySpecs": [
+        "Caché DRAM dedicada + Modo Juego 2.0 en WD Dashboard",
+        "1.200 TBW de durabilidad en 2 TB y 5 años de garantía",
+        "Disponible con y sin disipador térmico integrado"
+      ],
+      "pros": [
+        "Tiempos de carga mínimos y gran estabilidad en escrituras largas",
+        "Suele encontrarse ligeramente más económico que el 990 PRO"
+      ],
+      "cons": [
+        "Consumo bajo carga algo mayor; conviene usar el disipador de la placa base",
+        "Si tu placa ya trae disipador en M2_1, compra la versión sin disipador"
+      ],
+      "analysis": "El WD_BLACK SN850X compite tú a tú en la gama alta PCIe 4.0 y se beneficia enormemente de ir montado en el puerto M.2 primario de la CPU. Si tu placa base incluye un disipador metálico en la ranura superior, adquiere la versión estándar (sin disipador de fábrica) para que encaje perfectamente bajo la placa térmica.",
+      "queryES": "WD BLACK SN850X 2TB",
+      "queryUS": "WD BLACK SN850X 2TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cpu-vs-chipset-como-funciona",
+      "heading": "Líneas PCIe de la CPU vs Chipset: qué cambia realmente",
+      "level": 2,
+      "paragraphs": [
+        "Las placas base modernas de escritorio suelen incluir entre dos y cinco ranuras M.2, pero no todas son iguales por dentro. Las líneas PCIe (PCI Express) son las autopistas de datos del ordenador. Un procesador moderno de Intel o AMD reserva 4 líneas dedicadas exclusivamente para la primera ranura M.2 (a veces dos ranuras en plataformas recientes como AM5 o Intel LGA 1700/1851), además de las 16 líneas que van a la tarjeta gráfica.",
+        "El resto de ranuras M.2 de la placa base no hablan directamente con el procesador: pasan primero por el chipset (PCH). A su vez, el chipset se comunica con la CPU mediante un único enlace compartido (DMI en Intel o enlace PCIe x4 en AMD). Por ese mismo tubo viajan también los puertos USB, la tarjeta de red Ethernet, el Wi-Fi, el sonido integrado y todos los discos SATA."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre ranura M.2 directa a CPU y ranura del Chipset",
+        "headers": [
+          "Característica",
+          "Ranura M.2 CPU (ej. M2_1)",
+          "Ranura M.2 Chipset (ej. M2_2 / M2_3)"
+        ],
+        "rows": [
+          [
+            "Ubicación física típica",
+            "Arriba, entre el procesador y la gráfica",
+            "Debajo de la gráfica o zona inferior"
+          ],
+          [
+            "Ruta de datos",
+            "Directa al procesador (menor latencia)",
+            "Pasa por el chipset + enlace compartido"
+          ],
+          [
+            "Ancho de banda habitual",
+            "PCIe 4.0 x4 o PCIe 5.0 x4 dedicados",
+            "PCIe 4.0 x4 o PCIe 3.0 x4 compartidos"
+          ],
+          [
+            "Conflicto con SATA / PCIe",
+            "Casi nunca (salvo M.2 Gen 5 en algunas placas)",
+            "Frecuente: puede desactivar puertos SATA 5/6"
+          ],
+          [
+            "Uso ideal",
+            "Windows, programas y juegos principales",
+            "SSD secundario, biblioteca Steam o almacén"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-identificar-ranura-principal",
+      "heading": "Cómo identificar en segundos cuál es la ranura M.2 de la CPU",
+      "level": 2,
+      "paragraphs": [
+        "En el 95% de las placas base ATX y micro-ATX, la ranura conectada directamente al procesador es la que está situada justo debajo del zócalo de la CPU y por encima de la primera ranura PCIe x16 donde se pincha la tarjeta gráfica. Casi siempre incluye de serie el disipador de aluminio más grande y grueso de la placa.",
+        "Para estar 100% seguro, busca la serigrafía impresa en el PCB junto al conector o consulta la tabla de almacenamiento del manual de tu placa base. Cada fabricante usa nomenclaturas ligeramente distintas:"
+      ],
+      "bullets": [
+        "ASUS: suele llamarla M.2_1 (con la nota 'Supports PCIe 4.0/5.0 x4 from CPU').",
+        "MSI: la etiqueta como M2_1 (CPU) y las del chipset como M2_2 / M2_3 (Chipset).",
+        "Gigabyte: utiliza nombres muy claros como M2A_CPU para la principal y M2P_SB o M2C_SB (Southbridge/Chipset) para las secundarias.",
+        "ASRock: suele denominarla Blazing M.2 (Gen 5 CPU) o Hyper M.2_1."
+      ]
+    },
+    {
+      "id": "trampa-puertos-sata-y-carriles-gpu",
+      "heading": "Cuidado con los carriles compartidos: puertos SATA desactivados y GPU a x8",
+      "level": 2,
+      "paragraphs": [
+        "El manual de la placa base esconde dos avisos que evitan muchos dolores de cabeza al ampliar almacenamiento. El primero afecta a las ranuras del chipset: en placas de gama de entrada o media, conectar un SSD en M2_2 o M2_3 desactiva automáticamente uno o dos puertos SATA (normalmente SATA3_5 y SATA3_6). Si ya tenías un disco duro de 3,5\" conectado ahí, desaparecerá de Windows al pinchar el nuevo M.2; bastará con cambiar su cable a SATA 1 o 2.",
+        "El segundo aviso afecta a placas modernas con ranura M.2 PCIe 5.0 (como ciertos modelos Intel Z790/Z890 o AMD X670E/X870E). Algunas placas permiten dos ranuras conectadas a la CPU robando 8 líneas a la tarjeta gráfica (dejando la GPU en PCIe x8 en lugar de x16). Aunque en una gráfica moderna la pérdida en juegos es mínima (1-3%), conviene colocar tu SSD principal en la ranura M2_1 dedicada que no recorta líneas a la gráfica."
+      ],
+      "callout": {
+        "label": "Consejo de Montaje",
+        "text": "Si vas a instalar un SSD PCIe 4.0 rápido en la ranura M2_1 debajo de un disipador integrado de la placa, recuerda siempre retirar el plástico protector azul o transparente de la almohadilla térmica antes de atornillarlo."
+      }
+    },
+    {
+      "id": "diferencia-practica-juegos-y-trabajo",
+      "heading": "¿Se nota en la práctica poner el SSD en la CPU o en el chipset?",
+      "level": 2,
+      "paragraphs": [
+        "En tareas cotidianas como abrir el navegador o jugar, la diferencia entre tener un SSD PCIe 4.0 en la ranura de la CPU frente a una ranura PCIe 4.0 del chipset es difícil de percibir a simple vista (apenas décimas de segundo en tiempos de carga). Sin embargo, en pruebas sintéticas de latencia aleatoria 4K y cuando transfieres archivos pesados a la vez que usas discos SATA o dispositivos USB rápidos, la ranura de la CPU mantiene un flujo limpio sin saturar el enlace del chipset.",
+        "Además, si tu placa base tiene una ranura M2_1 PCIe 4.0/5.0 y ranuras secundarias limitadas a PCIe 3.0 x4 (o incluso PCIe 3.0 x2), poner un SSD de 7.000 MB/s en la ranura equivocada recortará su velocidad máxima a la mitad o a una cuarta parte sin que Windows muestre ningún aviso de error."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD PCIe 3.0 o PCIe 4.0 en una ranura M.2 PCIe 5.0 de la CPU?",
+      "answer": "Sí, el estándar PCI Express es totalmente retrocompatible en ambas direcciones. Si colocas un SSD PCIe 4.0 en una ranura PCIe 5.0 conectada a la CPU, funcionará sin problemas a su velocidad máxima PCIe 4.0 (hasta ~7.500 MB/s) y con la menor latencia posible."
+    },
+    {
+      "question": "¿Qué pasa si mi SSD principal ya está en la ranura del chipset y lo cambio a M2_1?",
+      "answer": "Windows arrancará normalmente en el 99% de los casos porque la BIOS detectará el gestor de arranque UEFI en la nueva ubicación. Es un cambio físico seguro (siempre con el PC apagado y desconectado de la corriente) que puedes hacer en cinco minutos sin formatear ni perder datos."
+    },
+    {
+      "question": "¿Puedo instalar un SSD M.2 SATA en cualquier ranura M.2 de una placa base moderna?",
+      "answer": "No siempre. Muchas placas base modernas solo admiten SSD M.2 NVMe (PCIe) en su ranura M2_1 conectada a la CPU, y reservan el soporte para M.2 SATA únicamente en una ranura secundaria del chipset (o directamente ya no soportan M.2 SATA). Revisa siempre el manual antes de comprar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

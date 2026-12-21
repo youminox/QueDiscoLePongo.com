@@ -1,0 +1,268 @@
+{
+  "id": 29,
+  "slug": "que-ssd-ponerle-laptop-hp-pavilion-15s-250-victus",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a una Laptop HP (Pavilion, 15s, 250 G8–G10, Victus)",
+  "metaDescription": "Guía exacta de ranuras M.2 NVMe y bahías SATA en portátiles HP junto con los mejores modelos fríos y compatibles en Amazon.",
+  "primaryKeyword": "que ssd ponerle laptop hp pavilion 15s victus",
+  "secondaryKeywords": [
+    "que ssd ponerle laptop hp pavilion 15s victus espana",
+    "que ssd ponerle laptop hp pavilion 15s victus latinoamerica",
+    "comparativa que ssd ponerle laptop amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SN580",
+    "Kingston NV3",
+    "Samsung 990 EVO Plus",
+    "WD_BLACK SN770"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (single-sided recomendado)",
+    "interfaceBus": "PCIe 3.0 x4 / PCIe 4.0 x4 NVMe",
+    "compatibleSystems": "HP Pavilion, HP 15s, HP 250 G8–G10, HP Victus 15/16",
+    "keyAlert": "Los HP 15s y 250 G9/G10 tienen 1 sola ranura M.2 2280; los Victus 16 suelen traer 2"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "13 min de lectura",
+  "wordCount": 2547,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todos los portátiles HP Pavilion, 15s, 250 G8–G10 y Victus actuales utilizan formato M.2 2280 NVMe de una sola cara (single-sided). Para portátiles finos de estudio u oficina como el HP 15s o 250 G9/G10, el WD Blue SN580 ofrece el mejor equilibrio entre bajo consumo, bajas temperaturas y precio. Si buscas exprimir un HP Victus o Pavilion gaming PCIe 4.0, el Samsung 990 EVO Plus o el WD_BLACK SN770 son las apuestas más seguras.",
+  "comparisonTable": {
+    "caption": "Mejores SSD M.2 2280 compatibles con portátiles HP Pavilion, 15s, 250 y Victus",
+    "headers": [
+      "Modelo SSD",
+      "Interfaz",
+      "Lectura / Escritura",
+      "Diseño PCB",
+      "Ideal para HP",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "WD Blue SN580",
+        "PCIe 4.0 x4 (HMB)",
+        "4.150 / 4.150 MB/s",
+        "Single-sided (TLC)",
+        "HP 15s, 250 G8–G10, Pavilion",
+        "65 € – 120 € / USD"
+      ],
+      [
+        "Kingston NV3",
+        "PCIe 4.0 x4 (HMB)",
+        "6.000 / 5.000 MB/s",
+        "Single-sided",
+        "Ampliaciones económicas",
+        "58 € – 115 € / USD"
+      ],
+      [
+        "Samsung 990 EVO Plus",
+        "PCIe 4.0 x4 / 5.0 x2",
+        "7.250 / 6.300 MB/s",
+        "Single-sided (TLC)",
+        "HP Victus y Pavilion Plus",
+        "85 € – 160 € / USD"
+      ],
+      [
+        "WD_BLACK SN770",
+        "PCIe 4.0 x4 (HMB)",
+        "5.150 / 4.900 MB/s",
+        "Single-sided (TLC)",
+        "HP Victus 15 y 16 Gaming",
+        "72 € – 135 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "HP 15s, HP 250 G8/G9/G10 y Pavilion de uso diario",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (sin DRAM, HMB)",
+      "speedReadWrite": "4.150 / 4.150 MB/s (1 TB y 2 TB)",
+      "priceRange": "65 € – 120 € / USD",
+      "keySpecs": [
+        "Memoria BiCS5 3D TLC NAND de alta durabilidad (900 TBW en 2 TB)",
+        "Diseño ultrafino de una sola cara (single-sided) en todas sus capacidades",
+        "Consumo en reposo muy bajo que protege la autonomía de batería"
+      ],
+      "pros": [
+        "Apenas se calienta dentro de chasis plásticos estrechos como el HP 15s",
+        "Funciona al 100 % tanto en portátiles HP PCIe 3.0 antiguos como en Gen4 recientes",
+        "Memoria TLC auténtica con velocidad sostenida estable frente a unidades QLC"
+      ],
+      "cons": [
+        "No alcanza los 7.000 MB/s de modelos tope de gama en un HP Victus reciente",
+        "Sin caché DRAM dedicada (usa HMB, irrelevante en uso general)"
+      ],
+      "analysis": "El WD Blue SN580 es el SSD que mejor encaja en la enorme mayoría de laptops HP de gama doméstica y profesional básica (HP 15s, HP 250 G8, G9 y G10, y Pavilion 14/15). En este tipo de chasis delgados sin ventilación dedicada sobre el almacenamiento, montar una unidad extrema de 7.400 MB/s solo genera más calor y recorta minutos de batería sin aportar fluidez perceptible al abrir programas o navegar. El SN580 utiliza chips de memoria TLC fiables, prescinde de DRAM para ahorrar energía usando Host Memory Buffer y mantiene una única cara de componentes incluso en 2 TB, evitando que el SSD toque la placa base o doble el conector al atornillarlo. En HP 250 G8 con ranura PCIe 3.0 se estabiliza cerca de 3.500 MB/s, mientras que en un G10 o Pavilion Gen4 supera los 4.100 MB/s sin sufrir estrangulamiento térmico.",
+      "queryES": "WD Blue SN580 1TB NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe"
+    },
+    {
+      "name": "Kingston NV3",
+      "badge": "Más Económico Gen4",
+      "bestFor": "Ampliar almacenamiento de HP Pavilion o Victus con presupuesto ajustado",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB)",
+      "speedReadWrite": "6.000 / 5.000 MB/s (según capacidad)",
+      "priceRange": "58 € – 115 € / USD",
+      "keySpecs": [
+        "Controladora eficiente de bajo consumo para portátiles",
+        "Formato M.2 2280 de una sola cara",
+        "Caché SLC dinámica amplia para descargas rápidas"
+      ],
+      "pros": [
+        "Precio muy agresivo en Amazon para capacidades de 1 TB y 2 TB",
+        "Temperaturas contenidas en cargas cotidianas y gaming ligero",
+        "Salto notable frente al anterior Kingston NV2 en velocidad pico"
+      ],
+      "cons": [
+        "Kingston puede variar entre memoria TLC y QLC según lote de fabricación",
+        "Garantía limitada de 3 años y TBW más conservador (320 TBW en 1 TB)"
+      ],
+      "analysis": "El Kingston NV3 sustituye al popular NV2 corrigiendo su mayor punto débil: la temperatura y la velocidad en interfaz PCIe 4.0. Con lecturas de hasta 6.000 MB/s en versiones de 1 TB y 2 TB y un diseño single-sided muy limpio, cabe sin problemas en cualquier ranura M.2 2280 de HP, incluyendo los Pavilion Aero y Victus 15. Su mayor atractivo está en el precio por gigabyte, colocándose a menudo por debajo de rivales directos cuando buscas 1 TB o 2 TB para instalar juegos o guardar proyectos universitarios. La única salvedad técnica es que Kingston no garantiza siempre el mismo tipo de memoria NAND ni controladora en todos los lotes, y su resistencia escrita (TBW) es menor que la del WD Blue SN580 o el Samsung 990 EVO Plus. Para un portátil secundario o biblioteca de juegos es excelente; para edición pesada diaria conviene mirar alternativas TLC fijas.",
+      "queryES": "Kingston NV3 1TB SSD NVMe",
+      "queryUS": "Kingston NV3 1TB NVMe SSD"
+    },
+    {
+      "name": "Samsung 990 EVO Plus",
+      "badge": "Más Eficiente en Batería",
+      "bestFor": "HP Pavilion Plus, Envy y HP Victus 16 con trabajo pesado",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 / PCIe 5.0 x2 NVMe (HMB)",
+      "speedReadWrite": "7.250 / 6.300 MB/s",
+      "priceRange": "85 € – 160 € / USD",
+      "keySpecs": [
+        "Controladora Samsung Piccolo de 5 nm de altísima eficiencia energética",
+        "Memoria V-NAND TLC de 8ª generación con etiqueta térmica trasera",
+        "Compatible con cifrado AES-256 por hardware (BitLocker)"
+      ],
+      "pros": [
+        "Velocidad de gama alta (>7.200 MB/s) con consumo eléctrico de gama media",
+        "No requiere disipador grueso en portátiles HP gracias a su nodo de 5 nm",
+        "Excelente soporte de firmware y migración con Samsung Magician"
+      ],
+      "cons": [
+        "Precio superior al WD Blue SN580 y al SN770",
+        "En portátiles antiguos PCIe 3.0 no aprovecharás la mitad de su ancho de banda"
+      ],
+      "analysis": "El Samsung 990 EVO Plus resuelve el dilema clásico de los portátiles potentes: cómo conseguir más de 7.000 MB/s sin convertir el reposamuñecas en una estufa ni drenar la batería en dos horas. Gracias a su controladora fabricada en 5 nanómetros y su memoria V-NAND de octava generación, ofrece una eficiencia por vatio sobresaliente frente a unidades Gen4 tradicionales con DRAM. Esto lo convierte en el candidato ideal tanto para un HP Victus 16 en ranura principal como para un HP Pavilion Plus con pantalla OLED donde valoras cada minuto lejos del enchufe. Además, incluye una lámina disipadora de cobre ultrafina en la parte trasera que encaja sin añadir grosor problemático y cuenta con 5 años de garantía oficial. Si tu HP es un modelo reciente con procesador Intel Core 12ª/13ª/14ª o AMD Ryzen 7000/8000, exprimirás su velocidad completa.",
+      "queryES": "Samsung 990 EVO Plus 1TB",
+      "queryUS": "Samsung 990 EVO Plus 1TB"
+    },
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Favorito para HP Victus",
+      "bestFor": "HP Victus 15, Victus 16 y Pavilion Gaming para juegos pesados",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe (HMB)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "72 € – 135 € / USD",
+      "keySpecs": [
+        "Memoria 3D TLC NAND probada con 600 TBW por cada terabyte",
+        "Rendimiento aleatorio 4K excelente para tiempos de carga en juegos",
+        "PCB de una sola cara compatible con segundas ranuras M.2 estrechas"
+      ],
+      "pros": [
+        "Tiempos de carga en videojuegos prácticamente idénticos a los de SSDs mucho más caros",
+        "Mantiene muy bien el tipo cuando se llena al 75–80 % de su capacidad",
+        "Fiabilidad contrastada y software WD Dashboard sencillo"
+      ],
+      "cons": [
+        "Alcanza temperaturas algo más altas que el SN580 bajo copias masivas de 100 GB",
+        "Sin caché DRAM física, aunque en juegos no penaliza"
+      ],
+      "analysis": "El WD_BLACK SN770 lleva tiempo siendo una de las recomendaciones más fiables para ampliar la segunda ranura M.2 de un HP Victus 16 o sustituir el disco de fábrica de un Victus 15. Aunque sus 5.150 MB/s secuenciales quedan por debajo de los 7.250 MB/s del Samsung 990 EVO Plus sobre el papel, en la práctica su rendimiento en lecturas aleatorias pequeñas —que es lo que realmente acelera Windows y las pantallas de carga de juegos AAA— está a la par de modelos de gama superior. Al no llevar chips de memoria en la cara inferior, encaja sin forzar en ranuras donde justo debajo hay cables de batería o el módulo Wi-Fi. En un portátil gaming HP con buena ventilación interna, sus temperaturas en partida rara vez superan los 60 °C, ofreciendo 5 años de garantía y una resistencia sólida para años de actualizaciones.",
+      "queryES": "WD_BLACK SN770 1TB NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-de-ranuras-por-familia-hp",
+      "heading": "Qué ranuras trae tu HP según la serie (15s, 250, Pavilion y Victus)",
+      "level": 2,
+      "paragraphs": [
+        "HP fabrica chasis muy distintos bajo nombres parecidos, por lo que abrir el portátil o consultar el manual de mantenimiento oficial (Maintenance and Service Guide) antes de comprar evita sorpresas. La regla general en equipos fabricados desde 2021 es el abandono progresivo de las bahías SATA de 2,5 pulgadas en favor de una o dos ranuras M.2 2280 NVMe.",
+        "En los HP 15s (series fq, eq, fd) y en los HP 250 G9 y G10, casi siempre encontrarás una única ranura M.2 2280 conectada por PCIe 3.0 o PCIe 4.0. Eso implica que ampliar capacidad obliga a sustituir el SSD original por uno más grande y clonar Windows o hacer instalación limpia. En los HP 250 G8 más antiguos existía hueco físico para un disco SATA 2,5\", pero muchas unidades vendidas solo con M.2 no incluían de fábrica el cable adaptador ni la goma de sujeción SATA.",
+        "Por su parte, la gama gaming cambia según el tamaño: el HP Victus 15 suele traer una sola ranura M.2 2280 (salvo revisiones específicas con placa distinta), mientras que el HP Victus 16 en la mayoría de generaciones Intel y AMD incluye dos ranuras M.2 2280 completas para añadir un segundo SSD sin tocar el sistema operativo."
+      ],
+      "bullets": [
+        "HP 15s / HP 14s: 1 ranura M.2 2280 NVMe (sin bahía SATA 2,5\").",
+        "HP 250 G8: 1 ranura M.2 2280 NVMe (hueco SATA opcional que suele requerir cable propietario).",
+        "HP 250 G9 y G10: 1 ranura M.2 2280 NVMe; diseño compacto sin espacio para disco mecánico.",
+        "HP Pavilion 14 / 15 / Aero: 1 ranura M.2 2280 NVMe (algunos modelos con Intel Optane de serie usan M.2 NVMe estándar).",
+        "HP Victus 15: generalmente 1 ranura M.2 2280 PCIe 4.0. HP Victus 16: 2 ranuras M.2 2280 PCIe 4.0."
+      ],
+      "callout": {
+        "label": "Atención al abrir un HP 15s o 250",
+        "text": "Varios tornillos de la tapa inferior de los HP 15s y HP 250 G8/G9 van escondidos debajo de las tiras de goma antideslizantes traseras o delanteras. No fuerces la carcasa con una púa sin despegar primero las gomas para comprobar si ocultan tornillos Phillips."
+      }
+    },
+    {
+      "id": "por-que-importa-single-sided-y-temperatura",
+      "heading": "Por qué debes elegir un SSD single-sided y frío para portátiles HP",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle físico que muchos compradores pasan por alto es el grosor del SSD por la cara inferior. Las unidades llamadas single-sided colocan la controladora y todos los chips NAND únicamente en la cara superior, dejando la parte trasera completamente plana. En cambio, algunos SSDs de 2 TB o 4 TB económicos son double-sided (chips por ambos lados).",
+        "En portátiles HP delgados como el Pavilion Aero o el HP 15s, el conector M.2 está pegado a la placa base con apenas 1 mm de holgura inferior, o justo encima de conectores planos flex. Si intentas atornillar un SSD de doble cara en una ranura pensada para una sola cara, el circuito impreso se arquea peligrosamente al apretar el tornillo, pudiendo provocar fallos de detección o daños en las soldaduras.",
+        "Además, ningún portátil HP estándar admite disipadores de aluminio gruesos. Los cuatro modelos recomendados en esta guía —WD Blue SN580, Kingston NV3, Samsung 990 EVO Plus y WD_BLACK SN770— son single-sided y funcionan sin disipador voluminoso, aprovechando en todo caso la fina lámina térmica que traen algunos Victus de serie."
+      ]
+    },
+    {
+      "id": "pcie-3-vs-pcie-4-en-hp-antiguos",
+      "heading": "¿Puedo poner un SSD PCIe 4.0 en un HP Pavilion o 250 G8 que solo soporta PCIe 3.0?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, sin ningún problema de compatibilidad. El estándar PCI Express es totalmente retrocompatible: si instalas un WD Blue SN580 o un Samsung 990 EVO Plus (ambos PCIe 4.0) en un HP 250 G8 o un Pavilion de hace cuatro años con ranura PCIe 3.0 x4, el portátil lo reconocerá al instante y trabajará al límite máximo de la placa base (alrededor de 3.500 MB/s reales).",
+        "Hoy en día sale incluso más rentable comprar un SSD PCIe 4.0 moderno de buen rendimiento como el SN580 que buscar unidades PCIe 3.0 antiguas, que muchas veces cuestan lo mismo o más por falta de stock y usan controladoras menos eficientes. Y si en el futuro pasas ese SSD a un portátil más nuevo o a una carcasa externa USB rápida, conservarás todo su potencial."
+      ]
+    },
+    {
+      "id": "pasos-previos-antes-de-cambiar-el-ssd",
+      "heading": "Clonación o instalación limpia si tu HP solo tiene una ranura M.2",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un HP Victus 16 con dos ranuras, la operación dura diez minutos: abres la tapa, pinchas el SSD nuevo en la ranura secundaria, atornillas y lo inicializas desde el Administrador de discos de Windows. Pero si usas un HP 15s, 250 G9/G10 o Pavilion con una única ranura, tienes dos caminos claros.",
+        "El camino más rápido si no quieres reinstalar programas es comprar una carcasa externa M.2 NVMe a USB-C (unos 15–20 €), meter dentro el SSD nuevo, clonar el disco actual con software gratuito como Macrium Reflect Free (o Acronis for Western Digital si compras un WD) y luego intercambiar físicamente ambos discos. La alternativa gratuita sin carcasa es crear un USB de instalación de Windows 11 con la herramienta oficial de Microsoft, cambiar el SSD, instalar desde cero y copiar tus archivos personales desde un pendrive o la nube."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar el SSD para tu portátil HP",
+    "paragraphs": [
+      "Lo primero es confirmar cuántas ranuras tiene tu modelo exacto buscando el número de producto (Product Number en la pegatina inferior, acabado en #ABE, #ABA o similar) en la web de soporte de HP o abriendo el Administrador de tareas de Windows en la pestaña Rendimiento > Disco para ver qué modelo trae instalado ahora. Si es un M.2 NVMe de 256 GB o 512 GB y necesitas más espacio, apunta directamente a 1 TB o 2 TB para no quedarte corto a medio plazo.",
+      "Para equipos de estudio, teletrabajo y ofimática (HP 15s, 250 G8–G10, Pavilion estándar), prioriza eficiencia térmica y fiabilidad TLC sobre velocidades de marketing: el WD Blue SN580 es la opción más equilibrada. Para equipos con gráfica dedicada donde instalas juegos de 100 GB o editas vídeo en Premiere/DaVinci (HP Victus 15/16, Pavilion Gaming, Envy), el WD_BLACK SN770 ofrece el mejor precio por rendimiento en juegos y el Samsung 990 EVO Plus brilla si quieres máxima velocidad Gen4 cuidando la batería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Mi HP Pavilion o HP 15s admite un SSD SATA M.2 en lugar de NVMe?",
+      "answer": "En modelos antiguos (anteriores a 2019) algunas ranuras M.2 aceptaban solo SATA o ambos protocolos, pero desde 2020 prácticamente todos los HP Pavilion, 15s, 250 G8–G10 y Victus usan ranuras M.2 Key M exclusivas para NVMe PCIe. Instalar un M.2 SATA en un portátil reciente suele hacer que no lo reconozca la BIOS."
+    },
+    {
+      "question": "¿Pierdo la garantía de HP por abrir el portátil y cambiar el SSD?",
+      "answer": "No en España, la Unión Europea ni en la mayoría de países siempre que no rompas ningún componente al manipularlo. HP permite ampliar almacenamiento y RAM como mantenimiento de usuario, aunque si envías el portátil a garantía por otra avería conviene conservar el SSD original por si te piden restaurar la configuración de fábrica."
+    },
+    {
+      "question": "¿Qué capacidad máxima de SSD soporta un portátil HP?",
+      "answer": "Aunque algunas fichas comerciales antiguas de HP mencionen 'hasta 512 GB o 1 TB' (refiriéndose a lo que HP vendía de fábrica), la controladora NVMe y Windows 10/11 en UEFI/GPT soportan sin límite unidades de 2 TB y 4 TB. Solo asegúrate de que el SSD de 2 TB o 4 TB sea single-sided."
+    },
+    {
+      "question": "¿Necesito comprar un tornillo M.2 aparte para el HP Victus 16?",
+      "answer": "En la mayoría de HP Victus 16, el tornillo de la segunda ranura M.2 vacía ya viene preinstalado en el separador de la placa base (a veces sujetando una chapa térmica). Aun así, conviene comprobarlo antes o tener a mano un tornillo estándar M2x3 mm por si tu unidad vino sin él."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

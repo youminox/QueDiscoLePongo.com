@@ -1,0 +1,294 @@
+{
+  "id": 15,
+  "slug": "mejores-disipadores-termicos-m2-2280-pc-ps5",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "instalacion-clonacion-rendimiento",
+  "title": "Mejores Disipadores Térmicos M.2 2280 para PC y PS5",
+  "metaDescription": "Baja hasta 20 °C tu SSD NVMe y evita el thermal throttling con los mejores disipadores en Amazon: be quiet! MC1 Pro, Thermalright HR-09, Arctic M2 Pro y Sabrent.",
+  "primaryKeyword": "mejores disipadores termicos m2 2280",
+  "secondaryKeywords": [
+    "mejores disipadores termicos m2 2280 espana",
+    "mejores disipadores termicos m2 2280 latinoamerica",
+    "comparativa mejores disipadores termicos m2 amazon"
+  ],
+  "amazonBrandsModels": [
+    "be quiet! MC1 Pro",
+    "Thermalright HR-09 2280",
+    "Arctic M2 Pro",
+    "Sabrent PS5 M.2 Heatsink",
+    "Thermalright HR-10"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 (Single-Sided y Double-Sided)",
+    "interfaceBus": "Disipación Pasiva Aluminio / Heatpipes Cobre",
+    "compatibleSystems": "PC de escritorio y PlayStation 5 (según altura)",
+    "keyAlert": "La PS5 admite un máximo de 11,25 mm de grosor total: las torres altas tipo HR-09 o HR-10 NO caben dentro de la consola"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "13 min de lectura",
+  "wordCount": 2556,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-disipadores-termicos-m2-2280-pc-ps5.webp",
+  "imageAlt": "Mejores Disipadores Térmicos M.2 2280 para PC y PS5",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Para montar en PlayStation 5 o bajo una tarjeta gráfica en PC, el be quiet! MC1 Pro es el disipador más equilibrado gracias a su heatpipe integrado de perfil bajo (solo 10 mm) y soporte para SSD de doble cara. Si buscas el máximo descenso térmico absoluto en una torre de PC con espacio libre (especialmente para SSD PCIe 5.0), el Thermalright HR-09 2280 o HR-10 reducen hasta 25 °C bajo carga extrema.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores disipadores térmicos para SSD M.2 2280 en PC y PS5",
+    "headers": [
+      "Modelo",
+      "Compatible PS5",
+      "Altura Total",
+      "Diseño / Material",
+      "SSD Doble Cara",
+      "Reducción Térmica"
+    ],
+    "rows": [
+      [
+        "be quiet! MC1 Pro",
+        "Sí (cabe perfecto)",
+        "10 mm",
+        "Aluminio + 1 heatpipe cobre",
+        "Sí",
+        "-14 °C a -18 °C"
+      ],
+      [
+        "Arctic M2 Pro",
+        "Sí (cabe perfecto)",
+        "10,5 mm",
+        "Aluminio extruido + 2 pads TP-3",
+        "Sí",
+        "-12 °C a -16 °C"
+      ],
+      [
+        "Sabrent PS5 M.2 Heatsink",
+        "Sí (reemplaza tapa PS5)",
+        "Diseño integral PS5",
+        "CNC Aluminio + cobre",
+        "Sí",
+        "-15 °C a -20 °C"
+      ],
+      [
+        "Thermalright HR-09 2280",
+        "No (demasiado alto)",
+        "48 mm (versión normal)",
+        "Torre aletas aluminio + heatpipes",
+        "Sí",
+        "-20 °C a -26 °C"
+      ],
+      [
+        "Thermalright HR-10",
+        "No (demasiado alto)",
+        "43,7 mm (Pro con fan)",
+        "4 heatpipes + microventilador",
+        "Sí",
+        "-22 °C a -30 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "be quiet! MC1 Pro",
+      "badge": "Mejor Todoterreno (PC y PS5)",
+      "bestFor": "PlayStation 5 y ranuras M.2 de PC situadas debajo de la tarjeta gráfica",
+      "interfaceSpec": "Bloque de aluminio negro mate con 1 heatpipe de cobre directo + backplate",
+      "speedReadWrite": "Soporta PCIe 4.0 y PCIe 5.0 moderado sin throttling",
+      "priceRange": "15 € – 19 € / USD",
+      "keySpecs": [
+        "Altura total de 10 mm compatible con la bahía oficial de PS5",
+        "Incluye placa trasera metálica y dos almohadillas térmicas de distinto grosor",
+        "Compatible con SSD M.2 2280 de una cara (single-sided) y doble cara (double-sided)"
+      ],
+      "pros": [
+        "Cabe sin problemas tanto en PS5 cerrando la tapa metálica como bajo la GPU en PC",
+        "Su heatpipe integrado reparte el calor por toda la longitud del disipador",
+        "Acabado anodizado negro muy limpio que combina con cualquier placa base"
+      ],
+      "cons": [
+        "Requiere atornillar cuatro microtornillos laterales (incluye destornillador pequeño)",
+        "En SSD PCIe 5.0 de 14.000 MB/s bajo estrés continuo se queda algo justo frente a torres altas"
+      ],
+      "analysis": "El be quiet! MC1 Pro resuelve el problema más habitual al comprar un disipador M.2: ofrecer refrigeración seria sin chocar con la tarjeta gráfica ni pasarse del límite de altura de PlayStation 5. A diferencia de las chapas planas baratas de 5 euros que apenas absorben calor, el MC1 Pro integra un heatpipe de cobre plano que extrae rápidamente los puntos calientes de la controladora del SSD y los distribuye por sus aletas superiores. En pruebas sobre un SSD PCIe 4.0 exigente como el WD Black SN850X o Samsung 990 PRO durante copias de 200 GB, mantiene la controladora por debajo de 62 °C frente a los casi 80 °C que alcanza el disco desnudo. Además, su base inferior metálica sujeta el SSD mediante cuatro tornillos en lugar de gomas elásticas que se resecan y parten con el calor.",
+      "queryES": "be quiet MC1 Pro disipador M.2",
+      "queryUS": "be quiet MC1 Pro M.2 SSD cooler"
+    },
+    {
+      "name": "Thermalright HR-09 2280",
+      "badge": "Máxima Refrigeración Pasiva PC",
+      "bestFor": "PC de escritorio con SSD PCIe 4.0/5.0 calientes y ranura M.2 despejada",
+      "interfaceSpec": "Torre pasiva de 32 aletas de aluminio con heatpipes de 6 mm",
+      "speedReadWrite": "Evita estrangulamiento térmico incluso en escrituras sostenidas de 1TB+",
+      "priceRange": "16 € – 22 € / USD",
+      "keySpecs": [
+        "Altura total de 48 mm (versión estándar) o 74 mm (versión HR-09 Pro)",
+        "Pads térmicos Thermalright Extreme Odyssey de 14,8 W/mK incluidos",
+        "Compatible con SSD M.2 2280 de una y doble cara"
+      ],
+      "pros": [
+        "Rendimiento térmico brutal por menos de 20 euros/dólares",
+        "Elimina por completo el thermal throttling sin generar ruido de ventiladores",
+        "Almohadillas térmicas de conductividad profesional muy superiores a las genéricas"
+      ],
+      "cons": [
+        "Totalmente incompatible con PS5, portátiles o ranuras M.2 ocultas bajo la GPU",
+        "Debes medir la distancia libre hasta el disipador del procesador antes de comprarlo"
+      ],
+      "analysis": "Si tienes un PC de sobremesa con la ranura M.2 principal situada por encima de la tarjeta gráfica y quieres olvidarte para siempre de las temperaturas del SSD, el Thermalright HR-09 2280 juega en otra liga. Su bloque de aletas verticales aprovecha el flujo de aire de los ventiladores frontales y traseros de la caja para enfriar el SSD casi como si fuera un mini disipador de CPU. En nuestra comparativa con discos PCIe 4.0 y PCIe 5.0 bajo pruebas sintéticas de escritura continua, rebaja entre 20 °C y 26 °C respecto a un SSD sin disipador, superando incluso a los escudos térmicos planos que traen de fábrica muchas placas base de gama media. Eso sí, comprueba que no choque con tu disipador de torre de CPU.",
+      "queryES": "Thermalright HR-09 2280 disipador SSD",
+      "queryUS": "Thermalright HR-09 2280 M.2 heatsink"
+    },
+    {
+      "name": "Arctic M2 Pro",
+      "badge": "Mejor Calidad-Precio PS5",
+      "bestFor": "PlayStation 5, mini PC y placas base con poco margen vertical",
+      "interfaceSpec": "Aluminio CNC de perfil bajo con almohadillas Arctic TP-3 incluidas",
+      "speedReadWrite": "Mantiene velocidades estables de PS5 (>5.500 MB/s) sin caídas",
+      "priceRange": "9 € – 13 € / USD",
+      "keySpecs": [
+        "Incluye dos thermal pads Arctic TP-3 de altísima adaptabilidad",
+        "Montaje en sándwich mediante clip de presión lateral sin tornillos diminutos",
+        "Altura de 10,5 mm validada oficialmente para la bahía M.2 de PS5"
+      ],
+      "pros": [
+        "Precio imbatible con thermal pads de primera calidad ya incluidos",
+        "Instalación facilísima en menos de 60 segundos sin destornilladores",
+        "Muy compacto y ligero, no añade tensión mecánica al conector M.2"
+      ],
+      "cons": [
+        "Sin heatpipes de cobre, rinde unos 2–3 °C menos que el be quiet! MC1 Pro en carga extrema",
+        "No sirve para SSD PCIe 5.0 de alto consumo en PC"
+      ],
+      "analysis": "El Arctic M2 Pro demuestra que no hace falta gastar mucho para refrigerar correctamente un SSD en PlayStation 5 o en un mini PC. Su mayor secreto reside en los thermal pads Arctic TP-3 que incluye en la caja: son notablemente más blandos y conductivos que las tiras azules genéricas, adaptándose sin esfuerzo a las diferencias de altura entre la controladora metálica y los chips NAND del SSD. El montaje es tan limpio como colocar el SSD sobre el pad inferior, poner el pad superior y encajar el disipador superior a presión dentro de la bandeja metálica de base. Cabe con holgura bajo la tapa metálica original de PS5 y mantiene cualquier SSD PCIe 4.0 lejos de la zona de peligro térmico.",
+      "queryES": "Arctic M2 Pro disipador SSD",
+      "queryUS": "Arctic M2 Pro M.2 2280 heatsink"
+    },
+    {
+      "name": "Sabrent PS5 M.2 Heatsink",
+      "badge": "Diseño Específico PS5",
+      "bestFor": "Propietarios de PS5 que quieren la solución más integrada y segura",
+      "interfaceSpec": "Bloque de aluminio fresado CNC diseñado para sustituir la tapa de la bahía PS5",
+      "speedReadWrite": "Optimizado para el flujo de aire del ventilador radial de PS5",
+      "priceRange": "19 € – 26 € / USD",
+      "keySpecs": [
+        "Reemplaza la cubierta metálica de serie de la bahía de expansión de la PS5",
+        "Combina aluminio anodizado con una base de cobre de contacto directo",
+        "Compatible con versiones originales (Fat), PS5 Slim y PS5 Pro (revisar variante)"
+      ],
+      "pros": [
+        "Aprovecha directamente la presión negativa del ventilador interno de la consola",
+        "Mayor masa metálica que cualquier disipador genérico que quepa bajo la tapa",
+        "Acabado de primera calidad con ajuste milimétrico en el chasis de Sony"
+      ],
+      "cons": [
+        "Uso exclusivo para PlayStation 5 (no sirve para placas base de PC)",
+        "Más caro que alternativas universales como el Arctic M2 Pro"
+      ],
+      "analysis": "El Sabrent PS5 M.2 Heatsink adopta un enfoque ingenioso que ningún disipador universal puede copiar: en lugar de intentar meter un bloque pequeño debajo de la tapa metálica de Sony, este disipador sustituye por completo dicha tapa. Al sellar la bahía con su propio chasis de aluminio mecanizado y aprovechar el flujo de aire que succiona el ventilador principal de la PS5 a través de los orificios del compartimento, consigue bajar las temperaturas varios grados adicionales respecto a los disipadores estándar. Si sabes con certeza que ese SSD vivirá siempre dentro de tu PlayStation 5, es la solución más limpia y robusta del mercado. Asegúrate únicamente de comprobar en la ficha de Amazon si tu consola es el modelo original o PS5 Slim antes de pedirlo.",
+      "queryES": "Sabrent disipador M.2 PS5",
+      "queryUS": "Sabrent M.2 NVMe PS5 Heatsink"
+    },
+    {
+      "name": "Thermalright HR-10",
+      "badge": "Extremo para PCIe 5.0",
+      "bestFor": "SSD PCIe 5.0 (12.000–14.500 MB/s) y estaciones de trabajo de alto estrés",
+      "interfaceSpec": "4 heatpipes de 5 mm + bloque aluminio (+ ventilador PWM 30 mm en versión Pro)",
+      "speedReadWrite": "Sostiene escrituras continuas PCIe 5.0 a máxima velocidad",
+      "priceRange": "20 € – 28 € / USD",
+      "keySpecs": [
+        "Cuatro heatpipes de contacto directo niquelados",
+        "La versión HR-10 2280 Pro añade ventilador PWM de 30 mm (3500–6500 RPM)",
+        "Pads térmicos de 14,8 W/mK en cara superior e inferior"
+      ],
+      "pros": [
+        "Capaz de domar los calentísimos SSD PCIe 5.0 sin perder velocidad",
+        "Relación potencia de disipación / precio sin rival en el mercado",
+        "Estética industrial muy cuidada disponible en negro o plata"
+      ],
+      "cons": [
+        "El ventilador de la versión Pro puede resultar audible si no ajustas su curva PWM en BIOS",
+        "Voluminoso: incompatible con ranuras cercanas al disipador de CPU o bajo la GPU"
+      ],
+      "analysis": "Los nuevos SSD PCIe 5.0 consumen entre 9 y 12 vatios bajo carga pesada y pueden superar los 85 °C en segundos sin refrigeración dedicada. El Thermalright HR-10 (especialmente en su variante Pro con microventilador PWM) está diseñado específicamente para ese escenario extremo. Sus cuatro heatpipes niquelados evacuan el calor hacia una densa torre de aluminio que, ayudada por una brisa constante, mantiene incluso a un Crucial T705 o Corsair MP700 Pro en torno a los 50–55 °C durante renderizados o transferencias masivas. Si tu placa base ya trae un disipador integrado decente pero ves que tu SSD Gen 5 sigue haciendo throttling, sustituirlo por el HR-10 soluciona el problema de raíz.",
+      "queryES": "Thermalright HR-10 2280 disipador M.2",
+      "queryUS": "Thermalright HR-10 2280 Pro M.2 cooler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-disipador-m2",
+      "heading": "¿Cuándo necesitas comprar un disipador M.2 aparte (y cuándo NO)?",
+      "level": 2,
+      "paragraphs": [
+        "No todos los ordenadores ni todos los SSD necesitan un disipador aftermarket. Si tienes una placa base de PC moderna de gama media o alta, lo más probable es que ya incluya un escudo térmico metálico integrado sobre la ranura M.2 principal. En ese caso, usar el disipador de serie de tu placa suele ser suficiente para cualquier SSD PCIe 3.0 o PCIe 4.0.",
+        "Por el contrario, comprar un disipador M.2 2280 independiente es casi obligatorio en tres escenarios: cuando amplías tu PlayStation 5 con un SSD que compraste sin disipador de fábrica, cuando instalas un segundo o tercer SSD en una ranura secundaria desnuda de tu placa base, o cuando tu placa antigua carece por completo de escudos térmicos y montas un NVMe rápido."
+      ],
+      "bullets": [
+        "En laptops (portátiles): NO caben estos disipadores de 10 mm o más. Los portátiles solo admiten láminas ultrafinas de cobre o grafeno de 0,5–1 mm.",
+        "En PS5: Sony exige expresamente un disipador en el SSD M.2. Si compraste el SSD versión 'sin disipador', añade un be quiet! MC1 Pro o Arctic M2 Pro."
+      ]
+    },
+    {
+      "id": "limites-altura-ps5-y-pc",
+      "heading": "Medidas exactas: por qué la altura lo decide todo en PS5 y bajo la GPU",
+      "level": 2,
+      "paragraphs": [
+        "Sony especifica unas dimensiones máximas muy estrictas para la bahía de expansión M.2 de PlayStation 5: el conjunto completo del SSD más su disipador no puede superar los 11,25 mm de grosor total ni los 25 mm de ancho. Cualquier disipador de torre tipo Thermalright HR-09 o HR-10 impedirá que puedas cerrar la tapa metálica de la consola.",
+        "Algo muy similar sucede en placas base ATX o micro-ATX donde la segunda ranura M.2 queda justo debajo de las dos o tres ranuras que ocupa una tarjeta gráfica moderna. En esos huecos estrechos, únicamente entran disipadores de perfil bajo de 10 mm como el be quiet! MC1 Pro o el Arctic M2 Pro."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si compras un disipador M.2 nuevo para instalarlo sobre un SSD que ya trae una fina lámina metálica o pegatina de grafeno pegada de fábrica (como los Samsung 990 PRO o WD SN850X), NO arranques la pegatina original: podrías invalidar la garantía y dañar los chips. Coloca el thermal pad directamente encima."
+      }
+    },
+    {
+      "id": "single-sided-vs-double-sided",
+      "heading": "SSD de una cara vs doble cara: el truco de los pads térmicos",
+      "level": 2,
+      "paragraphs": [
+        "Los SSD M.2 de 500 GB y 1TB suelen tener todos sus chips soldados en una sola cara de la placa verde (single-sided), dejando la parte trasera totalmente lisa. En cambio, muchos modelos de 2TB y casi todos los de 4TB u 8TB son de doble cara (double-sided), con memoria NAND tanto arriba como abajo.",
+        "Los mejores disipadores incluyen almohadillas térmicas de dos grosores distintos (por ejemplo, 0,5 mm y 1 mm) para la cara inferior. Si instalas un SSD de doble cara usando un pad demasiado grueso abajo y aprietas los tornillos laterales a la fuerza, puedes curvar peligrosamente la placa del SSD. Lee siempre el manual del disipador para usar el grosor correcto según tu disco."
+      ]
+    },
+    {
+      "id": "instalacion-correcta-sin-plasticos",
+      "heading": "El error número 1 al montar un disipador: olvidar los plásticos del thermal pad",
+      "level": 2,
+      "paragraphs": [
+        "Parece obvio, pero es la causa principal por la que muchos usuarios ven subir su SSD a 85 °C tras instalar un disipador nuevo: todas las almohadillas térmicas de silicona traen una película protectora transparente o azul en AMBAS caras para que no se llenen de polvo antes de usarlas.",
+        "Si retiras solo la lámina superior y dejas la inferior pegada, estarás creando una capa aislante de plástico entre el SSD y el aluminio que atrapa el calor. Retira ambas láminas, centra el thermal pad cubriendo especialmente la controladora metálica (el chip más cercano al conector M.2) y aplica una presión firme y uniforme al cerrar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué disipador M.2 2280 comprar según tu equipo",
+    "paragraphs": [
+      "Elegir el disipador correcto toma treinta segundos si respondes a una sola pregunta: dónde va a ir montado el SSD. Si el destino es una PlayStation 5 (cualquier revisión) o una ranura M.2 de PC que queda tapada parcialmente por la tarjeta gráfica, estás limitado a perfiles bajos de unos 10 mm. En ese rango, el Arctic M2 Pro es la compra más económica y sencilla, mientras que el be quiet! MC1 Pro ofrece ese punto extra de capacidad gracias a su heatpipe de cobre y su carcasa atornillada.",
+      "Si el SSD va en la ranura superior de un PC de sobremesa con espacio libre por encima y sin interferencia con el disipador del procesador, aprovecha ese volumen extra: el Thermalright HR-09 2280 te dará temperaturas de cine en silencio total, y el HR-10 es la mejor medicina para unidades PCIe 5.0.",
+      "Evita en la medida de lo posible los disipadores genéricos muy baratos que se sujetan con dos gomitas elásticas negras alrededor del SSD. Con el calor constante del interior del PC o de la PS5, esas gomas se cuartean y se rompen en pocos meses, dejando el bloque metálico suelto dentro de la caja con riesgo de cortocircuito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos grados baja realmente un disipador M.2 2280?",
+      "answer": "En un SSD PCIe 4.0 rápido sometido a transferencias de archivos grandes o cargas prolongadas de juegos, un buen disipador de perfil bajo (como el be quiet! MC1 Pro o Arctic M2 Pro) reduce la temperatura máxima entre 12 °C y 18 °C. En PC de escritorio con torres de aletas grandes como el Thermalright HR-09, el descenso suele alcanzar entre 20 °C y 26 °C."
+    },
+    {
+      "question": "¿Es malo que un SSD NVMe trabaje muy frío por debajo de 35 °C?",
+      "answer": "No es peligroso, pero hay un matiz curioso en la ingeniería de las memorias NAND Flash: la memoria NAND retiene mejor los datos y sufre menos desgaste al escribir si se mantiene tibia (entre 35 °C y 55 °C), mientras que la controladora es la que necesita estar lo más fresca posible (idealmente por debajo de 70 °C). Con cualquiera de estos disipadores pasivos estarás en el rango óptimo de 40–60 °C."
+    },
+    {
+      "question": "¿Puedo reutilizar un disipador M.2 si cambio de SSD en el futuro?",
+      "answer": "Sí, el bloque de aluminio dura indefinidamente. Lo único que puede desgastarse o romperse al despegar el SSD viejo son las almohadillas térmicas de silicona (thermal pads). Si se rompen al desmontarlas, puedes comprar un repuesto genérico de thermal pad de 1 mm de grosor con conductividad de al menos 6–12 W/mK por unos pocos euros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-destornilladores-instalar-ssd",
+    "como-clonar-disco-duro-a-ssd-windows-gratis-sin-formatear",
+    "clonar-windows-vs-instalacion-limpia-al-estrenar-ssd",
+    "ssd-nuevo-aparece-en-bios-pero-no-en-este-equipo-inicializar"
+  ]
+}

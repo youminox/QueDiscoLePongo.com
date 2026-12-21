@@ -1,0 +1,245 @@
+{
+  "id": 229,
+  "slug": "que-ssd-ponerle-acer-aspire-3-aspire-5-nitro-5",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-compatibles-laptops-pc",
+  "title": "Qué SSD Ponerle a un Acer (Aspire 3, Aspire 5 y Acer Nitro 5)",
+  "metaDescription": "Aprende a identificar si tu Acer trae cable flex SATA 2.5\", cuántas ranuras M.2 tiene tu Nitro 5 / V 15 y los mejores discos compatibles.",
+  "primaryKeyword": "que ssd ponerle acer aspire 5 nitro 5",
+  "secondaryKeywords": [
+    "que ssd ponerle acer aspire 5 nitro 5 espana",
+    "que ssd ponerle acer aspire 5 nitro 5 latinoamerica",
+    "comparativa que ssd ponerle acer amazon"
+  ],
+  "amazonBrandsModels": [
+    "Kingston NV3",
+    "WD_BLACK SN770",
+    "Crucial T500",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280 NVMe / SATA 2.5\" (7 mm)",
+    "interfaceBus": "PCIe 3.0 / 4.0 x4 NVMe + SATA III",
+    "compatibleSystems": "Acer Aspire 3, Aspire 5, Nitro 5, Nitro V 15",
+    "keyAlert": "Muchos Acer Aspire 3/5 y Nitro 5 recientes ya no incluyen el cable flex SATA en la caja ni bahía de 2,5 pulgadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 2057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ampliar un Acer Nitro 5 o Nitro V 15 reciente, la mejor opción equilibrada es el WD_BLACK SN770 (PCIe 4.0 fresco y muy rápido en juegos) o el Kingston NV3 si buscas máximo ahorro por terabyte. Si necesitas editar vídeo o trabajar con DRAM dedicada en un Aspire 5 moderno, elige el Crucial T500. En equipos antiguos sin ranura M.2 o con bahía SATA libre, el Crucial BX500 de 2,5 pulgadas es la alternativa económica.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD compatibles con portátiles Acer Aspire 3, Aspire 5 y Nitro 5",
+    "headers": [
+      "Modelo",
+      "Formato / Interfaz",
+      "Lectura / Escritura",
+      "Consumo / Temperatura",
+      "Acer Ideal"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN770",
+        "M.2 2280 PCIe 4.0 x4",
+        "5.150 / 4.900 MB/s",
+        "Fresco (HMB sin DRAM)",
+        "Nitro 5 / Nitro V 15 (ranura 1 o 2)"
+      ],
+      [
+        "Kingston NV3",
+        "M.2 2280 PCIe 4.0 x4",
+        "6.000 / 5.000 MB/s",
+        "Muy bajo consumo",
+        "Aspire 3 / Aspire 5 / Nitro económico"
+      ],
+      [
+        "Crucial T500",
+        "M.2 2280 PCIe 4.0 x4",
+        "7.400 / 7.000 MB/s",
+        "Medio-bajo (con DRAM)",
+        "Nitro 5 / Aspire 5 edición y trabajo"
+      ],
+      [
+        "Crucial BX500",
+        "SATA 2,5\" (7 mm)",
+        "540 / 500 MB/s",
+        "Mínimo consumo",
+        "Aspire 3 / 5 antiguos con cable SATA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN770 1 TB / 2 TB",
+      "badge": "Mejor para Acer Nitro 5 / V 15",
+      "bestFor": "Ampliar la segunda ranura M.2 de un Acer Nitro 5 o sustituir el disco principal",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "72 € – 139 € / USD",
+      "keySpecs": [
+        "Diseño de una sola cara (single-sided) compatible con chasis delgados",
+        "Controladora SanDisk/WD eficiente con caché HMB (sin DRAM)",
+        "600 TBW en versión de 1 TB y 5 años de garantía oficial"
+      ],
+      "pros": [
+        "Temperaturas muy contenidas dentro del chasis cerrado del Nitro 5",
+        "Rendimiento sobresaliente en carga de juegos y descompresión de Steam",
+        "Retrocompatible al 100 % con Acer Aspire PCIe 3.0"
+      ],
+      "cons": [
+        "En placas PCIe 3.0 antiguas queda limitado a ~3.500 MB/s",
+        "Sin caché DRAM física si haces escrituras continuas de cientos de GB"
+      ],
+      "analysis": "El WD_BLACK SN770 es uno de los SSD más equilibrados que puedes instalar dentro de un Acer Nitro 5 o Nitro V 15. Al ser una unidad de una sola cara sin disipador voluminoso, encaja en cualquiera de las dos ranuras M.2 2280 sin rozar con la tapa trasera ni con la batería. Su arquitectura HMB reduce el consumo energético y evita que el SSD alcance picos de 80 °C cuando la gráfica dedicada RTX del portátil está expulsando aire caliente cerca de la placa base. En juegos pesados de mundo abierto y tiempos de compilación ofrece una respuesta instantánea, respaldada por 600 TBW de resistencia en 1 TB y 5 años de garantía.",
+      "queryES": "WD BLACK SN770 1TB NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe"
+    },
+    {
+      "name": "Kingston NV3 1 TB / 2 TB",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Ampliar Acer Aspire 3 y Aspire 5 o añadir espacio económico en Nitro",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "6.000 / 5.000 MB/s",
+      "priceRange": "58 € – 115 € / USD",
+      "keySpecs": [
+        "Sustituto mejorado del NV2 con velocidades de hasta 6.000 MB/s",
+        "Consumo energético muy reducido, ideal para maximizar batería en Aspire",
+        "320 TBW en 1 TB y 3 años de garantía limitada"
+      ],
+      "pros": [
+        "Precio por gigabyte muy competitivo en 1 TB y 2 TB",
+        "Genera poquísimo calor en portátiles sin ventilación dedicada para el SSD",
+        "Fácil de instalar en cualquier Aspire 3 o 5 con ranura M.2 2280"
+      ],
+      "cons": [
+        "Garantía más corta (3 años) y menor TBW que el WD_BLACK SN770",
+        "Kingston puede variar la memoria NAND (TLC/QLC) según lote de fabricación"
+      ],
+      "analysis": "El Kingston NV3 corrige gran parte de las carencias del antiguo NV2 y se posiciona como la opción más económica y sensata para usuarios de Acer Aspire 3 y Aspire 5 que buscan pasar de 256 GB o 512 GB a 1 TB o 2 TB sin gastar de más. Sus tasas de hasta 6.000 MB/s superan con holgura lo necesario para Windows 11, ofimática avanzada, programación y juegos casuales. Además, su bajísimo consumo en reposo y bajo carga ayuda a que el ventilador del portátil no se active innecesariamente y protege la autonomía de la batería. Solo ten en cuenta sus 3 años de garantía frente a los 5 de WD o Crucial.",
+      "queryES": "Kingston NV3 1TB M.2 NVMe",
+      "queryUS": "Kingston NV3 1TB M.2 NVMe"
+    },
+    {
+      "name": "Crucial T500 1 TB / 2 TB (Sin disipador)",
+      "badge": "Máximo Rendimiento con DRAM",
+      "bestFor": "Edición de vídeo 4K, máquinas virtuales y uso intensivo en Acer Nitro o Aspire 5 Pro",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe (M.2 2280 Single-Sided)",
+      "speedReadWrite": "7.400 / 7.000 MB/s",
+      "priceRange": "85 € – 165 € / USD",
+      "keySpecs": [
+        "Controladora Phison E25 con caché DRAM LPDDR4 dedicada",
+        "Memoria NAND Micron TLC de 232 capas de alta eficiencia",
+        "600 TBW en 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura prácticamente el máximo teórico del bus PCIe 4.0 en laptops",
+        "Incluye DRAM dedicada manteniendo una sola cara (single-sided)",
+        "Excelente eficiencia energética por vatio frente a rivales de 7.000 MB/s"
+      ],
+      "cons": [
+        "Precio superior frente al SN770 o al Kingston NV3",
+        "Debes comprar la versión SIN disipador para que cierre la tapa del portátil"
+      ],
+      "analysis": "El Crucial T500 demuestra que no hace falta sacrificar la batería ni el espacio físico para tener un SSD PCIe 4.0 de gama alta con caché DRAM dedicada. A diferencia de otros SSD de 7.000 MB/s que montan chips por ambas caras o consumen en exceso, la versión sin disipador del T500 es completamente de una sola cara y resulta muy eficiente gracias a la memoria TLC de 232 capas de Micron. Si utilizas un Acer Nitro 5 o un Aspire 5 con procesador Intel Core de 12ª, 13ª o 14ª generación (o Ryzen 7000/8000) para editar vídeo en Premiere, DaVinci Resolve o mover proyectos pesados, es la mejor inversión técnica disponible.",
+      "queryES": "Crucial T500 1TB sin disipador",
+      "queryUS": "Crucial T500 1TB NVMe no heatsink"
+    },
+    {
+      "name": "Crucial BX500 1 TB (SATA 2,5\")",
+      "badge": "Para Bahía SATA 2,5\"",
+      "bestFor": "Aspire 3/5 antiguos o Nitro 5 2019–2021 con bahía SATA 2,5\" y cable flex",
+      "interfaceSpec": "SATA III 6 Gbps (2,5 pulgadas / 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "54 € – 95 € / USD",
+      "keySpecs": [
+        "Formato clásico de 2,5 pulgadas y 7 mm de grosor",
+        "360 TBW en versión de 1 TB y 3 años de garantía",
+        "Ideal como unidad secundaria de almacenamiento masivo"
+      ],
+      "pros": [
+        "Compatible con cualquier portátil Acer con bahía SATA y cable flex",
+        "No requiere tocar el SSD M.2 principal donde está instalado Windows",
+        "Silencioso, ligero y sin piezas móviles"
+      ],
+      "cons": [
+        "Limitado a 540 MB/s por el bus SATA III",
+        "Carece de caché DRAM dedicada (no ideal para escrituras masivas continuas)"
+      ],
+      "analysis": "Muchos Acer Aspire 3 y Nitro 5 fabricados entre 2018 y 2021 conservan un hueco libre de 2,5 pulgadas pensado para añadir un segundo disco sin desmontar ni clonar el SSD M.2 donde ya viene Windows. En ese escenario concreto, el Crucial BX500 de 1 TB o 2 TB es una solución económica, fiable y fresca para guardar bibliotecas de juegos menos exigentes, fotos y documentos. Eso sí, antes de comprarlo asegúrate de abrir tu portátil o revisar la caja original para confirmar que tienes el cable flex SATA y el soporte metálico (caddy), ya que Acer no siempre los incluye preinstalados.",
+      "queryES": "Crucial BX500 1TB SSD 2.5",
+      "queryUS": "Crucial BX500 1TB 2.5 SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-ranuras-acer-aspire-3-5-nitro-5",
+      "heading": "Cuántas ranuras M.2 y SATA tiene cada familia Acer",
+      "level": 2,
+      "paragraphs": [
+        "Acer cambia con frecuencia la configuración interna entre generaciones del mismo nombre comercial, por lo que no todos los Aspire 5 ni todos los Nitro 5 tienen las mismas bahías. Identificar la generación exacta de tu procesador te ahorrará devolver un disco equivocado."
+      ],
+      "bullets": [
+        "Acer Aspire 3 (A315-56 / A315-58 / A315-59 / A315-24P): la mayoría tiene 1 ranura M.2 2280 NVMe (PCIe 3.0 o 4.0 según año). Los modelos de 2019–2021 solían añadir bahía SATA 2,5\", pero los chasis finos de 2023 en adelante la eliminaron por completo para agrandar la batería.",
+        "Acer Aspire 5 (A515-56 / A515-57 / A515-58): los modelos recientes con Intel 12ª/13ª Gen suelen incluir 1 o 2 ranuras M.2 2280 NVMe PCIe 4.0 (en algunas variantes la segunda ranura es PCIe 3.0) y ya prescinden de la bahía SATA de 2,5 pulgadas.",
+        "Acer Nitro 5 (AN515-55 / AN515-57 / AN515-58): los AN515-55 y AN515-57 traen 2 ranuras M.2 2280 + 1 bahía SATA 2,5\" (con el cable flex incluido en una bolsita dentro de la caja del portátil). Los AN515-58 (2022+) y los nuevos Nitro V 15 (ANV15-51) eliminan la bahía SATA y dejan 2 ranuras M.2 2280 NVMe."
+      ],
+      "callout": {
+        "label": "Alerta Sobre el Cable Flex SATA en Acer",
+        "text": "Si tu Aspire 3 o Nitro 5 tiene el hueco vacío de 2,5 pulgadas pero no trae el cable plano flex ni los cuatro tornillos del soporte en la caja del portátil, deberás comprar el cable flex específico del modelo (suele costar 10–15 € en Amazon) o te resultará imposible conectar un Crucial BX500."
+      }
+    },
+    {
+      "id": "cuidado-al-instalar-en-acer-aspire-y-nitro",
+      "heading": "Detalles clave al abrir e instalar un SSD en un portátil Acer",
+      "level": 2,
+      "paragraphs": [
+        "Antes de retirar los tornillos de la tapa inferior de tu Acer, apaga el equipo por completo (no lo dejes en suspensión) y desconecta el cargador. Una vez abierta la carcasa con una púa plástica para no marcar el borde, desconecta el cable de la batería de la placa base antes de tocar cualquier ranura M.2.",
+        "Muchos Acer Nitro 5 y Aspire 5 vienen con una pegatina térmica o lámina de cobre adherida en el interior de la tapa inferior justo encima de las ranuras M.2, o bien sin tornillo en la segunda ranura M.2 vacía. Si falta el tornillo M2×3 mm de sujeción en la segunda ranura, puedes pedir un kit económico de tornillos M.2 junto con el SSD para no dejar la unidad levantada."
+      ]
+    },
+    {
+      "id": "clonar-windows-o-instalar-segundo-ssd",
+      "heading": "Segundo SSD independiente frente a sustituir el disco principal",
+      "level": 2,
+      "paragraphs": [
+        "Si tu Acer Nitro 5, Nitro V 15 o Aspire 5 reciente dispone de una segunda ranura M.2 libre, lo más cómodo es dejar intacto el SSD original de 512 GB con Windows 11 y colocar el nuevo WD_BLACK SN770 o Kingston NV3 de 1 TB/2 TB en la ranura secundaria. Al encender el portátil, solo tendrás que abrir 'Administración de discos' en Windows para inicializarlo en GPT y asignarle la letra D:.",
+        "En cambio, si tu Aspire 3 solo tiene una única ranura M.2, deberás clonar el sistema operativo hacia el nuevo SSD usando una carcasa USB-C NVMe externa de unos 15–20 € y software gratuito como Macrium Reflect o Acronis (incluido gratis con Western Digital y Crucial) antes de realizar el cambio físico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un SSD para tu Acer Aspire o Nitro",
+    "paragraphs": [
+      "El error más habitual al ampliar un portátil Acer es comprar un SSD SATA de 2,5 pulgadas sin haber comprobado si la generación del portátil conserva la bahía y el cable flex, o comprar un SSD M.2 con disipador grueso de aluminio que impide cerrar la tapa trasera. Si tienes un Aspire 3/5 o un Nitro fabricado desde 2022 en adelante, apuesta casi con total seguridad por un SSD M.2 2280 NVMe PCIe 4.0 de una sola cara y sin disipador.",
+      "Para decidir el modelo concreto dentro de tu presupuesto: elige el Kingston NV3 de 1 TB si tu prioridad es gastar lo mínimo para estudiar, trabajar y guardar archivos en un Aspire; sube al WD_BLACK SN770 si tienes un Nitro 5 o Nitro V 15 y buscas mayor resistencia TBW (600 TBW), 5 años de garantía y control térmico sólido en sesiones largas de gaming; y da el salto al Crucial T500 si trabajas con edición de vídeo o cargas pesadas que agradecen caché DRAM dedicada. Si tu equipo es antiguo (2018–2021) y tiene una sola ranura M.2 ya ocupada más bahía SATA libre con cable flex, el Crucial BX500 sigue siendo la ampliación más sencilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un SSD PCIe 4.0 en un Acer Aspire 3 o Nitro 5 que solo soporta PCIe 3.0?",
+      "answer": "Sí, el estándar PCIe es totalmente retrocompatible. Un WD_BLACK SN770 o un Kingston NV3 funcionarán sin problemas en una ranura PCIe 3.0, simplemente limitando su velocidad máxima a unos 3.500 MB/s, que sigue siendo más que suficiente para cualquier tarea."
+    },
+    {
+      "question": "¿Se pierde la garantía de Acer si abro el portátil para añadir otro SSD?",
+      "answer": "En la Unión Europea y en la mayoría de países de Latinoamérica y EE. UU., ampliar la RAM o el almacenamiento no anula la garantía legal del equipo siempre que no provoques daños físicos al abrirlo. Si necesitas tramitar garantía oficial en el futuro, suele recomendarse retirar el SSD añadido antes de enviarlo al servicio técnico."
+    },
+    {
+      "question": "¿Por qué mi Acer Nitro 5 no detecta el nuevo SSD en 'Este equipo' después de instalarlo?",
+      "answer": "Un SSD nuevo viene de fábrica sin formato ni tabla de particiones. Pulsa clic derecho en el botón Inicio de Windows, abre 'Administración de discos', acepta la ventana emergente de inicializar el disco en estilo GPT y crea un 'Nuevo volumen simple' en formato NTFS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-para-ampliar-laptops-bajo-consumo",
+    "mejores-ssd-externos-thunderbolt-usb4-mac-mini-macbook",
+    "como-saber-cuantas-ranuras-m2-y-sata-libres-tiene-mi-laptop",
+    "como-identificar-modelo-placa-base-windows-msinfo32-cmd"
+  ]
+}

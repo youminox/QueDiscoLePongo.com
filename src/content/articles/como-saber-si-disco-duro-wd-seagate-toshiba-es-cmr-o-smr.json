@@ -1,0 +1,175 @@
+{
+  "id": 48,
+  "slug": "como-saber-si-disco-duro-wd-seagate-toshiba-es-cmr-o-smr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hdd-internos-nas-vigilancia",
+  "title": "Cómo Saber si un HDD WD, Seagate o Toshiba Es CMR o SMR por Código",
+  "metaDescription": "Guía de nomenclatura exacta (`WD40EFPX`, `ST4000VN006`, `HDWG480`) y tamaño de caché para detectar discos SMR antes de pagar.",
+  "primaryKeyword": "como saber si un disco duro es cmr o smr",
+  "secondaryKeywords": [
+    "como saber si un disco duro es cmr o smr paso a paso",
+    "como saber si un disco duro es cmr o smr espana latinoamerica",
+    "guia como saber si un"
+  ],
+  "amazonBrandsModels": [
+    "WD Red Plus",
+    "Seagate IronWolf"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "HDD 3.5\" y 2.5\" SATA III",
+    "interfaceBus": "SATA III 6 Gbps",
+    "compatibleSystems": "PC de escritorio, NAS Synology/QNAP, Servidores",
+    "keyAlert": "Desconfía de discos de 3.5\" de 2 a 8 TB para escritorio con 256 MB de caché: casi todos son SMR"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para confirmar si un disco duro es CMR o SMR antes de comprarlo, revisa el código de modelo exacto (Part Number) en su hoja técnica oficial: en Western Digital, la serie Red Plus (ej. WD40EFPX) y Red Pro son 100% CMR, mientras que los Red EFAX de 2 a 6 TB son SMR; en Seagate, toda la familia IronWolf (ST4000VN006) es CMR frente a los Barracuda de 256 MB de caché que son SMR; y en Toshiba, la serie N300 (HDWG480) garantiza grabación CMR.",
+  "products": [
+    {
+      "name": "WD Red Plus 4 TB (Modelo WD40EFPX)",
+      "badge": "CMR Verificado por Código",
+      "bestFor": "Quienes buscan una referencia exacta sin riesgo de recibir un disco SMR antiguo por error",
+      "interfaceSpec": "HDD 3.5\" SATA III 6 Gbps (CMR)",
+      "speedReadWrite": "180 MB/s",
+      "priceRange": "115 € – 130 € / USD",
+      "keySpecs": [
+        "Código de modelo WD40EFPX (revisión actual con 256 MB caché CMR)",
+        "5.400 RPM y bajo nivel sonoro (23 dBA)",
+        "180 TB/año y firmware NASware"
+      ],
+      "pros": [
+        "Garantía absoluta de grabación CMR bajo la etiqueta Red Plus",
+        "Menor consumo eléctrico y calor que discos de 7.200 RPM",
+        "Compatible con cualquier NAS de 1 a 8 bahías"
+      ],
+      "cons": [
+        "No confundir con los antiguos WD40EFAX (Red a secas, que eran SMR)",
+        "Velocidad de transferencia moderada frente a gamas de 7.200 RPM"
+      ],
+      "analysis": "Al buscar un disco de 4 TB en Amazon o tiendas de informática, fijarse en la referencia exacta WD40EFPX (o su antecesor CMR WD40EFZX) elimina cualquier duda. Aunque las revisiones recientes de WD Red Plus llevan 256 MB de caché, su hoja técnica confirma explícitamente grabación CMR, ofreciendo un funcionamiento silencioso y estable para NAS domésticos.",
+      "queryES": "WD40EFPX WD Red Plus 4TB",
+      "queryUS": "WD40EFPX WD Red Plus 4TB"
+    },
+    {
+      "name": "Seagate IronWolf 4 TB (Modelo ST4000VN006)",
+      "badge": "Código CMR Sin Ambigüedades",
+      "bestFor": "Usuarios que prefieren un código fácil de identificar con recuperación de datos incluida",
+      "interfaceSpec": "HDD 3.5\" SATA III 6 Gbps (CMR)",
+      "speedReadWrite": "202 MB/s",
+      "priceRange": "115 € – 135 € / USD",
+      "keySpecs": [
+        "Referencia ST4000VN006 (5.400 RPM, 256 MB caché CMR)",
+        "Sensores de vibración rotacional (RV) integrados",
+        "3 años de servicio Rescue Data Recovery"
+      ],
+      "pros": [
+        "Ningún modelo de la familia IronWolf utiliza SMR",
+        "Mayor tasa de transferencia secuencial en su categoría",
+        "Incluye plan de recuperación de datos ante fallos"
+      ],
+      "cons": [
+        "Evita los códigos ST4000DM004 (Barracuda), que sí son SMR",
+        "Garantía estándar de 3 años (5 años solo en IronWolf Pro)"
+      ],
+      "analysis": "La ventaja práctica de la referencia ST4000VN006 es que toda la línea VN (IronWolf) de Seagate es CMR por política de producto. Es una apuesta directa para NAS Synology o QNAP donde el usuario quiere evitar por completo revisar hojas técnicas complejas o arriesgarse a recibir stock antiguo SMR.",
+      "queryES": "Seagate IronWolf ST4000VN006 4TB",
+      "queryUS": "Seagate IronWolf ST4000VN006 4TB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pistas-rapidas-cache-y-gama",
+      "heading": "La regla rápida de la memoria caché (y sus excepciones)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de memorizar códigos de fabricante, existe un filtro visual muy útil en las fichas de producto: los discos duros de consumo general (escritorio) de 2 TB a 8 TB que anuncian 256 MB de caché suelen ser SMR. Los fabricantes añaden esa gran cantidad de memoria RAM interna para disimular los cuellos de botella al escribir pistas solapadas.",
+        "Sin embargo, esta regla tiene una excepción importante en las gamas modernas de NAS y empresa: los nuevos WD Red Plus (como el WD40EFPX) y Seagate IronWolf recientes también incorporan 256 MB de caché siendo 100% CMR. Por eso, la caché sirve como señal de alerta en gamas económicas (WD Blue, Seagate Barracuda, Toshiba P300), pero el veredicto definitivo siempre lo da el código exacto del modelo."
+      ],
+      "callout": {
+        "label": "Ojo con los Discos de 2,5\"",
+        "text": "Prácticamente todos los discos duros mecánicos actuales de 2,5 pulgadas (para laptop o externos portátiles) de 1 TB a 5 TB usan tecnología SMR. Si buscas CMR en 2,5\", hoy es casi imposible encontrar unidades nuevas fuera de stock antiguo."
+      }
+    },
+    {
+      "id": "tabla-codigos-wd-seagate-toshiba",
+      "heading": "Tabla maestra de códigos CMR vs SMR en WD, Seagate y Toshiba",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compres en Amazon o cualquier tienda online, baja siempre hasta el apartado Número de modelo del producto y compáralo con esta referencia rápida de las tres marcas principales."
+      ],
+      "table": {
+        "caption": "Guía de códigos de modelo para distinguir discos CMR y SMR",
+        "headers": [
+          "Fabricante",
+          "Códigos / Series CMR (Seguros para NAS)",
+          "Códigos / Series SMR (Solo archivo frío)",
+          "Cómo leer el código"
+        ],
+        "rows": [
+          [
+            "Western Digital",
+            "WD Red Plus (EFZX / EFPX), WD Red Pro (FFBX / EFBX / KFGX), WD Black, WD Purple, Ultrastar",
+            "WD Red básicos 2-6 TB (EFAX), WD Blue 2-6 TB (EZAZ / EAZZ)",
+            "En WD Red: EFZX y EFPX son CMR; EFAX (2-6 TB) es SMR"
+          ],
+          [
+            "Seagate",
+            "IronWolf (VN006 / VN008 / VN000), IronWolf Pro (NE), SkyHawk (VX), Exos (NM)",
+            "Barracuda 2-8 TB (DM004 / DM008 / DM005)",
+            "VN = IronWolf (CMR); DM con 256 MB caché = Barracuda (SMR)"
+          ],
+          [
+            "Toshiba",
+            "N300 (HDWG440 / HDWG480 / HDWG51), X300, P300 antiguos <=3 TB (HDWD110/120/130)",
+            "P300 4-6 TB (HDWD240 / HDWD260), P300 2 TB nuevos (HDWD320)",
+            "HDWG = Serie N300 NAS (100% CMR); HDWD2xx/3xx = SMR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-comprobar-un-disco-que-ya-tienes",
+      "heading": "Cómo comprobar si un disco que ya tienes en tu PC es SMR",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes el disco duro instalado en tu ordenador y no conservas la caja, puedes averiguar su código exacto sin abrir la torre. En Windows, abre el Administrador de dispositivos, despliega Unidades de disco y verás el código completo (por ejemplo, `WDC WD40EFAX-68JH4N1` o `ST4000DM004-2CV104`).",
+        "Otra señal técnica inequívoca en software gratuito como CrystalDiskInfo es revisar los atributos SMART y las funciones soportadas: casi todos los discos SMR modernos (llamados DM-SMR o Device Managed SMR) anuncian soporte para el comando TRIM en la lista de características de la unidad, exactamente igual que un SSD, para poder liberar bandas solapadas cuando borras archivos."
+      ],
+      "bullets": [
+        "Abre CrystalDiskInfo y fíjate en el campo Modelo en la parte superior.",
+        "Revisa la línea Características (Features): si un disco duro mecánico muestra TRIM habilitado, es casi seguro una unidad SMR.",
+        "Busca el código exacto en la base de datos oficial del fabricante (en el datasheet PDF aparece como Recording Technology: CMR o SMR)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los discos duros externos de 3,5\" (WD Elements, My Book, Seagate Expansion) son CMR o SMR?",
+      "answer": "Depende de la capacidad. Por regla general, las unidades externas de escritorio de 4 TB y 6 TB suelen montar discos SMR en su interior. A partir de 8 TB, 10 TB y superiores (especialmente en WD Elements y My Book), históricamente utilizan discos CMR rellenos de helio o aire de gama empresarial."
+    },
+    {
+      "question": "Si un disco dice WD Red Plus de 256 MB de caché, ¿seguro que no es SMR?",
+      "answer": "Sí. Western Digital creó la submarca WD Red Plus en 2020 precisamente con el compromiso de incluir exclusivamente tecnología CMR en todas sus capacidades. Modelos recientes como el WD40EFPX usan 256 MB de caché manteniendo grabación CMR."
+    },
+    {
+      "question": "¿Puedo fiarme de las especificaciones que pone el vendedor en Amazon?",
+      "answer": "No siempre. Muchos listados de terceros mezclan fotos de WD Red antiguo con descripciones de Red Plus o no indican si es CMR o SMR. Confirma siempre el código de modelo exacto (Part Number) antes de finalizar la compra y verifica la etiqueta física cuando recibas el paquete."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-nas-synology-qnap-cmr",
+    "mejores-discos-duros-internos-3-5-pc-gran-capacidad",
+    "wd-red-plus-hdd-nas-cmr-analisis",
+    "seagate-ironwolf-hdd-nas-analisis"
+  ]
+}

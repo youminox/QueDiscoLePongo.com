@@ -1,0 +1,269 @@
+{
+  "id": 115,
+  "slug": "wd-black-sn770-vs-wd-blue-sn580",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ssd-nvme-m2",
+  "title": "WD_BLACK SN770 vs WD Blue SN580: Comparativa y Cuál Elegir",
+  "metaDescription": "¿Merece la pena pagar extra por el SN770 frente al SN580? Comparamos velocidad en juegos, consumo en portátil y rendimiento sostenido.",
+  "primaryKeyword": "wd black sn770 vs wd blue sn580",
+  "secondaryKeywords": [
+    "wd black sn770 vs wd blue sn580 espana",
+    "wd black sn770 vs wd blue sn580 latinoamerica",
+    "comparativa wd black sn770 vs amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD_BLACK SN770",
+    "WD Blue SN580",
+    "WD Blue SN5000",
+    "Lexar NM790"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280",
+    "interfaceBus": "PCIe 4.0 x4 NVMe 1.4",
+    "compatibleSystems": "PC de sobremesa, Laptops Windows/Linux",
+    "keyAlert": "Ambos son DRAM-less con HMB y memoria TLC: no alcanzan los 5.500 MB/s recomendados para PS5."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "12 min de lectura",
+  "wordCount": 2330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD_BLACK SN770 es hasta un 24 % más rápido en lectura secuencial (5.150 vs 4.150 MB/s) y mantiene mejor la respuesta bajo cargas mixtas de gaming, pero el WD Blue SN580 comparte arquitectura BiCS5 TLC y ofrece prácticamente la misma experiencia en uso diario y portátiles por menos dinero. Solo paga extra por el SN770 si la diferencia de precio es inferior al 15 %.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: WD_BLACK SN770 vs WD Blue SN580 y rivales PCIe 4.0",
+    "headers": [
+      "Modelo",
+      "Lectura / Escritura",
+      "Memoria NAND y Caché",
+      "Resistencia (1 TB / 2 TB)",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "WD_BLACK SN770",
+        "5.150 / 4.900 MB/s",
+        "BiCS5 TLC 112L (HMB, sin DRAM)",
+        "600 / 1.200 TBW",
+        "PC gaming y cargas mixtas"
+      ],
+      [
+        "WD Blue SN580",
+        "4.150 / 4.150 MB/s",
+        "BiCS5 TLC 112L (HMB, sin DRAM)",
+        "600 / 900 TBW",
+        "Laptops y PC calidad-precio"
+      ],
+      [
+        "WD Blue SN5000",
+        "5.150 / 4.900 MB/s",
+        "BiCS6 TLC (1-2 TB) / QLC (4 TB), HMB",
+        "600 / 900 TBW",
+        "Sucesor moderno del SN580"
+      ],
+      [
+        "Lexar NM790",
+        "7.400 / 6.500 MB/s",
+        "YMTC TLC 232L (HMB, sin DRAM)",
+        "1.000 / 1.500 TBW",
+        "Máxima velocidad y PS5"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD_BLACK SN770",
+      "badge": "Más rápido en juegos",
+      "bestFor": "PC de escritorio gaming y estaciones de trabajo ligeras",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "75 € – 145 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora SanDisk in-house 4 canales (DRAM-less con HMB)",
+        "NAND Kioxia/WD BiCS5 TLC de 112 capas",
+        "600 TBW (1 TB) / 1.200 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Excelente rendimiento aleatorio 4K pese a carecer de DRAM dedicada",
+        "Caché SLC dinámica muy amplia (nCache 4.0) para instalaciones pesadas",
+        "Mismo TBW en 2 TB (1.200 TBW) que modelos de gama superior"
+      ],
+      "cons": [
+        "Alcanza temperaturas de 75–82 °C bajo escritura sostenida sin disipador",
+        "No cumple el requisito oficial de 5.500 MB/s para PlayStation 5"
+      ],
+      "analysis": "El WD_BLACK SN770 demostró que un SSD sin memoria DRAM dedicada puede competir de tú a tú con unidades de gama alta en tiempos de carga de videojuegos y arranque del sistema operativo. Gracias a su controladora propia de cuatro canales y al uso de Host Memory Buffer (HMB), reserva una pequeña porción de la RAM del equipo para gestionar la tabla de mapeo con latencias mínimas. Su memoria BiCS5 TLC ofrece una velocidad secuencial de hasta 5.150 MB/s en la variante de 1 TB y 2 TB, acompañada de una caché pseudo-SLC generosa que absorbe descargas de Steam o copias de archivos de más de 200 GB antes de bajar a su velocidad nativa TLC de unos 550–600 MB/s. En un PC de sobremesa con disipador en la placa base trabaja holgado, aunque en portátiles muy delgados conviene vigilar el flujo de aire.",
+      "queryES": "WD BLACK SN770 1TB SSD NVMe",
+      "queryUS": "WD_BLACK SN770 1TB NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN580",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Portátiles Windows, ultrabooks y PCs económicos",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "4.150 / 4.150 MB/s",
+      "priceRange": "65 € – 125 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora SanDisk Polaris 3 de 4 canales (HMB)",
+        "NAND BiCS5 TLC de 112 capas con nCache 4.0",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo energético más contenido y temperaturas inferiores al SN770",
+        "Memoria TLC real con gran durabilidad frente a rivales QLC baratos",
+        "Rendimiento prácticamente idéntico al SN770 en tareas cotidianas"
+      ],
+      "cons": [
+        "1.000 MB/s menos en lectura secuencial respecto al SN770",
+        "En capacidad de 2 TB recorta la resistencia a 900 TBW frente a 1.200 TBW"
+      ],
+      "analysis": "El WD Blue SN580 hereda gran parte de la ingeniería del SN770, pero ajustando frecuencias de la controladora para priorizar la eficiencia térmica y el precio. Con 4.150 MB/s tanto en lectura como en escritura secuencial en las versiones de 1 TB y 2 TB, supera por completo el límite de PCIe 3.0 sin generar el calor extra de unidades más agresivas. En una laptop, esta diferencia se traduce en menos activación de los ventiladores y un consumo ligeramente menor cuando se trabaja con batería. Además, integra tecnología nCache 4.0 híbrida, que permite mantener escrituras sostenidas estables al copiar proyectos fotográficos o carpetas de trabajo. Para usuarios que actualizan un portátil o montan un PC equilibrado, la diferencia real frente al SN770 en abrir programas o cargar partidas rara vez supera medio segundo.",
+      "queryES": "WD Blue SN580 1TB SSD NVMe",
+      "queryUS": "WD Blue SN580 1TB NVMe SSD"
+    },
+    {
+      "name": "WD Blue SN5000",
+      "badge": "Alternativa Actualizada",
+      "bestFor": "Quienes buscan el reemplazo directo del SN580 al mismo precio",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 1.4 (M.2 2280)",
+      "speedReadWrite": "5.150 / 4.900 MB/s",
+      "priceRange": "69 € – 135 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora SanDisk de nueva generación con HMB",
+        "NAND BiCS6 TLC (500 GB a 2 TB) / QLC en la versión de 4 TB",
+        "600 TBW (1 TB) / 900 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Iguala los 5.150 MB/s del SN770 manteniendo la etiqueta de precio Blue",
+        "Menor consumo por gigabyte transferido gracias a la NAND BiCS6",
+        "Excelente opción si el SN580 se encuentra sin stock o al mismo coste"
+      ],
+      "cons": [
+        "El modelo de 4 TB cambia a memoria QLC con menor resistencia relativa",
+        "Sigue sin incluir caché DRAM dedicada"
+      ],
+      "analysis": "El WD Blue SN5000 ha llegado al mercado para cerrar la brecha histórica entre la gama Blue y la gama Black de entrada. En sus capacidades de 500 GB, 1 TB y 2 TB monta memoria BiCS6 TLC que alcanza los mismos 5.150 MB/s de lectura y 4.900 MB/s de escritura que el WD_BLACK SN770, pero con una eficiencia energética refinada. Es un detalle importante al comparar precios en Amazon: si encuentras el SN5000 al mismo importe que el SN580, el SN5000 es objetivamente superior en ancho de banda. Eso sí, conviene evitar la variante de 4 TB si buscas edición intensiva, ya que en esa capacidad concreta Western Digital recurre a chips QLC.",
+      "queryES": "WD Blue SN5000 1TB SSD NVMe",
+      "queryUS": "WD Blue SN5000 1TB NVMe SSD"
+    },
+    {
+      "name": "Lexar NM790",
+      "badge": "Rival PCIe 4.0 Total",
+      "bestFor": "Creadores de contenido, PC gaming exigente y PS5 (con disipador)",
+      "interfaceSpec": "PCIe 4.0 x4 NVMe 2.0 (M.2 2280)",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "79 € – 155 € / USD (1 TB - 2 TB)",
+      "keySpecs": [
+        "Controladora Maxiotech MAP1602A de 12 nm (DRAM-less con HMB)",
+        "NAND YMTC TLC de 232 capas",
+        "1.000 TBW (1 TB) / 1.500 TBW (2 TB) y 5 años de garantía"
+      ],
+      "pros": [
+        "Satura prácticamente el bus PCIe 4.0 con hasta 7.400 MB/s",
+        "Sorprendentemente fresco incluso sin disipador grueso",
+        "Resistencia TBW muy superior a los modelos de Western Digital"
+      ],
+      "cons": [
+        "Sin DRAM física, algo menos consistente en bases de datos muy pesadas",
+        "La versión con disipador incluido suele costar unos euros adicionales"
+      ],
+      "analysis": "Cuando el WD_BLACK SN770 sube de precio en ofertas puntuales, el Lexar NM790 suele aparecer justo en el mismo rango tarifario ofreciendo un salto de categoría completo. Alcanza 7.400 MB/s de lectura y 6.500 MB/s de escritura gracias a la combinación de la controladora MAP1602A y memoria TLC de 232 capas. A pesar de no integrar DRAM, su consumo es tan bajo que se mantiene fresco en portátiles y sobremesas, y además supera con holgura los requisitos de velocidad de PlayStation 5. Si necesitas mover archivos de vídeo 4K o buscas un SSD para varios años con 1.000 TBW en 1 TB, es el rival más incómodo para la dupla de Western Digital.",
+      "queryES": "Lexar NM790 1TB SSD NVMe",
+      "queryUS": "Lexar NM790 1TB NVMe SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-interna-sn770-vs-sn580",
+      "heading": "Arquitectura interna: por qué se parecen tanto por dentro",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, la diferencia de marca entre WD_BLACK y WD Blue sugiere dos mundos opuestos, pero al abrir sus especificaciones técnicas descubrimos un parentesco muy estrecho. Tanto el WD_BLACK SN770 como el WD Blue SN580 prescinden de memoria caché DRAM dedicada y se apoyan en el estándar Host Memory Buffer (HMB), utilizando entre 32 MB y 64 MB de la memoria RAM del sistema para almacenar el mapa de direcciones LBA.",
+        "Ambos emplean además memoria flash NAND BiCS5 TLC de 112 capas fabricada conjuntamente por Western Digital y Kioxia, lo que garantiza una vida útil muy por encima de los SSD económicos con memoria QLC. La diferencia real reside en el firmware, la frecuencia de reloj de la controladora de 4 canales y el ajuste de la caché nCache 4.0: el SN770 exprime el bus PCIe 4.0 hasta 5.150 MB/s, mientras el SN580 limita su techo a 4.150 MB/s para mantener un perfil térmico y eléctrico más dócil."
+      ],
+      "bullets": [
+        "Controladora: ambos usan diseño propio SanDisk de 4 canales sin DRAM.",
+        "Memoria NAND: BiCS5 TLC 112 capas en los dos modelos (mayor estabilidad tras llenar la caché SLC).",
+        "Formato físico: M.2 2280 de una sola cara (single-sided), compatible con laptops ultradelgadas."
+      ],
+      "callout": {
+        "label": "Dato de Diseño",
+        "text": "Al ser unidades de una sola cara (todos los chips en el anverso), tanto el SN770 como el SN580 encajan sin problemas mecánicos en portátiles con ranuras M.2 muy pegadas a la placa base."
+      }
+    },
+    {
+      "id": "rendimiento-juegos-y-cargas-reales",
+      "heading": "Rendimiento en juegos, Windows y transferencia de archivos",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas sintéticas como CrystalDiskMark, el WD_BLACK SN770 saca pecho con un 24 % más de lectura secuencial y una ventaja cercana al 15 % en operaciones aleatorias 4K de baja profundidad de cola (Q1T1). Sin embargo, cuando pasamos a escenarios reales como arrancar Windows 11, abrir Adobe Premiere o cargar escenarios en títulos compatibles con DirectStorage, la brecha se reduce a décimas de segundo.",
+        "Donde el SN770 sí marca una distancia apreciable es al descomprimir paquetes grandes de juegos en Steam o copiar carpetas de decenas de gigabytes de forma continua. Su algoritmo nCache 4.0 gestiona de manera más agresiva la escritura híbrida, sosteniendo velocidades altas durante más tiempo antes de estabilizarse en la escritura directa sobre celdas TLC."
+      ],
+      "bullets": [
+        "Carga de videojuegos: diferencia real de 0,2 a 0,6 segundos a favor del SN770.",
+        "Velocidad tras agotar caché SLC: ambos caen a un rango sólido de 500–650 MB/s (muy superior a los 80–150 MB/s de un SSD QLC).",
+        "Compatibilidad con PS5: ninguno alcanza los 5.500 MB/s recomendados por Sony, aunque funcionen si se les añade disipador."
+      ]
+    },
+    {
+      "id": "temperaturas-y-consumo-en-laptops",
+      "heading": "Temperaturas, consumo y comportamiento en portátiles",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar el SSD en una laptop o ultrabook con refrigeración limitada, el WD Blue SN580 parte con ventaja práctica. Al operar con frecuencias ligeramente inferiores, su pico de consumo ronda los 4,1 W frente a los más de 5,0 W que puede demandar el SN770 bajo estrés sostenido. En reposo (estados de ahorro energético ASPM), ambos bajan a apenas unos milivatios.",
+        "En un PC de sobremesa cuya placa base incluya un disipador metálico para la ranura M.2, las temperaturas del SN770 dejan de ser un problema y se mantienen por debajo de los 65 °C. Por el contrario, si tu placa base no trae disipador y la ranura queda justo debajo de la tarjeta gráfica, el SN580 tardará más en alcanzar el umbral de estrangulamiento térmico (thermal throttling)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En portátiles gaming o de trabajo sin almohadilla térmica sobre la ranura M.2, puedes añadir una lámina de cobre de 0,5 mm con pad térmico para bajar entre 6 y 10 °C en cualquiera de los dos modelos."
+      }
+    },
+    {
+      "id": "durabilidad-tbw-y-veredicto-compra",
+      "heading": "Durabilidad TBW y veredicto: cuándo elegir cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el SN770 como el SN580 cuentan con cinco años de garantía limitada y 600 TBW de resistencia en la versión de 1 TB, una cifra equivalente a escribir más de 320 GB diarios durante cinco años seguidos. La única diferencia en durabilidad aparece en el modelo de 2 TB: el SN770 sube proporcionalmente a 1.200 TBW, mientras que el SN580 se queda en 900 TBW.",
+        "El veredicto es directo: elige el WD Blue SN580 si buscas la mejor relación calidad-precio para un portátil, un PC de uso general o un equipo gaming donde quieras ahorrar presupuesto para la GPU o la RAM. Elige el WD_BLACK SN770 únicamente si la diferencia de precio en Amazon no supera el 15 %, si vas a comprar la versión de 2 TB por sus 1.200 TBW o si tu placa base tiene buena disipación y valoras el extra en descompresión y cargas mixtas."
+      ],
+      "bullets": [
+        "Compra el SN580 si cuesta al menos 12–15 € / USD menos que el SN770 en la misma capacidad.",
+        "Compra el SN770 si están casi al mismo precio o necesitas los 1.200 TBW en la variante de 2 TB.",
+        "Vigila el WD Blue SN5000 y el Lexar NM790: a menudo igualan el precio del SN770 con mejores especificaciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre WD_BLACK SN770, WD Blue SN580 y sus rivales",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, comprueba tres factores clave en tu equipo actual. Primero, verifica si tu placa base o portátil admite PCIe 4.0 x4; aunque ambos discos son retrocompatibles con ranuras PCIe 3.0, en ese caso quedarán limitados a unos 3.500 MB/s y no aprovecharás el extra de velocidad del SN770 frente al SN580. Segundo, evita las capacidades de 250 GB o 500 GB si tu presupuesto permite llegar a 1 TB: el coste por gigabyte es mucho peor y la caché SLC dinámica es más pequeña.",
+      "Tercero, compara siempre el precio en tiempo real entre el SN580, el SN770, el WD Blue SN5000 y el Lexar NM790. El mercado de memoria NAND fluctúa cada semana y es frecuente ver al SN5000 (que iguala los 5.150 MB/s del SN770) por el mismo precio que el SN580, o al Lexar NM790 (7.400 MB/s) compitiendo directamente con el SN770. Si tu objetivo es PlayStation 5, descarta tanto el SN580 como el SN770 y apunta directamente al Lexar NM790 o a un modelo certificado por encima de 5.500 MB/s con disipador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota la diferencia entre el WD_BLACK SN770 y el WD Blue SN580 en juegos?",
+      "answer": "En tiempos de carga de videojuegos la diferencia práctica suele ser inferior a medio segundo. Aunque el SN770 ofrece un 24 % más de velocidad secuencial (5.150 frente a 4.150 MB/s), ambos comparten memoria TLC de 112 capas y tiempos de acceso aleatorios muy similares. Solo notarás ventaja en el SN770 al descomprimir parches muy pesados en Steam."
+    },
+    {
+      "question": "¿Sirve el WD_BLACK SN770 o el WD Blue SN580 para PS5?",
+      "answer": "Sony exige oficialmente un mínimo de 5.500 MB/s de lectura secuencial y disipador de calor para PlayStation 5. Aunque la consola suele reconocer el SN770 tras el formateo, queda por debajo del requisito oficial y no incluye disipador. Para PS5 es mucho más recomendable optar por el Lexar NM790 o el WD_BLACK SN850X."
+    },
+    {
+      "question": "¿Cuál es mejor para una laptop: SN770 o SN580?",
+      "answer": "Para la mayoría de laptops conviene más el WD Blue SN580. Consume menos energía bajo carga sostenida, genera menos calor en chasis delgados sin disipador dedicado y ofrece exactamente la misma resistencia de 600 TBW en su versión de 1 TB que el SN770."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

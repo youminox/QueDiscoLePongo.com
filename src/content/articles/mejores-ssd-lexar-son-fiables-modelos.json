@@ -1,0 +1,279 @@
+{
+  "id": 209,
+  "slug": "mejores-ssd-lexar-son-fiables-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ssd-nvme-m2",
+  "title": "Mejores SSD Lexar en Amazon (NM790, PLAY 2230 y Armor): ¿Son Fiables?",
+  "metaDescription": "Evaluamos la calidad real de los SSD internos y externos de Lexar: por qué el NM790 y el SL500 dominan en eficiencia y calidad-precio.",
+  "primaryKeyword": "mejores ssd lexar son fiables",
+  "secondaryKeywords": [
+    "mejores ssd lexar son fiables espana",
+    "mejores ssd lexar son fiables latinoamerica",
+    "comparativa mejores ssd lexar son amazon"
+  ],
+  "amazonBrandsModels": [
+    "Lexar NM790",
+    "Lexar NM620",
+    "Lexar PLAY 2230",
+    "Lexar SL500",
+    "Lexar Armor 700"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "M.2 2280/2230 y SSD Externo USB-C",
+    "interfaceBus": "PCIe 4.0 x4 / PCIe 3.0 x4 / USB 3.2 Gen 2x2",
+    "compatibleSystems": "PC, Laptops, PS5, Steam Deck, Mac, iPhone Pro",
+    "keyAlert": "Lexar fabrica bajo Longsys con NAND TLC de alta eficiencia y 5 años de garantía en gama alta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "11 min de lectura",
+  "wordCount": 2246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, los SSD actuales de Lexar son fiables y destacan por ofrecer una de las mejores relaciones rendimiento-consumo del mercado. Modelos como el Lexar NM790 compiten en velocidad bruta de lectura con rivales mucho más caros usando menos energía, mientras que los externos SL500 y Armor 700 aportan 2.000 MB/s reales con soporte nativo para vídeo Apple ProRes en iPhone.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 5 mejores SSD Lexar internos y externos en Amazon",
+    "headers": [
+      "Modelo Lexar",
+      "Formato / Interfaz",
+      "Velocidad máx.",
+      "Memoria / Protección",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Lexar NM790",
+        "M.2 2280 PCIe 4.0 x4",
+        "7.400 / 6.500 MB/s",
+        "TLC 232 capas + HMB (5 años)",
+        "PC gaming, laptops y PS5"
+      ],
+      [
+        "Lexar NM620",
+        "M.2 2280 PCIe 3.0 x4",
+        "3.500 / 3.000 MB/s",
+        "3D NAND TLC + HMB (5 años)",
+        "Revivir PCs y portátiles PCIe 3.0"
+      ],
+      [
+        "Lexar PLAY 2230",
+        "M.2 2230 PCIe 4.0 x4",
+        "5.200 / 4.700 MB/s",
+        "3D NAND TLC (5 años)",
+        "Steam Deck, ROG Ally, Legion Go"
+      ],
+      [
+        "Lexar SL500",
+        "Externo USB 3.2 Gen 2x2",
+        "2.000 / 1.800 MB/s",
+        "Aluminio ultrafino 4,8 mm (5 años)",
+        "iPhone ProRes, Mac y creadores"
+      ],
+      [
+        "Lexar Armor 700",
+        "Externo USB 3.2 Gen 2x2",
+        "2.000 / 2.000 MB/s",
+        "IP66 agua/polvo + caídas 3 m",
+        "Fotógrafos, exteriores y viajes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar NM790",
+      "badge": "Ganador Calidad-Precio PCIe 4.0",
+      "bestFor": "PC de escritorio, portátiles gaming y PlayStation 5 (versión con disipador)",
+      "interfaceSpec": "M.2 2280 PCIe 4.0 x4 NVMe 2.0",
+      "speedReadWrite": "7.400 / 6.500 MB/s",
+      "priceRange": "72 € – 245 € / USD",
+      "keySpecs": [
+        "Controladora Maxio MAP1602 de 12 nm sin DRAM (usa HMB)",
+        "Memoria NAND TLC de 232 capas de alta densidad",
+        "Hasta 1.500 TBW en 2 TB / 3.000 TBW en 4 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "Consumo energético hasta un 40 % inferior al de rivales con DRAM, ideal para portátiles",
+        "Rendimiento en juegos y cargas reales al nivel de Samsung 990 Pro o WD Black SN850X",
+        "Versión de 4 TB de una sola cara (single-sided) fácil de instalar en laptops finos"
+      ],
+      "cons": [
+        "Al no llevar caché DRAM dedicada, en copias masivas tras saturar la caché SLC baja a ~1.000-1.200 MB/s",
+        "En PS5 conviene elegir la variante con disipador integrado o añadir uno aparte"
+      ],
+      "analysis": "El Lexar NM790 es el responsable directo de que muchos entusiastas hayan vuelto a confiar en la marca. Frente a SSD PCIe 4.0 tradicionales que requieren grandes bloques de aluminio para no sobrecalentarse, el NM790 combina la eficiente controladora Maxio MAP1602 con memoria TLC de 232 capas. En pruebas reales de transferencia y carga de juegos, alcanza hasta 7.400 MB/s en lectura secuencial y mantiene temperaturas sorprendentemente bajas bajo carga continua. Su diseño de una sola cara incluso en la capacidad de 4 TB lo convierte en una joya para portátiles delgados donde un SSD de doble cara no cabe físicamente. Aunque prescinde de chip DRAM propio y se apoya en el búfer HMB de la RAM del sistema, para gaming, edición de vídeo 4K y uso general ofrece un rendimiento prácticamente indistinguible de modelos mucho más costosos.",
+      "queryES": "Lexar NM790 SSD NVMe",
+      "queryUS": "Lexar NM790 NVMe SSD"
+    },
+    {
+      "name": "Lexar NM620",
+      "badge": "Mejor Económico PCIe 3.0",
+      "bestFor": "Actualizar ordenadores de oficina y portátiles de hace 4-7 años",
+      "interfaceSpec": "M.2 2280 PCIe 3.0 x4 NVMe 1.4",
+      "speedReadWrite": "3.500 / 3.000 MB/s",
+      "priceRange": "38 € – 105 € / USD",
+      "keySpecs": [
+        "Memoria 3D NAND TLC con corrección de errores LDPC",
+        "Formato M.2 2280 sin componentes en la cara trasera",
+        "Resistencia de 500 TBW en 1 TB y 1.000 TBW en 2 TB"
+      ],
+      "pros": [
+        "Satura por completo el ancho de banda útil de una ranura PCIe 3.0 x4",
+        "Precio muy competitivo frente a alternativas SATA de 2.5 pulgadas",
+        "5 años de garantía limitada respaldados por Lexar"
+      ],
+      "cons": [
+        "No recomendable para PS5 (exige PCIe 4.0) ni para estaciones de trabajo PCIe 4.0 nuevas",
+        "Carece de DRAM dedicada y su caché SLC es más modesta en versiones de 256/512 GB"
+      ],
+      "analysis": "Si tienes un portátil o una placa base con ranura M.2 limitada a PCIe 3.0, gastar dinero en un SSD PCIe 4.0 de gama alta suele ser innecesario salvo que pienses reutilizarlo pronto en un equipo nuevo. El Lexar NM620 está optimizado exactamente para ese escenario: exprime hasta 3.500 MB/s en lectura y 3.000 MB/s en escritura, multiplicando por seis la velocidad de cualquier SSD SATA convencional. Frente a otros modelos económicos que recurren a memoria QLC de menor aguante, el NM620 mantiene celdas TLC y ofrece unas cifras de TBW muy dignas para su precio. Es una compra directa y fiable para revivir equipos de estudios, ofimática o gaming ligero.",
+      "queryES": "Lexar NM620 SSD NVMe",
+      "queryUS": "Lexar NM620 NVMe SSD"
+    },
+    {
+      "name": "Lexar PLAY 2230",
+      "badge": "Top Consolas Portátiles",
+      "bestFor": "Steam Deck, ASUS ROG Ally, Lenovo Legion Go y tablets Surface",
+      "interfaceSpec": "M.2 2230 PCIe 4.0 x4 NVMe 1.4",
+      "speedReadWrite": "5.200 / 4.700 MB/s",
+      "priceRange": "89 € – 115 € / USD",
+      "keySpecs": [
+        "Factor de forma compacto M.2 2230 (22 x 30 mm)",
+        "Caché SLC dinámica y memoria 3D NAND TLC",
+        "600 TBW de durabilidad en la versión de 1 TB"
+      ],
+      "pros": [
+        "Memoria TLC con mayor durabilidad (600 TBW) que rivales QLC de 2230",
+        "Velocidad de escritura sobresaliente (hasta 4.700 MB/s) al descomprimir juegos en Steam",
+        "Encaja sin problemas en el blindaje metálico de la Steam Deck"
+      ],
+      "cons": [
+        "Disponible principalmente en 1 TB (si buscas 2 TB en 2230 tendrás que mirar otras marcas)",
+        "No incluye tornillo M.2 de repuesto en la caja"
+      ],
+      "analysis": "El Lexar PLAY 2230 destaca en un nicho donde casi todos sus competidores directos abaratan costes usando memoria QLC. Al apostar por memoria NAND TLC en un formato diminuto de 30 milímetros de largo, el PLAY 2230 logra 600 TBW de resistencia en 1 TB y mantiene velocidades de escritura de hasta 4.700 MB/s, algo que se nota muchísimo cuando descargas juegos pesados de 100 GB en una conexión de fibra rápida sobre una ASUS ROG Ally o Steam Deck. Además, su gestión energética está pensada para espacios cerrados sin ventilación directa sobre el SSD, evitando picos térmicos molestos durante sesiones largas.",
+      "queryES": "Lexar PLAY 2230 SSD 1TB",
+      "queryUS": "Lexar PLAY 2230 1TB NVMe SSD"
+    },
+    {
+      "name": "Lexar SL500",
+      "badge": "Mejor SSD Externo Ultrafino",
+      "bestFor": "Creadores de contenido, usuarios de MacBook y grabación ProRes en iPhone",
+      "interfaceSpec": "USB 3.2 Gen 2x2 Type-C (20 Gbps)",
+      "speedReadWrite": "2.000 / 1.800 MB/s",
+      "priceRange": "105 € – 295 € / USD",
+      "keySpecs": [
+        "Cuerpo unibody de aluminio de solo 4,8 mm de grosor y 43 gramos",
+        "Controladora nativa USB-C (sin puente SATA/NVMe intermedio)",
+        "Compatible directo con grabación Apple ProRes 4K a 60 fps en iPhone 15/16 Pro"
+      ],
+      "pros": [
+        "Diseño increíblemente fino que cabe en cualquier funda o bolsillo pequeño",
+        "Controladora USB nativa de bajo consumo que no desconecta el iPhone por exceso de corriente",
+        "Incluye versión Magnetic Set con funda MagSafe para pegarlo tras el teléfono"
+      ],
+      "cons": [
+        "En ordenadores Mac (que no soportan USB 3.2 Gen 2x2) trabajará a ~1.000 MB/s (USB 3.2 Gen 2)",
+        "Al ser metálico y tan fino, se calienta al tacto tras transferir cientos de gigabytes seguidos"
+      ],
+      "analysis": "El Lexar SL500 es uno de los SSD externos mejor diseñados del mercado actual. Al integrar una controladora nativa USB 3.2 Gen 2x2 de un solo chip en lugar de meter un SSD NVMe con un adaptador puente dentro de una caja, consume menos energía y reduce el grosor total a apenas 4,8 milímetros. En PC con puerto de 20 Gbps entrega hasta 2.000 MB/s en lectura, mientras que en iPhone 15 Pro y 16 Pro permite grabar vídeo Apple ProRes 4K a 60 fps directamente sobre el SSD sin caídas de fotogramas. También incorpora el software Lexar DataShield con cifrado AES de 256 bits para proteger proyectos en tránsito.",
+      "queryES": "Lexar SL500 SSD externo",
+      "queryUS": "Lexar SL500 portable SSD"
+    },
+    {
+      "name": "Lexar Armor 700",
+      "badge": "Más Resistente (IP66)",
+      "bestFor": "Fotógrafos de campo, viajes y rodajes en condiciones adversas",
+      "interfaceSpec": "USB 3.2 Gen 2x2 Type-C (20 Gbps)",
+      "speedReadWrite": "2.000 / 2.000 MB/s",
+      "priceRange": "125 € – 320 € / USD",
+      "keySpecs": [
+        "Certificación IP66 contra chorros de agua y polvo fino",
+        "Recubrimiento de goma resistente a caídas de hasta 3 metros",
+        "Capacidades de 1 TB, 2 TB y 4 TB con 5 años de garantía"
+      ],
+      "pros": [
+        "Velocidad simétrica de 2.000 MB/s en lectura y escritura en puertos Gen 2x2",
+        "Protección real frente a lluvia, arena y golpes accidentales en exteriores",
+        "Menor temperatura superficial que el SL500 gracias a su funda de silicona aislante"
+      ],
+      "cons": [
+        "Más voluminoso y pesado que el SL500",
+        "Requiere mantener bien cerrado el tapón de goma del puerto USB-C para conservar el sellado IP66"
+      ],
+      "analysis": "Si trabajas fuera de la oficina y el SL500 te parece demasiado delicado para sobrevivir a una mochila de montaña o a un rodaje bajo la lluvia, el Lexar Armor 700 traslada la misma plataforma rápida de 20 Gbps a un chasis blindado con certificación IP66 y resistencia a caídas desde 3 metros. Compite directamente con el SanDisk Extreme Pro y el Samsung T7 Shield, pero iguala los 2.000 MB/s tanto en lectura como en escritura cuando se conecta a un puerto USB 3.2 Gen 2x2 compatible. Incluye cable combo USB-C con adaptador USB-A integrado y compatibilidad nativa con PC, Mac, Android, PS5 y iPhone.",
+      "queryES": "Lexar Armor 700 SSD externo",
+      "queryUS": "Lexar Armor 700 rugged portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "son-fiables-los-ssd-lexar-historia-y-control",
+      "heading": "¿Son fiables los SSD de Lexar? Quién los fabrica realmente hoy",
+      "level": 2,
+      "paragraphs": [
+        "Lexar nació en 1996 en Estados Unidos y perteneció durante años a Micron (el gigante detrás de Crucial). En 2017, la marca fue adquirida por Longsys, uno de los mayores fabricantes mundiales de módulos flash y almacenamiento OEM con sede en Shenzhen. Esa transición generó dudas iniciales entre algunos compradores veteranos, pero con los años Longsys ha demostrado una ingeniería muy seria en controladoras, firmware y validación térmica.",
+        "La prueba de esa fiabilidad está en dos datos objetivos: primero, sus gamas principales (NM790, NM620, PLAY 2230, SL500 y Armor 700) cuentan con 5 años de garantía limitada y cifras de resistencia TBW iguales o superiores a las de Western Digital o Samsung. Segundo, en modelos clave como el NM790, Lexar publica especificaciones transparentes con memoria TLC de 232 capas en lugar de cambiar componentes en silencio a memoria QLC lenta."
+      ],
+      "bullets": [
+        "5 años de garantía oficial en las gamas NM620, NM790, PLAY 2230, SL500 y Armor 700.",
+        "Software propio Lexar DiskMaster (para internos) y DataShield (para cifrado en externos).",
+        "Control de temperaturas sobresaliente gracias a chips de nueva generación en 12 nm."
+      ]
+    },
+    {
+      "id": "lexar-vs-samsung-y-wd-donde-gana",
+      "heading": "Lexar frente a Samsung y WD: dónde gana y dónde recorta",
+      "level": 2,
+      "paragraphs": [
+        "En la gama media-alta PCIe 4.0, Lexar compite con una estrategia muy clara: eliminar el sobrecoste de la memoria DRAM dedicada en el SSD y sustituirla por Host Memory Buffer (HMB) junto con controladoras muy eficientes como la Maxio MAP1602. En ordenadores de escritorio, portátiles y PS5, esa arquitectura permite que un Lexar NM790 de 2 TB cueste a menudo entre un 20 % y un 35 % menos que un Samsung 990 Pro o un WD Black SN850X ofreciendo prácticamente los mismos tiempos de carga.",
+        "¿Cuándo sigue teniendo sentido pagar más por Samsung o WD? Únicamente en estaciones de trabajo que escriben cientos de gigabytes sin pausa durante horas (renderizado pesado o bases de datos), donde la DRAM dedicada mantiene una latencia aleatoria más estable cuando la caché SLC se agota."
+      ],
+      "callout": {
+        "label": "Nota de Compatibilidad Mac",
+        "text": "Si compras el Lexar SL500 o Armor 700 para un MacBook Pro o Mac Mini, recuerda que Apple no implementa USB 3.2 Gen 2x2 (20 Gbps). Funcionarán sin problemas por USB-C a ~1.000 MB/s reales, igual que cualquier otro SSD externo de 20 Gbps."
+      }
+    },
+    {
+      "id": "como-elegir-capacidad-y-disipador-lexar",
+      "heading": "Versiones con o sin disipador: qué elegir para PC, laptop y PS5",
+      "level": 2,
+      "paragraphs": [
+        "En el caso del Lexar NM790, Amazon vende dos variantes casi idénticas: la versión estándar plana (sin disipador) y la versión 'with Heatsink' equipada con un bloque de aluminio negro pensado para PS5 y placas base sin refrigeración M.2.",
+        "Si vas a instalarlo en un ordenador portátil, compra siempre la versión sin disipador porque la variante con bloque metálico no cabrá bajo la tapa inferior del laptop. Si tu placa base de sobremesa ya incluye sus propios escudos térmicos M.2, también debes comprar la versión sin disipador. Reserva el NM790 con disipador exclusivamente para PlayStation 5 o PCs de torre cuya ranura M.2 esté completamente al aire."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu SSD Lexar ideal según tu presupuesto y dispositivo",
+    "paragraphs": [
+      "Para acertar a la primera dentro del catálogo de Lexar, fíjate primero en la ranura o puerto de tu equipo. Si tienes un PC moderno, una placa PCIe 4.0 o una PlayStation 5, el Lexar NM790 en capacidades de 1 TB o 2 TB es la compra más equilibrada de toda la marca por velocidad, bajas temperaturas y durabilidad TLC. Si tu equipo es antiguo y solo soporta PCIe 3.0, ahorra dinero y ve directo al Lexar NM620.",
+      "Para consolas portátiles como Steam Deck o ROG Ally, no intentes adaptar un 2280: elige directamente el Lexar PLAY 2230 de 1 TB. Y en almacenamiento externo por USB-C, quédate con el Lexar SL500 si valoras ligereza extrema para bolsillo o grabación ProRes en iPhone, o da el salto al Lexar Armor 700 si necesitas protección IP66 frente a golpes, polvo y lluvia en viajes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Lexar NM790 sirve para PlayStation 5 aunque no tenga caché DRAM?",
+      "answer": "Sí, cumple de sobra con los requisitos de Sony. Supera ampliamente los 5.500 MB/s recomendados (alcanza hasta 7.400 MB/s en lectura) y su bajo consumo genera menos calor dentro de la bahía cerrada de la PS5. Solo asegúrate de comprar la versión con disipador incluido o añadir un disipador compatible."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Lexar NM790 y el NM710?",
+      "answer": "El Lexar NM710 es un modelo PCIe 4.0 de entrada limitado a unos 5.000 MB/s de lectura y 4.500 MB/s de escritura. El NM790 es claramente superior (7.400 / 6.500 MB/s), utiliza memoria TLC de 232 capas más moderna y suele costar muy poco más en Amazon, por lo que casi siempre compensa ir a por el NM790."
+    },
+    {
+      "question": "¿El Lexar SL500 funciona con iPhone 15 Pro y iPhone 16 Pro sin batería externa?",
+      "answer": "Sí. Gracias a su controladora USB nativa de bajo consumo, el Lexar SL500 se alimenta directamente desde el puerto USB-C del iPhone 15 Pro o 16 Pro y soporta grabación directa de vídeo Apple ProRes 4K a 60 fps sin necesidad de hubs alimentados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-nvme-calidad-precio",
+    "mejores-ssd-m2-nvme-gaming-pc",
+    "samsung-990-pro-ssd-nvme-analisis",
+    "wd-black-sn850x-ssd-nvme-analisis"
+  ]
+}

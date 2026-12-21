@@ -1,0 +1,259 @@
+{
+  "id": 151,
+  "slug": "wd-blue-sa510-ssd-sata-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ssd-sata-revivir-pc",
+  "title": "WD Blue SA510 (2.5\" y M.2 SATA): Análisis y Firmware Vital",
+  "metaDescription": "Evaluamos el WD Blue SA510 en sus formatos SATA 2.5\" y M.2 2280 B+M Key: rendimiento real, por qué actualizar su firmware en WD Dashboard y rivales.",
+  "primaryKeyword": "wd blue sa510 analisis",
+  "secondaryKeywords": [
+    "wd blue sa510 analisis espana",
+    "wd blue sa510 analisis latinoamerica",
+    "comparativa wd blue sa510 analisis amazon"
+  ],
+  "amazonBrandsModels": [
+    "WD Blue SA510",
+    "Crucial MX500",
+    "Samsung 870 EVO",
+    "Crucial BX500"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "2.5\" (7 mm) y M.2 2280 B+M Key",
+    "interfaceBus": "SATA III 6 Gbps (NO NVMe)",
+    "compatibleSystems": "Laptops antiguos, PCs de sobremesa, Mac antiguos",
+    "keyAlert": "Actualiza su firmware en Western Digital Dashboard el primer día para evitar fallos de detección"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "11 min de lectura",
+  "wordCount": 2222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD Blue SA510 es un SSD SATA fiable y con buenas velocidades secuenciales (hasta 560 MB/s) para revivir portátiles y PCs sin ranura NVMe, siempre que actualices su firmware nada más instalarlo. Sin embargo, al prescindir de caché DRAM dedicada, el Crucial MX500 y el Samsung 870 EVO ofrecen mejor estabilidad en escrituras pesadas por un precio similar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: WD Blue SA510 frente a sus rivales SATA en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Caché DRAM",
+      "Lectura / Escritura",
+      "TBW (1 TB) y Garantía"
+    ],
+    "rows": [
+      [
+        "WD Blue SA510",
+        "2.5\" y M.2 SATA",
+        "No (DRAM-less + SLC)",
+        "560 / 520 MB/s",
+        "400 TBW · 5 años"
+      ],
+      [
+        "Crucial MX500",
+        "2.5\" SATA",
+        "Sí (LPDDR3 dedicada)",
+        "560 / 510 MB/s",
+        "360 TBW · 5 años"
+      ],
+      [
+        "Samsung 870 EVO",
+        "2.5\" SATA",
+        "Sí (LPDDR4 dedicada)",
+        "560 / 530 MB/s",
+        "600 TBW · 5 años"
+      ],
+      [
+        "Crucial BX500",
+        "2.5\" SATA",
+        "No (DRAM-less)",
+        "540 / 500 MB/s",
+        "360 TBW · 3 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Blue SA510 (2.5\" SATA y M.2 2280 SATA)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Revivir portátiles antiguos (especialmente con ranura M.2 SATA) y uso ofimático",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" o M.2 B+M Key)",
+      "speedReadWrite": "560 / 520 MB/s",
+      "priceRange": "55 € – 95 € / USD (500 GB / 1 TB)",
+      "keySpecs": [
+        "Memoria NAND 3D TLC BiCS5 de 112 capas",
+        "Arquitectura sin DRAM con caché SLC dinámica",
+        "Resistencia de 400 TBW (1 TB) y 5 años de garantía limitada"
+      ],
+      "pros": [
+        "Disponible tanto en 2.5 pulgadas como en el escaso formato M.2 2280 SATA",
+        "Excelente eficiencia energética y temperaturas muy bajas en portátiles",
+        "Incluye licencia de Acronis True Image para WD para clonar el sistema"
+      ],
+      "cons": [
+        "Sin caché DRAM física, lo que penaliza copias sostenidas de decenas de gigas",
+        "Las primeras remesas requieren actualización de firmware obligatoria en WD Dashboard"
+      ],
+      "analysis": "El WD Blue SA510 nació como sucesor del veterano y admirado WD Blue 3D, aunque dio un paso atrás en arquitectura al eliminar el chip de memoria DRAM dedicada para reducir costes. En el día a día con Windows 10, Windows 11, navegación y ofimática se siente ágil y satura sin problema el bus SATA III con sus 560 MB/s de lectura. Su mayor valor diferencial hoy es seguir fabricándose en formato M.2 2280 SATA (con doble muesca B+M), salvando a miles de portátiles de entre 2015 y 2019 que no admiten NVMe. Eso sí, exige pasar por Western Digital Dashboard el primer día para aplicar el parche de firmware que corrige los bloqueos de detección sufridos en sus lotes iniciales.",
+      "queryES": "WD Blue SA510 SSD 1TB",
+      "queryUS": "WD Blue SA510 1TB SSD"
+    },
+    {
+      "name": "Samsung 870 EVO 2.5\" SATA",
+      "badge": "Mejor Rendimiento SATA",
+      "bestFor": "PCs de trabajo, edición ligera y usuarios que exigen máxima fiabilidad",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "560 / 530 MB/s",
+      "priceRange": "75 € – 115 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Samsung MKX con caché LPDDR4 dedicada (1 GB en modelo 1 TB)",
+        "Memoria V-NAND 3-bit MLC (TLC) de alta densidad",
+        "Resistencia líder de 600 TBW en 1 TB y 5 años de garantía"
+      ],
+      "pros": [
+        "No sufre caídas bruscas de velocidad al copiar archivos pesados",
+        "Mayor durabilidad TBW del segmento SATA doméstico",
+        "Software Samsung Magician completo para diagnóstico y borrado seguro"
+      ],
+      "cons": [
+        "Precio habitualmente entre 15 y 25 euros/dólares superior al SA510",
+        "Solo se vende en formato 2.5 pulgadas (no existe en M.2 SATA)"
+      ],
+      "analysis": "Si tu equipo utiliza una bahía clásica de 2.5 pulgadas y la diferencia de precio en oferta es pequeña, el Samsung 870 EVO supera técnicamente al WD Blue SA510 en todo. Gracias a su chip de memoria DRAM LPDDR4 y a una caché TurboWrite muy bien calibrada, mantiene las tasas de transferencia estables incluso cuando transfieres máquinas virtuales, catálogos de fotos o copias de seguridad grandes. Además, sus 600 TBW en la versión de 1 TB lo convierten en el disco SATA más longevo de la comparativa.",
+      "queryES": "Samsung 870 EVO 1TB SSD SATA",
+      "queryUS": "Samsung 870 EVO 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial MX500 2.5\" SATA",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Actualizaciones de PC y laptop buscando DRAM a precio ajustado",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "560 / 510 MB/s",
+      "priceRange": "65 € – 95 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora Silicon Motion SM2259 con caché DRAM dedicada",
+        "Memoria Micron 3D TLC NAND y cifrado por hardware AES-256",
+        "Protección integrada frente a cortes de energía (condensadores parciales)"
+      ],
+      "pros": [
+        "Conserva memoria DRAM física a un precio muy cercano al SA510",
+        "Excelente rendimiento aleatorio 4K para arrancar sistemas operativos",
+        "Incluye adaptador espaciador de 7 mm a 9,5 mm en la caja"
+      ],
+      "cons": [
+        "Su versión M.2 SATA está descatalogada y es difícil de encontrar",
+        "Su resistencia nominal (360 TBW en 1 TB) es algo menor que la del WD y Samsung"
+      ],
+      "analysis": "El Crucial MX500 lleva años siendo la recomendación predilecta frente al WD Blue SA510 en formato 2.5 pulgadas porque mantiene el chip de caché DRAM física. En la práctica, esto se nota cuando instalas actualizaciones grandes de Windows mientras usas otras aplicaciones: el sistema no se atraganta ni dispara las latencias. Si buscas un disco de 2.5 pulgadas equilibrado, suele costar casi lo mismo que el SA510 ofreciendo una arquitectura más sólida.",
+      "queryES": "Crucial MX500 1TB SSD SATA",
+      "queryUS": "Crucial MX500 1TB SATA SSD"
+    },
+    {
+      "name": "Crucial BX500 2.5\" SATA",
+      "badge": "Opción Económica",
+      "bestFor": "Presupuestos muy ajustados y segundos discos de almacenamiento",
+      "interfaceSpec": "SATA III 6 Gbps (2.5\" 7 mm)",
+      "speedReadWrite": "540 / 500 MB/s",
+      "priceRange": "50 € – 78 € / USD (1 TB)",
+      "keySpecs": [
+        "Controladora sin DRAM (DRAM-less) enfocada a bajo coste",
+        "Memoria 3D NAND (TLC en capacidades bajas, QLC en lotes recientes de 1 TB+)",
+        "Carcasa plástica ligera y 3 años de garantía limitada"
+      ],
+      "pros": [
+        "Suele ser el SSD de marca reconocida más barato en Amazon",
+        "Suficiente para revivir un portátil antiguo de navegación básica",
+        "Fácil de clonar con Acronis for Crucial"
+      ],
+      "cons": [
+        "Cae por debajo de 100 MB/s en escrituras continuas largas cuando se llena la caché",
+        "Garantía más corta (3 años frente a los 5 del WD Blue SA510)"
+      ],
+      "analysis": "El Crucial BX500 es el rival directo de bajo coste del WD Blue SA510. Ambos prescinden de DRAM, pero el BX500 recorta todavía más en garantía (3 años) y utiliza memoria QLC en varias remesas de 1 TB y 2 TB, lo que hace que su velocidad de escritura caiga en picado al mover carpetas muy pesadas. Frente al BX500, el WD Blue SA510 merece la pena por sus 5 años de garantía y el uso de memoria TLC.",
+      "queryES": "Crucial BX500 1TB SSD SATA",
+      "queryUS": "Crucial BX500 1TB SATA SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-formatos-25-y-m2",
+      "heading": "Arquitectura interna del WD Blue SA510: diferencias entre 2.5\" y M.2 SATA",
+      "level": 2,
+      "paragraphs": [
+        "El WD Blue SA510 se comercializa en dos formatos físicos distintos que comparten exactamente la misma electrónica interna: el clásico formato de 2.5 pulgadas con grosor de 7 mm para bahías SATA con cable, y el formato M.2 2280 SATA con conector de doble muesca (B+M Key). Este detalle es fundamental antes de comprar: aunque el modelo M.2 tiene el mismo tamaño rectangular que un SSD NVMe moderno, trabaja bajo el protocolo SATA III a un máximo de 6 Gbps.",
+        "En su interior combina memoria flash 3D TLC BiCS5 de 112 capas (fabricada junto a Kioxia) con una controladora sin memoria DRAM dedicada (habitualmente Phison S13T o equivalente de SanDisk). Para compensar la ausencia de DRAM donde guardar la tabla de asignación de archivos, reserva una porción dinámica de la propia memoria TLC funcionando en modo SLC de alta velocidad. Mientras no satures esa caché temporal, el rendimiento es idéntico al de SSDs más caros; cuando la llenas, la velocidad cae hasta que la controladora vacía el búfer."
+      ],
+      "bullets": [
+        "Compatibilidad M.2: la versión M.2 del SA510 NO funciona en placas o adaptadores exclusivos para NVMe (M-Key puro), ni en consolas PS5 o Steam Deck.",
+        "Capacidades disponibles: 250 GB, 500 GB, 1 TB, 2 TB y 4 TB (en 2.5 pulgadas).",
+        "Consumo muy bajo: apenas supera los 2,2 W bajo carga activa, ideal para no mermar la batería de un portátil."
+      ]
+    },
+    {
+      "id": "el-problema-del-firmware-y-wd-dashboard",
+      "heading": "Por qué es obligatorio actualizar el firmware en Western Digital Dashboard",
+      "level": 2,
+      "paragraphs": [
+        "La reputación del WD Blue SA510 sufrió un golpe importante tras su lanzamiento debido a un fallo crítico de firmware en las unidades tempranas de 2.5 pulgadas y M.2 (especialmente en versiones de 500 GB y 1 TB). Los síntomas reportados por usuarios y talleres eran claros: tras varios meses de uso, el ordenador dejaba de arrancar mostrando el mensaje 'No bootable device' o el disco aparecía en la BIOS con una capacidad de 0 MB, haciendo inaccesibles los datos.",
+        "Western Digital reconoció el problema y publicó actualizaciones de firmware correctivas (como la versión 52046100 y posteriores) que solucionan la corrupción en la gestión de bloques de la caché SLC. Aunque los lotes fabricados recientemente ya salen de fábrica con el firmware corregido, nunca sabes cuánto tiempo lleva almacenada una unidad en las estanterías de Amazon. Instalar el programa oficial Western Digital Dashboard (ahora también integrado bajo el ecosistema SanDisk Dashboard) nada más clonar o instalar el sistema operativo lleva menos de dos minutos y elimina este riesgo por completo."
+      ],
+      "callout": {
+        "label": "Paso obligatorio tras la compra",
+        "text": "Descarga Western Digital Dashboard en Windows, abre la pestaña de Herramientas > Actualización de firmware y aplica cualquier parche pendiente antes de volcar tus archivos importantes en el SA510."
+      }
+    },
+    {
+      "id": "rendimiento-real-y-temperaturas",
+      "heading": "Rendimiento real, caída fuera de caché y temperaturas de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas sintéticas como CrystalDiskMark, el WD Blue SA510 de 1 TB cumple sin problemas con lo prometido en su caja: ronda los 555–560 MB/s en lectura secuencial y entre 515 y 525 MB/s en escritura secuencial. En el uso real de un equipo antiguo que viene de un disco duro mecánico HDD (que apenas alcanza 100 MB/s y tiene tiempos de acceso altísimos), el cambio sigue siendo radical: Windows arranca en 12 segundos y los programas abren al instante.",
+        "Donde sí se nota la falta de caché DRAM es en transferencias sostenidas superiores a 25–30 GB de golpe (por ejemplo, al restaurar una copia de seguridad o mover juegos pesados). Una vez agotada la caché SLC, la escritura directa sobre la memoria TLC oscila entre 140 y 220 MB/s según el nivel de llenado del disco. En el apartado térmico, tanto la versión de 2.5\" como la M.2 trabajan muy frescas, moviéndose entre 34 °C en reposo y 48–52 °C bajo carga sostenida sin necesidad de disipadores adicionales."
+      ],
+      "bullets": [
+        "Lectura aleatoria 4K Q1T1: ~38 MB/s (suficiente para agilidad en escritorio, algo por detrás de los 44 MB/s del Samsung 870 EVO).",
+        "Resistencia oficial: 100 TBW (250 GB), 200 TBW (500 GB), 400 TBW (1 TB) y 500 TBW (2 TB)."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Cuándo comprar el WD Blue SA510 y cuándo elegir un rival",
+      "level": 2,
+      "paragraphs": [
+        "El WD Blue SA510 tiene todo el sentido del mundo si necesitas específicamente el formato M.2 2280 SATA para un portátil antiguo (como muchos Lenovo ThinkPad, Dell Latitude o HP Pavilion de sexta y séptima generación de Intel) donde un SSD NVMe no es compatible y el Crucial MX500 M.2 ya no se consigue nuevo. También es una compra razonable en formato 2.5 pulgadas cuando lo encuentras claramente más barato en oferta que el Crucial MX500.",
+        "Por el contrario, si buscas un SSD de 2.5 pulgadas para el PC principal de trabajo, edición de vídeo ligero o una consola como PS4 Pro, y la diferencia de precio frente al Crucial MX500 o el Samsung 870 EVO es de apenas 10 o 15 euros/dólares, merece más la pena invertir en cualquiera de esos dos modelos con DRAM dedicada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el WD Blue SA510 y otros SSD SATA",
+    "paragraphs": [
+      "Antes de añadir un SSD SATA al carrito, verifica dos puntos técnicos en tu equipo: el formato físico de la ranura y el tipo de uso que le vas a dar. Si vas a reemplazar un disco duro mecánico de 2.5 pulgadas en un portátil o torre, tienes libertad total para elegir entre el WD Blue SA510, el Crucial MX500 o el Samsung 870 EVO. En ese escenario, comprueba los precios del día en Amazon: si el WD Blue SA510 está al mismo precio que el Crucial MX500, quédate con el MX500 por su memoria DRAM; si el SA510 cuesta un 20 % menos, es una alternativa sólida frente al Crucial BX500 gracias a sus 5 años de garantía.",
+      "Si en cambio tu portátil tiene una ranura M.2 vacía y el manual indica que solo admite M.2 SATA (o ves dos muescas en el conector), asegúrate de comprar la variante M.2 2280 del WD Blue SA510 y nunca un SSD NVMe, ya que la placa base no lo reconocerá. Por último, evita la versión de 250 GB salvo que sea estrictamente para un equipo secundario: el modelo de 500 GB o 1 TB ofrece el doble o cuádruple de resistencia TBW y mejor rendimiento sostenido por muy poca diferencia de dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD Blue SA510 M.2 funciona en una ranura M.2 NVMe o en la PS5?",
+      "answer": "No. El WD Blue SA510 M.2 utiliza el protocolo SATA III (6 Gbps), por lo que es incompatible con la PlayStation 5 y con ranuras M.2 de portátiles modernos que solo aceptan discos PCIe NVMe. Antes de comprarlo, confirma en las especificaciones de tu placa base o laptop si la ranura M.2 soporta SATA."
+    },
+    {
+      "question": "¿Es seguro comprar el WD Blue SA510 después del fallo de firmware?",
+      "answer": "Sí, siempre que conectes el disco y compruebes su versión de firmware con la aplicación gratuita Western Digital Dashboard nada más instalarlo. Las unidades fabricadas recientemente ya traen la corrección de fábrica, y las anteriores se solucionan en menos de dos minutos actualizando el firmware desde Windows."
+    },
+    {
+      "question": "¿Cuál es mejor entre el WD Blue SA510 y el Crucial MX500?",
+      "answer": "El Crucial MX500 es técnicamente superior en formato 2.5 pulgadas porque incluye memoria caché DRAM física, lo que evita caídas de rendimiento al copiar archivos muy pesados o actualizar el sistema. El WD Blue SA510 solo gana cuando necesitas el formato M.2 2280 SATA o cuando su precio en oferta es notablemente inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-sata-2-5-pulgadas-revivir-laptop-pc",
+    "mejores-ssd-economicos-fiables-menos-60-euros-dolares",
+    "samsung-870-evo-ssd-sata-analisis",
+    "como-saber-si-laptop-vieja-acepta-ssd-sin-abrirla"
+  ]
+}

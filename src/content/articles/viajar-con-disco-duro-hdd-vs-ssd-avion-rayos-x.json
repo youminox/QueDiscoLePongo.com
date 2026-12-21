@@ -1,0 +1,184 @@
+{
+  "id": 246,
+  "slug": "viajar-con-disco-duro-hdd-vs-ssd-avion-rayos-x",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Viajar con Discos Externos en Avión: Rayos X, Golpes y Protección",
+  "metaDescription": "Los escáneres de equipaje de mano NO borran datos en SSD ni HDD, pero los golpes sí destruyen cabezales mecánicos. Guía de transporte seguro.",
+  "primaryKeyword": "viajar con disco duro externo avion rayos x",
+  "secondaryKeywords": [
+    "viajar con disco duro externo avion rayos x paso a paso",
+    "viajar con disco duro externo avion rayos x espana latinoamerica",
+    "guia viajar con disco duro"
+  ],
+  "amazonBrandsModels": [
+    "UGREEN Estuche Rígido Disco Duro",
+    "Samsung T7 Shield"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo / HDD 2.5\" USB",
+    "interfaceBus": "USB-C / USB 3.2",
+    "compatibleSystems": "Equipaje de mano, PC, Mac, Cámaras",
+    "keyAlert": "Lleva siempre tus discos en cabina: los golpes en bodega y el frío extremo dañan los HDD mecánicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los escáneres de rayos X y los nuevos tomógrafos CT de los controles de aeropuerto no borran ni corrompen los datos de un disco duro mecánico (HDD) ni de un SSD portátil. El verdadero enemigo al volar son los impactos físicos, las vibraciones y el extravío del equipaje facturado, por lo que debes llevar siempre tus unidades en la mochila de cabina dentro de una funda rígida.",
+  "products": [
+    {
+      "name": "UGREEN Estuche Rígido Disco Duro",
+      "badge": "Protección Esencial",
+      "bestFor": "Proteger discos HDD 2.5\" y SSD portátiles en mochilas y maletas de cabina",
+      "interfaceSpec": "Carcasa EVA rígida antigolpes / Doble capa",
+      "speedReadWrite": "N/A (Accesorio de transporte)",
+      "priceRange": "12 € – 18 € / USD",
+      "keySpecs": [
+        "Exterior rígido de material EVA resistente a salpicaduras",
+        "Interior acolchado con banda elástica de sujeción y bolsillo de malla para cables",
+        "Compatible con discos de 2.5 pulgadas (WD Elements, Seagate Expansion, Toshiba Canvio)"
+      ],
+      "pros": [
+        "Absorbe impactos directos contra esquinas o presión dentro de mochilas llenas",
+        "Mantiene el cable USB separado para evitar que raye o presione el conector"
+      ],
+      "cons": [
+        "Añade algo de volumen frente a llevar un SSD suelto en el bolsillo",
+        "No es sumergible ni hermético frente a inmersiones prolongadas"
+      ],
+      "analysis": "Si ya viajas con un disco duro mecánico tradicional de 2.5 pulgadas, el estuche rígido de UGREEN es la inversión más rentable para evitar que un golpe en el compartimento superior del avión arruine tus archivos. Su carcasa semirrígida EVA absorbe compresiones cuando otros pasajeros empujan sus maletas, mientras que la correa elástica interior impide que el disco baile dentro de la funda.",
+      "queryES": "UGREEN estuche rigido disco duro externo",
+      "queryUS": "UGREEN hard drive case 2.5"
+    },
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Ideal para Viajeros",
+      "bestFor": "Fotógrafos, creadores y profesionales que viajan con frecuencia",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps) / USB-C",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "105 € – 290 € / USD",
+      "keySpecs": [
+        "Certificación IP65 contra polvo y chorros de agua",
+        "Resistencia probada a caídas de hasta 3 metros gracias a su recubrimiento de goma",
+        "Cifrado por hardware AES de 256 bits integrado"
+      ],
+      "pros": [
+        "Sin piezas móviles internas: inmune a vibraciones y sacudidas en vuelos o trenes",
+        "Cuerpo compacto que cabe en cualquier bolsillo y soporta lluvia o polvo"
+      ],
+      "cons": [
+        "Coste por terabyte superior al de un HDD externo convencional",
+        "El recubrimiento de elastómero tiende a atraer pelusas si se guarda suelto"
+      ],
+      "analysis": "Para quienes trabajan en movilidad y no quieren preocuparse por cabezales mecánicos delicados, el Samsung T7 Shield resuelve de raíz la fragilidad de los viajes. Al carecer de platos giratorios, soporta caídas accidentales sobre suelos de aeropuertos y ofrece velocidades reales cercanas a 1.000 MB/s para volcar tarjetas SD rápidamente en el hotel, además de cifrado por hardware AES-256 en caso de robo.",
+      "queryES": "Samsung T7 Shield SSD externo",
+      "queryUS": "Samsung T7 Shield Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rayos-x-y-escaneres-ct-afectan-datos",
+      "heading": "¿Afectan los rayos X o los nuevos escáneres 3D del aeropuerto a tus datos?",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que pasar un disco duro por la cinta de rayos X del control de seguridad puede desmagnetizar los platos o corromper la memoria flash de un SSD. Técnicamente, eso es falso. Los discos duros mecánicos almacenan información modificando la polaridad magnética de dominios microscópicos mediante campos magnéticos intensos generados por el cabezal a nanómetros de distancia. Los rayos X son radiación electromagnética ionizante de alta frecuencia, no un campo magnético, por lo que no alteran la magnetización de los platos.",
+        "Tampoco los modernos escáneres de tomografía computarizada (CT) que permiten dejar portátiles y electrónica dentro de la mochila suponen peligro para SSD o HDD. Aunque emiten dosis ligeramente mayores que los arcos antiguos para generar imágenes 3D, están calibrados para no dañar circuitos integrados, tarjetas SD ni controladoras NVMe. De igual modo, los arcos detectores de metales por los que caminas tampoco generan campos magnéticos suficientes para borrar un disco."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Ni los rayos X convencionales ni los escáneres CT 3D borran discos duros ni SSD. El único riesgo en un control de seguridad es que la bandeja caiga al suelo o que el personal manipule sin cuidado una unidad suelta."
+      }
+    },
+    {
+      "id": "hdd-mecanico-vs-ssd-en-viajes",
+      "heading": "HDD mecánico vs. SSD portátil: qué ocurre ante golpes, presión y altitud",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia crítica al viajar no está en la electrónica, sino en la física interna de cada tecnología. Un HDD externo de 2.5 pulgadas contiene uno o varios platos recubiertos de material magnético que giran a 5.400 RPM y unos brazos mecánicos con cabezales que flotan sobre una película de aire microscópica cuando están encendidos. Aunque al apagarse los cabezales se aparcan en una rampa de seguridad, un golpe seco o una compresión fuerte dentro de la maleta puede desalinear el eje del motor o doblar la suspensión del brazo.",
+        "Por el contrario, un SSD externo almacena los datos en chips de memoria NAND Flash soldados a una placa base, sin motores, rodamientos ni piezas móviles. Esto lo vuelve prácticamente inmune a las vibraciones de un despegue, a las turbulencias o a pequeñas caídas mientras está guardado en la mochila."
+      ],
+      "table": {
+        "caption": "Resistencia comparada en viajes aéreos: HDD externo vs. SSD portátil",
+        "headers": [
+          "Factor de riesgo en vuelo",
+          "HDD Externo (2.5\" / 3.5\")",
+          "SSD Externo (USB-C)"
+        ],
+        "rows": [
+          [
+            "Escáneres Rayos X / CT 3D",
+            "Sin efecto sobre los datos",
+            "Sin efecto sobre los datos"
+          ],
+          [
+            "Golpes y caídas apagado",
+            "Riesgo alto de daño mecánico o cabezales",
+            "Resistencia muy alta (sin partes móviles)"
+          ],
+          [
+            "Vibraciones en uso (avión/tren)",
+            "Riesgo de sectores dañados si se mueve encendido",
+            "Inmune; puedes trabajar en vuelo sin riesgo"
+          ],
+          [
+            "Altitud y presión en cabina",
+            "Seguro en cabina presurizada (hasta ~3.000 m)",
+            "Totalmente inmune a cambios de presión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "equipaje-de-mano-vs-maleta-facturada",
+      "heading": "Por qué nunca debes facturar un disco duro en la bodega del avión",
+      "level": 2,
+      "paragraphs": [
+        "Llevar tus discos duros en la maleta facturada es la receta perfecta para perder información valiosa. En primer lugar, las maletas en bodega sufren caídas desde cintas transportadoras, lanzamientos manuales y aplastamiento bajo decenas de kilos de otro equipaje. Ningún disco mecánico estándar está diseñado para soportar aceleraciones bruscas repetidas.",
+        "En segundo lugar, muchas bodegas de carga no mantienen la misma climatización que la cabina de pasajeros, exponiendo el dispositivo a condensación por cambios bruscos de temperatura al aterrizar. Por último, está el riesgo real de extravío o apertura de maletas. En la mochila de cabina, bajo el asiento delantero, tus discos viajan contigo, a temperatura estable y protegidos de manipulaciones externas."
+      ],
+      "bullets": [
+        "Lleva siempre los discos en tu equipaje de mano o mochila personal, nunca en la maleta facturada.",
+        "Apaga completamente el portátil o expulsa de forma segura el disco antes de guardarlo para asegurar que los cabezales del HDD queden aparcados.",
+        "Si trabajas con un HDD mecánico durante el vuelo, evita moverlo brusca o repentinamente mientras el LED de actividad parpadea."
+      ]
+    },
+    {
+      "id": "proteccion-fisica-y-cifrado-antes-de-volar",
+      "heading": "Lista de comprobación antes de embarcar: funda rígida, cifrado y respaldo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de salir hacia el aeropuerto, dedica cinco minutos a blindar tus datos frente a dos escenarios: daño físico y pérdida o robo. Para el apartado físico, utiliza un estuche rígido de EVA con interior acolchado y desconecta siempre el cable USB del puerto del disco; dejar el cable enchufado y doblado dentro de la mochila es la causa número uno de puertos USB-C o Micro-B rotos en la placa interna.",
+        "En cuanto a la privacidad, activa el cifrado completo del disco si transportas material de clientes, documentos personales o proyectos confidenciales. En Windows puedes usar BitLocker, en macOS FileVault (formateando en APFS cifrado) o aprovechar el cifrado por hardware AES-256 integrado en modelos como el Samsung T7 Shield. Así, aunque te roben la mochila en una escala, nadie podrá leer los archivos sin la contraseña."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que sacar los discos duros externos de la mochila en el control del aeropuerto?",
+      "answer": "En aeropuertos con escáneres convencionales antiguos suelen pedir que saques portátiles y tabletas, pero los discos externos pequeños pueden quedarse dentro salvo indicación del agente. En controles con escáneres CT 3D modernos no hace falta sacar ningún dispositivo electrónico."
+    },
+    {
+      "question": "¿Puedo usar un disco duro externo durante el vuelo en el avión?",
+      "answer": "Sí, no emite señales inalámbricas prohibidas. Sin embargo, si usas un HDD mecánico, procura apoyarlo plano sobre la mesa plegable y desconéctalo antes de turbulencias fuertes. Si usas un SSD portátil, puedes trabajar con total tranquilidad durante todo el trayecto."
+    },
+    {
+      "question": "¿Existe algún límite legal de discos duros que se pueden llevar en avión?",
+      "answer": "No hay restricciones de seguridad aérea por llevar varios SSD o HDD externos en el equipaje de mano, ya que no contienen baterías de litio (salvo modelos antiguos con batería Wi-Fi integrada). Solo en viajes internacionales con decenas de unidades nuevas en caja podrían pedirte justificación aduanera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}

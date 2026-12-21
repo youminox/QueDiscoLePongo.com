@@ -1,0 +1,176 @@
+{
+  "id": 258,
+  "slug": "como-usar-ssd-externo-steam-deck-rog-ally-dock-usb-c",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consolas-ps5-xbox-portatiles",
+  "title": "Cómo Usar un SSD Externo en Steam Deck o ROG Ally con Dock USB-C",
+  "metaDescription": "Configura bibliotecas portátiles de Steam o Windows Dual Boot en un SSD externo USB-C 10 Gbps sin modificar la memoria interna.",
+  "primaryKeyword": "usar ssd externo steam deck dock usb c",
+  "secondaryKeywords": [
+    "usar ssd externo steam deck dock usb c paso a paso",
+    "usar ssd externo steam deck dock usb c espana latinoamerica",
+    "guia usar ssd externo steam"
+  ],
+  "amazonBrandsModels": [
+    "Samsung T7 Shield",
+    "Crucial X9 Pro"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD Externo USB-C portátil",
+    "interfaceBus": "USB 3.2 Gen 2 (10 Gbps / ~1.000 MB/s reales)",
+    "compatibleSystems": "Steam Deck LCD/OLED, ASUS ROG Ally / Ally X, Lenovo Legion Go",
+    "keyAlert": "Usa un dock USB-C con Power Delivery (mínimo 45 W–65 W) para alimentar el SSD y la consola a la vez sin cortes de energía."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar un SSD externo en Steam Deck o ASUS ROG Ally a través de un dock USB-C, necesitas un dock con entrada de carga Power Delivery (45 W en Deck o 65 W en ROG Ally) y un SSD USB 3.2 Gen 2 de 10 Gbps (como el Samsung T7 Shield o Crucial X9 Pro). En SteamOS basta formatear en ext4/Btrfs desde el Modo Escritorio y añadirlo en Steam; en ROG Ally funciona al instante como otra unidad de Windows.",
+  "products": [
+    {
+      "name": "Samsung T7 Shield",
+      "badge": "Máxima Estabilidad en Dock",
+      "bestFor": "Bibliotecas externas grandes en SteamOS o Windows 11 con descargas largas",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps, USB-C)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "95 € – 175 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Recubrimiento de goma IP65 resistente a golpes, polvo y salpicaduras",
+        "Rendimiento sostenido superior a 900 MB/s sin caídas térmicas",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A certificados de 10 Gbps"
+      ],
+      "pros": [
+        "Mantiene velocidades altas de forma constante al instalar juegos pesados de 100 GB",
+        "Incluye cable USB-A de 10 Gbps para enchufarlo directamente a los puertos traseros del dock"
+      ],
+      "cons": [
+        "Algo más grande y pesado que un Crucial X9 Pro si piensas pegarlo detrás de la consola"
+      ],
+      "analysis": "El Samsung T7 Shield es uno de los discos externos más fiables para dejar conectado de forma fija al dock de una Steam Deck o ROG Ally. Muchos SSD portátiles económicos sufren caídas de velocidad por sobrecalentamiento al descomprimir juegos AAA de Steam durante veinte minutos seguidos, pero el T7 Shield disipa muy bien el calor y trae en la caja ambos cables (USB-C y USB-A de 10 Gbps) para adaptarse a cualquier puerto del dock.",
+      "queryES": "Samsung T7 Shield 1TB 2TB SSD Externo",
+      "queryUS": "Samsung T7 Shield 1TB 2TB Portable SSD"
+    },
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Ultracompacto y Ligero",
+      "bestFor": "Llevarlo pegado al dock o en el estuche de la consola ocupando lo mínimo",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps, USB-C)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "85 € – 160 € / USD (1 TB / 2 TB)",
+      "keySpecs": [
+        "Chasis de aluminio anodizado diminuto (65 x 50 mm) y solo 38 gramos de peso",
+        "Resistencia IP55 frente a polvo y salpicaduras",
+        "Lectura y escritura sostenida muy estable gracias a su memoria Micron TLC"
+      ],
+      "pros": [
+        "Tamaño diminuto que apenas ocupa espacio en la mesa junto al dock",
+        "Bajo consumo eléctrico, ideal cuando el dock comparte energía con periféricos"
+      ],
+      "cons": [
+        "Solo incluye cable corto USB-C a USB-C (necesitarás adaptador si tu dock solo tiene USB-A libres)"
+      ],
+      "analysis": "Si quieres un SSD que prácticamente desaparezca detrás del dock o que puedas sujetar con un clip magnético o Velcro en la parte trasera de tu ROG Ally sin añadir peso molesto, el Crucial X9 Pro es excelente. Con apenas 38 gramos y 1.050 MB/s sostenidos, multiplica por diez la velocidad de cualquier tarjeta microSD y carga juegos de mundo abierto conectados al televisor casi igual que el SSD interno.",
+      "queryES": "Crucial X9 Pro 1TB 2TB SSD Externo",
+      "queryUS": "Crucial X9 Pro 1TB 2TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-dock-y-alimentacion",
+      "heading": "El error número uno: la energía del dock USB-C y el cable de 10 Gbps",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Steam Deck (LCD y OLED) como la ASUS ROG Ally (2023) disponen de un puerto USB-C compatible con USB 3.2 Gen 2 a 10 Gbps (unos 1.000 MB/s reales de transferencia), mientras que la ROG Ally X añade un puerto USB4 de hasta 40 Gbps. Sin embargo, al conectar un SSD externo a través de un dock USB-C mientras juegas en un monitor o televisor, el reparto eléctrico es crítico.",
+        "Un SSD NVMe externo puede consumir entre 3 W y 5 W en picos de lectura y escritura. Si conectas el dock sin enchufar el cargador Power Delivery (PD) a su puerto de entrada, o si usas un cargador móvil antiguo de 20 W, la consola sufrirá desconexiones aleatorias del disco duro en mitad de la partida. Asegúrate de alimentar el dock con al menos el cargador original de 45 W en Steam Deck o de 65 W en ROG Ally (imprescindible para activar el modo Turbo de 30 W conectado)."
+      ],
+      "callout": {
+        "label": "Regla de Conexión",
+        "text": "Enchufa el SSD externo a un puerto USB 3.2 (10 Gbps, normalmente azul claro, rojo o USB-C de datos) del dock, nunca a un puerto USB 2.0 negro pensado para el receptor del teclado o ratón."
+      }
+    },
+    {
+      "id": "comparativa-ssd-externo-vs-microsd-vs-interno",
+      "heading": "SSD externo en dock vs. microSD vs. ampliar el SSD interno",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un SSD externo no sustituye por completo a una tarjeta microSD si juegas mucho en el autobús o en viajes, ya que llevar un disco colgando de un cable USB-C resulta incómodo en modo portátil. Su terreno natural es el modo sobremesa conectado al dock del televisor o escritorio, o para arrancar un segundo sistema operativo ocasional."
+      ],
+      "table": {
+        "caption": "Comparativa de opciones de almacenamiento en Steam Deck y ASUS ROG Ally",
+        "headers": [
+          "Tipo de almacenamiento",
+          "Velocidad real",
+          "Comodidad portátil",
+          "Dificultad de instalación",
+          "Mejor uso recomendado"
+        ],
+        "rows": [
+          [
+            "SSD Externo USB-C (10 Gbps) en Dock",
+            "~900 – 1.000 MB/s",
+            "Baja (pensado para modo Dock)",
+            "Muy fácil (enchufar y listo)",
+            "Juegos AAA pesados en TV y Windows Dual Boot"
+          ],
+          [
+            "Tarjeta microSD UHS-I (A2)",
+            "~85 – 95 MB/s",
+            "Máxima (va dentro de la ranura)",
+            "Inmediata",
+            "Juegos indies, emuladores y partidas fuera de casa"
+          ],
+          [
+            "SSD Interno M.2 2230 ampliado",
+            "~3.500 – 5.150 MB/s",
+            "Máxima (100 % integrado)",
+            "Media (requiere abrir consola)",
+            "Solución definitiva para toda la biblioteca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configurar-ssd-en-steamos-y-rog-ally",
+      "heading": "Cómo configurar el SSD externo en SteamOS (Steam Deck) y Windows (ROG Ally)",
+      "level": 2,
+      "paragraphs": [
+        "En ASUS ROG Ally o Lenovo Legion Go con Windows 11 el proceso es inmediato: conecta el SSD al dock, abre el Administrador de discos si viene sin inicializar (aunque el Samsung T7 Shield y el Crucial X9 Pro ya vienen formateados en exFAT de fábrica; conviene reformatearlo a NTFS en Windows para evitar errores de permisos de Xbox Game Pass y Steam), abre Steam > Parámetros > Almacenamiento y añade la nueva letra de unidad como carpeta de biblioteca.",
+        "En Steam Deck con SteamOS (Linux), el sistema de archivos recomendado para que los juegos carguen rápido y sin fallos de Proton es ext4 (o Btrfs). Si dejas el disco en exFAT o NTFS, algunos títulos de Windows ejecutados bajo Proton pueden fallar al crear enlaces simbólicos."
+      ],
+      "bullets": [
+        "En Steam Deck, pasa al Modo Escritorio (botón Steam > Encendido/Apagado > Cambiar al escritorio) y abre el Gestor de particiones de KDE.",
+        "Formatea el SSD externo en ext4 asignándole una etiqueta clara (por ejemplo, 'JuegosDock') y asegúrate de dar permisos de lectura/escritura a tu usuario ('deck').",
+        "Abre Steam en Modo Escritorio, ve a Parámetros > Almacenamiento > Añadir unidad y selecciona el punto de montaje del SSD externo.",
+        "Si quieres usar el SSD para Windows Dual Boot sin tocar el SSD interno, puedes crear una unidad 'Windows To Go' con Rufus desde un PC e iniciar manteniendo pulsado Volumen Menos + Encendido al arrancar la Deck."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo desenchufar el SSD externo del dock de la Steam Deck en cualquier momento?",
+      "answer": "Nunca lo desconectes mientras haya un juego abierto o una descarga en curso. Cierra el juego, espera unos segundos y expulsa la unidad de forma segura (o apaga/suspende la consola antes de desenchufarla del dock) para evitar corromper el sistema de archivos ext4."
+    },
+    {
+      "question": "¿Sirve un SSD externo en un dock de 10 Gbps para juegos de Xbox Game Pass en ROG Ally?",
+      "answer": "Sí, siempre que formatees el SSD externo en formato NTFS desde Windows 11. La aplicación de Xbox en PC no permite instalar juegos en unidades formateadas en exFAT, pero en NTFS funciona perfectamente a ~1.000 MB/s."
+    },
+    {
+      "question": "¿Un SSD externo conectado al dock carga los juegos mucho más lento que el SSD interno?",
+      "answer": "En la práctica la diferencia es mínima: a ~1.000 MB/s reales, un SSD USB 3.2 Gen 2 es diez veces más rápido que una microSD y ofrece pantallas de carga de apenas 2 o 3 segundos más respecto al NVMe interno en la mayoría de juegos actuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-m2-compatibles-ps5-con-disipador",
+    "mejores-ssd-m2-2230-steam-deck-rog-ally-legion-go",
+    "wd-black-c50-tarjeta-expansion-xbox-series-analisis",
+    "seagate-tarjeta-expansion-xbox-series-analisis"
+  ]
+}

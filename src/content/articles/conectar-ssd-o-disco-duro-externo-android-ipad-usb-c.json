@@ -1,0 +1,187 @@
+{
+  "id": 168,
+  "slug": "conectar-ssd-o-disco-duro-externo-android-ipad-usb-c",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ssd-y-discos-externos",
+  "title": "Conectar un SSD o Disco Externo de 2 TB a Android o iPad por USB-C",
+  "metaDescription": "Requisitos de alimentación mA (por qué los SSD funcionan directo y algunos HDD fallan) y formatos de archivo leídos sin apps de pago.",
+  "primaryKeyword": "conectar ssd externo a celular android o ipad",
+  "secondaryKeywords": [
+    "conectar ssd externo a celular android o ipad paso a paso",
+    "conectar ssd externo a celular android o ipad espana latinoamerica",
+    "guia conectar ssd externo a"
+  ],
+  "amazonBrandsModels": [
+    "Crucial X9 Pro",
+    "Kingston XS1000"
+  ],
+  "storageSpecsBadge": {
+    "formFactor": "SSD externo USB-C (ideal) o HDD 2,5\" con hub alimentado",
+    "interfaceBus": "USB 3.2 Gen 1/2 (5 a 10 Gbps) · Alimentación USB OTG 5V",
+    "compatibleSystems": "Android (USB-C OTG) y iPadOS / iPhone 15-16 Pro (USB-C)",
+    "keyAlert": "Formatea siempre en exFAT para leer y escribir sin apps de pago; Android e iPadOS no escriben en NTFS de forma nativa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes conectar un SSD externo de 1 TB, 2 TB o 4 TB directamente a un móvil Android o un iPad con USB-C sin adaptadores ni apps de pago, siempre que esté formateado en exFAT. En cambio, muchos discos duros mecánicos (HDD 2,5\") fallan al conectarse directo porque el pico de arranque del motor supera los 500–900 mA que entrega el puerto del teléfono o tablet, obligando a usar un hub USB-C con alimentación externa.",
+  "products": [
+    {
+      "name": "Crucial X9 Pro",
+      "badge": "Ideal para Android e iPad",
+      "bestFor": "Conectar directo por USB-C a iPad, iPhone Pro y móviles Android con bajo consumo",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps, cable USB-C a USB-C incluido)",
+      "speedReadWrite": "1.050 / 1.050 MB/s",
+      "priceRange": "90 € – 175 € / $85 – $165 USD",
+      "keySpecs": [
+        "Formato ultracompacto de 38 gramos y resistencia IP55",
+        "Bajo consumo energético compatible con puertos USB-C móviles",
+        "Viene formateado de fábrica en exFAT listo para Mac, Windows, Android e iPadOS"
+      ],
+      "pros": [
+        "Funciona directo en iPad y móviles Android sin hub alimentado",
+        "Preformateado en exFAT de serie: enchufar y copiar archivos de más de 4 GB",
+        "Mantiene velocidad estable incluso en transferencias largas de vídeo 4K"
+      ],
+      "cons": [
+        "Solo incluye cable USB-C a USB-C (requiere adaptador para puertos USB-A antiguos)",
+        "En dispositivos con USB 2.0 (como iPad 10ª gen o móviles económicos) irá a ~40 MB/s"
+      ],
+      "analysis": "El Crucial X9 Pro es uno de los SSD externos más agradecidos para usar con tablets y teléfonos porque combina un consumo eléctrico muy contenido en escritura con un preformateo de fábrica en exFAT. Al pesar apenas 38 gramos, puedes dejarlo colgando brevemente o apoyado junto al iPad o al móvil sin forzar el conector USB-C. Además, alcanza los 1.050 MB/s en iPad Pro con USB4/Thunderbolt o en smartphones Android de gama alta con USB 3.2.",
+      "queryES": "Crucial X9 Pro 2TB SSD externo",
+      "queryUS": "Crucial X9 Pro 2TB portable SSD"
+    },
+    {
+      "name": "Kingston XS1000",
+      "badge": "Más Ligero y Económico",
+      "bestFor": "Ampliar espacio en viajes con Android o iPad gastando lo mínimo en 1 TB o 2 TB",
+      "interfaceSpec": "USB 3.2 Gen 2 (10 Gbps)",
+      "speedReadWrite": "1.050 / 1.000 MB/s",
+      "priceRange": "72 € – 135 € / $68 – $128 USD",
+      "keySpecs": [
+        "Peso pluma de 28,7 gramos (tamaño similar a un pendrive grande)",
+        "Consumo reducido apto para alimentación directa desde móvil o tablet",
+        "Disponible en 1 TB y 2 TB con cable USB-C a USB-A + adaptador o cable C-C según versión"
+      ],
+      "pros": [
+        "Apenas pesa 29 gramos y cabe en cualquier bolsillo",
+        "Precio muy competitivo en versiones de 1 TB y 2 TB",
+        "Reconocimiento inmediato en la app Archivos de iPadOS y Gestor de Android"
+      ],
+      "cons": [
+        "Cuerpo plástico sin certificación IP contra agua o caídas fuertes",
+        "Algunas ediciones antiguas solo traían cable USB-A a USB-C (verifica si incluye adaptador C-C)"
+      ],
+      "analysis": "Con menos de 29 gramos de peso, el Kingston XS1000 resulta comodísimo cuando trabajas en movilidad con un iPad Air o un teléfono Android. Su electrónica de bajo consumo arranca sin exigir picos de corriente elevados, evitando el clásico mensaje de «Este accesorio requiere demasiada energía» en iPadOS. Es una opción excelente para descargar fotos de viajes, respaldar vídeos o reproducir películas offline sin llenar la memoria interna del dispositivo.",
+      "queryES": "Kingston XS1000 2TB SSD externo",
+      "queryUS": "Kingston XS1000 2TB external SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alimentacion-ma-ssd-vs-hdd",
+      "heading": "El problema de los miliamperios (mA): por qué los SSD funcionan y muchos HDD fallan",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas una unidad de almacenamiento a un ordenador de escritorio o portátil, el puerto USB entrega sin dificultad 900 mA (USB 3.0) o hasta 1.500–3.000 mA (USB-C). Sin embargo, un smartphone Android o un iPad funcionan con batería y restringen estrictamente cuánta energía pueden entregar hacia fuera mediante el modo USB On-The-Go (OTG).",
+        "Un disco duro mecánico tradicional (HDD de 2,5 pulgadas) necesita hacer girar platos metálicos y mover un brazo mecánico. Aunque en reposo consuma poco, durante los primeros segundos de arranque (spin-up) su motor eléctrico exige un pico de entre 850 mA y 1.100 mA a 5V. Muchos teléfonos Android y iPads cortan la corriente al detectar ese pico, haciendo que el disco emita un «clic-clic» repetitivo y nunca aparezca en pantalla, o mostrando en iPadOS el aviso «No se puede usar el accesorio: requiere demasiada energía». En contraste, un SSD externo portátil moderno carece de partes móviles y suele consumir entre 350 mA y 750 mA en carga normal, funcionando de forma directa."
+      ],
+      "bullets": [
+        "SSD externo USB-C (Crucial X9 Pro, Samsung T7, Kingston XS1000): funciona directo en el 95 % de móviles Android modernos y todos los iPad USB-C.",
+        "HDD externo 2,5\" (1 TB a 5 TB): suele requerir un hub USB-C con entrada Power Delivery (PD) conectado a un cargador o powerbank para arrancar el motor.",
+        "HDD de escritorio 3,5\": siempre lleva su propio enchufe a la pared, por lo que funciona perfectamente en Android e iPad mediante un simple cable o adaptador USB-C."
+      ],
+      "callout": {
+        "label": "Truco si ya tienes un HDD 2,5\"",
+        "text": "Si ya posees un disco duro mecánico de 2 TB y tu móvil o iPad no logra encenderlo, conecta un hub USB-C económico que tenga puerto de carga PD, enchufa el cargador del móvil al hub y luego conecta el disco duro: arrancará al instante."
+      }
+    },
+    {
+      "id": "formatos-archivos-android-ipad-sin-apps",
+      "heading": "Formatos de archivo compatibles en Android e iPadOS sin pagar apps",
+      "level": 2,
+      "paragraphs": [
+        "El segundo motivo por el que un disco externo conectado por USB-C «no aparece» en el teléfono o la tablet es el sistema de archivos. La mayoría de discos duros mecánicos para PC vienen formateados de fábrica en NTFS (el formato nativo de Windows), mientras que algunos usuarios de Mac formatean sus unidades en APFS o HFS+.",
+        "Android (en versiones estándar como Pixel, Xiaomi o Motorola) e iPadOS comparten una regla de oro: el formato universal que ambos leen y escriben de forma nativa y gratuita es exFAT. El formato NTFS no permite escritura nativa en iPad ni en la mayoría de móviles Android (algunos Samsung Galaxy recientes lo leen o piden apps de terceros como Paragon), y APFS solo funciona en dispositivos Apple."
+      ],
+      "table": {
+        "caption": "Compatibilidad nativa de sistemas de archivos en Android e iPadOS (sin instalar apps de pago)",
+        "headers": [
+          "Sistema de archivos",
+          "Android (Gestor nativo)",
+          "iPadOS (App Archivos)",
+          "Límite por archivo / Recomendación"
+        ],
+        "rows": [
+          [
+            "exFAT",
+            "Lectura y escritura nativa",
+            "Lectura y escritura nativa",
+            "Sin límite práctico (ideal para vídeos >4 GB). El mejor formato universal."
+          ],
+          [
+            "FAT32",
+            "Lectura y escritura nativa",
+            "Lectura y escritura nativa",
+            "Límite estricto de 4 GB por archivo. Solo útil para fotos o documentos."
+          ],
+          [
+            "NTFS (Windows)",
+            "Solo lectura o no reconocido (depende de marca)",
+            "Solo lectura en iPadOS recientes / No escribe",
+            "Evitarlo si vas a compartir el disco con Android o iPad."
+          ],
+          [
+            "APFS / HFS+ (Mac)",
+            "No compatible",
+            "Lectura y escritura nativa",
+            "Úsalo solo si trabajas exclusivamente entre Mac e iPad."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-conectar-y-expulsar",
+      "heading": "Cómo conectar, copiar archivos y expulsar con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de conectar un SSD de 2 TB por primera vez, asegúrate de que el cable USB-C a USB-C que utilizas soporte transferencia de datos (muchos cables de carga baratos solo llevan hilos eléctricos y no transmiten datos). En iPad, abre la aplicación nativa «Archivos» (Files): el SSD aparecerá automáticamente en la barra lateral izquierda bajo el apartado «Ubicaciones». Desde ahí puedes copiar fotos, editar vídeos directamente en LumaFusion o DaVinci Resolve, o mover PDFs sin ocupar almacenamiento interno.",
+        "En Android, al enchufar el SSD recibirás una notificación de «Unidad USB conectada» y podrás abrirla desde Google Files o «Mis Archivos» (en Samsung). Si no aparece, revisa en los Ajustes del teléfono si existe una opción llamada «Conexión OTG» que debas activar manualmente (muy común en móviles OPPO, realme y OnePlus)."
+      ],
+      "bullets": [
+        "Nunca desconectes el cable en mitad de una copia de archivos: en exFAT una interrupción brusca puede corromper la tabla de asignación.",
+        "En Android, baja la barra de notificaciones y pulsa «Expulsar» antes de retirar el SSD.",
+        "En iPadOS no existe un botón explícito de expulsar en Archivos: espera 5 segundos tras terminar cualquier transferencia y retira el cable con tranquilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi iPad o móvil Android tiene USB-C pero copia los archivos lento (a 35–40 MB/s)?",
+      "answer": "Muchos teléfonos Android económicos y modelos como el iPad de 10.ª generación tienen un conector físico USB-C cuya electrónica interna sigue funcionando a velocidad USB 2.0 (480 Mbps, unos 35–40 MB/s reales). Solo los iPad Air/Pro con chip M1/M2/M4, iPhone 15/16 Pro y Android de gama media-alta con USB 3.2 alcanzan 400–900 MB/s reales."
+    },
+    {
+      "question": "¿Puedo grabar vídeo 4K ProRes directamente al SSD externo desde un iPad o iPhone Pro?",
+      "answer": "Sí, en iPhone 15/16 Pro y iPad Pro con USB-C puedes grabar vídeo 4K ProRes Log directamente sobre un SSD externo en formato exFAT siempre que la unidad mantenga velocidades de escritura sostenidas superiores a 220–440 MB/s (como el Crucial X9 Pro o Samsung T7 Shield)."
+    },
+    {
+      "question": "¿Cómo formateo mi SSD de 2 TB a exFAT sin borrar nada o de forma segura?",
+      "answer": "Formatear siempre borra el contenido del disco, así que primero haz una copia de seguridad en tu PC o Mac. Luego conéctalo al ordenador, abre «Formatear» en Windows o «Utilidad de Discos» en Mac, selecciona el sistema de archivos exFAT con tabla de particiones GPT y acepta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ssd-externos-portatiles-usb-c",
+    "mejores-discos-duros-externos-calidad-precio-backup",
+    "samsung-t7-shield-ssd-externo-analisis",
+    "samsung-t9-ssd-externo-analisis"
+  ]
+}
