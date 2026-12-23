@@ -64,14 +64,21 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-500">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Propiedad de <strong className="text-slate-300">{LEGAL_OWNER.name}</strong> ({LEGAL_OWNER.address}). Contacto:{" "}
+            © {new Date().getFullYear()} {SITE_DOMAIN} · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-slate-200 underline decoration-[#22d3ee]/60 underline-offset-2 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Contacto:{" "}
             <a href={`mailto:${LEGAL_OWNER.email}`} className="text-[#22d3ee] hover:underline">
               {LEGAL_OWNER.email}
             </a>
           </p>
-          <p className="font-mono text-[11px]">
+          <p className="font-mono text-[11px] text-slate-500">
             Verificación de Hardware · Español (ES / Latam)
           </p>
         </div>

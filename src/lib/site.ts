@@ -8,7 +8,7 @@ export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 export const ITEMS_PER_HUB_PAGE = 24;
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   address: "Lima, Perú",
   email: "info@charlielingan.com",
 } as const;

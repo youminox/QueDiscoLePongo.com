@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/buscador/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/guias/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "daily", priority: 0.85 },
     { url: `${SITE_URL}/sobre-nosotros/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/carlos-eden-lingan-borja/`, lastModified: LAUNCH_DATE_ISO, changeFrequency: "monthly", priority: 0.6 },
     ...CLUSTERS.map((c) => ({
       url: `${SITE_URL}/${c.id}/`,
       lastModified: LAUNCH_DATE_ISO,
